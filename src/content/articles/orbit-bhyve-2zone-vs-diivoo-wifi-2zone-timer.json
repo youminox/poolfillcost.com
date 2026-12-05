@@ -1,0 +1,151 @@
+{
+  "slug": "orbit-bhyve-2zone-vs-diivoo-wifi-2zone-timer",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-vs-diivoo-wifi-2zone-timer/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "orbit bhyve 2 zone vs diivoo wifi 2 zone",
+  "title": "Orbit B-hyve 2-Zone vs. Diivoo Wi-Fi 2-Zone Timer for Pool Top-Offs",
+  "seoTitle": "Orbit B-hyve 2-Zone vs. Diivoo Wi-Fi 2-Zone: Pool Fill Review",
+  "metaDescription": "Orbit B-hyve 2-Zone vs. Diivoo Wi-Fi 2-Zone: compare 3/4\" GHT brass inlets, 2.4GHz hubs, and 8.5–14.5 GPM pool top-off shutoff control in our calculator.",
+  "excerpt": "Compare the Orbit B-hyve 2-Zone Smart Hose Timer against the budget-friendly Diivoo Wi-Fi 2-Zone Brass Inlet valve for managing a pool fill hose and yard irrigation from one spigot. Learn how app reliability, swivel durability, and timed shutoffs prevent costly water waste.",
+  "quickAnswer": "The Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge offers a more mature ecosystem, local Bluetooth fallback when Wi-Fi drops, and wider compatibility with existing B-hyve irrigation zones. The Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet delivers a rugged brass swivel inlet, timed shutoff alarms, and rain-delay scheduling at a lower entry footprint for straightforward weekly pool top-offs.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view of a dual-outlet smart Wi-Fi hose timer mounted on a brick wall exterior faucet with one green garden hose running to a clear blue inground swimming pool and a second hose coiled near patio planters, warm afternoon sunlight, no text or watermarks",
+    "alt": "Dual-zone Wi-Fi hose timer connected to a brick wall spigot feeding a swimming pool fill line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Pool Owners Split One Spigot with a Dual-Zone Wi-Fi Timer"
+    },
+    {
+      "type": "p",
+      "text": "Most suburban US homes have only one backyard hose bib located near the patio or pool equipment pad. Unscrewing a drip-irrigation line every time your pool loses 1.5 inches to July evaporation—roughly 480 gallons on a 16x32 rectangular pool—quickly leads to stripped threads or forgotten hoses left running overnight. A dual-outlet Wi-Fi timer lets you keep Zone 1 permanently plumbed to your pool fill hose (running 56 minutes at 8.5 GPM to restore that 1.5 inches) while Zone 2 waters surrounding planters or lawn turf on an independent schedule."
+    },
+    {
+      "type": "p",
+      "text": "Both the Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge and the Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet solve this single-spigot bottleneck. However, they differ meaningfully in inlet metallurgy, wireless fallback behavior, and how they handle long-duration fills versus quick evaporation top-offs."
+    },
+    {
+      "type": "h2",
+      "text": "Specs Comparison: Orbit B-hyve 2-Zone vs. Diivoo Wi-Fi 2-Zone"
+    },
+    {
+      "type": "table",
+      "caption": "2-Zone Smart Hose Timer Specifications for Pool and Patio Split Lines",
+      "headers": [
+        "Feature",
+        "Orbit B-hyve 2-Zone",
+        "Diivoo Wi-Fi 2-Zone",
+        "LinkTap G2S (Volume Alt)"
+      ],
+      "rows": [
+        [
+          "Inlet & Outlet Thread",
+          "3/4\" GHT Dual Valve",
+          "3/4\" GHT Brass Inlet",
+          "3/4\" GHT Single + Meter"
+        ],
+        [
+          "Wireless Architecture",
+          "AA + Wi-Fi Bridge (BLE fallback)",
+          "2.4GHz Wi-Fi Hub + AA",
+          "Zigbee Gateway + AA"
+        ],
+        [
+          "Shutoff & Delay Logic",
+          "Independent 2-Zone + Weather",
+          "Timed Cycles + Rain Delay",
+          "Exact-Gallon & Time Cutoff"
+        ],
+        [
+          "Primary Pool Advantage",
+          "Ecosystem & local BLE control",
+          "Brass swivel durability",
+          "True gallon-count shutoff"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Brass Inlet Durability vs. Plastic Swivel Wear"
+    },
+    {
+      "type": "p",
+      "text": "A 2-zone manifold hangs heavier off a wall spigot than a single-port timer, especially when two water-filled 5/8-inch or 3/4-inch hoses pull downward on the coupling. The Diivoo Wi-Fi 2-Zone stands out with its 3/4-inch GHT brass swivel inlet, which resists cross-threading against galvanized or brass sillcocks and handles static house pressures up to 100+ PSI without hairline cracking. Always pair any hose timer with a fresh rubber hose washer and hand-tighten only—wrench torque can deform the internal screen gasket."
+    },
+    {
+      "type": "p",
+      "text": "Orbit's B-hyve 2-Zone dual valve uses a reinforced polymer housing designed to minimize UV degradation, and its compact vertical profile keeps hose leverage closer to the wall. If you want Orbit's app ecosystem paired with a single-outlet brass swivel for dedicated pool duty, the Orbit B-hyve XD Smart Hose Watering Timer is the direct alternative."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Evaporation Top-Off Benchmark: 15,000-Gallon Pool",
+      "text": "In hot summer sun without a solar cover, a 15,000-gallon pool loses roughly 0.25 inches per day (about 125 gallons, or 875 gallons per week). Using a solar cover cuts evaporation by 78%, dropping weekly makeup water to roughly 193 gallons—just 23 minutes on an 8.5 GPM 5/8\" hose."
+    },
+    {
+      "type": "h2",
+      "text": "App Reliability, Rain Delays, and Local Fallback"
+    },
+    {
+      "type": "p",
+      "text": "When automating pool top-offs, what happens during a router reboot matters. Orbit's B-hyve Bridge links to the valve via Bluetooth, meaning you can still walk onto your patio and manually open, pause, or cancel Zone 1 from your phone via local Bluetooth even if your home internet goes offline. Once a timed cycle starts, the valve stores the shutoff countdown internally so it closes on time regardless of Wi-Fi status."
+    },
+    {
+      "type": "p",
+      "text": "The Diivoo Wi-Fi 2-Zone pairs through a 2.4GHz Wi-Fi hub (requiring a dedicated 2.4GHz SSID or split-band router) and offers straightforward timed cycles, rain-delay pauses (24, 48, or 72 hours), and shutoff alarms in its app. For pool owners who simply want to trigger a 45-minute Friday morning top-off and skip it automatically when a thunderstorm rolls through, Diivoo's rain delay prevents you from paying municipal rates to fill a pool that Mother Nature is already topping off."
+    },
+    {
+      "type": "h2",
+      "text": "Time-Based Top-Offs vs. Exact-Gallon Shutoff"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Time-only timers (Orbit B-hyve 2-Zone and Diivoo 2-Zone) assume constant house water pressure. If a sprinkler zone or washing machine runs simultaneously, your 8.5 GPM hose may drop to 5.5 GPM, delivering 35% fewer gallons in the same 60-minute window.",
+        "If you want exact-gallon precision regardless of household pressure drops—especially when diluting high cyanuric acid (CYA) or calcium hardness—consider a flow-metered valve like the LinkTap G2S Wireless Water Timer, which closes at an exact target gallon count.",
+        "Never run a pool fill hose unattended without a backflow preventer (vacuum breaker) on your outdoor spigot, especially if the hose end is submerged below the pool waterline."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare whether a 2-zone hose timer or a bulk 6,500-gallon water truck makes more financial sense for your next refill using our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I run Zone 1 for my pool and Zone 2 for my lawn at the same time?",
+      "a": "No. Both the Orbit B-hyve 2-Zone and the Diivoo Wi-Fi 2-Zone alternate between Zone 1 and Zone 2 sequentially. Staggering your schedules (for example, Zone 1 pool top-off at 5:00 AM and Zone 2 patio watering at 6:30 AM) ensures full 45 PSI line pressure to each hose."
+    },
+    {
+      "q": "How long does it take to add 2 inches of water to a 20,000-gallon pool on Zone 1?",
+      "a": "A 20,000-gallon rectangular pool (roughly 18x36 feet, 648 sq ft) holds about 404 gallons per inch, or 808 gallons for 2 inches. On a standard 5/8-inch hose at 8.5 GPM, Zone 1 needs 95 minutes; on a 3/4-inch contractor hose at 14.5 GPM, it takes 56 minutes."
+    },
+    {
+      "q": "Will a 2.4GHz Wi-Fi hub work with modern mesh routers?",
+      "a": "Yes, but during initial pairing of the Diivoo 2.4GHz hub or Orbit Wi-Fi bridge, your smartphone may need to be temporarily connected to a 2.4GHz guest or IoT network band rather than 5GHz."
+    },
+    {
+      "q": "Does a 2-zone hose timer protect against a burst garden hose?",
+      "a": "A standard timer shuts off flow at the valve after the programmed minutes expire, but it does not detect a downstream burst hose while the valve is open. For leak-detection shutoff, look for a timer with an integrated ultrasonic or turbine flow meter."
+    }
+  ],
+  "amazonProductIds": [
+    "orbit-bhyve-2zone-timer",
+    "diivoo-wifi-dual-hose-timer",
+    "orbit-bhyve-xd-smart-timer",
+    "linktap-g2s-wireless-timer"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-vs-diivoo-wifi-hose-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-vs-orbit-bhyve-xd/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-vs-melnor-hydrologic-timer/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

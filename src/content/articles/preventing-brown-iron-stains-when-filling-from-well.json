@@ -1,0 +1,187 @@
+{
+  "slug": "preventing-brown-iron-stains-when-filling-from-well",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/preventing-brown-iron-stains-when-filling-from-well/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "well water iron turns pool brown green",
+  "title": "Stopping Well-Water Iron From Turning Your New Pool Brown or Green",
+  "seoTitle": "Prevent Brown Iron Stains When Filling a Pool From a Well",
+  "metaDescription": "Stop well water iron from turning a 15,000-gallon pool brown or green. Learn KDF pre-filter flow rates, 45/25 well cycles, and fill cost math in our calculator.",
+  "excerpt": "Dissolved ferrous iron in private well water looks crystal clear out of the spigot, then oxidizes into rust-brown sediment or emerald-green water the moment chlorine hits it. Learn how to strip iron at the hose bib, pace your well pump, and compare filtered well fills against bulk water delivery.",
+  "quickAnswer": "To prevent well water iron from turning your pool brown or green, attach a 40,000-gallon carbon and KDF inline hose pre-filter to a 3/4\" GHT spigot, run your well pump on a 45-minute run / 25-minute recovery rest cycle (averaging roughly 9.0 GPM and $0.25 per 1,000 gallons in electricity), and test iron below 0.3 ppm before adding any chlorine shock. For a 15,000-gallon pool, well pumping costs about $3.75 in power versus $295–$525 per 6,500-gallon water truck load.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle view of a suburban US backyard swimming pool being filled with a bright green 3/4-inch garden hose connected to an inline cylindrical hose pre-filter resting on a stone coping edge, crystal clear blue water, morning sunlight casting soft shadows across a concrete deck, natural photography, zero text or logos.",
+    "alt": "Inline hose pre-filter and 3/4-inch garden hose filling a clear residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Crystal-Clear Well Water Turns Brown or Green After Chlorination"
+    },
+    {
+      "type": "p",
+      "text": "Private domestic wells across the Midwest, Northeast, and rural Sunbelt routinely draw groundwater containing 0.5 to 5.0 parts per million (ppm) of dissolved ferrous iron (Fe2+). Because ferrous iron is fully dissolved in oxygen-poor aquifer water, it pours out of your outdoor hose bib looking completely transparent. The color shift happens only after the water enters your pool basin and meets atmospheric oxygen or liquid chlorine."
+    },
+    {
+      "type": "p",
+      "text": "When chlorine oxidizes ferrous iron into insoluble ferric iron (Fe3+), microscopic rust particles suspend throughout the water column. Against a blue vinyl liner or sky-blue plaster finish, suspended brown-orange ferric oxide creates an optical green tint that pool owners frequently mistake for an algae bloom. Adding more chlorine shock to 'kill the algae' accelerates oxidation, turning the entire 15,000-gallon or 24,000-gallon pool dark tea-brown and plating stubborn rust scale onto steps, skimmer throats, and main drains."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Shock Fresh Well Water Before Testing Metals",
+      "text": "If your well water tests above 0.3 ppm total iron, adding calcium hypochlorite or sodium hypochlorite immediately precipitates rust throughout the pool. Always filter at the hose end, add a phosphonic-acid metal sequestrant first, and circulate for 12 to 24 hours before introducing sanitizer."
+    },
+    {
+      "type": "h2",
+      "text": "Well Fill Economics vs. Bulk Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Even with pre-filters and startup sequestrant, pumping from a private well remains dramatically cheaper than hauling municipal water by tanker truck—provided your aquifer has sufficient recovery rate. At the US residential electricity benchmark of $0.17 per kWh and 1.45 kWh per 1,000 gallons pumped, well electricity averages just $0.25 per 1,000 gallons. By contrast, a typical 6,500-gallon bulk water truck load costs $295 on the low end, $385 on average, and up to $525 in high-demand regions, unloading in roughly 45 minutes."
+    },
+    {
+      "type": "table",
+      "caption": "Well Pump Fill (9.0 GPM Avg With Rest Cycles) vs. 6,500-Gal Water Truck Benchmarks",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Well Pump Power (kWh)",
+        "Well Electricity ($0.17/kWh)",
+        "Well Fill Time (9.0 GPM Avg)",
+        "Water Truck Avg ($385 / 6,500 Gal)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (18' Round / Small)",
+          "14.50 kWh",
+          "$2.47",
+          "18.5 hours",
+          "2 loads (~$770)"
+        ],
+        [
+          "15,000 gal (16x32' Avg)",
+          "21.75 kWh",
+          "$3.70",
+          "27.8 hours",
+          "3 loads (~$1,155)"
+        ],
+        [
+          "20,000 gal (18x36' Family)",
+          "29.00 kWh",
+          "$4.93",
+          "37.0 hours",
+          "3–4 loads (~$1,155–$1,540)"
+        ],
+        [
+          "27,000 gal (20x40' Deep)",
+          "39.15 kWh",
+          "$6.66",
+          "50.0 hours",
+          "4–5 loads (~$1,540–$1,925)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice that a single 6,500-gallon truck delivery ($295–$525) can serve as a hybrid strategy: haul one load to submerge your shallow-end vinyl floor and main drain quickly, then finish the remaining 8,500 to 13,500 gallons with a pre-filtered well hose. You cut total haulage bills by more than half while keeping your well pump well inside safe thermal limits."
+    },
+    {
+      "type": "h2",
+      "text": "How Inline KDF and Carbon Pre-Filters Strip Dissolved Iron"
+    },
+    {
+      "type": "p",
+      "text": "Standard sediment cartridges only trap rust flakes that have already oxidized; they let dissolved ferrous iron pass straight into your pool. To capture dissolved iron, copper, and manganese at the spigot, you need a catalytic carbon and KDF (Kinetic Degradation Fluxion) media filter rated for high-volume pool fills, such as the Pleatco PureStart Pool & Spa Garden Hose Pre-Filter with a 3/4\" GHT inline connection and a 40,000-gallon service capacity."
+    },
+    {
+      "type": "p",
+      "text": "KDF copper-zinc alloy granules create an electrochemical redox reaction that converts soluble heavy metals and free chlorine into harmless, filterable compounds trapped inside the carbon matrix. However, contact time matters. Pushing water through an inline pre-filter at 14.5 GPM through a high-flow 3/4\" hose leaves less dwell time inside the media bed than throttling slightly to 7.0–9.0 GPM. Pairing a Restmo Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy across 0.3–12 GPM) downstream lets you dial the spigot handle to an optimal 8.0 GPM while logging exact gallons for chemical dosing."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Protocol for Stain-Free Well Pool Fills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Bypass Your Home Water Softener or Whole-House Iron Filter Only If Unrated",
+          "text": "Check whether your indoor iron filter can handle continuous 15,000-gallon demand without exhausting its media bed; most homeowners run directly from an untreated exterior hydrant into a dedicated pool hose pre-filter."
+        },
+        {
+          "name": "Assemble the Hose Train With Flow Control",
+          "text": "Thread a programmable timer like the Orbit B-hyve XD Smart Hose Watering Timer onto the 3/4\" GHT spigot, attach your Restmo Brass Water Flow Meter, connect the Pleatco PureStart Carbon + KDF pre-filter, and run a 3/4\" ID Flexzilla 50-ft hybrid polymer hose to the pool."
+        },
+        {
+          "name": "Enforce the 45-Minute Run / 25-Minute Rest Well Cycle",
+          "text": "Program 45-minute open / 25-minute off intervals so your submersible well pump motor cools and the well casing recharges. Across active and rest periods, a typical 10–14 GPM well averages roughly 9.0 GPM."
+        },
+        {
+          "name": "Test Total Iron and Add Metal Sequestrant Before Chlorine",
+          "text": "Once filled, test source and basin water using an iron drop test or Taylor FAS-DPD kit for baseline chemistry. Add a HEDP-based metal sequestrant while the circulation pump runs on filter, and keep pH between 7.2 and 7.4."
+        },
+        {
+          "name": "Bring Up Free Chlorine Gradually",
+          "text": "After 24 hours of sequestrant circulation, add liquid chlorine slowly in the evening to reach 2.0–3.0 ppm rather than dumping a full shock dose all at once."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Emergency Cleanup If Your Well Fill Already Turned Brown"
+    },
+    {
+      "type": "p",
+      "text": "If you already shocked the pool and the water turned root-beer brown or opaque green, do not drain a vinyl-liner pool—draining risks liner shrinkage and wall collapse. Instead, drop pH to 7.2, run your sand or cartridge filter 24/7, and pack skimmer baskets with clean polyfill stuffing (or use a slime-bag style micron filter sock on the return jet) to physically capture oxidized ferric iron. Backwash or hose off cartridges every 4 to 6 hours until water clarity returns, then apply a maintenance dose of sequestrant so residual iron stays in solution."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Target pH 7.2–7.4 during initial chlorination: higher pH (7.8+) dramatically accelerates iron precipitation and surface staining.",
+        "Keep Total Alkalinity around 80–90 ppm initially so pH does not bounce upward while aerating the pool during fill.",
+        "Watch filter pressure gauges: a 8–10 PSI rise over clean baseline indicates oxidized iron loading the filter media.",
+        "Never use copper-based algaecides in well-filled pools, as combining copper and iron compounds compounds staining risk."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your exact well-pump electricity bill, hose fill hours, and regional bulk water truck quotes in our Garden Hose vs. Water Truck Calculator before you open the spigot."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what ppm level does well-water iron stain a swimming pool?",
+      "a": "Iron begins causing visible discoloration and surface staining at just 0.3 ppm total iron. Above 1.0 ppm, unsequestered water almost always turns cloudy orange, brown, or green within hours of adding chlorine shock, especially if pool pH rises above 7.6."
+    },
+    {
+      "q": "Can a single garden hose pre-filter handle a 20,000-gallon well fill?",
+      "a": "Yes, high-capacity Carbon + KDF pool pre-filters such as the 40,000-gallon Pleatco PureStart are sized for full residential fills. However, if your raw well water exceeds 3.0 ppm iron or carries heavy sand sediment, install a 5-micron sediment spin-down filter ahead of the KDF cartridge so silt does not blind the media early."
+    },
+    {
+      "q": "Why does my well pump need a 45-minute run and 25-minute rest cycle?",
+      "a": "Continuous 20-to-40-hour pumping can draw the water table below the submersible pump intake, causing dry-running, overheating, and motor burnout. Scheduling 45 minutes on and 25 minutes off with a smart 3/4\" GHT timer protects the pump while maintaining an effective ~9.0 GPM average fill rate."
+    },
+    {
+      "q": "How much does it cost in electricity to fill a 15,000-gallon pool from a well?",
+      "a": "Using the US residential benchmark of 1.45 kWh per 1,000 gallons and $0.17 per kWh, pumping 15,000 gallons uses about 21.75 kWh and costs roughly $3.70 in electricity—far less than the $295 to $525 per 6,500-gallon load charged by bulk water delivery trucks."
+    }
+  ],
+  "amazonProductIds": [
+    "pleatco-purestart-hose-prefilter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/copper-stains-from-well-or-old-copper-pipes/",
+    "/garden-hose-flow-rate-and-well-water-guides/manganese-and-tannins-in-rural-well-pool-fills/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-much-electricity-does-a-well-pump-use-filling-pool/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

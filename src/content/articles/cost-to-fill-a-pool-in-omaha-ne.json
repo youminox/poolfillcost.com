@@ -1,0 +1,123 @@
+{
+  "slug": "cost-to-fill-a-pool-in-omaha-ne",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-omaha-ne/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in omaha ne",
+  "title": "Cost to Fill a Pool in Omaha, NE: Water & Sewer Rates",
+  "seoTitle": "Omaha Pool Fill Cost: $184.50 per 15k Gal, Winter Averaging",
+  "metaDescription": "Omaha pool fill cost: $184.50 for 15,000 gal with sewer, $74.25 with winter averaging, vs $1,035 by truck. Calculate your fill in our tool.",
+  "excerpt": "This guide prices an Omaha pool fill at $4.95 water and $7.35 sewer per 1,000 gallons for 15,000 and 20,000-gallon pools. It also explains how winter-based sewer billing, CCF meters, hose GPM, and tanker rates affect a May opening.",
+  "quickAnswer": "A 15,000-gallon pool in Omaha costs about $184.50 to fill at the combined $12.30 per 1,000 gallons ($4.95 water plus $7.35 sewer), or $74.25 if sewer is effectively removed through winter-based billing. A 20,000-gallon pool costs $246.00 with sewer or $99.00 without. Six 6,500-gallon tanker loads are not needed, but three to four loads at about $345 each would cost $1,035 to $1,380.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide shot of a kidney-shaped in-ground pool in a Nebraska backyard in early May, bright morning light, a blue garden hose draped over a flagstone patio into the water, a smart hose timer on the spigot in the foreground, freshly green lawn and a wooden privacy fence, no text, no words, no logos, no watermarks",
+    "alt": "Garden hose and smart timer filling a backyard pool in Omaha, Nebraska on a spring morning"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Omaha fill math at $4.95 water and $7.35 sewer" },
+    { "type": "p", "text": "Omaha bills in CCF, where one CCF is 100 cubic feet or 748 gallons. A 15,000-gallon pool holds about 2,005 cubic feet, which is 20.05 CCF. Converting the benchmark rates gives roughly $3.70 per CCF for water, $5.50 per CCF for sewer, and $9.20 per CCF combined. A fill therefore bills as 20 or 21 whole CCF depending on your meter, a difference of about $9." },
+    { "type": "p", "text": "The water rate of $4.95 per 1,000 gallons is the lowest in this batch of Midwest and Mountain cities, but the sewer component of $7.35 still makes up 60 percent of the combined $12.30. That split is why sewer treatment decides whether your fill costs about $75 or about $185." },
+    {
+      "type": "table",
+      "caption": "Omaha fill cost by pool volume at benchmark rates",
+      "headers": ["Pool volume", "CCF billed", "Water only ($4.95/1,000)", "Water + sewer ($12.30/1,000)", "Sewer dollars at stake"],
+      "rows": [
+        ["10,000 gal", "13.37", "$49.50", "$123.00", "$73.50"],
+        ["15,000 gal", "20.05", "$74.25", "$184.50", "$110.25"],
+        ["20,000 gal", "26.74", "$99.00", "$246.00", "$147.00"],
+        ["25,000 gal", "33.42", "$123.75", "$307.50", "$183.75"]
+      ]
+    },
+    { "type": "h2", "text": "Winter averaging and a May pool opening" },
+    { "type": "p", "text": "MUD Omaha bases the sewer portion of your bill on winter water use, when no irrigation or pool water is running. Because the sewer charge is set from a low-consumption winter baseline, a spring fill that spikes usage should not push the sewer line up the way it would on a bill that tracks every gallon. That is the logic behind the $74.25 and $99.00 figures: you pay water rates on the gallons, but sewer stays anchored to the winter number." },
+    { "type": "p", "text": "Do not assume the mechanics. Account setup, how the averaging window is chosen, and what happens to new accounts or recent move-ins are decided by the utility. If you moved in after the winter window closed, ask what baseline your account is using before you plan the fill." },
+    {
+      "type": "ul",
+      "items": [
+        "Pull your last winter bills and note the lowest consumption months, because those anchor the sewer charge.",
+        "Fill in one stretch so the meter spike is easy to explain if the utility asks.",
+        "Avoid running extra irrigation and pool filling in the same week, which muddies the record.",
+        "Check whether a new account or a recent ownership change resets the averaging baseline."
+      ]
+    },
+    { "type": "callout", "variant": "tip", "title": "Winter averaging protects May openings", "text": "The Omaha pool season runs about 4.5 months, so most owners fill in May. A winter-based sewer baseline means the big spring spike generally does not set a high sewer charge for the rest of the year, which is why the realistic Omaha cost for 15,000 gallons is closer to $74.25 than $184.50. Confirm with MUD before you rely on it." },
+    { "type": "h2", "text": "Hose fill hours for Omaha pools" },
+    { "type": "p", "text": "Fill speed determines how many nights you are at risk of an overflow. On a 450-square-foot pool, a 5/8-inch hose at 8.5 GPM raises the level about 1.8 inches per hour, so you can see progress on a timeline of hours rather than days." },
+    {
+      "type": "table",
+      "caption": "Fill hours by hose setup for Omaha pools",
+      "headers": ["Setup", "GPM", "15,000 gal", "20,000 gal"],
+      "rows": [
+        ["Light 1/2-inch hose or long 100 ft run", "5.5", "45.5 hr", "60.6 hr"],
+        ["Standard 5/8-inch hose at 45 PSI", "8.5", "29.4 hr", "39.2 hr"],
+        ["High-flow 3/4-inch contractor hose", "14.5", "17.2 hr", "23.0 hr"],
+        ["Dual spigots, two hoses combined", "20.0", "12.5 hr", "16.7 hr"]
+      ]
+    },
+    { "type": "p", "text": "A 3/4-inch GHT smart timer lets you schedule two or three shorter runs instead of one marathon, and the app shutoff protects you if you leave for work with the spigot open. Pair it with an inline brass meter and you will know to the gallon how much you used." },
+    { "type": "h2", "text": "Tanker trucks versus the hose in Omaha" },
+    { "type": "p", "text": "Bulk water in the Omaha area averages about $345 per 6,500-gallon load, with a 45-minute unload. A 15,000-gallon pool needs three loads ($1,035) and a 20,000-gallon pool needs four ($1,380). Against the full municipal price of $184.50, the truck costs 5.6 times more, and against $74.25 it costs nearly 14 times more." },
+    {
+      "type": "table",
+      "caption": "Municipal fill versus tanker delivery in Omaha",
+      "headers": ["Method", "15,000 gal cost", "20,000 gal cost", "Hands-on time"],
+      "rows": [
+        ["Hose, water + sewer", "$184.50", "$246.00", "Checks across 29 to 39 hr"],
+        ["Hose, winter-averaged sewer", "$74.25", "$99.00", "Same, plus meter notes"],
+        ["Tanker, 3 and 4 loads at $345", "$1,035.00", "$1,380.00", "2.25 hr and 3 hr unloading"]
+      ]
+    },
+    { "type": "h2", "text": "Cold tap water and the heating bill" },
+    { "type": "p", "text": "May fill water in Nebraska comes out of the tap cold, often in the 50s °F. Raising 15,000 gallons by 25 °F takes about 3.13 million BTU (15,000 gallons times 8.34 pounds times 25 degrees). That is a real gas or heat-pump cost that does not show up on your water bill, so a fill often takes several warm days before the pool is comfortable. Plan the schedule around the weather, not just the meter." },
+    { "type": "p", "text": "After the pool is full, top-offs are small. Omaha loses about 1.3 inches per week, which is roughly 365 gallons on a 450-square-foot pool, or about 7,130 gallons across a 4.5-month season and about $35 at the water-only rate. A solar cover cuts that by about 78 percent, saving around 5,560 gallons and about $27." },
+    { "type": "h2", "text": "Fill-day checklist" },
+    {
+      "type": "steps",
+      "items": [
+        { "name": "Check the baseline", "text": "Look at winter sewer consumption on your last bills and confirm how MUD sets your sewer charge." },
+        { "name": "Capture the start read", "text": "Photograph the house meter and zero your hose-end meter's single-use total." },
+        { "name": "Program the timer", "text": "Set cycles totaling about 80 percent of the calculated hours for your GPM and stop to measure." },
+        { "name": "Top off by hand", "text": "Finish to the skimmer midpoint while watching the level, then record the end read." },
+        { "name": "Run the startup test", "text": "Test fill water before adding chemicals and build to target in stages." }
+      ]
+    },
+    { "type": "h2", "text": "Startup chemistry in cold water" },
+    { "type": "p", "text": "Chlorine and stabilizer behave slowly in cold water, and early-season algae can still take hold when water warms quickly. Test with FAS-DPD drop titration, which reads free chlorine in 0.2 or 0.5 ppm steps, and keep a combined chlorine log. Add cyanuric acid first so the chlorine you add later is not burned off by spring sun." },
+    { "type": "cta", "text": "Run your own Omaha numbers in the Pool Volume & Fill Cost Calculator, then compare hose and tanker totals in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 20,000-gallon pool in Omaha?",
+      "a": "At the combined $12.30 per 1,000 gallons it is $246.00, and 26.74 CCF on the meter. If your sewer charge stays anchored to winter use, the cost is closer to the water-only $99.00. A tanker for four loads at about $345 would be $1,380."
+    },
+    {
+      "q": "Why does winter averaging matter for a May fill?",
+      "a": "Because the sewer portion is based on winter water use, a one-time spring spike does not necessarily raise your sewer charge. That keeps a 15,000-gallon fill near $74.25 instead of $184.50. Confirm your account's baseline with the utility, especially if you recently moved in."
+    },
+    {
+      "q": "Does a well pump change the math for outlying Omaha homes?",
+      "a": "If you are on a private well, there is no municipal bill. Electricity runs about 1.45 kWh per 1,000 gallons, so 15,000 gallons costs about $3.70 at $0.17 per kWh. Plan around about 9 GPM average and a 45-minute run, 25-minute rest cycle to protect the pump."
+    },
+    {
+      "q": "How fast should I fill so the pool is ready for a Memorial Day weekend?",
+      "a": "At 8.5 GPM the fill takes 29.4 hours for 15,000 gallons, and 14.5 GPM takes 17.2 hours. Start four to five days before you want to swim to allow for water to warm and for the startup chemistry to settle. Use a smart timer so nothing overflows overnight."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-des-moines-ia/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-wichita-ks/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-louis-mo/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

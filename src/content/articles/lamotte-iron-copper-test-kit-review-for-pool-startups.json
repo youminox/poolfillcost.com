@@ -1,0 +1,77 @@
+{
+  "slug": "lamotte-iron-copper-test-kit-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "lamotte pool & well water iron & copper test strips / kit review",
+  "title": "LaMotte Pool & Well Water Iron & Copper Test Strips Review for Well-Fill Startups",
+  "seoTitle": "LaMotte Iron & Copper Test Review: Screen Well Water Before Shock",
+  "metaDescription": "LaMotte iron & copper test reviewed for well and hose fills: 0-5 ppm Fe, 0-3 ppm Cu, stain math for 15,000 gal, 27.8-hr well fill, and a calculator link.",
+  "excerpt": "The LaMotte iron and copper test checks raw fill water for dissolved metals before chlorine turns them into stains. This review covers detection ranges, what to do with a positive result, and how it fits a well-fed 15,000-gallon startup.",
+  "quickAnswer": "The LaMotte Pool & Well Water Iron & Copper Test measures 0 to 5 ppm iron and 0 to 3 ppm copper using metal reagent strips in a sealed vial, designed for pre-chlorine screening of well or hose water. On a well-fed 15,000-gallon fill at 9 GPM (27.8 hours, about $3.75 in pump electricity), a few minutes of testing before shock can prevent rust or green-blue stains that cost far more than the fill.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic photo of a hand holding a small clear glass sample vial of tap water beside an outdoor well-water hose bib with orange mineral staining on the concrete pad, backyard pool under construction in the background, overcast soft light, no text, no logos, no watermarks",
+    "alt": "Hand holding a clear sample vial of well water next to a stained hose bib with a backyard pool in the background"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why metals belong on the startup checklist" },
+    { "type": "p", "text": "Dissolved iron and copper are invisible in raw water and then become very visible once chlorine oxidizes them. Iron precipitates into rust-colored particles that settle on plaster and liners. Copper tends to cause blue-green staining and can turn blond hair green. Well water is the usual source, but old copper plumbing, corroded heat exchangers, and even some municipal systems add trace metals." },
+    { "type": "p", "text": "The LaMotte Pool & Well Water Iron & Copper test uses metal reagent strips in a sealed vial and covers 0 to 5 ppm iron and 0 to 3 ppm copper. It is not a pool-balance tool. It is a screening tool, used once on the source water and again after any treatment." },
+    { "type": "h2", "text": "How much metal becomes a stain" },
+    { "type": "p", "text": "Take a fill with just 0.3 ppm iron, which is the common secondary guideline for drinking water aesthetics. In 15,000 gallons the total iron is 0.3 × 0.125 = 0.0375 pounds, or about 17 grams, since 1 ppm equals 0.125 pounds at that volume. That is enough to produce visible rust haze when oxidized by shock chlorine and settling on a plaster surface. With copper, even 0.2 to 0.3 ppm can start staining when pH is low or when high chlorine accelerates oxidation." },
+    { "type": "table", "caption": "Metal level, likely effect in a 15,000-gallon pool, and action", "headers": ["Reading", "Mass in 15,000 gal", "Likely effect after chlorine", "Action"], "rows": [
+      ["Iron 0.1 ppm", "About 0.0125 lb", "Usually below stain threshold", "Proceed, monitor"],
+      ["Iron 0.3 ppm", "About 0.0375 lb", "Possible rust haze after shock", "Add sequestrant before shock"],
+      ["Iron 1 ppm", "About 0.125 lb", "Visible staining likely", "Pre-filter or treat before filling"],
+      ["Copper 0.2 ppm", "About 0.025 lb", "Staining risk at low pH", "Add metal sequestrant, keep pH 7.4 to 7.6"],
+      ["Copper 1 ppm", "About 0.125 lb", "Likely blue-green staining", "Do not fill from this source untreated"]
+    ] },
+    { "type": "h2", "text": "Sampling the right water at the right time" },
+    { "type": "p", "text": "Metals vary with how long the water has been sitting. Run the hose or spigot for two minutes first so you are testing the water entering the pool, not what has been sitting in pipes. For a well, test the water after the pressure tank, and test again late in a long fill, because a lowered water table can change the metal profile midway through a 27.8-hour fill." },
+    { "type": "p", "text": "At the average 9 GPM that a well delivers with a 45-minute run and 25-minute rest, 15,000 gallons takes 1,667 minutes of effective flow. Pump electricity at 1.45 kWh per 1,000 gallons and $0.17 per kWh is about $0.25 per 1,000 gallons, making a total of $3.75. Municipal water would cost $82.50 at $5.50 per 1,000 gallons, which is why many well owners accept metals treatment instead of a truck." },
+    { "type": "table", "caption": "Source options for a 15,000-gallon fill when metals are a concern", "headers": ["Source", "Rate", "Time", "Cost"], "rows": [
+      ["Private well", "9 GPM average", "27.8 hours", "$3.75 electricity"],
+      ["Municipal 5/8-inch hose", "8.5 GPM", "29.4 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Municipal dual spigots", "20 GPM", "12.5 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Water truck, 2.3 loads", "6,500 gal per load", "About 1.7 hours unload", "$295 to $525 per load"]
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not shock before you test", "text": "Chlorine oxidizes dissolved iron and copper within minutes. If you add shock first, the stains arrive before the test result does. Test source water first, treat with a metal sequestrant or pre-filter if needed, and only then raise free chlorine." },
+    { "type": "h2", "text": "What to do with a positive result" },
+    { "type": "steps", "items": [
+      { "name": "Confirm with a second sample", "text": "Run the hose for two minutes, fill a clean container, and repeat the test. A single odd strip can be a handling error." },
+      { "name": "Decide on source", "text": "If iron exceeds about 0.3 ppm or copper about 0.2 ppm, consider a hose-end pre-filter, a different source, or a water truck whose water is municipal." },
+      { "name": "Add sequestrant at the start of the fill", "text": "Add a metal sequestering product according to the label while the pool is filling, so metals are held in solution rather than oxidized." },
+      { "name": "Hold pH at 7.4 to 7.6", "text": "Low pH dissolves copper from heaters and raises staining risk, so verify with a drop kit or a calibrated meter." },
+      { "name": "Retest after circulation", "text": "After a full turnover of about 8.3 hours at 30 GPM, retest the pool water for iron and copper, then proceed with chlorine." }
+    ] },
+    { "type": "h2", "text": "Limitations of the strip format" },
+    { "type": "ul", "items": [
+      "Strips give semi-quantitative color steps, so values between steps are estimates.",
+      "The ranges (0 to 5 ppm iron, 0 to 3 ppm copper) cover typical well water, but very high-iron wells above 5 ppm saturate the scale and need dilution before testing.",
+      "Strips are consumables in a sealed vial, so store them dry and replace the vial before its expiration.",
+      "Strips do not tell you the form of iron (ferrous or ferric), which affects treatment choice.",
+      "Chlorine in the sample can interfere, so test raw source water, not pool water that already has sanitizer."
+    ] },
+    { "type": "p", "text": "After you pass the metal screen, chlorine, pH, alkalinity, and CYA are best handled with a FAS-DPD kit. The Taylor K-2006C covers free and combined chlorine, pH, alkalinity, calcium hardness, and CYA, and is the better choice for fresh-fill startup and SLAM." },
+    { "type": "callout", "variant": "benchmark", "title": "Spec snapshot", "text": "Metal reagent strips, 0 to 5 ppm iron and 0 to 3 ppm copper, sealed vial, best use is pre-chlorine well screening." },
+    { "type": "cta", "text": "Compare a metals-prone well fill with a municipal hose fill or a truck in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "At what iron level should I worry about my pool?", "a": "Around 0.3 ppm iron is a common stain-risk threshold. In 15,000 gallons that is only about 0.0375 pounds of iron, yet it can show up as rust haze after shock chlorine oxidizes it." },
+    { "q": "How long does a well fill take for 15,000 gallons?", "a": "About 27.8 hours at a 9 GPM average with rest cycles, such as 45 minutes running and 25 minutes recovering. Pump electricity is roughly $3.75 at 1.45 kWh per 1,000 gallons and $0.17 per kWh." },
+    { "q": "Should I test the water before or after adding chlorine?", "a": "Before. Chlorine oxidizes dissolved metals quickly and can mask or complicate the reading, and stains can form before you see a result. Test raw source water, treat if needed, then chlorinate." },
+    { "q": "Can a water truck avoid metals problems?", "a": "Often, since most trucks carry municipal water, but confirm with the hauler and test a sample. A 15,000-gallon fill needs about 2.3 loads of 6,500 gallons at $295 to $525 per load." }
+  ],
+  "amazonProductIds": ["lamotte-iron-copper-test-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-r0870-r0871-refill-pack-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "how-to-neutralize-excess-chlorine-before-draining-pool",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-to-neutralize-excess-chlorine-before-draining-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "neutralize pool chlorine sodium thiosulfate drain",
+  "title": "Neutralizing Chlorine With Sodium Thiosulfate Before Draining",
+  "seoTitle": "Neutralize Pool Chlorine With Sodium Thiosulfate Before Draining",
+  "metaDescription": "Neutralize pool chlorine with sodium thiosulfate before draining 15,000–20,000 gal: exact oz/ppm math, municipal NPDES rules, and refill cost calculator.",
+  "excerpt": "Most US municipal stormwater codes prohibit draining chlorinated pool water above 0.1 ppm into street gutters or storm drains. Learn the exact sodium thiosulfate dosing math, circulation wait times, and refill cost realities before you pump down.",
+  "quickAnswer": "To neutralize pool chlorine with sodium thiosulfate before draining, add approximately 2.6 ounces (by weight) of dry sodium thiosulfate crystals per 10,000 gallons for every 1.0 ppm of Free Chlorine you need to remove. Circulate the pump for 2 to 4 hours, verify Free Chlorine is below 0.1 ppm using a Taylor FAS-DPD drop kit, and never over-dose—excess thiosulfate lingers in the pool and consumes new startup chlorine on your refill.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential backyard pool with a submersible utility sump pump hose draining water toward a cleanout pipe, clear pool water, a small white measuring scoop and FAS-DPD test kit on the patio coping, bright natural daylight, zero text or logos",
+    "alt": "Residential pool draining setup with test kit and measuring scoop for chlorine neutralization"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why US Municipal Codes Require Dechlorination Before Draining"
+    },
+    {
+      "type": "p",
+      "text": "Under federal Clean Water Act NPDES stormwater permits enforced by US cities and counties, discharging chlorinated swimming pool water directly into a street gutter, storm drain, or creek is an illicit discharge. Even 1.0 to 3.0 ppm Free Chlorine is lethal to fish, amphibians, and aquatic invertebrates in local watersheds, and municipal fines for un-neutralized pool discharges routinely range from $250 to $2,500 per violation."
+    },
+    {
+      "type": "p",
+      "text": "Before you rent a submersible pump or open a waste valve to drain 10,000 to 20,000 gallons for a CYA reset, plaster repair, or liner replacement, you have two legal options: let sunlight naturally burn off chlorine over 5 to 10 days (impossible if you have 60+ ppm CYA), or chemically neutralize the chlorine in minutes using sodium thiosulfate."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check Sewer Cleanout vs. Storm Drain Rules First",
+      "text": "Many cities (including Phoenix, Austin, and Los Angeles) require pool drains to go into your home's sanitary sewer cleanout at a capped flow rate of 10 to 15 GPM rather than the street storm drain—and require Free Chlorine below 0.1 ppm and pH between 6.5 and 8.5 before discharge."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Sodium Thiosulfate Dosing Math by Pool Volume"
+    },
+    {
+      "type": "p",
+      "text": "Sodium thiosulfate (Na2S2O3) reduces free chlorine (hypochlorous acid and hypochlorite ion) into harmless chloride ions and sulfate. The standard field-verified dosing rate is 2.6 ounces by weight (roughly 5.2 tablespoons, or 0.1625 lb) per 10,000 US gallons to drop Free Chlorine by 1.0 ppm. If you are neutralizing a high-CYA pool sitting at 6.0 ppm FC, accuracy matters: over-dosing by 50% leaves unreacted thiosulfate that can bind to residual biofilm or eat your fresh-fill chlorine later."
+    },
+    {
+      "type": "table",
+      "caption": "Sodium Thiosulfate Crystals (Weight in Ounces) to Reach 0.0 ppm Chlorine",
+      "headers": [
+        "Current Free Chlorine",
+        "10,000 Gal Pool",
+        "15,000 Gal Pool",
+        "20,000 Gal Pool",
+        "25,000 Gal Pool"
+      ],
+      "rows": [
+        [
+          "2.0 ppm FC",
+          "5.2 oz (0.33 lb)",
+          "7.8 oz (0.49 lb)",
+          "10.4 oz (0.65 lb)",
+          "13.0 oz (0.81 lb)"
+        ],
+        [
+          "4.0 ppm FC",
+          "10.4 oz (0.65 lb)",
+          "15.6 oz (0.98 lb)",
+          "20.8 oz (1.30 lb)",
+          "26.0 oz (1.63 lb)"
+        ],
+        [
+          "6.0 ppm FC",
+          "15.6 oz (0.98 lb)",
+          "23.4 oz (1.46 lb)",
+          "31.2 oz (1.95 lb)",
+          "39.0 oz (2.44 lb)"
+        ],
+        [
+          "10.0 ppm FC (SLAM)",
+          "26.0 oz (1.63 lb)",
+          "39.0 oz (2.44 lb)",
+          "52.0 oz (3.25 lb)",
+          "65.0 oz (4.06 lb)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Neutralization and Safe Drain Protocol"
+    },
+    {
+      "type": "p",
+      "text": "Neutralizing chlorine takes less than half a day when done methodically. Do not rely on paper test strips to confirm zero chlorine—strips bleach out or misread low levels. Use a FAS-DPD drop titration kit (where 1 drop equals 0.2 or 0.5 ppm) to verify compliance."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Turn Off Salt Cells, Feeders, and Remove Floater Pucks",
+          "text": "Shut down your saltwater chlorine generator, inline trichlor tablet feeder, or floating dispenser 24 hours before testing so no new chlorine enters the water."
+        },
+        {
+          "name": "2. Measure Exact Free and Combined Chlorine",
+          "text": "Test Total Chlorine (FC + CC) with a Taylor K-2006C kit. Multiply your exact pool gallonage by the Total Chlorine ppm to calculate sodium thiosulfate weight."
+        },
+        {
+          "name": "3. Pre-Dissolve and Broadcast in 75% Stage",
+          "text": "Dissolve 75% of your calculated sodium thiosulfate dose in a 5-gallon bucket of pool water and pour slowly in front of return jets with the main pump running."
+        },
+        {
+          "name": "4. Circulate 2 Hours, Re-Test, and Top Off if Needed",
+          "text": "Wait 2 hours for one partial turnover, re-test FC and CC, and add the remaining 25% only if chlorine still reads above 0.1 ppm. This staged approach prevents thiosulfate overdose."
+        },
+        {
+          "name": "5. Verify pH and Drain Slowly",
+          "text": "Confirm pH is between 6.5 and 8.5, then begin draining at a controlled GPM so sewer cleanouts or landscape berms do not overflow."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Happens if You Over-Dose Sodium Thiosulfate—and What Refilling Costs"
+    },
+    {
+      "type": "p",
+      "text": "If you dump twice as much sodium thiosulfate as needed before a partial 50% drain-and-refill, the excess thiosulfate remaining in the bottom half of the pool will immediately neutralize the liquid chlorine you add during startup. Homeowners often panic and dump gallon after gallon of bleach until the leftover thiosulfate is exhausted. Measuring accurately avoids that waste."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Refilling a drained 15,000-gallon pool (20.05 CCF at 748 gal/CCF) via a standard 5/8-inch garden hose at 8.5 GPM takes 29.4 hours, or 17.2 hours using a 3/4-inch high-flow hose at 14.5 GPM.",
+        "Attaching a 3/4-inch GHT brass flow meter during the refill documents exact non-sewer gallons for municipal sewer-credit rebates, while baseline refill startup chemicals average $145 for 15,000 gallons.",
+        "If you need to refill rapidly to prevent hydrostatic pop-up or plaster cracking, bulk water trucks deliver 6,500 gallons per load in 45 minutes at $295–$525 per load ($385 average)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hydrogen Peroxide vs. Sodium Thiosulfate"
+    },
+    {
+      "type": "p",
+      "text": "Some pool pros use 27%–35% hydrogen peroxide to neutralize chlorine because it leaves only water and oxygen behind. However, concentrated peroxide is hazardous to handle, reacts vigorously with skin, and lowers pH slightly. Granular sodium thiosulfate is non-hazardous to store, inexpensive, and predictable down to 0.1 ppm when staged properly."
+    },
+    {
+      "type": "cta",
+      "text": "Plan your drain-and-refill budget—including municipal water rates, sewer credits, and startup chemicals—in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does sodium thiosulfate also neutralize saltwater before draining?",
+      "a": "No. Sodium thiosulfate only neutralizes free and combined chlorine (oxidizers). It does not remove sodium chloride (salt), cyanuric acid (CYA), or calcium hardness—which is why saltwater pools should never be drained onto sensitive landscaping or lawns."
+    },
+    {
+      "q": "How long does sodium thiosulfate take to neutralize pool chlorine?",
+      "a": "The chemical reaction itself happens within seconds of contact, but you must run your pool pump for 2 to 4 hours so the dissolved thiosulfate mixes evenly throughout the deep and shallow ends before testing and draining."
+    },
+    {
+      "q": "Can I use vitamin C (ascorbic acid) instead of sodium thiosulfate?",
+      "a": "Vitamin C (ascorbic acid) neutralizes chlorine, but it takes roughly 2.5 times more product by weight, drops pH and alkalinity sharply, and leaves organic carbon behind that can feed algae if any water remains in the pool."
+    },
+    {
+      "q": "If I accidentally over-dosed sodium thiosulfate on a partial drain, how do I fix it?",
+      "a": "After refilling, add 10% liquid chlorine in 1-quart increments every 30 minutes with the pump running until Free Chlorine holds a measurable 1.0 ppm reading on your FAS-DPD test."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/testing-salt-ppm-with-drop-kit-vs-salt-cell-display/",
+    "/fresh-fill-water-chemistry-and-startup/how-long-to-run-pump-after-adding-fresh-fill-chemicals/",
+    "/fresh-fill-water-chemistry-and-startup/municipal-chloramine-water-and-combined-chlorine-readings/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "vacuuming-to-waste-how-many-gallons-you-lose-per-minute",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "pillarName": "Pool Evaporation & Refill Costs",
+  "path": "/pool-evaporation-and-refill-cost-guides/vacuuming-to-waste-how-many-gallons-you-lose-per-minute/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "vacuum to waste pool gallons lost per minute",
+  "title": "Vacuuming to Waste: How Many Gallons Your Main Pump Dumps Per Minute",
+  "seoTitle": "Vacuuming to Waste: Gallons Lost Per Minute & Refill Cost",
+  "metaDescription": "Vacuuming to waste dumps 40–70 GPM—up to 1,050 gallons in 15 minutes! See pump GPM tables, hose refill hours & water costs. Try our Fill Cost Calculator.",
+  "excerpt": "Switching your multiport valve to Waste bypasses filter head loss and turns your main pool pump into a 40-to-70 GPM firehose. A single 15-minute vacuum-to-waste session can drop a 16x32 ft pool by over 2.5 inches and add an hour and a half of hose refill time.",
+  "quickAnswer": "When set to Waste, a typical residential pool pump (1.0–1.5 HP single-speed or variable-speed at 3,000+ RPM) pumps 40 to 70 gallons per minute (GPM) straight out the discharge line. A 15-minute vacuum-to-waste session at 55 GPM dumps 825 gallons (1.10 CCF)—dropping a 16x32 ft (512 sq ft) pool by 2.58 inches and taking 97 minutes to refill with a standard 5/8\" garden hose (8.5 GPM).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard pool equipment pad beside a residential swimming pool showing a multiport sand filter valve set to Waste with a blue backwash discharge hose flowing onto gravel, clear blue pool in background with a manual vacuum pole resting on the deck, natural sunlight, zero text or logos.",
+    "alt": "Pool multiport filter valve discharging water through a backwash hose while vacuuming to waste"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Your Pump Flows Faster on Waste Than on Filter"
+    },
+    {
+      "type": "p",
+      "text": "Pool owners are often shocked at how fast the waterline drops when vacuuming to waste. During normal filtration, your pump pushes water through a sand bed, DE grids, or cartridge pleats—creating 12 to 20 PSI of backpressure (head loss) that throttles flow down to 25–40 GPM."
+    },
+    {
+      "type": "p",
+      "text": "The moment you turn the multiport valve to Waste, water bypasses the filter tank and pool return lines completely, shooting straight out a short 1.5\" or 2\" discharge port at near-zero backpressure. With head loss gone, a 1.5 HP pump easily surges to 50–70 GPM—draining water 6 to 8 times faster than a standard 8.5 GPM garden hose can put it back."
+    },
+    {
+      "type": "h2",
+      "text": "Gallons Dumped & Refill Time by Pump Speed"
+    },
+    {
+      "type": "p",
+      "text": "Use the table below to calculate how many gallons a 15-minute vacuum-to-waste session removes from a 16x32 ft (512 sq ft, 319.2 gal/inch) pool, along with the garden hose time needed to restore that lost water."
+    },
+    {
+      "type": "table",
+      "caption": "15-Minute Vacuum-to-Waste Water Loss & Refill Math (16x32 ft / 512 sq ft Pool)",
+      "headers": [
+        "Pump / Setting",
+        "Est. Waste Flow (GPM)",
+        "Gallons Lost in 15 Min",
+        "Waterline Drop",
+        "Refill Time @ 8.5 GPM (5/8\" Hose)",
+        "Water Cost (@ $9/1k gal)"
+      ],
+      "rows": [
+        [
+          "Variable-Speed @ 2,000 RPM",
+          "32 GPM",
+          "480 gal",
+          "1.50 in",
+          "56 min",
+          "$4.32"
+        ],
+        [
+          "1.0 HP Single-Speed / VSP @ 2,600 RPM",
+          "45 GPM",
+          "675 gal",
+          "2.11 in",
+          "79 min",
+          "$6.08"
+        ],
+        [
+          "1.5 HP Single-Speed / VSP @ 3,100 RPM",
+          "55 GPM",
+          "825 gal",
+          "2.58 in",
+          "97 min",
+          "$7.43"
+        ],
+        [
+          "2.0 HP High-Head / 2\" Plumbing",
+          "70 GPM",
+          "1,050 gal",
+          "3.29 in",
+          "124 min",
+          "$9.45"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Run Your Hose While Vacuuming if You Want Suction—Or Watch the Skimmer",
+      "text": "Because a 55 GPM pump drains water 6.5x faster than an 8.5 GPM garden hose, a running hose cannot keep up during a long waste-vac. Always pre-fill the pool 1–2 inches above normal before vacuuming to waste, or switch the main drain partially open so the skimmer does not suck air mid-job."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Waste-Vac Water Loss by 50%"
+    },
+    {
+      "type": "p",
+      "text": "You do not need to run at full 3,450 RPM to lift dead algae or fine silt off the pool floor. If you own a variable-speed pump, dialing speed down from 3,100 RPM to 2,000–2,200 RPM cuts waste flow from 55 GPM to ~32 GPM—still plenty of velocity through a 1.5\" vacuum hose—while giving you 70% more time to work carefully without stirring up sediment."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pre-stage your vacuum head and bleed all air from the hose while the valve is still on Filter, so zero gallons are wasted priming.",
+        "Move the vacuum head slowly (about 1 foot every 2 seconds) to avoid kicking silt into suspension and forcing a second pass.",
+        "Only vacuum to Waste for flocculant (alum), heavy dead algae, mustard algae, or DE powder blow-by—normal leaves and sand should be vacuumed to Filter (or caught with a leaf canister)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Don't Forget the Hidden Chemical & Salt Dilution Cost"
+    },
+    {
+      "type": "p",
+      "text": "Dumping 825 gallons removes roughly 5% of a 16,500-gallon pool's treated water. Do that four times a month during spring pollen or storm season and you have replaced 20% of your pool—flushing away cyanuric acid (CYA), salt, and calcium hardness along with your water bill. Tracking every refill with a RESTMO 3/4\" GHT brass flow meter lets you log exact gallons for chemical re-dosing and potential municipal sewer credits."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pre-Fill Before You Vacuum",
+          "text": "Add 1.5–2 inches of water before starting so your skimmer stays submerged throughout a 10–15 minute waste session."
+        },
+        {
+          "name": "Dial Down VSP Speed",
+          "text": "Run 2,000–2,300 RPM instead of max speed to keep suction crisp while cutting GPM waste in half."
+        },
+        {
+          "name": "Meter the Refill",
+          "text": "Use a RESTMO brass flow meter on a 3/4\" contractor hose (14.5 GPM) to refill 825 gallons in 57 minutes instead of 97 minutes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact gallons per inch for your pool shape and see how long your hose takes to refill after vacuuming to waste in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I vacuum to waste with a cartridge filter?",
+      "a": "Only if your plumbing includes a 3-way diverter valve installed between the pump and the cartridge filter tank. Most standard cartridge filter setups lack a multiport Waste setting, so you must vacuum through the filter (using a leaf canister) and rinse the cartridges afterward."
+    },
+    {
+      "q": "How do I know how many GPM my specific pump dumps on Waste?",
+      "a": "Time how long it takes the pool level to drop 1 inch on Waste, then divide your pool's gallons-per-inch (surface sq ft × 0.6234) by those minutes. For example, if a 512 sq ft pool (319 gal/inch) drops 1 inch in 6 minutes, your waste rate is 53.2 GPM."
+    },
+    {
+      "q": "Is it legal to discharge vacuum-to-waste pool water into the street?",
+      "a": "Many US municipalities prohibit discharging chlorinated or algaecide-treated pool water into storm drains. Check local rules; most cities require dechlorinated discharge onto your own turf/landscape or into a residential sanitary sewer cleanout."
+    },
+    {
+      "q": "How long does it take to refill 1,000 gallons after vacuuming to waste?",
+      "a": "With a standard 5/8-inch garden hose at 8.5 GPM, 1,000 gallons takes 118 minutes (nearly 2 hours). With a 3/4-inch contractor hose at 14.5 GPM, it takes 69 minutes."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/skimmer-weir-door-repair-stopping-false-evaporation-air/",
+    "/pool-evaporation-and-refill-cost-guides/using-skimmer-socks-to-cut-filter-backwash-water-waste/",
+    "/pool-evaporation-and-refill-cost-guides/why-a-solar-cover-reel-pays-for-itself-in-one-summer/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

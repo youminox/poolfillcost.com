@@ -1,0 +1,191 @@
+{
+  "slug": "cost-to-fill-a-pool-in-san-jose-ca",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-jose-ca/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in san jose ca",
+  "title": "Cost to Fill a Pool in San Jose, CA: SJWC CCF Rates & Flat Sewer",
+  "seoTitle": "San Jose, CA Pool Fill Cost: SJWC CCF Tiers & Flat Sewer Breakdown",
+  "metaDescription": "San Jose, CA pool fills run $269.25 for 15,000 gal (20.05 CCF) or $359.00 for 20,000 gal at $17.95/1k combined. Check 8.5 vs 14.5 GPM fill times online.",
+  "excerpt": "Filling a 15,000-gallon (20.05 CCF) pool in San Jose, CA totals $269.25 at combined utility benchmarks ($17.95 per 1,000 gal), or $162.75 in water commodity charges on flat-annual-sewer residential accounts. Learn how SJWC drought surcharges, hose GPM speeds, and $510/load water trucks affect your total.",
+  "quickAnswer": "A 15,000-gallon (20.05 CCF) pool fill in San Jose, CA costs $269.25 at combined benchmark rates ($17.95 per 1,000 gal), or $162.75 for water commodity alone ($10.85 per 1,000 gal) on properties billed a flat annual residential sewer fee. A 20,000-gallon pool runs $359.00 combined ($217.00 water-only), takes 17.2 to 29.4 hours by hose, and costs $2,040 via four 6,500-gallon trucks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic morning photograph of a sleek Silicon Valley San Jose backyard fiberglass swimming pool with clean architectural concrete decking, redwood fencing, and coast live oaks, featuring a drop-titration water test kit open on a teak table beside a gently running fill hose, soft daylight, zero text or logos.",
+    "alt": "San Jose backyard fiberglass pool with water test kit and garden fill hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "San Jose (SJWC) CCF Rates & Flat Annual Sewer Rules"
+    },
+    {
+      "type": "p",
+      "text": "San Jose Water Company (SJWC) and municipal providers in Santa Clara County meter residential water in **CCF** (`748.052 gallons` per 100 cubic feet). On a per-thousand-gallon benchmark, potable supply averages **$10.85 per 1,000 gallons** (`$8.12/CCF`) while the volumetric sewer benchmark adds **$7.10 per 1,000 gallons** (`$5.31/CCF`), totaling **$17.95 per 1,000 gallons** (`$13.43/CCF`)."
+    },
+    {
+      "type": "p",
+      "text": "One critical distinction in San Jose (`sewerPoolCreditAvailable: false`): most single-family homes pay a **flat annual residential sewer fee** on their county property tax bill rather than a volumetric sewer multiplier on summer hose fills. Because there is no separate pool-fill rebate to apply for, check how your parcel is billed: on flat-sewer residential accounts, your actual marginal cost for a **15,000-gallon (20.05 CCF)** fill is the **$162.75** water commodity charge (`$217.00` for 20,000 gal), whereas properties billed volumetrically see the full **$269.25** (`15k`) or **$359.00** (`20k`) combined benchmark."
+    },
+    {
+      "type": "table",
+      "caption": "San Jose Pool Fill Cost by Volume: Water Commodity vs. Combined Benchmark vs. Truck",
+      "headers": [
+        "Pool Volume",
+        "SJWC Units (CCF)",
+        "Water Only ($10.85/1k)",
+        "Combined Benchmark ($17.95/1k)",
+        "Water Truck (Avg $510/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$108.50", "$179.50", "$1,020.00 (2 loads)", "$572.83"],
+        ["15,000 gal", "20.05 CCF", "$162.75", "$269.25", "$1,530.00 (3 loads)", "$662.58"],
+        ["20,000 gal", "26.74 CCF", "$217.00", "$359.00", "$2,040.00 (4 loads)", "$752.33"],
+        ["25,000 gal", "33.42 CCF", "$271.25", "$448.75", "$2,040.00 (4 loads)", "$842.08"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "SJWC Stage 2+ Drought Surcharges & Allocation Penalties",
+      "text": "San Jose Water Company activates drought surcharges during Stage 2 and higher water-shortage declarations. Exceeding your bi-monthly household allocation with a sudden 20.05 to 26.74 CCF pool fill can trigger steep excess-use surcharges—always check active SJWC drought stage rules and split large fills across two meter cycles."
+    },
+    {
+      "type": "h2",
+      "text": "Pool Volume Math for South Bay Shells"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are refilling a compact Willow Glen fiberglass plunge pool or an Almaden Valley rectangular lap pool, calculate exact cubic feet from interior dimensions (`(Shallow ft + Deep ft) / 2`) before starting the hose:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-shape, or spa:** `Length x Width x Avg Depth x 7.48052` (a 15x30 ft pool averaging 4.45 ft deep holds 15,000 gal or 20.05 CCF).",
+        "**Kidney or freeform pool:** `Length x Width x Avg Depth x 6.73247`.",
+        "**Oval pool:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round pool:** `Diameter^2 x Avg Depth x 5.87519`."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Measure water depth to the center of the skimmer throat rather than the deck coping; stopping 5 inches short on a 450 sq ft pool alters total volume by roughly **1,400 gallons (1.87 CCF)**."
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Fill Hours and Silicon Valley Water Pressure"
+    },
+    {
+      "type": "p",
+      "text": "Most San Jose neighborhoods operate between 50 and 70 PSI, yielding roughly **8.5 GPM** (510 gallons per hour) through a standard **5/8-inch garden hose**. At that speed, a 15,000-gallon fill runs **29.4 hours** and a 20,000-gallon fill takes **39.2 hours**. Upgrading to a **3/4-inch high-flow contractor hose (14.5 GPM)** trims 15,000 gallons to **17.2 hours**, while dual spigots (**20.0 GPM**) complete the job in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "San Jose Hose & Well Flow Fill Duration Matrix",
+      "headers": [
+        "Hose / Supply Setup",
+        "Flow Rate (GPM)",
+        "10,000 gal",
+        "15,000 gal",
+        "20,000 gal"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "30.3 hrs", "45.5 hrs", "60.6 hrs"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "19.6 hrs", "29.4 hrs", "39.2 hrs"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "11.5 hrs", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots (Two Hoses Combined)", "20.0 GPM", "8.3 hrs", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "18.5 hrs", "27.8 hrs", "37.0 hrs"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Foothill properties in Los Gatos hills or Evergreen using **private wells** pay roughly **$0.25 per 1,000 gallons** in pump electricity (`1.45 kWh/1,000 gal` at `$0.17/kWh`), or **$3.75** for 15,000 gallons, using a **45-minute run / 25-minute recovery rest** cycle to protect submersible pumps."
+    },
+    {
+      "type": "h2",
+      "text": "Tap Hose vs. Bulk Water Truck Delivery in San Jose"
+    },
+    {
+      "type": "p",
+      "text": "San Jose posts the highest tanker benchmark in our California comparison at **$510 per 6,500-gallon load** (unloading in **45 minutes** per truck). Three loads for a 15,000-gallon pool total **$1,530.00**, and four loads for 20,000 gallons hit **$2,040.00**—more than **5.6x to 9.4x higher** than municipal tap water."
+    },
+    {
+      "type": "p",
+      "text": "A **hybrid fill** (`$662.58` on 15,000 gal combined, or `$552.71` if on flat annual sewer) makes sense only when newly applied quartz or pebble plaster cannot pause overnight, letting one 6,500-gallon truck submerge the deep bowl quickly while a metered garden hose tops off the shallow end."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "South Bay 7.5-Month Evaporation & Solar Blanket Math",
+      "text": "Across San Jose's 7.5-month swim season, mild Bay Area breezes still evaporate 1.50 inches/week—421 gallons weekly or 13,665 gallons/season ($245.28 combined / $148.26 water-only) on a 450 sq ft pool. A solar cover cuts evaporation by 78% (saving 10,659 gallons and $191.32/yr at combined rates) while holding water warm after cool marine evenings."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step San Jose Pool Fill & Chemistry Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Drought Stage and Sewer Billing Type",
+          "text": "Check SJWC's active drought stage and confirm your parcel's flat annual sewer fee before draining so you know whether Stage 2+ surcharges apply."
+        },
+        {
+          "name": "Track Exact CCF via Spigot Flow Meter",
+          "text": "Connect a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) to measure exact gallons and prevent crossing bi-monthly allocation thresholds."
+        },
+        {
+          "name": "Set Automated Multi-Hour Shutoff",
+          "text": "Attach an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) so overnight fills pause automatically before reaching coping tiles."
+        },
+        {
+          "name": "Monitor Street Meter for Autofill Leaks",
+          "text": "Strap a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) to your municipal meter to catch stuck float valves or subtle slab leaks."
+        },
+        {
+          "name": "Run Full Drop Titration After Fill",
+          "text": "Test pH, Total Alkalinity, Calcium Hardness, Free Chlorine, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) before dosing ~$145 in startup chemicals."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your San Jose pool's exact CCF total, flat-sewer water-only cost, and annual solar-cover savings in our free interactive calculators."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why doesn't San Jose offer a pool fill sewer credit?",
+      "a": "Most San Jose residential accounts pay a flat annual sewer fee via property taxes rather than a volumetric sewer rate per CCF. That structure already protects homeowners from per-gallon wastewater spikes on pool fills, so your out-of-pocket fill cost on a standard account is the SJWC water commodity charge ($162.75 for 15,000 gallons at $10.85 per 1,000 gal)."
+    },
+    {
+      "q": "How many CCF does it take to fill a 15,000-gallon pool in San Jose?",
+      "a": "Since 1 CCF equals 748.052 gallons, a 15,000-gallon pool requires 20.05 CCF and a 20,000-gallon pool requires 26.74 CCF. Watch active SJWC Stage 2+ drought surcharges before filling the entire volume in one bi-monthly billing cycle."
+    },
+    {
+      "q": "How long will a garden hose take to fill a 15,000-gallon pool in San Jose?",
+      "a": "At 8.5 GPM on a standard 5/8-inch hose, 15,000 gallons takes 29.4 hours. Using a 3/4-inch high-flow contractor hose (14.5 GPM) cuts the job to 17.2 hours, and running dual spigots (20.0 GPM) finishes in 12.5 hours."
+    },
+    {
+      "q": "Are water trucks ever worth $510 per load in San Jose?",
+      "a": "Bulk water trucks in San Jose average $510 per 6,500-gallon load ($1,530 for 15,000 gallons), making them over five times costlier than municipal tap water. They are generally reserved for continuous fresh-plaster startups or properties with severe well or pressure limitations."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-sacramento-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fresno-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-diego-ca/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

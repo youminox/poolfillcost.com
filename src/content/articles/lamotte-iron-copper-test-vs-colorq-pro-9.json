@@ -1,0 +1,78 @@
+{
+  "slug": "lamotte-iron-copper-test-vs-colorq-pro-9",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-vs-colorq-pro-9/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "lamotte metal strips vs colorq pro 9 well water",
+  "title": "LaMotte Iron/Copper Strips vs. ColorQ PRO 9 for Well Fills",
+  "seoTitle": "LaMotte Iron/Copper Strips vs ColorQ PRO 9 for Well Water Pool Fills",
+  "metaDescription": "LaMotte iron/copper strips vs ColorQ 2x PRO 9 for a 16,000-gal well fill: detection range, cost of a stain event, 9 GPM pump math. Run your numbers.",
+  "excerpt": "You will learn how to screen well water for iron and copper before it touches chlorine, and whether a strip or a photometer is the better tool. The article prices a stain event against the cost of a well fill.",
+  "quickAnswer": "LaMotte metal strips screen raw well or hose water for iron (0-5 ppm) and copper (0-3 ppm) in a sealed vial, which is usually enough to decide whether to treat before chlorinating. The ColorQ 2x PRO 9-Plus adds digital photometry for iron, copper, and pool chemistry. A 16,000-gallon well fill at 9 GPM takes about 29.6 hours and costs roughly $4 in pump electricity, far less than a stain treatment.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic rural backyard with a pool being filled by a garden hose connected to a well-pump hose bib, a small glass sample vial of water with a metal test strip held in a gloved hand in the foreground, amber evening light, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Test strip held beside a sample vial of well water while a garden hose fills a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The problem metals cause on a fresh fill" },
+    { "type": "p", "text": "Dissolved iron is clear in the hose. Once you add chlorine it oxidizes into particles that settle as brown, green, or black staining on plaster, vinyl, and fiberglass. Copper behaves similarly and also tints blonde hair green. The damage is done in the first hour after shock, which is why the right moment to test is before chlorine, not after the stain appears." },
+    { "type": "p", "text": "Metal screening matters most for private wells but also for some municipal systems with old galvanized mains. The cost of finding out late is high: stain removal chemistry, a sequestrant treatment, a partial drain, or in a bad case a full drain and acid wash." },
+    { "type": "h2", "text": "What each product offers" },
+    { "type": "table", "caption": "LaMotte iron/copper strips vs. ColorQ 2x PRO 9-Plus (listing specs)", "headers": ["Spec", "LaMotte Iron & Copper Strips/Kit", "ColorQ 2x PRO 9-Plus"], "rows": [
+      ["Method", "Metal reagent strips", "Optical photometer"],
+      ["Range", "0-5 ppm iron, 0-3 ppm copper", "9 tests including iron and copper"],
+      ["Output", "Color chart", "Digital reading"],
+      ["Power", "Sealed vial, no power", "Bluetooth + case"],
+      ["Best use", "Pre-chlorine well screening", "Well water and metal diagnostics"],
+      ["Main limit", "Subjective color match", "Larger purchase for a rare problem"]
+    ] },
+    { "type": "p", "text": "For a pool owner whose only concern is a go or no-go decision on well water, strips usually suffice: a result near zero lets you chlorinate; a result of 0.3 ppm iron or above signals that you should treat the fill with a sequestrant or filter. The photometer makes sense if you test many parameters and want digital values, or if you maintain pools for neighbors on wells." },
+    { "type": "h2", "text": "The math of a 16,000-gallon well fill" },
+    { "type": "p", "text": "A 16,000-gallon pool filled from a well at the benchmark 9 GPM average, which includes rest cycles, needs 16,000 / 9 = 1,778 minutes, or 29.6 hours. With the recommended 45 minutes run and 25 minutes rest cycle the calendar time is longer, near 35 hours when pump rests are scheduled continuously. Electricity cost at 1.45 kWh per 1,000 gallons and $0.17 per kWh is about $0.25 per 1,000 gallons, so $3.95 for the whole fill." },
+    { "type": "p", "text": "Iron at 1 ppm in 16,000 gallons means about 0.13 lb, or 2.1 ounces, of iron entering the pool. Spread as oxidized particles across plaster, that is plenty to stain. A stain event with a sequestrant treatment, filter cleaning, and a partial drain of 4,000 gallons costs several times the cost of the fill itself." },
+    { "type": "table", "caption": "16,000-gallon fill economics by source", "headers": ["Source", "Rate", "Time", "Water or energy cost"], "rows": [
+      ["Private well", "9 GPM average", "29.6 hours", "about $3.95 electricity"],
+      ["Municipal, 5/8\" hose", "8.5 GPM", "31.4 hours", "$80 at $5 / 1,000 gal (21.4 CCF)"],
+      ["Municipal, 3/4\" hose", "14.5 GPM", "18.4 hours", "$80 at $5 / 1,000 gal"],
+      ["Water truck", "6,500 gal per load", "3 loads", "3 loads at about $295 to $525 each"]
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Test before chlorine, and test at the hose", "text": "Collect the sample from the hose bib after running water for two minutes, not from the pool. Iron that has already oxidized in the pool can be partly filtered out, so a pool sample may under-read what the hose delivered." },
+    { "type": "h2", "text": "How to decide between the strips and the photometer" },
+    { "type": "ul", "items": [
+      "Buy strips if this is a one-time or seasonal screening and you want a pass/fail answer for well water.",
+      "Buy the photometer if you already want digital free chlorine, pH, TA, CH, and CYA numbers, and the metals test is a bonus.",
+      "Skip both and use a lab test if the water has a strong rotten-egg odor, because hydrogen sulfide and manganese need different methods.",
+      "Keep a Taylor K-2006 or K-2006C for post-fill chlorine and CYA regardless of which metal test you choose.",
+      "Re-test annually; a well's iron can change after a pump replacement or a drought."
+    ] },
+    { "type": "h2", "text": "A pre-chlorine well-fill protocol" },
+    { "type": "steps", "items": [
+      { "name": "Draw a clean sample", "text": "Run the hose bib for two minutes, rinse a clean cup, and collect from the flowing stream." },
+      { "name": "Test iron and copper", "text": "Use a LaMotte strip or the photometer on the sample and record the ppm." },
+      { "name": "Decide on treatment", "text": "At 0.3 ppm iron or above, plan a sequestrant dose and filter cleaning; at copper above 0.2 ppm, plan the same." },
+      { "name": "Fill with pump rests", "text": "Run the well pump 45 minutes and rest 25 minutes to protect the pump." },
+      { "name": "Add sequestrant before chlorine", "text": "Dose the metal sequestrant per label as soon as water covers the skimmer, then wait a day before shocking." },
+      { "name": "Verify with a drop kit", "text": "After chemicals, use the K-2006 to confirm free chlorine and CYA before swimming." }
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Pool owners often skip the obvious screen", "text": "A strip vial costs a tiny fraction of a stain treatment. Even if your municipal water is clean, testing a well bib or a neighbor's tanker load before the first fill is cheap insurance." },
+    { "type": "cta", "text": "Compare hose, well, and truck fills for your own volume in the Garden Hose vs. Water Truck Calculator before you decide how to source the water." }
+  ],
+  "faqs": [
+    { "q": "How much iron is too much for a pool fill?", "a": "Many pool professionals treat at around 0.2 to 0.3 ppm. At 1 ppm in a 16,000-gallon pool, the iron load is roughly 2.1 ounces, enough to cause visible staining after chlorine." },
+    { "q": "How long does a well fill take?", "a": "At a 9 GPM average, a 16,000-gallon pool takes 29.6 hours of pumping. With a 45-minute run and 25-minute rest cycle, plan on closer to 35 hours of wall-clock time." },
+    { "q": "Do strips detect iron after the water is already in the pool?", "a": "Yes, but dissolved iron may drop as it oxidizes and gets filtered. Test the hose water as early as possible." },
+    { "q": "Is a water truck safer for metals?", "a": "Truck water is usually municipal, but verify the source. A 16,000-gallon fill needs three 6,500-gallon loads at roughly $295 to $525 each." }
+  ],
+  "amazonProductIds": ["lamotte-iron-copper-test-kit", "lamotte-colorq-2x-pro-9", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-trutest-vs-lamotte-colorq-pro-7/",
+    "/pool-water-test-kits-and-digital-testers/sutro-monitor-vs-apera-ph20-plus-k2006/",
+    "/pool-water-test-kits-and-digital-testers/taylor-speedstir-vs-manual-swirling-accuracy/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

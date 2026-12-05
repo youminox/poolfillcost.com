@@ -1,0 +1,246 @@
+{
+  "slug": "cost-to-fill-a-pool-in-phoenix-az",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-phoenix-az/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in phoenix az",
+  "title": "Cost to Fill a Pool in Phoenix, AZ: 2026 Water Rates, CCF Billing & Hose Math",
+  "seoTitle": "Phoenix, AZ Pool Fill Cost: 2026 Water, Sewer & CCF Rate Math",
+  "metaDescription": "Phoenix, AZ pool fill cost averages $87.75-$161.25 for 15,000 gal or $117-$215 for 20,000 gal at 8.5 GPM. Check CCF rules and run our calculator.",
+  "excerpt": "Filling a residential pool in Phoenix costs $87.75 to $215.00 through a municipal meter depending on pool volume and wastewater credit approval. Learn exact CCF conversions, summer surcharge timing, hose GPM fill times, and water truck trade-offs.",
+  "quickAnswer": "In Phoenix, AZ, filling a 15,000-gallon pool (20.05 CCF) costs $161.25 at the combined water-and-sewer benchmark ($10.75 per 1,000 gal) or $87.75 for water only ($5.85 per 1,000 gal) with an approved sewer credit. A 20,000-gallon fill (26.74 CCF) runs $215.00 combined or $117.00 after sewer relief, taking 29.4 to 39.2 hours on a standard 5/8-inch garden hose at 8.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic low-angle morning photograph of a rectangular Pebble-Tec swimming pool in a Phoenix, Arizona backyard with travertine coping, saguaro cactus and desert palo verde in the background, a solid brass water flow meter attached to a dark garden hose running into the shallow step under crisp Sonoran sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Rectangular desert backyard swimming pool in Phoenix, Arizona being filled with a garden hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Phoenix Water & Sewer Rates: CCF Billing Math for 10k to 25k Pools"
+    },
+    {
+      "type": "p",
+      "text": "City of Phoenix Water Services bills residential accounts in **CCF (hundred cubic feet)**, where 1 CCF equals **748.052 US gallons** (rounded to 748 gallons on most utility statements). At benchmark volumetric rates of **$5.85 per 1,000 gallons** ($4.38 per CCF) for potable water and **$4.90 per 1,000 gallons** ($3.67 per CCF) for wastewater, the combined effective cost is **$10.75 per 1,000 gallons** ($8.04 per CCF)."
+    },
+    {
+      "type": "p",
+      "text": "Because municipal sewer charges shadow metered water usage unless you qualify for relief or winter averaging, total fill cost swings sharply depending on when and how you refill. Phoenix also applies a **~30% seasonal water rate increase from May through October** above your base monthly allowance, making March, April, and November the lowest-cost refill windows in the Valley of the Sun."
+    },
+    {
+      "type": "table",
+      "caption": "Phoenix, AZ Pool Fill Cost by Volume (CCF = 748.052 gal)",
+      "headers": [
+        "Pool Volume",
+        "Billed CCF",
+        "Water Only ($5.85/1k)",
+        "With Sewer ($10.75/1k)",
+        "Bulk Truck Benchmark ($395/6.5k load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Plunge / Small)",
+          "13.37 CCF",
+          "$58.50",
+          "$107.50",
+          "$790 (2 loads billed)"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "20.05 CCF",
+          "$87.75",
+          "$161.25",
+          "$1,185 (3 loads billed)"
+        ],
+        [
+          "20,000 gal (Family 16x36)",
+          "26.74 CCF",
+          "$117.00",
+          "$215.00",
+          "$1,580 (4 loads; or 3 loads + 500 gal hose)"
+        ],
+        [
+          "25,000 gal (Large Custom)",
+          "33.42 CCF",
+          "$146.25",
+          "$268.75",
+          "$1,580 (4 loads = 26,000 gal max)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "To verify your exact gallon requirement before opening a hose bib, multiply rectangular length by width by average depth in feet, then multiply cubic feet by **7.48052**. Round pools use diameter squared times average depth times **5.87519**, oval pools use **6.08**, and freeform kidney basins common across North Phoenix and Ahwatukee use **6.73247**."
+    },
+    {
+      "type": "h2",
+      "text": "Phoenix Sewer Credits, Winter Averaging, and Seasonal Tier Traps"
+    },
+    {
+      "type": "p",
+      "text": "Phoenix bases residential wastewater charges on your **January, February, and March winter water average**, or grants a documented **one-time pool fill wastewater adjustment** when you submit meter proof of an abnormal non-sewer fill. If your account is still billed volumetrically during a refill without pre-approval, wastewater fees add **$73.50** on a 15,000-gallon pool and **$98.00** on a 20,000-gallon pool."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Phoenix Utility Documentation Rule",
+      "text": "Document your starting and ending municipal meter numbers or inline **3/4\" GHT** flow total before draining and refilling. City of Phoenix customer service requires verifiable usage timestamps or contractor invoices to approve a one-time pool adjustment, and seasonal May-October water rates jump roughly **30%** above base allowances."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Avoid May-October high-water tiers:** Refilling a 20,000-gallon pool in July pushes a Phoenix household past the base allowance and triggers the ~30% summer seasonal rate multiplier on top of normal indoor consumption.",
+        "**Split borderline refills across billing dates:** Check your meter read cycle on your City of Phoenix bill; starting a partial acid-wash refill 24 hours before meter read resets half the gallon spike into the next cycle.",
+        "**Drain safely to cleanout, not street:** Phoenix stormwater ordinances prohibit discharging chlorinated or salt-laden pool water into alleys, washes, or storm drains; pump to your residential sanitary sewer cleanout at controlled GPM."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM vs. Water Tanker Trucks in Phoenix"
+    },
+    {
+      "type": "p",
+      "text": "Most Phoenix homes operate between 45 and 60 PSI static street pressure. On a standard **5/8-inch garden hose delivering 8.5 GPM**, filling 15,000 gallons requires **29.4 hours**, while a 20,000-gallon pool takes **39.2 hours**. Stepping up to a **high-flow 3/4-inch contractor hose at 14.5 GPM** cuts a 15,000-gallon fill to **17.2 hours**, and running **dual spigots at 20.0 GPM** finishes in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Phoenix Fill Method Speed & Total Cost Comparison (15,000 vs. 20,000 Gal)",
+      "headers": [
+        "Fill Method",
+        "Flow Rate",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "Estimated Total Cost (15k / 20k)"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "45.5 hr",
+          "60.6 hr",
+          "$87.75-$161.25 / $117.00-$215.00"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hr",
+          "39.2 hr",
+          "$87.75-$161.25 / $117.00-$215.00"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hr",
+          "23.0 hr",
+          "$87.75-$161.25 / $117.00-$215.00"
+        ],
+        [
+          "Dual Spigots (Two Hoses)",
+          "20.0 GPM",
+          "12.5 hr",
+          "16.7 hr",
+          "$87.75-$161.25 / $117.00-$215.00"
+        ],
+        [
+          "Private Well (45m on / 25m rest)",
+          "9.0 GPM avg",
+          "27.8 hr",
+          "37.0 hr",
+          "$3.75 / $5.00 electricity ($0.25/1k)"
+        ],
+        [
+          "Bulk Tanker Truck (6,500 gal/load)",
+          "~144 GPM unload",
+          "~1.7 hr (3 loads)",
+          "~2.3 hr (4 loads)",
+          "$1,185 / $1,580 ($395/load avg)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water delivery in the Phoenix metro averages **$395 per 6,500-gallon tanker load**, unloading in roughly **45 minutes per truck**. That makes tankers roughly 7x to 13x more expensive than city water. Only three scenarios justify hauling water in Phoenix: semi-rural Maricopa County lots on low-recovery private wells (where continuous pumping risks thermal overload without a **45-minute run / 25-minute rest cycle**), brand-new Pebble or plaster startups where your builder requires uninterrupted fill speed to prevent hydration lines, or emergency commercial deadlines."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Phoenix Pool Fill & Startup Chemistry Protocol"
+    },
+    {
+      "type": "p",
+      "text": "Phoenix tap water blends Salt River Project (SRP) surface water with Central Arizona Project (CAP) Colorado River supply, typically arriving out of the hose with **180 to 260 ppm calcium hardness** and high baseline pH. That means fresh-fill chemistry behaves very differently than soft East Coast tap water, and startup chemicals for a 15,000-gallon basin average **$145**."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter Baseline Volume Before Turning the Spigot",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** with **3/4\" GHT brass swivel** fittings (0.3-12 GPM range, +/- 5% accuracy) onto your hose bib, or strap a **Flume 2 Smart Water Monitor** (0.01 gal/min sensitivity) onto your municipal meter to record exact fill gallons for Phoenix sewer adjustment proof."
+        },
+        {
+          "name": "Automate Multi-Hour Shutoff to Prevent Deck Flooding",
+          "text": "Pair your hose with an **Orbit B-hyve XD Smart Hose Watering Timer** (1 min to 24 hr programmable cycles via Wi-Fi hub) so a 29-hour fill shuts down automatically before overflowing travertine coping or saturating expansive desert clay soil next to your bond beam."
+        },
+        {
+          "name": "Submerge Hose Ends Without Scraping Plaster",
+          "text": "Wrap a clean microfiber towel around brass hose couplings and anchor the hose in the deep end so incoming water does not etch fresh plaster or stir up dust. Keep filling continuously once water covers the main drain to avoid horizontal waterline rings."
+        },
+        {
+          "name": "Run Baseline FAS-DPD Startup Testing",
+          "text": "Once water reaches mid-skimmer and the circulation pump primes, test Free Chlorine, Combined Chlorine, pH, Total Alkalinity, Calcium Hardness, and Cyanuric Acid with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (0.2 or 0.5 ppm drop titration) before dosing sequestering agent, muriatic acid, and stabilizer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sonoran Evaporation, Solar Covers & Seasonal Phoenix Ownership Math"
+    },
+    {
+      "type": "p",
+      "text": "Initial fill cost is dwarfed by Phoenix evaporation losses over a **10.0-month swim season** (43.33 weeks). With average desert evaporation of **2.35 inches per week**, a 15x30 rectangular pool (450 sq ft surface area, 280.5 gallons per vertical inch) loses **659 gallons every week**—totaling **28,564 gallons per season**. At Phoenix water-only rates ($5.85 per 1,000 gal), makeup water alone costs **$167.10 per year**, or **$307.06** if billed with volumetric sewer."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Solar Cover & Variable-Speed Pump Payback in Phoenix",
+      "text": "A properly fitted solar cover cuts evaporation by **78%**, saving **22,280 gallons per season** ($130.34 in water-only fees or $239.51 combined). Upgrading a legacy single-speed pump (420 kWh/month, ~$71.40/mo at $0.17/kWh) to a variable-speed pump (135 kWh/month, ~$22.95/mo) saves another **$48.45 monthly** on top of **$68/month** average DIY chemical costs ($48/month amortized for salt cells, or $215/month for full weekly pool service)."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Phoenix pool's exact length, width, depth, hose GPM, and May-October utility tier into our calculators to compare garden hose vs. tanker truck totals before turning on the spigot."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many CCF is a 15,000-gallon or 20,000-gallon pool in Phoenix, AZ?",
+      "a": "Because 1 CCF equals 748.052 US gallons, a 15,000-gallon pool uses 20.05 CCF and a 20,000-gallon pool uses 26.74 CCF. At Phoenix's benchmark $5.85 per 1,000 gallons ($4.38 per CCF) water rate, 20.05 CCF costs $87.75 for water alone, or $161.25 if volumetric sewer charges apply."
+    },
+    {
+      "q": "Does the City of Phoenix give a sewer credit when I drain and refill my pool?",
+      "a": "Yes. Phoenix calculates residential wastewater charges using your winter water average (January through March) and also provides a one-time pool fill adjustment if you submit meter documentation or contractor proof showing the water never entered the sanitary sewer."
+    },
+    {
+      "q": "Is a water delivery truck ever cheaper than a garden hose in Phoenix?",
+      "a": "No. At an average Phoenix delivery quote of $395 per 6,500-gallon tanker load, three loads for a 15,000-gallon pool cost $1,185 and four loads for a 20,000-gallon pool cost $1,580—compared to $87.75 to $215.00 via municipal hose. Trucks are strictly for new plaster hydration timelines or low-yield county wells."
+    },
+    {
+      "q": "How long does it take to fill a Phoenix pool with one garden hose vs. two?",
+      "a": "A single 5/8-inch garden hose at 8.5 GPM fills 15,000 gallons in 29.4 hours and 20,000 gallons in 39.2 hours. Using two spigots simultaneously (20.0 GPM combined) cuts those fill times to 12.5 hours and 16.7 hours, helping new plaster crews finish without cold-joint lines."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tucson-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsdale-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-ann-arbor-mi/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

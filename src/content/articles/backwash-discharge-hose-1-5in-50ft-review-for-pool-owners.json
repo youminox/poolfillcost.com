@@ -1,0 +1,79 @@
+{
+  "slug": "backwash-discharge-hose-1-5in-50ft-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/backwash-discharge-hose-1-5in-50ft-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "heavy-duty 1.5-inch x 50-ft lay-flat pool backwash & drain hose review",
+  "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose Review: Friction Loss and Burst Math",
+  "seoTitle": "1.5-Inch x 50-Ft Lay-Flat Backwash Hose Review: 40 GPM Loss Math",
+  "metaDescription": "1.5-inch x 50-ft lay-flat backwash hose review: about 7 ft of head loss at 40 GPM, 90 PSI burst. See flow math and backwash water cost. Use the calculator.",
+  "excerpt": "This review quantifies what a 1.5-inch by 50-foot lay-flat hose costs your pump in friction head at 30, 40 and 60 GPM, and how much water a backwash really sends through it. You will learn when a lay-flat hose protects your drain time and when it only moves the bottleneck.",
+  "quickAnswer": "A 1.5-inch by 50-foot reinforced lay-flat hose loses about 4 feet of head at 30 GPM, 7 feet at 40 GPM and 15 feet at 60 GPM, compared with a 5/8-inch garden hose that cannot realistically carry more than about 15 GPM over the same run. Its 90 PSI burst rating is far above any pool pump's shutoff pressure, and a typical 3-minute backwash at 40 GPM discharges about 120 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic view of a long blue reinforced lay-flat discharge hose stretched across a green suburban lawn from a backyard pool equipment pad with a sand filter and multiport valve, hose partially inflated with flowing water, low morning sun, dew on grass, no text, no logos, no watermarks",
+    "alt": "Blue lay-flat discharge hose stretched across a lawn from a pool equipment pad with a sand filter"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the hose is and what it is for" },
+    { "type": "p", "text": "This is a 1.5-inch inner diameter, 50-foot reinforced PVC lay-flat hose with clamps, rated to a 90 PSI burst. Lay-flat hose collapses when empty and rounds out under pressure, which makes it easy to store and fast to deploy. It has two jobs around a pool: carrying filter backwash from the multiport valve to a legal discharge point, and carrying drain water from a submersible pump." },
+    { "type": "p", "text": "A word about the rating: 90 PSI burst is not a working pressure. A safe working pressure is usually a fraction of burst, but a pool pump's shutoff head is only around 40 to 60 feet, or about 17 to 26 PSI, so the hose has a wide margin." },
+    { "type": "h2", "text": "Friction loss by flow" },
+    { "type": "p", "text": "Using Hazen-Williams with a C factor of 140 for smooth plastic, a 1.5-inch hose loses roughly 0.14 feet of head per foot at 40 GPM, so 50 feet loses about 7 feet. At 30 GPM, the loss is about 4 feet, and at 60 GPM it is about 15 feet. A lay-flat hose is not perfectly round and will have a higher effective friction under low pressure, so treat these as best-case values." },
+    { "type": "table", "caption": "Estimated head loss in 50 feet of 1.5-inch hose (C = 140)", "headers": ["Flow", "Velocity (ft/s)", "Head loss, 50 ft", "Typical source"], "rows": [
+      ["20 GPM", "3.6", "about 2 ft", "Small cover pump through long run"],
+      ["30 GPM", "5.4", "about 4 ft", "1,800 GPH utility pump"],
+      ["40 GPM", "7.3", "about 7 ft", "2,400 GPH utility pump"],
+      ["50 GPM", "9.1", "about 11 ft", "3,000 GPH cover pump"],
+      ["60 GPM", "10.9", "about 15 ft", "3,700 GPH 1 HP pump"]
+    ] },
+    { "type": "h2", "text": "Backwash volume and what it costs" },
+    { "type": "p", "text": "A backwash typically runs 2 to 3 minutes until the sight glass clears, then a 30-second rinse. At 40 GPM, a 3-minute backwash discharges 120 gallons, and the rinse another 20, so 140 gallons in all. Done weekly, that is 7,280 gallons per year, or 9.7 CCF. At an illustrative $5.50 per 1,000 gallons, the annual water cost is about $40. If your utility bills sewer on the same meter, the effective rate may be higher, and a hose routed to the sanitary cleanout adds to the bill." },
+    { "type": "table", "caption": "Annual backwash water at 40 GPM", "headers": ["Frequency", "Gallons per cycle", "Gallons per year", "Cost at $5.50 per 1,000 gal"], "rows": [
+      ["Weekly (52)", "140", "7,280", "$40.04"],
+      ["Every two weeks (26)", "140", "3,640", "$20.02"],
+      ["Monthly (12)", "140", "1,680", "$9.24"],
+      ["Weekly, 5 minutes each", "220", "11,440", "$62.92"]
+    ] },
+    { "type": "p", "text": "Those gallons are replaced by fresh fill, so you will see your water level drop about 0.3 inches per backwash on a 16 x 32 foot pool: 140 gallons divided by 3,832 gallons per vertical foot of that surface is about 0.04 feet, or 0.44 inches." },
+    { "type": "callout", "variant": "compliance", "title": "Where backwash may legally go", "text": "Rules vary by city. Many require backwash to go to the sanitary sewer cleanout, not the storm drain, and some allow lawn discharge if the water is dechlorinated and salt is low. Check local code before you stretch 50 feet of hose to the street." },
+    { "type": "h2", "text": "Pairing with a drain pump" },
+    { "type": "p", "text": "The hose is the right size for a 2,400 GPH pump and acceptable for a 3,700 GPH pump if the run is no longer than 50 feet. On a 1,800 GPH unit or a 1,745 GPH cover pump it cuts friction to a minimum. Using it with a 3,000 GPH pump gives you about 11 feet of loss, which a 1/4 HP motor can overcome only on level ground. The hose is not what limits a pump; the lift is." },
+    { "type": "steps", "items": [
+      { "name": "Lay the hose straight", "text": "Unroll it fully and avoid sharp bends, especially at the connection." },
+      { "name": "Clamp both ends", "text": "Use stainless worm-gear clamps and tighten until the hose just compresses without cutting." },
+      { "name": "Prime and open slowly", "text": "Start the pump and let the hose fill before opening the discharge valve fully." },
+      { "name": "Anchor the discharge", "text": "Stake the end or weigh it down so the hose does not whip across the lawn." },
+      { "name": "Drain and store", "text": "Walk the hose to lift water out, then roll and store it out of the sun." }
+    ] },
+    { "type": "h2", "text": "Durability and storage" },
+    { "type": "p", "text": "Reinforced PVC hose handles pool-water chemistry well but degrades in sustained UV and in freezing. Roll it flat, store it indoors and keep it away from heat. A kinked section is a weak point, so retire a hose that shows white stress lines at the crease. Lay-flat hose is not rated for drinking water, so keep it separate from any fill hose." },
+    { "type": "h2", "text": "Does it help the refill side?" },
+    { "type": "p", "text": "No. This is a discharge hose, and a 1.5-inch line does not increase your supply flow. A refill is limited by the spigot and the hose connected to it: 5.5 GPM on a light hose, 8.5 GPM on a standard 5/8-inch hose, 14.5 GPM on a 3/4-inch hose, and 20 GPM with two spigots. A 6,000-gallon refill at 8.5 GPM takes 11.8 hours and costs $33 at an illustrative $5.50 per 1,000 gallons." },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "ul", "items": [
+      "Best value for 2,400 to 3,700 GPH pumps and for filter backwash on pools from 10,000 to 30,000 gallons.",
+      "Keep runs under 50 feet if you are using a 1 HP pump.",
+      "Do not use it as a fill hose.",
+      "Pick a stainless clamp set; the hose is only as strong as the connection."
+    ] },
+    { "type": "cta", "text": "Plug your backwash frequency and pool size into the Seasonal Maintenance Estimator to see how much water and money backwashing costs each year." }
+  ],
+  "faqs": [
+    { "q": "How much head loss does 50 feet of 1.5-inch hose add?", "a": "Roughly 4 feet at 30 GPM, 7 feet at 40 GPM, and 15 feet at 60 GPM, based on Hazen-Williams with C = 140. A kinked or partly collapsed hose adds more." },
+    { "q": "Is 90 PSI burst enough for a pool pump?", "a": "Yes. A pool pump or submersible produces well under 30 PSI at shutoff, so the hose operates at a fraction of its burst rating. Keep the working pressure low and avoid closing the discharge valve against a running pump." },
+    { "q": "How much water does a weekly backwash use?", "a": "About 140 gallons per cycle at 40 GPM, or about 7,280 gallons per year. At an illustrative $5.50 per 1,000 gallons that is about $40, and 9.7 CCF." },
+    { "q": "Can I use it to refill the pool?", "a": "No. It is not drinking-water rated and does not change your supply flow. Use a 5/8-inch or 3/4-inch garden hose rated for potable water, with a pre-filter if your water has metals." }
+  ],
+  "amazonProductIds": ["backwash-discharge-hose-1-5in-50ft", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/orbit-brass-dual-hose-adapter-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/rv-inline-water-filter-kdf-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/sumpmarine-1hp-pool-drain-pump-review-for-pool-owners/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

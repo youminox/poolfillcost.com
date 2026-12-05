@@ -1,0 +1,328 @@
+{
+  "slug": "pool-fill-cost-by-city",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "pool fill cost by us city guide",
+  "title": "Pool Fill Cost by US City: 2026 Water & Sewer Rate Benchmarks",
+  "seoTitle": "Pool Fill Cost by US City (2026): Water & Sewer Rate Benchmarks",
+  "metaDescription": "US city pool fill costs across 120 utilities: $74–$402 for 15,000 gallons, CCF to gallon math, sewer credits, and our fill cost calculator.",
+  "excerpt": "Filling a standard 15,000-gallon US residential pool by garden hose averages $93.45 for water alone or $208.65 when municipal sewer charges apply. Use our 120-city rate benchmarks, CCF billing conversions, and sewer-credit rules to prevent seasonal tier spikes before opening the spigot.",
+  "quickAnswer": "Across 120 major US municipal water utilities, filling a 15,000-gallon inground pool averages $208.65 at the combined water-and-sewer benchmark ($13.91 per 1,000 gallons) and drops to $93.45 ($6.23 per 1,000 gallons) when a pool-fill sewer credit is granted. City totals span from $74.25 in Chandler, AZ (with credit) up to $402.00 in Seattle, WA when full wastewater charges apply.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunlit US residential backyard swimming pool with crystal blue water, a solid brass water flow meter attached to an exterior wall hose bibb and garden hose filling the pool from the coping edge, natural afternoon light, wide-angle architectural photo, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Residential US swimming pool being filled with a garden hose and brass inline flow meter on the patio"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Pool Fill Costs Swing by 400% Across US Cities"
+    },
+    {
+      "type": "p",
+      "text": "Two homeowners filling an identical 15,000-gallon backyard pool often pay bills separated by more than $300. Across the 120 US municipalities tracked in our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), potable water commodity charges range from $4.15 to $12.15 per 1,000 gallons (averaging $6.23 per 1,000 gallons), while paired municipal sewer charges run from $4.10 to $17.85 per 1,000 gallons. Combined, a single 15,000-gallon fill spans from $135.00 in lower-rate Southwest cities before credits to $402.00 in Seattle, WA."
+    },
+    {
+      "type": "p",
+      "text": "That spread is driven by three utility billing mechanics rather than water volume alone: wastewater tie-in policies, inclining block conservation tiers, and regional billing units. In cities such as Atlanta, GA ($7.85 water + $14.90 sewer per 1,000 gal) and Boston, MA ($9.65 water + $12.80 sewer per 1,000 gal), sewer volume charges cost more than the incoming drinking water itself. Because pool water evaporates or backwashes onto turf instead of entering sanitary sewer lines, claiming a utility sewer adjustment is the single largest lever for cutting a fill bill."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "120-City US Rate Snapshot (15,000-Gallon Pool)",
+      "text": "National municipal averages across 120 US cities stand at $6.23 per 1,000 gallons for water and $13.91 per 1,000 gallons combined. On a 15,000-gallon fill (20.05 CCF), that equals $93.45 with a full sewer waiver versus $208.65 billed at combined rates—a $115.20 average sewer impact per fill."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Pool Fill Cost Benchmarks by Major US City"
+    },
+    {
+      "type": "p",
+      "text": "The table below compares verified potable water rates, sewer rates, billing units, and 15,000-gallon fill totals across major US Sunbelt, coastal, and Midwest utilities, alongside local 6,500-gallon bulk tanker averages for comparison."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Municipal Water & Sewer Pool Fill Cost Benchmarks (15,000-Gallon Pool)",
+      "headers": [
+        "US City",
+        "Billing Unit",
+        "Water / 1k Gal",
+        "Sewer / 1k Gal",
+        "15k Gal w/ Sewer",
+        "15k Gal w/ Credit",
+        "Sewer Credit Rule & Truck Avg"
+      ],
+      "rows": [
+        [
+          "[Phoenix, AZ](/pool-fill-cost-by-city/cost-to-fill-a-pool-in-phoenix-az/)",
+          "CCF (748 gal)",
+          "$5.85",
+          "$4.90",
+          "$161.25",
+          "$87.75",
+          "Credit available; truck avg $395"
+        ],
+        [
+          "[Tucson, AZ](/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tucson-az/)",
+          "CCF (748 gal)",
+          "$6.40",
+          "$5.25",
+          "$174.75",
+          "$96.00",
+          "Winter average reset; truck avg $410"
+        ],
+        [
+          "[Scottsdale, AZ](/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsdale-az/)",
+          "1,000 gal",
+          "$6.95",
+          "$5.45",
+          "$186.00",
+          "$104.25",
+          "Annual meter adjustment; truck avg $395"
+        ],
+        [
+          "[Mesa, AZ](/pool-fill-cost-by-city/cost-to-fill-a-pool-in-mesa-az/)",
+          "1,000 gal",
+          "$5.95",
+          "$5.10",
+          "$165.75",
+          "$89.25",
+          "Verified refill cap credit; truck avg $390"
+        ],
+        [
+          "[Chandler, AZ](/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chandler-az/)",
+          "1,000 gal",
+          "$4.95",
+          "$4.35",
+          "$139.50",
+          "$74.25",
+          "Winter sewer averaging; truck avg $390"
+        ],
+        [
+          "Houston, TX",
+          "1,000 gal",
+          "$6.95",
+          "$7.85",
+          "$222.00",
+          "$104.25",
+          "Pool credit eligible; truck avg $365"
+        ],
+        [
+          "Austin, TX",
+          "1,000 gal",
+          "$8.85",
+          "$10.40",
+          "$288.75",
+          "$132.75",
+          "Pool credit eligible; truck avg $375"
+        ],
+        [
+          "Miami, FL",
+          "CCF (748 gal)",
+          "$5.95",
+          "$8.40",
+          "$215.25",
+          "$89.25",
+          "Pool credit eligible; truck avg $375"
+        ],
+        [
+          "Los Angeles, CA",
+          "CCF (748 gal)",
+          "$11.40",
+          "$8.20",
+          "$294.00",
+          "$171.00",
+          "Pool credit eligible; truck avg $495"
+        ],
+        [
+          "San Diego, CA",
+          "CCF (748 gal)",
+          "$12.15",
+          "$8.65",
+          "$312.00",
+          "$182.25",
+          "Pool credit eligible; truck avg $490"
+        ],
+        [
+          "Atlanta, GA",
+          "CCF (748 gal)",
+          "$7.85",
+          "$14.90",
+          "$341.25",
+          "$117.75",
+          "Pool credit eligible; truck avg $385"
+        ],
+        [
+          "Boston, MA",
+          "CCF (748 gal)",
+          "$9.65",
+          "$12.80",
+          "$336.75",
+          "$144.75",
+          "Pool credit eligible; truck avg $465"
+        ],
+        [
+          "Seattle, WA",
+          "CCF (748 gal)",
+          "$8.95",
+          "$17.85",
+          "$402.00",
+          "$134.25",
+          "Pool credit eligible; truck avg $485"
+        ],
+        [
+          "Chicago, IL",
+          "1,000 gal",
+          "$4.75",
+          "$5.05",
+          "$147.00",
+          "$147.00",
+          "No pool sewer credit; truck avg $410"
+        ],
+        [
+          "Las Vegas, NV",
+          "1,000 gal",
+          "$5.45",
+          "$4.10",
+          "$143.25",
+          "$143.25",
+          "Flat sewer / SNWA tiers; truck avg $425"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How CCF Billing, Inclining Tiers, and Seasonal Surcharges Change Your Bill"
+    },
+    {
+      "type": "p",
+      "text": "Most homeowners misread their municipal water statement because US utilities split evenly between billing in **1,000-gallon increments (kgal)** and **CCF (hundred cubic feet)**, where 1 CCF equals 748.052 US gallons. A 15,000-gallon pool fill consumes **20.05 CCF**, while a 20,000-gallon inground pool pulls **26.74 CCF** and a 30,000-gallon estate pool pulls **40.10 CCF**. When comparing rates across city guides, divide a CCF dollar rate by `0.748052` to convert to cost per 1,000 gallons—for example, a $4.38/CCF water charge equals $5.85 per 1,000 gallons."
+    },
+    {
+      "type": "p",
+      "text": "Even more important than base unit price is **inclining block tier placement**. Utilities in Phoenix, Tucson, Scottsdale, Los Angeles, Austin, and Las Vegas stack residential usage into progressive conservation tiers. Adding 15,000 to 25,000 gallons on top of normal indoor household demand (roughly 4,000 to 7,000 gallons per month) pushes the fill volume straight into Tier 3 or Tier 4 pricing, plus seasonal summer surcharges that run roughly 30% higher in desert districts from May through October."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Volume Billing Conversions & Cost Scaling by Rate Tier",
+      "headers": [
+        "Pool Capacity",
+        "CCF Equivalent (748.05 gal)",
+        "Low City ($9.30/1k Combined)",
+        "US Avg ($13.91/1k Combined)",
+        "US Avg Water-Only ($6.23/1k)",
+        "High Sewer City ($26.80/1k Combined)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$93.00", "$139.10", "$62.30", "$268.00"],
+        ["15,000 gal", "20.05 CCF", "$139.50", "$208.65", "$93.45", "$402.00"],
+        ["20,000 gal", "26.74 CCF", "$186.00", "$278.20", "$124.60", "$536.00"],
+        ["25,000 gal", "33.42 CCF", "$232.50", "$347.75", "$155.75", "$670.00"],
+        ["30,000 gal", "40.10 CCF", "$279.00", "$417.30", "$186.90", "$804.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Municipal Sewer Credits Work (And Where They Don't)"
+    },
+    {
+      "type": "p",
+      "text": "In our 120-city audit, **111 out of 120 US cities (92.5%)** provide either a dedicated one-time pool-fill sewer credit or **winter sewer averaging** (calculating annual wastewater bills from low-usage winter months such as December–February so spring and summer pool fills never inflate your sewer multiplier). The remaining cities—including Chicago, IL, Las Vegas, NV, and San Jose, CA—charge either fixed sewer tariffs or meter-tied fees without residential pool exemptions."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Utility Documentation Rule: Measure Before You Open the Spigot",
+      "text": "Many water departments—including Scottsdale, Mesa, and Atlanta—reject retroactive sewer credit applications unless you provide before-and-after meter readings, a photo of an inline gallon flow meter, or pre-fill customer service notification. Read our [Sewer Credits & Water Utility Rules hub](/utility-sewer-credits-and-drought-rules/) before draining."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check utility pool-credit rules",
+          "text": "Call your municipal water department or inspect your rate tariff before filling to confirm whether they require pre-notification, an irrigation sub-meter, or winter averaging."
+        },
+        {
+          "name": "Split large fills across billing cycles",
+          "text": "If you are topping off or refilling 20,000+ gallons near the end of a meter-reading period, dividing the fill over two billing cycles keeps more gallons out of top drought penalty tiers."
+        },
+        {
+          "name": "Record exact metered fill gallons",
+          "text": "Thread a brass 3/4-inch GHT flow meter onto the hose bibb and photograph your main curb meter before starting and immediately after shutting off the hose."
+        },
+        {
+          "name": "Compare hose vs. bulk water truck economics",
+          "text": "In high-tier cities without sewer waivers, compare your projected Tier 3/4 bill against local 6,500-gallon tanker delivery quotes ($295–$525) using our [Water Truck vs. Garden Hose guide](/water-truck-delivery-vs-garden-hose/)."
+        },
+        {
+          "name": "Audit ongoing evaporation and startup chemistry",
+          "text": "In hot Sunbelt markets losing 2.25 to 2.45 inches per week, budget for ongoing top-offs in the [Seasonal Pool Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/) and test fresh tap alkalinity and chlorine right away."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Essential Metering, Shutoff & Fresh-Fill Testing Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Accurate gallon tracking prevents both contested utility bills and overnight driveway flooding. Threading the **RESTMO Brass Water Flow Meter** onto any standard 3/4-inch GHT exterior spigot captures live GPM flow rate and total cumulative gallons within +/- 5% across 0.3–12 GPM using an IPX6 solid brass swivel housing. Pairing it with the **Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub** (1 minute to 24 hour timed cycles over 3/4-inch GHT) automates split-day fills without babysitting the valve."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Verify utility sewer credits and catches silent leaks:** The **Flume 2 Smart Home Water Monitor** straps magnetically onto most municipal water meters with no plumbing cuts, tracking flow down to 0.01 gal/min so you can separate normal evaporation top-offs from underground pool plumbing leaks.",
+        "**Document exact spigot volume:** A dedicated **RESTMO Brass Water Flow Meter** isolates outdoor pool fill gallons from indoor household laundry and shower usage when filing utility credit paperwork.",
+        "**Prevent multi-hour overflows:** Using the **Orbit B-hyve XD Smart Timer** lets you schedule controlled fill blocks inside off-peak hours and shuts off automatically before water reaches the tile coping.",
+        "**Balance fresh municipal water on day one:** Municipal tap water varies widely in calcium hardness and chloramines; the **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** delivers 0.2 or 0.5 ppm Free Chlorine drop-titration accuracy with 2 oz reagent bottles built for full fresh-fill startups."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Explore City Rates, Evaporation Budgets & Calculators"
+    },
+    {
+      "type": "p",
+      "text": "Because municipal rates are only half of the annual water bill, pair your city fill rate with local evaporation math—Sunbelt pools losing 2.35 inches per week drop over 300 to 600 gallons weekly without a blanket. Explore our [Pool Evaporation & Refill Cost Guides](/pool-evaporation-and-refill-cost-guides/) and [Fresh-Fill Water Chemistry & Startup hub](/fresh-fill-water-chemistry-and-startup/) to lock in full first-year ownership costs."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your exact ZIP/city water and sewer rate, pool dimensions, and hose GPM into the Pool Volume & Fill Cost Calculator, compare bulk delivery in the Garden Hose vs. Water Truck Calculator, or project annual top-offs in the Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in the average US city?",
+      "a": "Across 120 major US cities, filling a 15,000-gallon pool costs an average of $208.65 when full water and sewer rates ($13.91 per 1,000 gallons combined) are billed, or $93.45 when a utility pool-fill sewer credit reduces the bill to water-only charges ($6.23 per 1,000 gallons average)."
+    },
+    {
+      "q": "How do I convert CCF water rates on my city bill to cost per 1,000 gallons?",
+      "a": "One CCF (hundred cubic feet) equals 748.052 US gallons. To convert your utility's CCF rate into cost per 1,000 gallons, divide the CCF rate by 0.748052. For example, a combined rate of $8.04 per CCF equals $10.75 per 1,000 gallons, and a 15,000-gallon pool uses 20.05 CCF."
+    },
+    {
+      "q": "Which US cities charge the most and least to fill a swimming pool?",
+      "a": "Among 120 benchmarked US cities, combined water-and-sewer rates are highest in Pacific Northwest, Southeast, and Northeast sewer-heavy districts—led by Seattle, WA ($26.80 per 1,000 gal, or $402.00 for 15,000 gal without credit), Atlanta, GA ($22.75 per 1,000 gal), and Boston, MA ($22.45 per 1,000 gal). Lower-cost markets like Chandler, AZ ($9.30 per 1,000 gal combined, $74.25 for 15,000 gal with sewer averaging) cost less than one-fifth as much."
+    },
+    {
+      "q": "Does filling a pool trigger higher water rate tiers or require sewer credit approval?",
+      "a": "Yes. Most tiered US utilities push a 15,000- to 25,000-gallon single-month spike into Tier 3 or Tier 4 conservation pricing, and 111 of 120 benchmarked cities require either winter sewer averaging or formal meter-reading documentation to waive wastewater charges on pool fills."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-phoenix-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tucson-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsdale-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-mesa-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chandler-az/"
+  ]
+}

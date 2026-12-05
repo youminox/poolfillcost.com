@@ -1,0 +1,180 @@
+{
+  "slug": "how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "muriatic acid dosing math per 10000 gallons",
+  "title": "Exact Muriatic Acid Dosing Chart Per 10,000 Gallons",
+  "seoTitle": "Muriatic Acid Dosing Math Per 10,000 Gallons (0.2 pH & 10 ppm TA)",
+  "metaDescription": "Exact muriatic acid dosing per 10,000 gallons for 0.2 pH and 10 ppm TA drops, plus 15,000-gal fill times at 8.5 GPM & truck costs in our Fill Calculator.",
+  "excerpt": "Master the exact fluid-ounce dosing math for 31.45% and 14.5% muriatic acid per 10,000 gallons of fresh fill water. Stop guessing pH and Total Alkalinity drops so you never crash your pool's pH into corrosive territory.",
+  "quickAnswer": "In 10,000 gallons of pool water at 100 ppm Total Alkalinity, adding 26 fluid ounces of full-strength 31.45% muriatic acid lowers Total Alkalinity by 10 ppm (roughly 2.6 fl oz per 1 ppm TA drop), while lowering pH by 0.2 units (for example, from 7.8 to 7.6) typically requires 10 to 12 fluid ounces depending on your starting TA. If you use half-strength 14.5% 'safe' muriatic acid, you must double those volumes; on a 15,000-gallon fresh fill (29.4 hours at 8.5 GPM), multiply every 10,000-gallon dose by 1.5x.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard swimming pool deck in late afternoon sunlight showing a graduated plastic chemical measuring cup filled with clear liquid next to a pool water test kit case and a garden hose with brass flow meter in the background, crisp focus, natural shadows, zero text or labels",
+    "alt": "Graduated chemical measuring cup next to a pool water test kit on a sunlit deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Muriatic Acid Strength (31.45% vs. 14.5%) Doubles Your Dose"
+    },
+    {
+      "type": "p",
+      "text": "Every fresh municipal or well pool fill starts with its own Total Alkalinity (TA) and pH signature—from soft 40 ppm TA water in the Pacific Northwest to hard 180+ ppm TA water in Phoenix or San Antonio. When your fill water arrives at pH 8.0 and 150 ppm TA, muriatic acid is your primary tool to pull both numbers into the safe 7.4–7.6 pH and 80–100 ppm TA zone."
+    },
+    {
+      "type": "p",
+      "text": "However, US hardware stores and pool suppliers sell two completely different concentrations of hydrochloric (muriatic) acid: full-strength 31.45% (20° Baumé) and low-fume 14.5% (10° Baumé). Because 14.5% acid is less than half as concentrated, applying a 31.45% dosing chart to a 14.5% jug leaves your pH stubbornly high—while doing the reverse crashes pH below 7.0 and threatens copper heater cores."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Drop pH Below 7.2 in a Single Dose",
+      "text": "Even if your fresh fill needs 1 gallon of 31.45% muriatic acid to bring Total Alkalinity down from 160 ppm to 90 ppm, never pour it all at once. Limit each addition to 20–32 fl oz per 10,000 gallons, let the pump circulate for 4 hours, and retest with your Taylor K-2006C acid-demand test."
+    },
+    {
+      "type": "h2",
+      "text": "Muriatic Acid Dosing Table Per 10,000 Gallons (and 15,000-Gal Scaling)"
+    },
+    {
+      "type": "p",
+      "text": "Total Alkalinity acts as a chemical buffer that resists pH changes. That is why lowering pH by 0.2 units takes more acid when your TA is 140 ppm than when your TA is 70 ppm. By contrast, the math for lowering Total Alkalinity itself is linear: 26 fl oz of 31.45% acid always removes 10 ppm of TA per 10,000 gallons (2.6 fl oz per 1 ppm TA drop), regardless of starting pH."
+    },
+    {
+      "type": "table",
+      "caption": "Muriatic Acid Required Per 10,000 Gallons (Multiply by 1.5x for 15,000-Gal Pools)",
+      "headers": [
+        "Target Chemistry Change",
+        "31.45% Acid (10,000 gal)",
+        "14.5% Acid (10,000 gal)",
+        "31.45% Acid (15,000 gal)",
+        "Notes on Buffering"
+      ],
+      "rows": [
+        [
+          "Drop 1 ppm TA",
+          "2.6 fl oz",
+          "5.6 fl oz",
+          "3.9 fl oz",
+          "Linear across all TA levels"
+        ],
+        [
+          "Drop 10 ppm TA",
+          "26 fl oz (0.81 qt)",
+          "56 fl oz (1.75 qt)",
+          "39 fl oz (1.22 qt)",
+          "Also drops pH ~0.3–0.5 units"
+        ],
+        [
+          "Drop 0.2 pH (at 80 ppm TA)",
+          "10 fl oz",
+          "22 fl oz",
+          "15 fl oz",
+          "Moderate buffer resistance"
+        ],
+        [
+          "Drop 0.2 pH (at 120 ppm TA)",
+          "14 fl oz",
+          "30 fl oz",
+          "21 fl oz",
+          "Higher TA requires ~40% more acid"
+        ],
+        [
+          "Drop 0.4 pH (at 100 ppm TA)",
+          "24 fl oz",
+          "52 fl oz",
+          "36 fl oz",
+          "Split into two doses 4 hrs apart"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Exact Pool Gallonage Matters Before Dosing Acid"
+    },
+    {
+      "type": "p",
+      "text": "Guessing your pool volume by eye frequently causes a 20% to 35% dosing error. A 16' x 32' rectangular pool with a 4.5-foot average depth holds 17,235 gallons (length × width × avg depth × 7.48052 gal/ft³), whereas a 16' x 32' kidney-shaped pool at the same depth holds 15,512 gallons (using the 6.73247 kidney multiplier). Measuring your fill with a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) gives you the exact gallon multiplier so your acid math hits the bullseye on day one."
+    },
+    {
+      "type": "h2",
+      "text": "Safe Dilution and Pouring Steps on a Fresh Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run the Taylor K-2006C Acid Demand Test (R-0005)",
+          "text": "Do not guess how much acid your buffered tap water needs. Count drops of Taylor R-0005 reagent in your pH comparator tube until it hits 7.4, then match the drop count to your exact gallonage chart."
+        },
+        {
+          "name": "Protect Your Eyes and Stand Upwind",
+          "text": "Muriatic acid fumes burn nasal passages and corrode nearby stainless steel ladders. Keep your face upwind and hold the measuring cup low over the water."
+        },
+        {
+          "name": "Pour Slowly Over a Deep-End Return Jet",
+          "text": "With the pump running on high speed, pour the measured acid in a pencil-thin stream directly into the turbulence of a deep-end return jet—never into the skimmer, where concentrated acid can eat rubber seals and copper heater tubes."
+        },
+        {
+          "name": "Brush the Deep End and Wait 4 Hours",
+          "text": "Because muriatic acid is denser than water (specific gravity ~1.16), it sinks if poured without return flow. Brush the floor below the return jet and retest pH and TA after 4 hours."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Lower High TA Without Crashing pH"
+    },
+    {
+      "type": "p",
+      "text": "If your fresh fill arrives with 160 ppm TA and 7.6 pH, dosing enough acid to drop TA by 70 ppm will push pH well below 7.0. The standard US pool-pro fix is the acid-and-aeration cycle: dose muriatic acid to lower pH to 7.0–7.2 (which simultaneously strips TA), then point your return jets upward or run a waterfall/fountain to aerate the water. Aeration outgasses dissolved CO₂, raising pH back to 7.6 without adding any alkalinity."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Expect to repeat the acid-and-aeration cycle 2 to 3 times over a weekend to bring 160+ ppm TA tap water down to 80 ppm.",
+        "If you added Puri Tech Cyanuric Acid (7 lb bag raises 20,000 gal by ~42 ppm), remember that CYA contributes roughly one-third of its ppm to your Total Alkalinity test reading (Adjusted TA = Measured TA - 0.33 × CYA).",
+        "Never store jugs of muriatic acid inside the same plastic bin as liquid chlorine or cal-hypo; acid vapors react violently with chlorine."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Find your exact pool volume in gallons and compare hose fill hours against 6,500-gallon water truck quotes in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use dry acid (sodium bisulfate) instead of muriatic acid on a saltwater pool?",
+      "a": "You can use dry acid occasionally, but pool pros avoid it on saltwater pools because sodium bisulfate adds sulfates to the water. Over time, sulfates accumulate above 300–500 ppm and degrade concrete/plaster surfaces as well as the ruthenium coating on saltwater chlorine generator plates."
+    },
+    {
+      "q": "How much does muriatic acid cost as part of a $145 fresh-fill startup?",
+      "a": "A 2-gallon case of 31.45% muriatic acid typically costs $16 to $24 at US hardware stores. On a 15,000-gallon startup ($145 baseline chemical budget), most homeowners use 1 to 1.5 gallons during the first week to tame high-alkalinity municipal water."
+    },
+    {
+      "q": "Why did my pH bounce back up to 7.8 two days after adding muriatic acid?",
+      "a": "Fresh municipal water is often supersaturated with carbon dioxide, and newly plastered pools cure by releasing calcium hydroxide—both push pH upward. Additionally, if your Total Alkalinity is still above 110 ppm, the high carbonate buffer naturally pulls pH back toward 7.8–8.0."
+    },
+    {
+      "q": "How long do I have to wait to swim after adding muriatic acid?",
+      "a": "With the pool pump running on high speed and the acid poured in front of a deep-end return jet, wait at least 30 to 60 minutes (and confirm pH is 7.2–7.8) before allowing swimmers in the water."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+    "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+    "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

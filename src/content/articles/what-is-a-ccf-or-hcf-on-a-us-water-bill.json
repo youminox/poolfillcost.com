@@ -1,0 +1,187 @@
+{
+  "slug": "what-is-a-ccf-or-hcf-on-a-us-water-bill",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/what-is-a-ccf-or-hcf-on-a-us-water-bill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "what is ccf hcf gallons on water bill",
+  "title": "What Is a CCF / HCF on Your Water Bill? (748-Gallon Conversion)",
+  "seoTitle": "What Is a CCF or HCF on a US Water Bill? 748-Gal Pool Math",
+  "metaDescription": "Decode CCF and HCF on your US water bill. 1 CCF = 748.052 gallons—see what a 15,000-gal fill costs in CCF and run your numbers in our calculator.",
+  "excerpt": "Many US water utilities bill residential customers in CCF or HCF—short for 100 cubic feet—rather than gallons, which makes estimating a swimming pool fill confusing at first glance. Because 1 CCF equals exactly 748.052 US gallons, a standard 15,000-gallon pool fill consumes 20.05 CCF on your municipal meter.",
+  "quickAnswer": "On a US water bill, CCF (Centum Cubic Feet) and HCF (Hundred Cubic Feet) mean the exact same unit: 100 cubic feet of water, which equals 748.052 US gallons. To convert your pool's cubic-foot volume directly to CCF, divide length x width x average depth by 100, or divide total pool gallons by 748.052 (a 15,000-gallon fill equals 20.05 CCF).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a US residential municipal water meter inside a concrete ground vault box beside a sunlit suburban driveway, brass register dial clearly visible with a garden hose extending toward a backyard pool gate, crisp natural daylight, shallow depth of field, zero text or watermarks.",
+    "alt": "US residential municipal water meter inside a ground vault box measuring CCF water usage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "CCF vs. HCF: Why Utilities Use Cubic Feet Instead of Gallons"
+    },
+    {
+      "type": "p",
+      "text": "If your municipal water statement lists usage in CCF or HCF, you are looking at two abbreviations for the same imperial measurement: 100 cubic feet of water. 'CCF' uses the Roman numeral C (centum, meaning 100), while 'HCF' stands for Hundred Cubic Feet. Utilities in cities like Los Angeles, Seattle, Boston, Atlanta, and Phoenix historically adopted cubic-foot meters because water distribution engineering measures pipe capacity, reservoir storage, and hydraulic head in cubic feet."
+    },
+    {
+      "type": "p",
+      "text": "One cubic foot of water holds 7.48052 US gallons. Multiplying by 100 gives the exact conversion every pool owner needs: 1 CCF = 1 HCF = 748.052 US gallons (commonly rounded to 748 gallons on utility rate sheets). Notice how clean this makes rectangular pool math: if your pool is 15 feet wide, 30 feet long, and averages 4.5 feet deep, its volume is 2,025 cubic feet—which is simply 20.25 CCF (15,148 gallons)."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Volume Conversion: US Gallons to CCF / HCF and Hose Fill Hours",
+      "headers": [
+        "Pool Size / Fill Scenario",
+        "Cubic Feet (ft³)",
+        "Exact CCF / HCF",
+        "US Gallons (x 748.052)",
+        "5/8\" Hose Time (8.5 GPM)",
+        "3/4\" Hose Time (14.5 GPM)"
+      ],
+      "rows": [
+        [
+          "Small Plunge / Spa (1,500 gal)",
+          "200.5 ft³",
+          "2.01 CCF",
+          "1,500 gal",
+          "2.9 hours",
+          "1.7 hours"
+        ],
+        [
+          "Above-Ground 24' Round (13,500 gal)",
+          "1,804.7 ft³",
+          "18.05 CCF",
+          "13,500 gal",
+          "26.5 hours",
+          "15.5 hours"
+        ],
+        [
+          "Standard 15'x30' Inground (15,000 gal)",
+          "2,005.2 ft³",
+          "20.05 CCF",
+          "15,000 gal",
+          "29.4 hours",
+          "17.2 hours"
+        ],
+        [
+          "Large 18'x36' Inground (22,500 gal)",
+          "3,007.8 ft³",
+          "30.08 CCF",
+          "22,500 gal",
+          "44.1 hours",
+          "25.9 hours"
+        ],
+        [
+          "Estate 20'x40' Inground (30,000 gal)",
+          "4,010.4 ft³",
+          "40.10 CCF",
+          "30,000 gal",
+          "58.8 hours",
+          "34.5 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Read Your Street Meter Dial in CCF"
+    },
+    {
+      "type": "p",
+      "text": "Most residential water meters in CCF-billing cities display a straight-reading odometer with six digits, plus a large sweep hand around the perimeter. Typically, the leftmost four digits (white on black or black on white) count whole CCF units (each click = 748.052 gallons), while the rightmost one or two digits count tenths or hundredths of a CCF (74.8 gallons or 7.48 gallons per tick)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1.00 CCF = 748.052 gallons (fills a 10' x 10' x 1' section of pool water).",
+        "0.10 CCF = 74.81 gallons (roughly 8.8 minutes of flow from a 5/8-inch hose at 8.5 GPM).",
+        "0.01 CCF = 7.48 gallons (one cubic foot, or about 53 seconds of flow at 8.5 GPM).",
+        "Low-Flow Leak Indicator: The small spinning triangle or star gear on the meter face moves even when 0.1 GPM is passing—check that it is stationary before starting your pool fill."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 748 Gallons Matters for Tiered Water Bills",
+      "text": "Because 1 CCF equals 748.052 gallons, a Tier 1 residential allotment of 8 CCF per month is only 5,984 gallons—less than half of a 15,000-gallon pool fill. Always check your tier breakpoints in CCF before starting a full drain-and-refill."
+    },
+    {
+      "type": "h2",
+      "text": "Converting Pool Shapes Directly Into CCF"
+    },
+    {
+      "type": "p",
+      "text": "Instead of calculating gallons first and dividing by 748.052, you can compute CCF directly from your pool's dimensions in feet. For a rectangular or L-shape pool, multiply length x width x average depth and divide by 100. For a round pool, multiply diameter x diameter x average depth x 0.7854, then divide by 100 (since 5.87519 / 7.48052 = 0.7854). For a kidney pool, multiply length x average width x average depth x 0.90 and divide by 100."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Your Pool's Wetted Depth",
+          "text": "Measure from the pool floor to the middle of the skimmer opening—not to the top of the coping. Filling to mid-skimmer typically leaves 3 to 4 inches of freeboard below the deck."
+        },
+        {
+          "name": "Calculate Cubic Feet and Divide by 100",
+          "text": "A 16' x 32' rectangular pool with an average water depth of 4.5' holds 2,304 ft³, or 23.04 CCF (17,235 gallons)."
+        },
+        {
+          "name": "Track Flow With an Inline Hose Meter",
+          "text": "Attach a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy across 0.3 to 12 GPM) at the spigot so you see real-time gallons while your street meter ticks upward in hundredths of a CCF."
+        },
+        {
+          "name": "Compare Against Your Utility's CCF Rate Table",
+          "text": "Multiply your pool's CCF by the sum of your water supply rate ($/CCF) and wastewater sewer rate ($/CCF), unless you qualify for a sewer credit or winter averaging cap."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Practical Hardware for Managing CCF-Billed Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "When every 0.1 CCF costs $1.00 to $2.00 in combined water and sewer tiers, overflowing your pool for two hours wastes roughly 1.37 CCF (1,020 gallons at 8.5 GPM). Pairing your inline flow meter with an Orbit B-hyve XD Smart Hose Watering Timer (3/4\" GHT with Wi-Fi hub) lets you program exact runtimes and shut off the fill from your phone."
+    },
+    {
+      "type": "p",
+      "text": "If you are performing a partial drain first to reset high calcium hardness or CYA, a Little Giant APCP-1700 submersible pump (1,745 GPH or ~29 GPM) connected to a 1.5-inch by 50-foot lay-flat discharge hose removes 10 CCF (7,481 gallons) in roughly 4.3 hours, keeping your drain-and-refill cleanly inside a single weekend."
+    },
+    {
+      "type": "cta",
+      "text": "Want to convert your pool's exact dimensions into CCF, US gallons, hose fill hours, and local water-plus-sewer cost? Enter your measurements in our Pool Volume & Fill Cost Calculator or compare against a 6,500-gallon delivery in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is 1 HCF always identical to 1 CCF on US water bills?",
+      "a": "Yes. Both HCF (Hundred Cubic Feet) and CCF (Centum Cubic Feet) represent 100 cubic feet of water, which is exactly 748.052 US gallons. Utilities simply vary in which abbreviation they print on invoices."
+    },
+    {
+      "q": "How many CCF does a typical 15,000-gallon pool fill use?",
+      "a": "Dividing 15,000 gallons by 748.052 equals 20.05 CCF. Because residential meters bill in whole CCF increments or tenths of a CCF, expect 20 or 20.1 CCF to be added to your normal monthly household usage."
+    },
+    {
+      "q": "How does a 6,500-gallon bulk water truck compare in CCF?",
+      "a": "A standard 6,500-gallon potable water truck load equals 8.69 CCF (6,500 / 748.052). At an average truck price of $385 ($295 to $525), that works out to $44.30 per CCF delivered in 45 minutes with no sewer charge."
+    },
+    {
+      "q": "Why does my pool fill take longer than my CCF math suggests?",
+      "a": "Hose flow rates drop when static water pressure falls below 45 PSI or when you use a 100-foot 1/2-inch hose (5.5 GPM vs. 14.5 GPM for a 3/4-inch hose). Check live GPM on a 3/4-inch GHT flow meter rather than guessing."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/ccf-vs-1000-gallons-converting-city-water-rates/",
+    "/utility-sewer-credits-and-drought-rules/winter-quarter-averaging-explained-for-pool-owners/",
+    "/utility-sewer-credits-and-drought-rules/how-to-apply-for-a-pool-fill-sewer-credit-in-us-cities/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

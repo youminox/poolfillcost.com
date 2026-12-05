@@ -1,0 +1,123 @@
+{
+  "slug": "cost-to-fill-a-pool-in-overland-park-ks",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-overland-park-ks/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in overland park ks",
+  "title": "Cost to Fill a Pool in Overland Park, KS: Water & Sewer Rates",
+  "seoTitle": "Overland Park Pool Fill Cost: $214.50 per 15k Gal, Water-Only",
+  "metaDescription": "Overland Park pool fill cost: $214.50 for 15,000 gal with sewer, $87.75 water-only, vs $1,050 by truck. Run your numbers in our calculator.",
+  "excerpt": "This guide prices an Overland Park pool fill at $5.85 water and $8.45 sewer per 1,000 gallons for 15,000 and 20,000-gallon pools. It explains winter averaging, why this is the priciest city in the batch, and how hose and tanker costs compare.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Overland Park costs about $214.50 at the combined $14.30 per 1,000 gallons ($5.85 water plus $8.45 sewer), or $87.75 when winter averaging keeps sewer out of the fill. A 20,000-gallon pool costs $286.00 with sewer or $117.00 without. A 5/8-inch hose at 8.5 GPM takes about 29 hours for 15,000 gallons, while tanker loads at about $350 each would cost $1,050 or more.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic early-evening photo of an L-shaped in-ground pool in a well-kept Johnson County suburban backyard, stone retaining wall and landscaped beds, an inline water meter on a hose running from a brick house, tall maples and softly lit patio, no text, no words, no logos, no watermarks",
+    "alt": "L-shaped backyard pool in an Overland Park, Kansas suburb with a hose and inline meter filling the water"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Overland Park fill math at $5.85 water and $8.45 sewer" },
+    { "type": "p", "text": "Overland Park bills per 1,000 gallons through WaterOne for water and Johnson County Wastewater for sewer. A 15,000-gallon fill is 15 units: water at $5.85 costs $87.75, sewer at $8.45 costs $126.75, and the total is $214.50. A 20,000-gallon fill costs $117.00 for water plus $169.00 for sewer, or $286.00. In cubic feet, 15,000 gallons is 2,005 ft³ and 20,000 gallons is 2,674 ft³." },
+    { "type": "p", "text": "The combined $14.30 per 1,000 gallons is the highest of the eight cities in this batch, and sewer makes up 59 percent of it. Compare that with Wichita at $11.70: the $2.60 gap adds $39 to a 15,000-gallon fill and about $52 to a 20,000-gallon fill." },
+    {
+      "type": "table",
+      "caption": "Overland Park fill cost by pool volume at benchmark rates",
+      "headers": ["Pool volume", "1,000-gal units", "Water only ($5.85)", "Water + sewer ($14.30)", "Sewer dollars at stake"],
+      "rows": [
+        ["10,000 gal", "10", "$58.50", "$143.00", "$84.50"],
+        ["15,000 gal", "15", "$87.75", "$214.50", "$126.75"],
+        ["20,000 gal", "20", "$117.00", "$286.00", "$169.00"],
+        ["25,000 gal", "25", "$146.25", "$357.50", "$211.25"]
+      ]
+    },
+    { "type": "h2", "text": "Winter averaging protects summer fills" },
+    { "type": "p", "text": "WaterOne and Johnson County Wastewater use winter averaging to set sewer. The idea is that your sewer charge reflects indoor water use in the cold months, when no irrigation or pool water is running, and is held at that level through summer. A clean winter shields summer top-offs and a spring fill from the sewer rate, which is why the realistic cost for 15,000 gallons falls to about $87.75." },
+    { "type": "p", "text": "The word clean matters. A running toilet, a leaking supply line, or a winter fill of a spa can inflate your winter average and raise sewer charges for the whole year. Fix leaks before the winter window closes and keep records." },
+    {
+      "type": "ul",
+      "items": [
+        "Check your winter consumption for leaks, since a high baseline raises the sewer charge you pay all summer.",
+        "Fill the pool in one stretch outside the averaging window, and avoid heavy winter top-offs.",
+        "Ask how the utility treats a new account or a mid-year ownership change.",
+        "Keep a record of the fill date, the gallons, and the meter readings."
+      ]
+    },
+    { "type": "callout", "variant": "tip", "title": "A clean winter average is worth real money", "text": "At Overland Park's rates, the sewer dollars at stake are $126.75 on a 15,000-gallon fill and $169.00 on a 20,000-gallon fill. A leak that doubled your winter baseline could cost more than the savings from the fill itself, so a Flume-style strap-on monitor that detects trickle leaks pays for itself fast." },
+    { "type": "h2", "text": "Hose fill hours for Overland Park pools" },
+    { "type": "p", "text": "Newer subdivisions in Johnson County tend to have strong pressure, which makes a 3/4-inch hose a realistic option. A standard 5/8-inch hose at 45 PSI delivers about 8.5 GPM, while a 3/4-inch contractor hose moves about 14.5 GPM. On a 450-square-foot pool that is 1.8 and 3.1 inches of level rise per hour." },
+    {
+      "type": "table",
+      "caption": "Fill hours by hose setup for Overland Park pools",
+      "headers": ["Setup", "GPM", "15,000 gal", "20,000 gal"],
+      "rows": [
+        ["Light 1/2-inch hose or long 100 ft run", "5.5", "45.5 hr", "60.6 hr"],
+        ["Standard 5/8-inch hose at 45 PSI", "8.5", "29.4 hr", "39.2 hr"],
+        ["High-flow 3/4-inch contractor hose", "14.5", "17.2 hr", "23.0 hr"],
+        ["Dual spigots, two hoses combined", "20.0", "12.5 hr", "16.7 hr"]
+      ]
+    },
+    { "type": "p", "text": "At 14.5 GPM, a single day-long run fills a 15,000-gallon pool. That reduces the number of unattended hours and the window for a hose to pop off a fitting, which is the usual cause of an overnight overflow." },
+    { "type": "h2", "text": "Tanker truck versus hose in Overland Park" },
+    { "type": "p", "text": "Bulk delivery in the Kansas City metro averages about $350 per 6,500-gallon load, with a 45-minute unload. A 15,000-gallon pool takes three loads ($1,050) and a 20,000-gallon pool takes four ($1,400). That is 4.9 times the full municipal price of $214.50 and 12 times the averaged price of $87.75. Overland Park's higher rates narrow the gap more than anywhere else in the batch, but the truck is still not close." },
+    {
+      "type": "table",
+      "caption": "Municipal fill versus tanker delivery in Overland Park",
+      "headers": ["Method", "15,000 gal cost", "20,000 gal cost", "Notes"],
+      "rows": [
+        ["Hose, water + sewer", "$214.50", "$286.00", "Highest sewer share"],
+        ["Hose, winter-averaged sewer", "$87.75", "$117.00", "Water line only"],
+        ["Tanker, 3 and 4 loads at $350", "$1,050.00", "$1,400.00", "2.25 hr and 3 hr unloading"]
+      ]
+    },
+    { "type": "h2", "text": "Evaporation and seasonal top-offs" },
+    { "type": "p", "text": "Overland Park loses about 1.35 inches per week over a swim season of about 5.5 months. On a 450-square-foot pool, that is around 379 gallons per week or about 9,050 gallons per season, costing about $53 at the $5.85 water rate. A solar cover saves around 78 percent, or roughly 7,060 gallons and $41." },
+    { "type": "p", "text": "If your top-offs bear sewer charges, the same 9,050 gallons costs about $129 at the combined $14.30 rate. That is why a cover and a weekly level check are cheaper than waiting for the pool to drop an inch below the skimmer." },
+    { "type": "h2", "text": "An Overland Park fill-day sequence" },
+    {
+      "type": "steps",
+      "items": [
+        { "name": "Audit winter usage", "text": "Review the last winter bills for leaks and unusual consumption." },
+        { "name": "Photograph the meter", "text": "Capture the register before the fill and note the hose-end meter total." },
+        { "name": "Choose the hose", "text": "Use a 3/4-inch contractor hose if your pressure supports it to shorten the run." },
+        { "name": "Program the shutoff", "text": "Set a 3/4-inch GHT smart timer to about 80 percent of the calculated hours." },
+        { "name": "Verify with the end read", "text": "Compare the house meter and hose-end totals; they should agree within about 5 percent." }
+      ]
+    },
+    { "type": "h2", "text": "Startup chemistry" },
+    { "type": "p", "text": "Before adding chemicals, measure calcium hardness, alkalinity, and pH in the fill water. A Taylor FAS-DPD kit counts drops to a 0.2 or 0.5 ppm free chlorine endpoint, which is more accurate than strips at the low end. Add cyanuric acid first, then chlorine, and retest after 24 hours of circulation." },
+    { "type": "cta", "text": "Open the Garden Hose vs. Water Truck Calculator to compare your exact hose GPM with a $350 tanker delivery, or enter your dimensions in the Pool Volume & Fill Cost Calculator." }
+  ],
+  "faqs": [
+    {
+      "q": "Why is Overland Park more expensive than other Kansas cities?",
+      "a": "The combined rate is $14.30 per 1,000 gallons ($5.85 water plus $8.45 sewer) versus $11.70 in Wichita. On a 15,000-gallon fill the difference is $39, and on 20,000 gallons it is about $52. The gap comes from both the water and sewer lines."
+    },
+    {
+      "q": "Is the Overland Park sewer charge avoided during a fill?",
+      "a": "WaterOne and Johnson County Wastewater use winter averaging, so the sewer line is set from winter use rather than summer volume. That brings a 15,000-gallon fill to about $87.75. Confirm your own account's averaging period with the utility, and check that your winter baseline is not inflated by a leak."
+    },
+    {
+      "q": "How much does a tanker cost compared with the hose?",
+      "a": "Three loads at about $350 cost $1,050 for 15,000 gallons, which is 4.9 times the $214.50 municipal price. For 20,000 gallons, four loads cost $1,400 against $286.00. A truck only makes sense when you cannot fill by hose in a reasonable time."
+    },
+    {
+      "q": "Can a well pump fill a pool near Overland Park?",
+      "a": "Homes on private wells pay about 1.45 kWh per 1,000 gallons, or $0.25 at $0.17 per kWh, so 15,000 gallons costs about $3.70. The limit is flow, since a well averages about 9 GPM with rest cycles, and a 45-minute run with a 25-minute rest protects the pump."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-denver-co/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-colorado-springs-co/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-wichita-ks/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

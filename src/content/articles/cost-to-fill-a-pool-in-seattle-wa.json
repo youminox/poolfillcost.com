@@ -1,0 +1,85 @@
+{
+  "slug": "cost-to-fill-a-pool-in-seattle-wa",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-seattle-wa/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in seattle wa",
+  "title": "Cost to Fill a Pool in Seattle, WA: Water & Sewer Rates",
+  "seoTitle": "Seattle Pool Fill Cost: $402 With Sewer vs $134 for 15,000 Gal",
+  "metaDescription": "Seattle pool fill cost: $402 for 15,000 gal with sewer, $134.25 water-only, 29 hrs at 8.5 GPM. Test your own fill in our cost calculator.",
+  "excerpt": "Seattle's $8.95 water and $17.85 sewer rates per 1,000 gallons make sewer two-thirds of a pool fill bill. This guide shows the 15,000- and 20,000-gallon math, how winter averaging can cut it by $267 or more, and why a tanker still loses.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Seattle costs about $402.00 at $8.95 water plus $17.85 sewer per 1,000 gallons (20.05 CCF), but only $134.25 if sewer is not charged on the pool water. A 20,000-gallon pool costs $536.00, or $179.00 with credit. A 5/8-inch hose at 8.5 GPM takes 29.4 hours, and three 6,500-gallon tanker loads at about $485 each would run roughly $1,455.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overcast Pacific Northwest backyard near Seattle, a garden hose with a smart water monitor beside the utility meter box and a rectangular pool in the background, tall Douglas firs, wet cedar deck, soft diffused gray light, eye-level shot, no text, no logos, no watermarks",
+    "alt": "Garden hose beside a municipal meter box with a backyard pool and Douglas firs in a Seattle yard"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why sewer decides the Seattle fill bill" },
+    { "type": "p", "text": "Seattle's benchmark rates are $8.95 per 1,000 gallons for water and $17.85 per 1,000 gallons for sewer. That sewer rate is among the highest of any major US city, and it is roughly double the water rate: sewer accounts for 66.6% of the combined $26.80. Billing is in CCF (748 gallons), so a 15,000-gallon pool is 20.05 CCF and a 20,000-gallon pool is 26.74 CCF." },
+    { "type": "table", "caption": "Seattle pool fill cost at $8.95 water + $17.85 sewer per 1,000 gallons", "headers": ["Pool volume", "CCF billed", "Water at $8.95", "Sewer at $17.85", "Total with sewer", "Total with credit"], "rows": [
+      ["10,000 gal", "13.37", "$89.50", "$178.50", "$268.00", "$89.50"],
+      ["15,000 gal", "20.05", "$134.25", "$267.75", "$402.00", "$134.25"],
+      ["20,000 gal", "26.74", "$179.00", "$357.00", "$536.00", "$179.00"]
+    ] },
+    { "type": "p", "text": "The gap between the last two columns is $267.75 on a 15,000-gallon fill and $357.00 on a 20,000-gallon fill. No other cost lever in this article is larger. Gallons come from length × width × average depth × 7.48; a 14 × 32 ft pool at 4.5 ft holds 15,078 gallons." },
+    { "type": "h2", "text": "Winter averaging and summer caps: what to verify" },
+    { "type": "p", "text": "Seattle Public Utilities bases many residential sewer charges on winter water use, and summer billing can include caps, so a pool fill does not automatically translate to the full $17.85 rate. The benchmark treats this as a conditional credit. Without winter-averaging protection, sewer dominates the bill; with it, you are paying essentially only the water line." },
+    { "type": "callout", "variant": "compliance", "title": "Without winter averaging, sewer dominates the fill cost", "text": "Confirm your account's status before filling. If you moved in recently, lack a full winter of data, or the account is on a different billing basis, the full sewer rate may attach to the fill. Ask SPU whether a cap or an adjustment applies, request the answer in writing, and keep the meter-read photos. The stakes on 20,000 gallons are $357.00." },
+    { "type": "ul", "items": [
+      "Ask which months set your sewer average and whether a pool fill in spring or summer is excluded.",
+      "Check the billing cycle: Seattle bills on a multi-month cycle, so a fill can land on a bill weeks after you complete it.",
+      "Record the register before and after, and keep an independent inline log of gallons.",
+      "Avoid draining and refilling the same pool in one season; each refill repeats the exposure."
+    ] },
+    { "type": "h2", "text": "Hose fill times and the cost of a faster fill" },
+    { "type": "p", "text": "Fill time is volume divided by GPM, divided by 60. A standard 5/8-inch hose at 45 PSI delivers 8.5 GPM, so 15,000 gallons takes 29.4 hours. Seattle's water pressure is often higher than 45 PSI at the street, but hose length and fittings usually bring flow back near 8.5 GPM. Two hoses on separate spigots reach about 20 GPM and a 12.5-hour fill." },
+    { "type": "table", "caption": "Seattle fill hours by flow rate", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal"], "rows": [
+      ["1/2-inch or 100 ft run", "5.5", "45.5 hrs", "60.6 hrs"],
+      ["Standard 5/8-inch", "8.5", "29.4 hrs", "39.2 hrs"],
+      ["3/4-inch contractor hose", "14.5", "17.2 hrs", "23.0 hrs"],
+      ["Two spigots combined", "20.0", "12.5 hrs", "16.7 hrs"]
+    ] },
+    { "type": "p", "text": "Speed carries no price difference on the gallon rate, but because sewer is so expensive, a fill that overflows into the street or runs unattended past the skimmer is costly: an extra 1,000 gallons through a forgotten hose costs $26.80 with sewer. A smart timer with a 1-minute to 24-hour cycle range is a cheap guard against that mistake." },
+    { "type": "h2", "text": "Tanker trucks in the Seattle market" },
+    { "type": "p", "text": "Tanker delivery averages $485 per 6,500-gallon load around Seattle, or $74.62 per 1,000 gallons, with about 45 minutes of unloading per truck. That is high even by regional standards. But the tap is still cheaper: $26.80 per 1,000 gallons with full sewer, $8.95 with credit." },
+    { "type": "table", "caption": "Tap versus tanker in Seattle", "headers": ["Method", "15,000 gal", "20,000 gal", "Notes"], "rows": [
+      ["Tap, sewer credit applied", "$134.25", "$179.00", "Best-case outcome"],
+      ["Tap, full sewer billed", "$402.00", "$536.00", "Worst-case tap outcome"],
+      ["Tanker pro-rated at $485/load", "$1,119.23", "$1,492.31", "Per-gallon equivalent"],
+      ["Tanker, 3 or 4 full loads", "$1,455", "$1,940", "2.25-3 hrs unloading"]
+    ] },
+    { "type": "p", "text": "Even the worst-case tap outcome is about 3.6 times cheaper than three full tanker loads for a 15,000-gallon pool. With credit, the tap is 10.8 times cheaper." },
+    { "type": "h2", "text": "Rain, low evaporation, and a short swim season" },
+    { "type": "p", "text": "Seattle's evaporation is just 0.95 inches per week across a 3.5-month swim season of about 15.2 weeks. On a 448 sq ft pool that is about 265 gallons per week and 4,021 gallons for the season: $35.99 at the water-only rate and $107.77 if sewer is billed on top-offs. A solar cover at 78% reduction saves about 3,136 gallons, worth $28.07 in water and $84.06 with sewer." },
+    { "type": "callout", "variant": "benchmark", "title": "Cover payback is driven by the sewer rate", "text": "In Seattle the cover saves little water, but each avoided top-off gallon can be worth $26.80 if it is billed with sewer. If top-offs are not sewer-protected, a cover is worth about $84 per season, well above the $28 you would calculate from water alone." },
+    { "type": "p", "text": "Rain adds water and also dilutes chemistry, so you may skip top-offs for weeks. Track the level with a marked skimmer or a waterline tile mark, and use an inline meter for each manual top-off so the total fits what the utility sees." },
+    { "type": "h2", "text": "Leak detection pays for itself fast" },
+    { "type": "p", "text": "At $26.80 per 1,000 gallons, a leak losing 100 gallons a day costs about $2.68 daily with sewer or $80 a month. A meter-strap monitor with 0.01 gal/min sensitivity detects overnight flow when nothing is running. Compare it with evaporation of about 38 gallons a day (265 gallons per week) on a 448 sq ft pool." },
+    { "type": "steps", "items": [
+      { "name": "Call SPU first", "text": "Confirm winter averaging, caps, and adjustments, and get a reference number for the planned fill." },
+      { "name": "Log both meters", "text": "Photograph the household register and zero an inline brass meter before opening the valve." },
+      { "name": "Use two hoses if staffing allows", "text": "A 12.5-hour dual-hose fill reduces the time the pool is unattended, which cuts overflow risk." },
+      { "name": "Stop at mid-skimmer", "text": "A timer set to the calculated end time plus one hour protects against runoff that would be billed at $26.80 per 1,000 gallons." },
+      { "name": "Test before dosing", "text": "Run a FAS-DPD drop-count test on the fresh water so you adjust chemistry instead of guessing." }
+    ] },
+    { "type": "cta", "text": "Run the Seattle sewer-credit scenarios in the Pool Volume & Fill Cost Calculator, then use the Seasonal Maintenance Estimator to see how a cover and a variable-speed pump change your season." }
+  ],
+  "faqs": [
+    { "q": "How much does it cost to fill a 20,000-gallon pool in Seattle?", "a": "At $8.95 water plus $17.85 sewer per 1,000 gallons, it is $536.00 for 26.74 CCF. If sewer is not charged on the fill, the cost falls to $179.00, a difference of $357.00." },
+    { "q": "Why are Seattle fills so expensive compared with Boise or Spokane?", "a": "Sewer is $17.85 per 1,000 gallons, versus $5.45 in Boise and $6.85 in Spokane, and water is $8.95 versus $4.45 and $4.15. The combined $26.80 is roughly 2.7 times Boise's $9.90." },
+    { "q": "Is a tanker cheaper than the tap in Seattle?", "a": "No. Three 6,500-gallon loads at about $485 each are roughly $1,455, versus $402 from the tap with full sewer and $134.25 with credit for a 15,000-gallon pool." },
+    { "q": "Is a solar cover worth it in Seattle?", "a": "It saves about 3,136 gallons over a 15-week season on a 448 sq ft pool, worth $28.07 in water or $84.06 with sewer. The value rises if you heat the pool, because the cover also holds heat." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-spokane-wa/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tacoma-wa/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-boise-id/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

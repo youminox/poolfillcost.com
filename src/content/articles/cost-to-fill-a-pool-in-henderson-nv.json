@@ -1,0 +1,192 @@
+{
+  "slug": "cost-to-fill-a-pool-in-henderson-nv",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-henderson-nv/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in henderson nv",
+  "title": "Cost to Fill a Pool in Henderson, NV: 2026 Water & Sewer Rates",
+  "seoTitle": "Henderson, NV Pool Fill Cost: 2026 Water Rates, Tiers & Fill Time",
+  "metaDescription": "Henderson, NV pool fills average $145.50 for 15,000 gal ($9.70/1k combined) or 29.4 hrs at 8.5 GPM. Avoid Tier 3 drought spikes and run our fill calculator.",
+  "excerpt": "Filling a 15,000-gallon residential pool in Henderson, NV averages $145.50 at $9.70 per 1,000 gallons combined, while a 20,000-gallon fill runs $194.00 before upper conservation tiers. Learn how to time your hose fill across billing cycles, compare bulk water trucks, and control Mojave evaporation losses.",
+  "quickAnswer": "A standard 15,000-gallon pool fill in Henderson, NV costs $145.50 ($79.50 water plus $66.00 flat-tier sewer at $9.70 per 1,000 gallons combined), and a 20,000-gallon fill costs $194.00. At 8.5 GPM on a 5/8-inch garden hose, filling 15,000 gallons takes 29.4 hours, whereas a 6,500-gallon water truck load averages $425 ($1,275 for three loads).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle afternoon shot of a sun-drenched Henderson, Nevada desert backyard swimming pool framed by travertine coping, terracotta pavers, and distant Mojave ridges, with a solid brass 3/4-inch GHT digital water flow meter on a teal garden hose filling clear shallow water, natural daylight, zero text or logos.",
+    "alt": "Henderson Nevada desert backyard swimming pool being filled with a metered garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Henderson Water & Sewer Rate Breakdown for Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Unlike most California utilities that convert usage into CCF (748.052 gallons), the City of Henderson bills residential water and wastewater directly in **1,000-gallon increments**. That makes estimating a fill straightforward: our local benchmark puts potable water at **$5.30 per 1,000 gallons** and flat-tier sewer at **$4.40 per 1,000 gallons**, for a combined municipal rate of **$9.70 per 1,000 gallons** ($7.26 per CCF equivalent)."
+    },
+    {
+      "type": "p",
+      "text": "If you own a classic 15x30-foot rectangular inground pool (450 sq ft surface, 4.45 ft average depth, or roughly **15,000 gallons**), the water commodity charge alone is **$79.50** and the sewer component adds **$66.00**, totaling **$145.50**. Scaling up to a **20,000-gallon** family pool moves the baseline municipal cost to **$194.00** ($106.00 water plus $88.00 sewer). Because Henderson enforces steep Southern Nevada drought-conservation blocks above **12,000 to 16,000 gallons**, crossing into Tier 3 during a single hot-weather billing period can push your effective incremental price well above baseline."
+    },
+    {
+      "type": "table",
+      "caption": "Henderson, NV Pool Fill Cost by Volume: Municipal Hose vs. Bulk Water Truck",
+      "headers": [
+        "Pool Volume",
+        "CCF Equiv.",
+        "Water ($5.30/1k)",
+        "Sewer ($4.40/1k)",
+        "Combined Hose Total",
+        "Water Truck (Avg $425/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$53.00", "$44.00", "$97.00", "$850.00 (2 loads)", "$458.95"],
+        ["15,000 gal", "20.05 CCF", "$79.50", "$66.00", "$145.50", "$1,275.00 (3 loads)", "$507.45"],
+        ["20,000 gal", "26.74 CCF", "$106.00", "$88.00", "$194.00", "$1,700.00 (4 loads)", "$555.95"],
+        ["25,000 gal", "33.42 CCF", "$132.50", "$110.00", "$242.50", "$1,700.00 (4 loads)", "$604.45"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Henderson Drought-Tier Threshold Alert",
+      "text": "Henderson does not issue a separate pool-fill sewer rebate because sewer is assessed on a flat-tier structure. The fastest way to control your bill on a 15,000- or 20,000-gallon refill is to split the fill across two consecutive meter-read cycles so household indoor use plus pool volume stays below Tier 3 thresholds above 12,000–16,000 gallons."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Pool Volume Formulas Before You Open the Spigot"
+    },
+    {
+      "type": "p",
+      "text": "Before scheduling a drain-and-refill to drop high Mojave calcium hardness or cyanuric acid, verify your shell's true gallonage rather than guessing from builder paperwork. Measure length, width, and average depth in feet (`(Shallow ft + Deep ft) / 2`), then multiply cubic feet by the shape-specific factor:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-shape, or spa:** `Length x Width x Avg Depth x 7.48052` (a 15x30 ft pool averaging 4.45 ft deep holds 15,000 gal).",
+        "**Kidney or freeform desert pool:** `Length x Width x Avg Depth x 6.73247` (accounts for pinched waist curves and bench cutouts).",
+        "**Oval vinyl or fiberglass shell:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round above-ground pool:** `Diameter^2 x Avg Depth x 5.87519`."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Remember to stop measuring at the **mid-skimmer waterline** (roughly 4 to 6 inches below the travertine or concrete coping), not the top edge of the tile. That 5-inch freeboard difference on a 450 sq ft pool represents nearly **1,400 gallons**."
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Hydraulics and Fill Hours in Henderson"
+    },
+    {
+      "type": "p",
+      "text": "Most Henderson homes built since the late 1990s have 55 to 70 PSI at the pressure regulator, yet hose diameter and length still dictate how long your spigot runs. A standard **5/8-inch garden hose at 45 PSI** averages **8.5 GPM** (510 gallons per hour), taking **29.4 hours** for 15,000 gallons and **39.2 hours** for 20,000 gallons. Upgrading to a short **3/4-inch contractor hose** raises flow to **14.5 GPM** (870 gph), trimming a 15,000-gallon fill to **17.2 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Garden Hose Fill Duration by Spigot Setup in Henderson",
+      "headers": [
+        "Hose / Supply Setup",
+        "Flow Rate (GPM)",
+        "Gallons / Hour",
+        "15,000-Gal Fill Time",
+        "20,000-Gal Fill Time"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "330 gph", "45.5 hrs (1.9 days)", "60.6 hrs (2.5 days)"],
+        ["Standard 5/8\" Garden Hose (45 PSI)", "8.5 GPM", "510 gph", "29.4 hrs (1.2 days)", "39.2 hrs (1.6 days)"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "870 gph", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots (Two Hoses Combined)", "20.0 GPM", "1,200 gph", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "540 gph", "27.8 hrs elapsed", "37.0 hrs elapsed"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For outlying acreage properties in Clark County running a private well instead of municipal water, pump electricity averages **1.45 kWh per 1,000 gallons** ($0.25/1,000 gal at $0.17/kWh). Always program a **45-minute run / 25-minute recovery rest** duty cycle so the submersible motor never overheats or draws air during a multi-day fill."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. Bulk Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water haulers serving the Las Vegas Valley and Henderson average **$425 per 6,500-gallon tanker load**, unloading in roughly **45 minutes** per truck. Because a 15,000-gallon pool requires three truck deliveries (**$1,275.00** total) and a 20,000-gallon pool requires four loads (**$1,700.00**), municipal hose water is **8.8x cheaper** than full tanker service at baseline rates."
+    },
+    {
+      "type": "p",
+      "text": "Where does a water truck make financial or structural sense in Henderson? Primarily for **fresh plaster or pebble-finish startups**, where builders require a continuous non-stop fill to prevent cold-joint hydration lines across the shell, or when a **hybrid fill** makes sense: ordering one 6,500-gallon tanker ($425) to submerge the deep-end main drain and plaster benches immediately, then finishing the remaining 8,500 gallons by garden hose for a combined **$507.45** on a 15,000-gallon pool."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Mojave Evaporation Math & Desert Water Chemistry",
+      "text": "Henderson's 9.5-month swim season and arid 2.45 inches/week evaporation rate remove roughly 687 gallons per week (28,271 gallons per season) from a 450 sq ft pool—costing $274.23/year at combined rates. Installing a solar cover cuts evaporation by 78%, saving 22,051 gallons ($213.90/year) and slowing calcium hardness creep from hard Colorado River supply water."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Henderson Pool Fill & Startup Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Billing Dates and Split Volume",
+          "text": "Look up your City of Henderson meter-read date so you can fill half the pool at the end of cycle one and the remainder on day one of cycle two, keeping usage away from Tier 3 surcharges."
+        },
+        {
+          "name": "Meter Every Gallon at the Spigot",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) onto the hose bibb to track cumulative gallons up to 99,999 gal and verify real-time GPM."
+        },
+        {
+          "name": "Automate Shutoff to Prevent Deck Flooding",
+          "text": "Pair an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) with your hose so overnight fills pause precisely before skimmer overflow."
+        },
+        {
+          "name": "Monitor Whole-Home Flow for Hidden Leaks",
+          "text": "Strap a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) to your street meter to distinguish 687 gal/week evaporation from underground plumbing leaks."
+        },
+        {
+          "name": "Balance Colorado River Source Chemistry",
+          "text": "After filling, test Free Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) before adding roughly $145 in startup chemicals."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want exact numbers for your own pool dimensions, dual-spigot GPM, and Henderson utility tier? Compare hose vs. water truck delivery or model your annual Mojave evaporation budget in seconds."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Henderson, NV offer a sewer credit when filling a swimming pool?",
+      "a": "No. Henderson bills residential sewer on a flat-tier rate rather than offering a one-time pool fill sewer rebate. To minimize your bill, verify your meter-read schedule and split large 15,000- to 20,000-gallon fills across two consecutive billing periods so your monthly water total avoids upper drought-conservation tiers."
+    },
+    {
+      "q": "How many CCF is a 15,000-gallon pool in Henderson?",
+      "a": "One CCF equals 100 cubic feet, or 748.052 US gallons. A 15,000-gallon pool equals 20.05 CCF, and a 20,000-gallon pool equals 26.74 CCF. Although Henderson prints residential water and sewer charges per 1,000 gallons ($5.30 water and $4.40 sewer), converting to CCF helps when comparing rates against California or neighboring utilities."
+    },
+    {
+      "q": "Is a 5/8-inch or 3/4-inch garden hose better for filling a Henderson pool?",
+      "a": "A 3/4-inch contractor hose delivers roughly 14.5 GPM at standard residential pressure, cutting a 15,000-gallon fill to 17.2 hours compared with 29.4 hours on an 8.5 GPM 5/8-inch hose. Running two hoses from front and rear spigots at 20.0 GPM combined finishes a 15,000-gallon fill in 12.5 hours."
+    },
+    {
+      "q": "How much water does a Henderson pool lose to evaporation each year?",
+      "a": "Across Henderson's 9.5-month swim season, an uncovered 450 sq ft pool loses about 2.45 inches per week, which equals 687 gallons weekly or 28,271 gallons per season ($274.23 at $9.70 per 1,000 gallons combined). A solar blanket reduces evaporation by 78%, saving 22,051 gallons and $213.90 annually."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-reno-nv/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-los-angeles-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-las-vegas-nv/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

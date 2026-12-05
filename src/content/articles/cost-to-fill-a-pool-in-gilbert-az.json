@@ -1,0 +1,242 @@
+{
+  "slug": "cost-to-fill-a-pool-in-gilbert-az",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-gilbert-az/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in gilbert az",
+  "title": "Cost to Fill a Pool in Gilbert, AZ: Water Rates, Flat Sewer Rules & Fill Math",
+  "seoTitle": "Gilbert, AZ Pool Fill Cost: 2026 Water Tiers & Flat Sewer Math",
+  "metaDescription": "Gilbert, AZ pool fill cost runs $72-$135 for 15,000 gal or $96-$180 for 20,000 gal at 8.5 GPM depending on sewer tier. Check rates in our tool.",
+  "excerpt": "Filling a pool in Gilbert costs $135.00 to $180.00 at the combined benchmark ($72.00 to $96.00 base water-only on flat monthly wastewater accounts) before high-volume summer tiers kick in past 15,000 gallons. Learn hose GPM math, tanker quotes, and evaporation savings.",
+  "quickAnswer": "In Gilbert, AZ, filling a 15,000-gallon pool benchmarks at $135.00 combined ($9.00 per 1,000 gal) or $72.00 in base potable water ($4.80 per 1,000 gal) if your account sits on a flat monthly wastewater tier. A 20,000-gallon fill runs $180.00 combined ($96.00 base water-only), taking 29.4 to 39.2 hours on a 5/8-inch hose at 8.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic afternoon photograph of a spacious rectangular family swimming pool in Gilbert, Arizona with tan travertine patio, mesquite shade trees, a dark green garden hose connected to an inline brass digital flow meter beside a Wi-Fi hose timer on a residential stucco wall, warm desert light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Rectangular family pool in Gilbert, Arizona with travertine deck and inline brass water flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Town of Gilbert Water & Wastewater Rates per 1,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "The Town of Gilbert bills residential water accounts in **1,000-gallon increments**, offering some of the lowest base volumetric rates in the Phoenix metro. Benchmark unit charges stand at **$4.80 per 1,000 gallons** for potable water and **$4.20 per 1,000 gallons** for wastewater—a combined benchmark rate of **$9.00 per 1,000 gallons**."
+    },
+    {
+      "type": "p",
+      "text": "Two local billing nuances matter enormously for Gilbert pool owners. First, Gilbert does not issue a special one-time pool sewer credit because **many residential tiers already use a flat monthly wastewater structure**, meaning your incremental pool-fill expense may reflect only the **$4.80 per 1,000 gal** water charge ($72.00 for 15k or $96.00 for 20k) rather than the **$9.00/1k** combined benchmark ($135.00 or $180.00). Second, **high-volume summer tiers apply above 15,000 gallons**, so a 20,000- to 25,000-gallon single-month fill can trigger steeper marginal water rates."
+    },
+    {
+      "type": "table",
+      "caption": "Gilbert, AZ Pool Fill Cost Breakdown (1,000-Gallon Billing)",
+      "headers": [
+        "Pool Size",
+        "Gallons / CCF Equiv.",
+        "Base Water Only ($4.80/1k)",
+        "Combined Benchmark ($9.00/1k)",
+        "Water Truck ($390/6.5k load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Plunge / Play Pool)",
+          "10,000 gal (13.37 CCF)",
+          "$48.00",
+          "$90.00",
+          "$780 (2 loads billed)"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "15,000 gal (20.05 CCF)",
+          "$72.00",
+          "$135.00",
+          "$1,170 (3 loads billed)"
+        ],
+        [
+          "20,000 gal (Family 16x36)",
+          "20,000 gal (26.74 CCF)",
+          "$96.00",
+          "$180.00",
+          "$1,560 (4 loads; or 3 loads + 500 gal hose)"
+        ],
+        [
+          "25,000 gal (Oversized Basin)",
+          "25,000 gal (33.42 CCF)",
+          "$120.00",
+          "$225.00",
+          "$1,560 (4 loads = 26,000 gal max)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Gilbert Sewer Billing Rules & Crossing the 15,000-Gallon Summer Tier"
+    },
+    {
+      "type": "p",
+      "text": "Unlike neighboring Phoenix, Mesa, and Chandler, Gilbert does **not offer a separate one-time pool-fill sewer credit**—primarily because many residential accounts sit on a flat monthly wastewater structure tied to meter size rather than summer hose spikes. Before draining, check your latest Gilbert Utility Billing statement to verify whether your wastewater line item is fixed or volumetric."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Gilbert's 15,000-Gallon High-Volume Summer Tier",
+      "text": "Even when flat monthly wastewater protects your sewer charge, Town of Gilbert **high-volume summer water tiers apply above 15,000 gallons** in a single billing cycle. If you have a 20,000- or 25,000-gallon pool, filling across a meter-read boundary or scheduling your drain-and-refill in March, April, or November keeps total consumption out of peak conservation blocks."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Verify your wastewater line before draining:** Confirm with Gilbert Utility Billing whether your account uses a flat monthly wastewater charge ($0 incremental sewer per pool gallon) or volumetric billing ($4.20/1k added).",
+        "**Follow East Valley backwash & drain laws:** Town code prohibits draining pool water into neighborhood gutters, alleys, or retention basins; pump into your residential sanitary sewer cleanout.",
+        "**Double-check pool volume math:** Standard rectangular Gilbert pools multiply length x width x average depth x **7.48052**, while kidney-shaped pools use **6.73247** and round pools use diameter squared x depth x **5.87519**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Fill Times vs. Bulk Water Trucks in Gilbert"
+    },
+    {
+      "type": "p",
+      "text": "At standard residential pressure (45 PSI), a **5/8-inch garden hose delivers 8.5 GPM**, taking **29.4 hours** for a 15,000-gallon pool and **39.2 hours** for 20,000 gallons. Upgrading to a **3/4-inch high-flow contractor hose (14.5 GPM)** trims 15,000 gallons to **17.2 hours**, and using **two spigots at 20.0 GPM** finishes in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Gilbert Hose Speed & Bulk Water Hauler Cost Comparison",
+      "headers": [
+        "Fill Method",
+        "Flow Rate",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "Estimated Cost (15k / 20k)"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "45.5 hr",
+          "60.6 hr",
+          "$72.00-$135.00 / $96.00-$180.00"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hr",
+          "39.2 hr",
+          "$72.00-$135.00 / $96.00-$180.00"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hr",
+          "23.0 hr",
+          "$72.00-$135.00 / $96.00-$180.00"
+        ],
+        [
+          "Dual Spigots (Two Hoses)",
+          "20.0 GPM",
+          "12.5 hr",
+          "16.7 hr",
+          "$72.00-$135.00 / $96.00-$180.00"
+        ],
+        [
+          "Private Well (45m run / 25m rest)",
+          "9.0 GPM avg",
+          "27.8 hr",
+          "37.0 hr",
+          "$3.75 / $5.00 electricity ($0.25/1k)"
+        ],
+        [
+          "Bulk Tanker Truck (6,500 gal/load)",
+          "~144 GPM unload",
+          "~1.7 hr (3 loads)",
+          "~2.3 hr (4 loads)",
+          "$1,170 / $1,560 ($390/load avg)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable tankers serving Gilbert average **$390 per 6,500-gallon load** (roughly **45 minutes** unload per truck), pushing a 15,000-gallon delivery to **$1,170** and 20,000 gallons to **$1,560**. Municipal water hoses save **$1,000+**, leaving tankers worthwhile only for county-island properties on fragile private wells (which need a **45-minute run / 25-minute recovery rest** duty cycle at **$0.25/1,000 gal** power cost) or builder-mandated plaster fills."
+    },
+    {
+      "type": "h2",
+      "text": "Gilbert Metered Refill & Hard-Water Startup Protocol"
+    },
+    {
+      "type": "p",
+      "text": "Gilbert treats Salt River, Verde River, CAP canal, and local groundwater sources that produce alkaline, calcium-rich tap water. Plan on **$145** in startup chemicals for a 15,000-gallon basin and follow this metered workflow."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Monitor Exact Volume Against the 15k Tier",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** (**3/4\" GHT brass swivel**, +/- 5% accuracy across 0.3-12 GPM) onto your spigot, or strap a **Flume 2 Smart Water Monitor** (0.01 gal/min sensitivity) onto your municipal meter so you know the exact gallon count before triggering Gilbert's >15,000-gal tier."
+        },
+        {
+          "name": "Automate Overnight Shutoffs",
+          "text": "Install an **Orbit B-hyve XD Smart Hose Watering Timer** (1 min to 24 hr Wi-Fi cycles) to stop flow precisely at the skimmer tile line without waking up at 3 a.m. or flooding travertine decking."
+        },
+        {
+          "name": "Keep Hose Ends Cushioned and Submerged",
+          "text": "Wrap brass couplings in a clean microfiber towel inside the deep end and maintain uninterrupted filling once water touches the sloped wall to prevent hydration staining."
+        },
+        {
+          "name": "Test Startup Chemistry With FAS-DPD Drops",
+          "text": "Verify Free Chlorine, Combined Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (0.2 or 0.5 ppm titration, 2 oz reagents) before balancing acid and stabilizer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Gilbert Evaporation Math, Solar Covers & Pump kWh Costs"
+    },
+    {
+      "type": "p",
+      "text": "With a **10.0-month swim season** (43.33 weeks) and **2.35 inches per week** of desert evaporation, an uncovered 15x30 pool (450 sq ft, 280.5 gal/inch) in Gilbert loses **659 gallons weekly**, or **28,564 gallons per year**. Replacing that lost water costs **$137.11/year** at Gilbert's $4.80/1k base water rate, or **$257.08/year** at the $9.00/1k combined benchmark."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gilbert Solar Cover & Variable-Speed Pump Benchmark",
+      "text": "A solar cover cuts evaporation by **78%**, saving **22,280 gallons per year** (**$106.94** base water or **$200.52** combined). Pairing a cover with a variable-speed pump (135 kWh/mo vs. 420 kWh/mo single-speed at $0.17/kWh, saving **$48.45/mo**) offsets most of the **$68/month** average DIY chemical spend ($48/mo amortized salt cell, or $215/mo weekly pro service)."
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact Gilbert pool dimensions, flat-vs-volumetric sewer check, hose GPM fill time, and seasonal evaporation losses in our interactive calculators."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Gilbert, AZ?",
+      "a": "At Gilbert's benchmark rates ($4.80 water + $4.20 sewer = $9.00 per 1,000 gal), 15,000 gallons totals $135.00 combined, or $72.00 in base potable water if your account is billed under a flat monthly wastewater structure."
+    },
+    {
+      "q": "Does the Town of Gilbert offer a pool-fill sewer credit?",
+      "a": "No separate one-time pool sewer credit is listed because many Gilbert residential wastewater tiers already use a flat monthly fee structure. Check your utility bill to confirm whether your sewer charge stays flat during a pool fill."
+    },
+    {
+      "q": "When do Gilbert high-volume summer water tiers kick in?",
+      "a": "High-volume summer conservation tiers apply once single-cycle household usage exceeds 15,000 gallons. Filling a 20,000- or 25,000-gallon pool in spring/fall or splitting across two billing cycles helps avoid upper-tier water pricing."
+    },
+    {
+      "q": "How long does it take to fill a 15,000-gallon pool in Gilbert with a garden hose?",
+      "a": "On a standard 5/8-inch hose at 8.5 GPM, 15,000 gallons takes 29.4 hours and 20,000 gallons takes 39.2 hours. Using dual spigots (20.0 GPM) reduces those fill times to 12.5 hours and 16.7 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-glendale-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-las-vegas-nv/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chandler-az/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

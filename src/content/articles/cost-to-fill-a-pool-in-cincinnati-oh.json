@@ -1,0 +1,217 @@
+{
+  "slug": "cost-to-fill-a-pool-in-cincinnati-oh",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cincinnati-oh/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in cincinnati oh",
+  "title": "Cost to Fill a Pool in Cincinnati, OH: Water & Sewer Rates",
+  "seoTitle": "Cincinnati, OH Pool Fill Cost: 2026 GCWW & MSDGC Rates",
+  "metaDescription": "Cincinnati, OH pool fill cost: $88.50-$234.75 for 15,000 gal at $15.65/1,000 gal ($5.90 GCWW + $9.75 MSD sewer). See annual credits & calculator.",
+  "excerpt": "Filling a 15,000-gallon swimming pool in Cincinnati, OH costs $234.75 with MSDGC sewer charges or $88.50 with an annual pool-fill sewer adjustment. Learn CCF billing math, hose fill hours, and water truck comparisons.",
+  "quickAnswer": "In Cincinnati, OH, Greater Cincinnati Water Works (GCWW) averages $5.90 per 1,000 gallons and Metropolitan Sewer District (MSDGC) sewer averages $9.75 per 1,000 gallons ($15.65 combined, billed per CCF = 748 gallons). A 15,000-gallon pool costs $234.75 with sewer or $88.50 with credit; a 20,000-gallon pool costs $313.00 with sewer or $118.00 with credit. At 8.5 GPM, 15,000 gallons takes 29.4 hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Cincinnati Ohio hillside backyard overlooking mature oak trees with an inground rectangular swimming pool filling with water from a dual-hose setup and brass flow meter, travertine pool deck in late morning sunlight, no text or logos",
+    "alt": "Inground swimming pool in a Cincinnati, OH backyard being filled with dual garden hoses and a brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "GCWW Water and MSDGC Sewer Rates in Cincinnati, OH"
+    },
+    {
+      "type": "p",
+      "text": "Greater Cincinnati Water Works (GCWW) bills residential water at an average of $5.90 per 1,000 gallons, while the Metropolitan Sewer District of Greater Cincinnati (MSDGC) bills sanitary sewer at $9.75 per 1,000 gallons. Both agencies meter consumption in CCF (100 cubic feet = 748.052 US gallons), yielding a combined rate of $15.65 per 1,000 gallons (roughly $11.71 per CCF)."
+    },
+    {
+      "type": "p",
+      "text": "Notice the lopsided split: MSD sewer charges nearly double the water cost. On a 15,000-gallon fill, water itself is only $88.50, while unadjusted sewer adds $146.25 for a $234.75 total. On a 20,000-gallon pool, sewer adds $195.00 on top of $118.00 in water."
+    },
+    {
+      "type": "table",
+      "caption": "Cincinnati, OH Pool Fill Cost by Volume (GCWW $5.90 + MSDGC $9.75 per 1,000 Gal)",
+      "headers": [
+        "Pool Size (US Gallons)",
+        "CCF Equivalent (748 gal)",
+        "Water Only (With MSD Credit)",
+        "Combined Water + Sewer",
+        "Potential MSD Savings"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Above-Ground)",
+          "13.37 CCF",
+          "$59.00",
+          "$156.50",
+          "$97.50"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "20.05 CCF",
+          "$88.50",
+          "$234.75",
+          "$146.25"
+        ],
+        [
+          "20,000 gal (Inground 16x32)",
+          "26.74 CCF",
+          "$118.00",
+          "$313.00",
+          "$195.00"
+        ],
+        [
+          "25,000 gal (Large 18x36)",
+          "33.42 CCF",
+          "$147.50",
+          "$391.25",
+          "$243.75"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Claim the GCWW + MSDGC Pool-Fill Sewer Adjustment"
+    },
+    {
+      "type": "p",
+      "text": "GCWW and MSDGC provide an annual pool-fill sewer adjustment so Cincinnati homeowners are not billed $9.75 per 1,000 gallons for water that never enters the wastewater system."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "MSD Sewer Charges Nearly Double the Water Cost",
+      "text": "Without an annual MSDGC pool-fill adjustment, sewer fees account for 62.3% of your fill bill. Document your exact fill gallons with a 3/4-inch GHT brass flow meter and main-meter photos before submitting your adjustment form."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Review GCWW / MSDGC Annual Adjustment Rules",
+          "text": "Check the current annual pool-fill credit form and minimum gallon requirement through GCWW Customer Service before starting your fill."
+        },
+        {
+          "name": "Track Exact Fill Volume",
+          "text": "Thread a RESTMO brass water flow meter onto your outdoor spigot and record your main meter reading immediately before and after filling."
+        },
+        {
+          "name": "Submit Your Annual Sewer Credit Claim",
+          "text": "Send your meter readings, fill dates, and pool volume proof to GCWW/MSDGC to receive the $9.75 per 1,000-gallon credit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Flow Rates and Fill Times in Cincinnati"
+    },
+    {
+      "type": "p",
+      "text": "Cincinnati's river-valley and hilltop neighborhoods experience varied static water pressures, which directly impact hose GPM. At 45 PSI, a standard 5/8-inch garden hose delivers 8.5 GPM—requiring 29.4 hours for 15,000 gallons and 39.2 hours for 20,000 gallons."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Fill Hours by Hose Setup in Cincinnati, OH",
+      "headers": [
+        "Hose Configuration",
+        "Flow Rate (GPM)",
+        "15,000 Gal Fill Time",
+        "20,000 Gal Fill Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "45.5 hours",
+          "60.6 hours"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hours",
+          "39.2 hours"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hours",
+          "23.0 hours"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "12.5 hours",
+          "16.7 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "An Orbit B-hyve XD smart hose timer lets you schedule automatic shutoffs so multi-day fills never overflow overnight. Pairing it with a Flume 2 smart water monitor strapped to your GCWW meter catches subtle leaks before they inflate your MSDGC sewer bill."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose vs. Bulk Water Truck Delivery in Cincinnati"
+    },
+    {
+      "type": "p",
+      "text": "Bulk water delivery in Greater Cincinnati averages $355 per 6,500-gallon tanker load, unloading in about 45 minutes. Filling a 15,000-gallon pool by truck takes three loads (roughly $1,065), while a 20,000-gallon pool takes three loads (19,500 gallons) at $1,065 plus a 500-gallon hose top-off."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "City tap savings: GCWW water costs $88.50 (with credit) to $234.75 (with sewer) for 15,000 gallons—saving $830 to $976 over three truck loads.",
+        "When a water truck is justified: Brand-new vinyl liners needing rapid weight to lock into the track, or rural Hamilton/Clermont/Boone County properties on private wells.",
+        "Hybrid fill option: Order one 6,500-gallon load ($355) to seat a new liner in 45 minutes, then finish the remaining 8,500 gallons via GCWW tap ($50.15 with credit)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Month Swim Season Evaporation and Startup Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "Cincinnati's warmer Ohio River Valley climate supports a 5.0-month swim season with an average evaporation rate of 1.20 inches per week. On a 500-square-foot pool, that equals roughly 374 gallons per week—or 8,100 gallons over 21.7 weeks—costing $47.79 at water-only rates ($126.77 with sewer). A solar cover reduces evaporation by 78%, saving over 6,300 gallons per season."
+    },
+    {
+      "type": "p",
+      "text": "Balance fresh GCWW water using a Taylor K-2006C FAS-DPD drop-count test kit. Budget roughly $145 for startup chemicals on a 15,000-gallon pool and about $68/month for DIY chlorine and pH maintenance."
+    },
+    {
+      "type": "cta",
+      "text": "Compare hose vs. tanker truck costs for your exact pool size in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Cincinnati, OH?",
+      "a": "Filling a 15,000-gallon pool (20.05 CCF) in Cincinnati costs $234.75 at the combined $15.65 per 1,000-gallon rate ($5.90 GCWW water + $9.75 MSDGC sewer). With an approved annual MSDGC sewer adjustment, the cost drops to $88.50."
+    },
+    {
+      "q": "Does Cincinnati offer a sewer credit for filling a swimming pool?",
+      "a": "Yes. GCWW and MSDGC provide an annual pool-fill sewer adjustment when you submit verified meter readings showing the gallons used to fill your pool."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool with a hose in Cincinnati?",
+      "a": "On a standard 5/8-inch garden hose at 8.5 GPM, 20,000 gallons takes 39.2 hours. Using a 3/4-inch contractor hose (14.5 GPM) cuts the fill time to 23.0 hours."
+    },
+    {
+      "q": "How much does a water truck cost in Cincinnati, OH?",
+      "a": "Bulk water trucks in Cincinnati average $355 per 6,500-gallon load, meaning three loads cost roughly $1,065—over four times more expensive than GCWW city water."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-toledo-oh/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-indianapolis-in/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cleveland-oh/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

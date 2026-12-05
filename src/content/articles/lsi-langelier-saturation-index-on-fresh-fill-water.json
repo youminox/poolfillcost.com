@@ -1,0 +1,194 @@
+{
+  "slug": "lsi-langelier-saturation-index-on-fresh-fill-water",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/lsi-langelier-saturation-index-on-fresh-fill-water/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool lsi saturation index fresh fill water",
+  "title": "Using the Langelier Saturation Index (LSI) on Fresh Fill Water",
+  "seoTitle": "Pool LSI Saturation Index on Fresh Fill Water: Complete Math Guide",
+  "metaDescription": "Calculate pool LSI saturation index on cold fresh fill water (55°F–75°F). Balance pH, calcium, and alkalinity for any 15,000-gal pool with our calculator.",
+  "excerpt": "Cold municipal tap water enters your pool 15°F to 25°F cooler than swimming temperature, shifting the Langelier Saturation Index (LSI) into aggressive territory even when textbook ranges look normal. Here is how to calculate and balance LSI from day one of a fresh fill.",
+  "quickAnswer": "The Langelier Saturation Index (LSI) measures whether fresh fill water will dissolve calcium (aggressive, below -0.30) or precipitate scale (scaling, above +0.30). Because 60°F tap water has a lower temperature factor than 82°F pool water, a fresh fill at 7.4 pH, 80 ppm alkalinity, and 200 ppm calcium still tests around -0.45 LSI—meaning you should target 7.6 pH or 250+ ppm calcium until the water warms up.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard swimming pool coping with a stainless steel pool thermometer floating in clear water beside a drop-titration test kit and glass sample vials in crisp morning daylight, residential US pool deck, shallow depth of field, zero text or logos",
+    "alt": "Floating pool thermometer and drop-titration test kit on pool coping for LSI water testing"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Textbook Chemical Ranges Fail on Cold Fresh-Fill Water"
+    },
+    {
+      "type": "p",
+      "text": "Most pool chemical charts tell homeowners to aim for pH 7.4, Total Alkalinity 80 ppm, and Calcium Hardness 200 ppm regardless of season. That static rule breaks down during a spring or autumn fresh fill when municipal water leaves the underground main at 55°F to 62°F. Calcium carbonate is actually more soluble in cold water than in warm water—the opposite of table sugar. As a result, cold fill water is chemically hungrier for calcium and will aggressively pull carbonate out of fresh plaster or corrode copper heater coils even when pH and alkalinity sit inside standard range boxes."
+    },
+    {
+      "type": "p",
+      "text": "The Langelier Saturation Index (LSI) solves this blind spot by combining five real-time variables—pH, water temperature (°F), Calcium Hardness (ppm), corrected Total Alkalinity (accounting for Cyanuric Acid), and Total Dissolved Solids (TDS)—into a single saturation number centered at 0.00."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Safe Fresh-Fill LSI Window: -0.30 to +0.30",
+      "text": "Water between -0.30 and +0.30 LSI is saturated and balanced. Below -0.30, fill water becomes corrosive to plaster, grout, and heater cores. Above +0.30, calcium carbonate precipitates out as cloudy water, scale on salt cell plates, or rough sandpaper deposits on pool walls."
+    },
+    {
+      "type": "h2",
+      "text": "The Five-Factor LSI Formula Explained for Pool Owners"
+    },
+    {
+      "type": "p",
+      "text": "To compute LSI accurately on fresh fill water, you need drop-count measurements from a Taylor K-2006C kit rather than color-guess test strips. Notice that Cyanuric Acid (CYA) contributes to Total Alkalinity readings on a standard drop test; you must subtract roughly one-third of your CYA ppm (at pH 7.4–7.6) from Total Alkalinity to get true Carbonate Alkalinity before looking up the logarithmic factor."
+    },
+    {
+      "type": "p",
+      "text": "The standard swimming pool LSI equation is: LSI = pH + Temperature Factor + Calcium Factor + Carbonate Alkalinity Factor - TDS Factor (typically 12.1 for freshwater pools under 1,000 ppm TDS, or 12.2 to 12.3 for saltwater pools at 3,200 ppm salt)."
+    },
+    {
+      "type": "table",
+      "caption": "LSI Shift on a 15,000-Gallon Fresh Fill as Water Warms from 58°F to 84°F",
+      "headers": [
+        "Pool Condition",
+        "Water Temp (°F)",
+        "pH",
+        "CH (ppm)",
+        "Corr. Alk (ppm)",
+        "Calculated LSI"
+      ],
+      "rows": [
+        [
+          "Cold Tap Fill (Day 1)",
+          "58°F",
+          "7.4",
+          "200",
+          "80 (0 CYA)",
+          "-0.45 (Aggressive)"
+        ],
+        [
+          "Cold Tap Compensated",
+          "58°F",
+          "7.6",
+          "280",
+          "90 (0 CYA)",
+          "-0.05 (Balanced)"
+        ],
+        [
+          "Warmed After CYA Added",
+          "76°F",
+          "7.5",
+          "280",
+          "77 (90 TA, 40 CYA)",
+          "-0.02 (Balanced)"
+        ],
+        [
+          "Peak Summer Heat",
+          "84°F",
+          "7.6",
+          "280",
+          "77 (90 TA, 40 CYA)",
+          "+0.18 (Balanced)"
+        ],
+        [
+          "Uncontrolled High pH/Temp",
+          "84°F",
+          "8.0",
+          "350",
+          "100",
+          "+0.79 (Scaling)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Balance Fresh Fill LSI Without Overshooting"
+    },
+    {
+      "type": "p",
+      "text": "Instead of dumping massive amounts of baking soda or calcium into cold tap water—which will force you to drain or acid-wash later when August temperatures hit 86°F—use pH as your seasonal throttle. Adjusting pH by +0.2 units shifts LSI by exactly +0.20 at zero extra chemical cost if your fill water naturally aerates upward."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Measure Exact Fill Volume and Source Temperature",
+          "text": "Use a 3/4-inch brass flow meter to track total gallons (e.g., 15,000 gal or 20.05 CCF) and take a thermometer reading 12 inches below the surface once the pool is full."
+        },
+        {
+          "name": "2. Run Drop-Titration Baseline Tests",
+          "text": "Test CH, TA, and pH with a FAS-DPD drop kit. On a fresh fill, CYA is 0 ppm, so no alkalinity correction is needed until stabilizer is added."
+        },
+        {
+          "name": "3. Set Calcium Hardness for Your Warm-Weather Target",
+          "text": "Dose calcium chloride to 250–300 ppm for plaster/gunite, 200–250 ppm for fiberglass, or 150–200 ppm for vinyl. Do not over-dose calcium just to fix a 58°F winter LSI reading."
+        },
+        {
+          "name": "4. Use Carbonate Alkalinity and pH to Center LSI",
+          "text": "Keep Total Alkalinity at 80–90 ppm (with 30–50 ppm CYA planned). In cold 60°F water, allow pH to rest at 7.6–7.7 to hold LSI near 0.00; as water warms past 78°F, lower pH toward 7.4."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Saltwater Pools, TDS, and Fill Source Differences"
+    },
+    {
+      "type": "p",
+      "text": "Converting a fresh fill to saltwater adds 3,000 to 3,400 ppm of sodium chloride, raising TDS from roughly 300 ppm to 3,500+ ppm. Higher TDS slightly increases calcium solubility, shifting the LSI downward by about -0.15 points. At the same time, inside the energized salt chlorine generator cell, localized pH spikes above 10.0 on the titanium plates—meaning any pool running an overall LSI above +0.25 will rapidly crust the cell with white calcium scale."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Hard municipal water in the Southwest (300+ ppm CH, 180+ ppm TA) often enters the pool at +0.40 LSI or higher; prioritize muriatic acid on day one to drop TA and pH before scale forms.",
+        "Soft municipal or rainwater fills (below 50 ppm CH) can cost $38–$55 in calcium chloride on a 15,000-gallon startup ($145 average total startup chemical budget) just to bring LSI out of the -1.20 danger zone.",
+        "Bulk water truck deliveries (6,500 gal per load at $295–$525) typically arrive near ambient air temperature and pre-treated city pH, making LSI balancing faster than cold well water."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Metering Your Fill Protects Your LSI Budget"
+    },
+    {
+      "type": "p",
+      "text": "Every LSI chemical dose scales linearly with pool volume. Guessing a 20,000-gallon pool when it actually holds 16,200 gallons leads to a 23% overshoot in calcium chloride and sodium bicarbonate, pushing LSI positive and wasting money. Tracking exact gallons with a 3/4-inch GHT flow meter—and logging your CCF usage for municipal sewer credits—pays for the meter on your very first fill."
+    },
+    {
+      "type": "cta",
+      "text": "Verify your pool's true gallonage and calculate your exact municipal or water truck fill cost in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Cyanuric Acid (CYA) really change my LSI calculation?",
+      "a": "Yes. Standard Total Alkalinity drop tests measure both carbonate alkalinity and cyanurate alkalinity. At pH 7.4–7.6, roughly one-third (0.33x) of your CYA ppm must be subtracted from Total Alkalinity. For example, 90 ppm TA with 60 ppm CYA equals only 70 ppm effective carbonate alkalinity."
+    },
+    {
+      "q": "What happens if my fresh fill LSI stays at -0.60 for two weeks?",
+      "a": "In a plaster or pebble pool, -0.60 LSI will etch calcium hydroxide out of the curing surface, causing rough spots and plaster dust. In fiberglass or vinyl pools, sustained negative LSI accelerates corrosion in copper heat exchangers and stainless steel ladders."
+    },
+    {
+      "q": "How does a 3,200 ppm saltwater pool affect LSI?",
+      "a": "Adding 3,200 ppm salt raises Total Dissolved Solids (TDS), which shifts the LSI formula constant from 12.1 to roughly 12.25—making the water slightly less prone to scaling by about -0.15 LSI overall, though the inside of the salt cell still scales if LSI exceeds +0.20."
+    },
+    {
+      "q": "Why does my LSI jump every time I top off my pool in summer?",
+      "a": "Evaporation removes pure H2O while leaving all calcium and dissolved minerals behind. Topping off with hard tap water adds even more calcium, steadily driving LSI upward unless a solar cover cuts evaporation by ~78% or you dilute with soft rainwater."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/municipal-chloramine-water-and-combined-chlorine-readings/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-neutralize-excess-chlorine-before-draining-pool/",
+    "/fresh-fill-water-chemistry-and-startup/startup-chemistry-for-vinyl-inground-pools-lsi-balance/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

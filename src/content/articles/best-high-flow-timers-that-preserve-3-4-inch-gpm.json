@@ -1,0 +1,77 @@
+{
+  "slug": "best-high-flow-timers-that-preserve-3-4-inch-gpm",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best high flow hose timer minimum pressure loss",
+  "title": "Best High-Flow Hose Timers That Won't Choke 3/4\" Fill Speed",
+  "seoTitle": "High-Flow Hose Timers: Keep 14.5 GPM on a 3/4-Inch Pool Fill",
+  "metaDescription": "High-flow hose timers that keep a 3/4-inch line near 14.5 GPM: 870 gal/hr, 20,000 gal in 23 hours. Test restriction and run the fill calculator.",
+  "excerpt": "A 3/4-inch contractor hose can fill a pool in about half the time of a 5/8-inch hose, but only if the timer in the line does not throttle it. Learn the bucket test, the loss math, and which timers suit high-flow fills.",
+  "quickAnswer": "A 3/4-inch contractor hose delivers about 14.5 GPM, or 870 gallons per hour, so a 20,000-gallon pool fills in about 23 hours versus 39 hours at 8.5 GPM. Any timer in the line can cost 1 to 4 GPM, so measure with a 5-gallon bucket and favor 3/4-inch GHT timers such as the Orbit B-hyve XD or LinkTap G2S.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a thick green 3/4-inch contractor garden hose connected to a compact smart hose timer at an outdoor spigot, a white five-gallon bucket filling under the hose outlet with a stopwatch beside it on pavers, inground pool in soft background, mid-morning daylight, slightly high angle, no text, no words, no logos, no watermarks",
+    "alt": "Five-gallon bucket flow test on a 3/4-inch hose with a smart timer connected beside a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why hose diameter matters more than the timer brand" },
+    { "type": "p", "text": "Friction loss in a hose grows steeply as the diameter shrinks. Moving from a 5/8-inch to a 3/4-inch hose lifts delivered flow from roughly 8.5 GPM to 14.5 GPM at the same supply pressure, an increase of about 70 percent. That is the largest single speed-up available to a hose-filling homeowner, and it costs far less than a second spigot or a truck delivery." },
+    { "type": "p", "text": "The timer is where that gain can leak away. Many timers have an internal orifice smaller than the 3/4-inch bore of the hose. The valve then becomes the narrowest point in the line, and your 14.5 GPM hose behaves like a 10 GPM hose. Since the flow cost is hours of attendance and longer exposure to an unattended failure, it pays to measure." },
+    { "type": "table", "caption": "Fill hours for common pool volumes by hose configuration", "headers": ["Pool volume", "5.5 GPM", "8.5 GPM", "14.5 GPM", "20 GPM"], "rows": [
+      ["5,000 gal", "15.2 h", "9.8 h", "5.7 h", "4.2 h"],
+      ["10,000 gal", "30.3 h", "19.6 h", "11.5 h", "8.3 h"],
+      ["15,000 gal", "45.5 h", "29.4 h", "17.2 h", "12.5 h"],
+      ["20,000 gal", "60.6 h", "39.2 h", "23.0 h", "16.7 h"],
+      ["30,000 gal", "90.9 h", "58.8 h", "34.5 h", "25.0 h"]
+    ] },
+    { "type": "h2", "text": "The bucket test that reveals timer restriction" },
+    { "type": "p", "text": "You need a 5-gallon bucket, a phone stopwatch, and your hose. GPM equals 300 divided by the seconds needed to fill the bucket. Test three times: the bare hose, the hose with a plain brass adapter, and the hose through the timer with the valve open. The difference between the first and third result is the restriction cost." },
+    { "type": "steps", "items": [
+      { "name": "Bare hose baseline", "text": "Open the spigot fully and time the 5-gallon bucket. 21 seconds equals 14.3 GPM, a healthy 3/4-inch result." },
+      { "name": "Add the timer", "text": "Connect the timer and open its valve manually. If the bucket now takes 28 seconds, flow is 10.7 GPM and the timer costs you 3.6 GPM." },
+      { "name": "Clean the inlet screen", "text": "Remove and rinse the screen. Sediment can quietly cost 1 to 2 GPM." },
+      { "name": "Retest and record", "text": "Write down the final GPM. This is the number to use when you set run time: hours equal gallons divided by GPM divided by 60." },
+      { "name": "Decide whether to keep the timer in the line", "text": "If the timer costs more than 3 GPM on a 20,000-gallon fill, you add more than 5 hours. Consider using it only for top-offs." }
+    ] },
+    { "type": "h2", "text": "Picking among the four timers" },
+    { "type": "p", "text": "All four models use 3/4-inch GHT threads, which is the right thread size, but thread size is not the same as valve bore. Published specs do not list a flow coefficient, so the bucket test is the authoritative answer for your unit and your pressure." },
+    { "type": "ul", "items": [
+      "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: single valve, 1 minute to 24 hour cycles, simplest path and typically the least restriction because there is only one valve in the line.",
+      "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge: dual valve body, useful when the pool shares a spigot with yard watering, but expect a higher restriction when the shared inlet feeds both valves.",
+      "LinkTap G2S Wireless Water Timer: built-in flow meter reports real GPM, which makes restriction visible without a bucket after the first test.",
+      "LinkTap Q1 4-Zone Smart Hose Timer and Flow Sensor: per-outlet flow monitoring, best for managing a pool, spa, and two yard zones, but more joints and more loss than a single-valve timer."
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Rule of thumb for budgeting flow loss", "text": "Plan on a smart timer costing 1 to 3 GPM at 45 PSI. On a 14.5 GPM hose that leaves 11.5 to 13.5 GPM, which still beats a 5/8-inch hose at 8.5 GPM by 35 to 59 percent. Always verify with your own bucket test." },
+    { "type": "h2", "text": "What faster flow is worth in dollars" },
+    { "type": "p", "text": "Gallons purchased stay the same. A 20,000-gallon fill at an illustrative $5.00 per 1,000 gallons costs $100 on either hose. The advantage is time. Saving 16 hours per fill on a 20,000-gallon pool means fewer overnight runs, which cuts the exposure window for hose slips or overflow. If a mistake leaks for 10 hours at 14.5 GPM, you lose 8,700 gallons, or $43.50, so flow speed and shutoff discipline have to come together." },
+    { "type": "p", "text": "For homes on a private well, high-flow does not apply the same way. Use the benchmark 9 GPM average with a 45 minute run, 25 minute rest cycle, and avoid forcing 14.5 GPM from a pump that cannot sustain it. Well pump power runs about $0.25 per 1,000 gallons, so the 20,000-gallon fill costs roughly $5 in electricity, but pump wear is the real cost." },
+    { "type": "table", "caption": "Cost to fill 20,000 gallons by delivery method", "headers": ["Method", "Hours", "Approx. cost"], "rows": [
+      ["5/8-inch hose, municipal at $5/1,000 gal", "39.2", "$100"],
+      ["3/4-inch hose, municipal at $5/1,000 gal", "23.0", "$100"],
+      ["Dual spigots, municipal at $5/1,000 gal", "16.7", "$100"],
+      ["Private well, 9 GPM with rests", "37.0 plus rest cycles", "About $5 in power"],
+      ["Water truck, 4 loads at $385", "About 3 hours of unloading", "$1,540 (3.08 loads prorated: $1,185)"]
+    ] },
+    { "type": "h2", "text": "Setting run times with a high-flow hose" },
+    { "type": "p", "text": "Take the measured GPM and multiply by 60 for gallons per hour. For 12.5 GPM that is 750 gallons per hour. A 6-hour block delivers 4,500 gallons. Set the timer for blocks that end before you go to bed and add a final check of the water level at the skimmer opening, which is the usual target of about halfway up the skimmer throat." },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare your measured GPM against a 6,500-gallon truck delivery for your exact pool volume." }
+  ],
+  "faqs": [
+    { "q": "How much faster is a 3/4-inch hose than a 5/8-inch hose for a pool?", "a": "At typical pressure, about 14.5 GPM versus 8.5 GPM, so roughly 70 percent faster. A 20,000-gallon pool fills in about 23 hours instead of 39 hours." },
+    { "q": "Will any smart timer keep full 14.5 GPM?", "a": "Probably not. Most timers cost 1 to 3 GPM. Test with a 5-gallon bucket; 300 divided by the seconds gives GPM. Clean the inlet screen first, since sediment is a common hidden restriction." },
+    { "q": "Does the higher flow raise my water bill?", "a": "Not for the same fill, because billing is per 1,000 gallons or per CCF of 748 gallons. It does raise the loss rate if a hose pops off: 870 gallons per hour versus 510." },
+    { "q": "Can I run a 3/4-inch hose from a private well?", "a": "Only if the pump and pressure tank sustain that flow. Many wells average closer to 9 GPM with rest cycles, and the recommended pattern is 45 minutes of running followed by 25 minutes of recovery." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-brass-inlet-hose-timers-that-wont-crack-at-70-psi/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

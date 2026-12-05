@@ -1,0 +1,177 @@
+{
+  "slug": "automated-orp-ph-dosing-controllers-for-home-pools",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/automated-orp-ph-dosing-controllers-for-home-pools/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "automated ph chlorine feeder home pool cost",
+  "title": "Automated pH & Liquid Chlorine Feeders: Cost vs. Weekly Hassle",
+  "seoTitle": "Automated pH & Chlorine Feeders: Home Pool Cost & ROI",
+  "metaDescription": "Automated pH & liquid chlorine dosing systems cost $650–$1,850 installed plus $140/yr in probes. Compare against $215/mo pool service & $68/mo DIY. Calculate.",
+  "excerpt": "Automated ORP and pH peristaltic dosing controllers inject exact milliliters of liquid chlorine and muriatic acid so your sanitizer and pH stay locked in without trichlor CYA buildup. Here is the honest 3-year cost comparison against $215/month pool service, salt cells, and manual DIY dosing.",
+  "quickAnswer": "A residential dual-channel pH and ORP liquid dosing controller costs $650 to $1,850 installed, plus $140 to $220 per year for replacement probes and peristaltic squeeze tubes. Compared to hiring a $215/month weekly pool service ($1,290 per 6-month season), an automated feeder pays for itself in 1 to 1.5 seasons while preventing the cyanuric acid spikes that force $120+ partial water drains.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a modern residential US pool equipment pad in daylight showing an automated digital pH and ORP chemical dosing controller mounted on a stucco wall above two translucent 15-gallon liquid chlorine and muriatic acid feed tanks connected to PVC return plumbing, crisp natural light, zero text or logos",
+    "alt": "Automated pH and ORP peristaltic dosing controller with liquid chemical tanks at a pool pad"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Automated ORP and pH Peristaltic Dosing Works"
+    },
+    {
+      "type": "p",
+      "text": "Unlike a floating chlorine puck dispenser that dumps cyanuric acid (CYA) into your pool every day, an automated chemical controller uses two inline probes—a glass pH electrode and a platinum-band ORP (Oxidation-Reduction Potential) sensor—mounted in a bypass flow cell on your return line. Whenever pH drifts above 7.5 or ORP drops below your 680–720 mV setpoint, peristaltic roller pumps inject small, metered doses of 10%–12.5% sodium hypochlorite and diluted muriatic acid."
+    },
+    {
+      "type": "p",
+      "text": "Because liquid chlorine adds zero CYA and zero calcium hardness, your pool water stays chemically balanced all summer without creeping stabilizer levels. That eliminates the classic mid-August 'chlorine lock' scenario where CYA hits 100+ ppm and you have to drain 50% of your pool—wasting 7,500 to 10,000 gallons of municipal water."
+    },
+    {
+      "type": "h2",
+      "text": "Upfront Hardware, Probe Replacement, and 3-Year Total Cost"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners often look only at the $650–$1,200 controller price tag and miss the ongoing consumables. Glass pH and ORP probes drift after 12 to 24 months and cost $75 to $130 each to replace, while flexible Santoprene peristaltic pump tubes need swapping annually ($25–$40 for a pair) to prevent chemical leaks on your equipment pad."
+    },
+    {
+      "type": "table",
+      "caption": "3-Year Cost Comparison: Automated Dosing vs. Salt Cell, Manual DIY, and Pro Service (15,000-Gal Pool)",
+      "headers": [
+        "Sanitation Method",
+        "Upfront Equipment",
+        "Annual Chemicals / Power",
+        "Annual Consumables (Probes/Cells)",
+        "3-Year Total Cost (6-Mo Seasons)"
+      ],
+      "rows": [
+        [
+          "Manual DIY Liquid Chlorine ($68/mo avg)",
+          "$110 (Taylor K-2006C + jugs)",
+          "$408/yr",
+          "$35/yr (reagents)",
+          "$1,439"
+        ],
+        [
+          "Dual ORP/pH Peristaltic Controller",
+          "$950 (unit + dual 15-gal tanks)",
+          "$380/yr (bulk liquid + acid)",
+          "$160/yr (probes + tubes)",
+          "$2,570"
+        ],
+        [
+          "Salt Chlorine Generator ($48/mo cell amort.)",
+          "$1,650 installed",
+          "$140/yr (salt + acid + power)",
+          "$288/yr (amortized cell)",
+          "$2,934"
+        ],
+        [
+          "Weekly Pro Pool Service ($215/mo)",
+          "$0",
+          "$1,290/yr (6-mo season)",
+          "$0",
+          "$3,870"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why ORP Sensors Struggle Above 40–50 ppm CYA",
+      "text": "ORP sensors measure sanitizer activity (millivolts), not actual parts per million of Free Chlorine. As soon as Cyanuric Acid exceeds 40–50 ppm, CYA binds free chlorine and flattens the ORP curve—causing controllers to either under-dose or over-dose. Keep CYA between 20 and 35 ppm and verify true FC weekly with a Taylor K-2006C FAS-DPD drop-titration kit."
+    },
+    {
+      "type": "h2",
+      "text": "Water-Saving Benefits: Avoiding CYA Dilution Drains"
+    },
+    {
+      "type": "p",
+      "text": "Every 10 ppm of trichlor pucks adds roughly 6 ppm of CYA. Over a 24-week summer using stabilized tablets, CYA routinely climbs from 30 ppm to over 100 ppm. At that level, the only way to restore sanitation without burning through $500 of shock is to drain 50% of the pool (7,500 gallons on a 15,000-gallon pool) using a 1,745 GPH pump like the Little Giant APCP-1700 and refill with fresh tap water."
+    },
+    {
+      "type": "p",
+      "text": "Refilling 7,500 gallons (10 CCF) at Tier 3 municipal rates plus startup rebalance chemicals costs $95 to $185 and takes nearly 15 hours on a 5/8-inch garden hose at 8.5 GPM. Switching to unstabilized liquid chlorine via an automated peristaltic feeder—and logging any top-offs with a RESTMO Brass Water Flow Meter—keeps CYA flat all year and eliminates dilution drains."
+    },
+    {
+      "type": "h2",
+      "text": "Liquid Chlorine Degradation and Tank Placement Rules"
+    },
+    {
+      "type": "p",
+      "text": "One practical catch with automated liquid feeders in Sunbelt states is sodium hypochlorite heat degradation. Sitting in a 105°F outdoor shed, 12.5% bleach loses roughly half its strength in 6 to 8 weeks. Store your 15-gallon feed drum in full shade or inside a ventilated UV-opaque tank, and never place the muriatic acid tank directly next to the chlorine tank without a sealed secondary containment basin—acid and bleach fumes react to form toxic chlorine gas."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a bypass flow cell with a paddlewheel flow switch: Never inject chemicals when the circulation pump is off, or concentrated acid will destroy your heater header.",
+        "Keep pH calibration buffer solutions (pH 7.0 and 10.0) on hand: Calibrate the pH probe at spring opening and mid-July.",
+        "Pair with a Sun2Solar 12-mil solar cover: Cutting UV sunlight penetration and 78% of evaporation reduces your daily liquid chlorine consumption by 35%–50%."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Installing and Calibrating a Home Dosing Controller"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Plumb the Probe Flow Cell After the Filter",
+          "text": "Tap a 3/8-inch sample line after the filter (and before the heater) to feed the pH and ORP probes, returning the sample stream to the pump suction side for steady low-pressure flow."
+        },
+        {
+          "name": "Install Injection Quills Downstream of the Heater",
+          "text": "Thread the chlorine and acid check-valve injection quills into PVC saddles at least 18 inches apart and strictly downstream of any gas heater or heat pump."
+        },
+        {
+          "name": "Balance Pool Water Manually First",
+          "text": "Use your Taylor K-2006C kit to set Free Chlorine to 3.0 ppm, pH to 7.4, Total Alkalinity to 80 ppm, and CYA to 30 ppm before turning on automated dosing."
+        },
+        {
+          "name": "Record the Baseline ORP Millivolt Target",
+          "text": "Wait 30 minutes for the ORP probe to stabilize at your balanced 3.0 ppm FC water, then lock that exact mV reading (usually 680–730 mV) as your controller setpoint."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Comparing automated chemical dosing against DIY jugs, salt cells, or weekly pool service? Plug your pool volume and electricity rate into our Seasonal Maintenance Estimator to compare 5-year operating costs."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a salt chlorine generator cheaper than an automated liquid chlorine feeder?",
+      "a": "Over 3 years they cost nearly the same ($2,570 vs. $2,934), though a salt system requires less frequent chemical tank refilling. However, salt cells still push pH upward continuously, so many high-end salt pools pair a salt cell with a standalone automated pH acid feeder."
+    },
+    {
+      "q": "How long does a 15-gallon tank of liquid chlorine last on a 15,000-gallon pool?",
+      "a": "In peak July sun, a 15,000-gallon pool consumes roughly 2 to 3 ppm of Free Chlorine daily—about 0.35 to 0.5 gallons of 10% liquid chlorine per day. A 15-gallon drum lasts 3 to 4 weeks, or up to 6 weeks when covered with a 12-mil solar blanket."
+    },
+    {
+      "q": "Can I use a simple pH-only automated feeder without ORP?",
+      "a": "Yes, and for many salt-pool owners or liquid-chlorine DIYers, a $350–$450 pH-only peristaltic controller is the highest-ROI upgrade. Since pH drift drives scale and eye irritation, automating acid dosing removes 80% of weekly chemistry adjustments without dealing with finicky ORP probe drift."
+    },
+    {
+      "q": "What happens if an ORP probe fails and overdoses my pool?",
+      "a": "Quality residential controllers include a programmable daily maximum runtime limit (for example, locking out the chlorine pump after 15 minutes of cumulative dosing in 24 hours). Always enable this safety timer during initial setup."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter",
+    "sun2solar-12mil-rect-16x32"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/smart-pool-monitors-waterguru-sutro-annual-cartridge-cost/",
+    "/seasonal-pool-maintenance-costs/how-much-to-budget-for-pool-test-kit-reagent-refills/",
+    "/seasonal-pool-maintenance-costs/solar-pool-heating-panels-vs-electric-heat-pump-roi/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

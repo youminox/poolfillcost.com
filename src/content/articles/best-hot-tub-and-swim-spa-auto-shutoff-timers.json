@@ -1,0 +1,74 @@
+{
+  "slug": "best-hot-tub-and-swim-spa-auto-shutoff-timers",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-hot-tub-and-swim-spa-auto-shutoff-timers/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best hose shutoff timer for filling hot tub",
+  "title": "Best Hose Auto-Shutoff Timers for Filling 350–2,000 Gallon Spas",
+  "seoTitle": "Hose Shutoff Timer for Filling a Hot Tub: 350 to 2,000 Gallons",
+  "metaDescription": "Hose shutoff timer for filling a hot tub: 400 gal takes 47 min at 8.5 GPM, a 2,000-gal swim spa 3.9 hr. Compare four timers, then use the calculator.",
+  "excerpt": "A hot tub fill is short enough to forget and long enough to overflow. This guide gives fill times for 350 to 2,000 gallon spas and the timer features that prevent a flooded deck.",
+  "quickAnswer": "A 400-gallon hot tub fills in about 47 minutes on a standard 5/8\" hose at 8.5 GPM, and a 2,000-gallon swim spa takes about 3.9 hours. Set a timer 10 to 15 percent above that, ideally with a volume cutoff such as the LinkTap G2S. The water cost is small, about $2 to $10 at an illustrative $5.00 per 1,000 gallons, so the real value is preventing an overflow.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic evening scene of a cedar-clad hot tub on a wooden backyard deck being filled by a green garden hose draped over the rim, a small smart hose timer on a spigot at the house wall in the foreground, warm string lights glowing softly, shallow depth of field, slightly elevated camera angle, no text, no words, no logos, no watermarks",
+    "alt": "Hot tub on a wooden deck being filled by a garden hose with a smart timer on the nearby spigot at dusk"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Spa fill math from 350 to 2,000 gallons" },
+    { "type": "p", "text": "Hot tubs hold from about 350 gallons for a two-person unit to 500 for a large six-seater. Swim spas and plunge pools range from 1,200 to 2,000 gallons or more. Because spas are small, the water itself costs little: 400 gallons is 0.53 CCF, and at an illustrative $5.00 per 1,000 gallons it costs $2.00. The risk is not the bill. It is the fact that a 400-gallon tub overflows in under an hour, and a forgotten hose can drain 510 gallons an hour across your deck." },
+    { "type": "p", "text": "You will also fill more often than a pool. Spa water is usually replaced every 3 to 4 months, so a 400-gallon tub takes about four refills a year, or 1,600 gallons. Add topping off after splash-out and evaporation at high temperature, and annual water use is typically 2,000 to 2,500 gallons. That is roughly 3 CCF and $10 to $12, which is small enough that convenience and safety should drive the timer choice." },
+    { "type": "table", "caption": "Spa fill times and cost by size and hose", "headers": ["Spa size", "Gallons", "Minutes at 5.5 GPM", "Minutes at 8.5 GPM", "Minutes at 14.5 GPM", "Water cost at $5.00 per 1,000 gal"], "rows": [
+      ["2-person tub", "350", "63.6", "41.2", "24.1", "$1.75"],
+      ["4 to 5 person tub", "400", "72.7", "47.1", "27.6", "$2.00"],
+      ["6-person tub", "500", "90.9", "58.8", "34.5", "$2.50"],
+      ["Plunge pool / small swim spa", "1,200", "218", "141", "83", "$6.00"],
+      ["Large swim spa", "2,000", "364", "235", "138", "$10.00"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "The overflow ceiling", "text": "A 400-gallon tub filled at 8.5 GPM reaches full in 47 minutes. After that, every extra 60 minutes sends 510 gallons across the deck, which is more than the tub holds. A 60-minute timer on a 400-gallon tub already doubles the intended volume." },
+    { "type": "h2", "text": "What a spa timer needs" },
+    { "type": "ul", "items": [
+      "Minute-level cycles: a 47-minute fill needs a timer that can be set to 45 or 50 minutes, not just 30-minute blocks.",
+      "A volume cutoff or a conservative time cap, so a drop in pressure does not leave you short or a surge does not overfill.",
+      "Remote shutoff: you may be inside while it fills. An app that can close the valve from the kitchen is valuable.",
+      "3/4\" GHT threads and a metal swivel, since spa fills use cold and sometimes hot-run water from the same bib.",
+      "Easy manual override: you want a button on the unit, not only an app, when you are standing on a wet deck."
+    ] },
+    { "type": "h2", "text": "How the four timers fit a spa" },
+    { "type": "table", "caption": "Spec comparison for spa filling (verify listing features)", "headers": ["Timer", "Thread / type", "Cutoff", "Spa fit"], "rows": [
+      ["Orbit B-hyve XD Smart Timer", "3/4\" GHT + Wi-Fi hub", "Time cycles, 1 min to 24 hr", "Quick 45-minute fill with remote stop from the app"],
+      ["Orbit B-hyve 2-Zone Timer", "3/4\" GHT dual valve", "Independent 2-zone", "Zone 1 for spa, Zone 2 for a second hose to the yard or plunge pool"],
+      ["LinkTap G2S Wireless Timer", "3/4\" GHT + gateway", "Volume and time cutoff", "Program 400 gallons and the valve closes at that count"],
+      ["LinkTap Q1 4-Zone Timer", "3/4\" GHT 4-zone", "Volume per zone", "Best for a swim spa plus pool plus yard on one bib"]
+    ] },
+    { "type": "h2", "text": "Step-by-step spa fill" },
+    { "type": "steps", "items": [
+      { "name": "Measure the volume", "text": "Check the manual. If unavailable, a round tub with a 7 ft diameter and 3 ft of water is roughly 3.14 x 3.5 x 3.5 x 3 x 7.48 = 863 gallons before seats and displacement; actual fill is often 400 to 500 gallons." },
+      { "name": "Use a clean, short hose", "text": "Use a hose labeled drinking-water safe, and run it for 30 seconds before connecting to flush heat and residue." },
+      { "name": "Set the volume cap", "text": "For a 400-gallon tub, set the LinkTap to about 400 gallons, or a time cap of 52 minutes on the B-hyve." },
+      { "name": "Fill to the correct level", "text": "Stop with the water at the manufacturer's fill line, then start the pump and top off after the jets prime." },
+      { "name": "Treat promptly", "text": "Test with a FAS-DPD or reliable strip, add sanitizer, and balance alkalinity before heating." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not leave a fill hose in a spa", "text": "A hose left submerged can siphon dirty water back into your plumbing if pressure drops. Hold it above the waterline, or use an approved backflow device on the bib. Remove the hose before anyone gets in." },
+    { "type": "h2", "text": "Swim spas and plunge pools" },
+    { "type": "p", "text": "At 2,000 gallons, a swim spa is a short pool fill. On 8.5 GPM it takes 3.9 hours, which is long enough for you to leave the house, and a timer is effectively mandatory. On a 14.5 GPM hose the fill drops to 2.3 hours, and on dual spigots at 20 GPM it takes about 1.7 hours. Cost is still tiny, about $10 at an illustrative $5.00 per 1,000 gallons, but sewer charges may double that if your utility bills them on every gallon." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to add spa refills, top-offs, and chemicals to your yearly water and maintenance budget." }
+  ],
+  "faqs": [
+    { "q": "How long does it take to fill a hot tub with a garden hose?", "a": "A 400-gallon tub takes about 47 minutes at 8.5 GPM, 73 minutes at 5.5 GPM, and 28 minutes at 14.5 GPM. A 2-person 350-gallon unit takes 41 minutes at 8.5 GPM. Measure your own flow with a bucket for accuracy." },
+    { "q": "How much does it cost to fill a hot tub?", "a": "At an illustrative $5.00 per 1,000 gallons, 400 gallons costs about $2.00 and 0.53 CCF. A 2,000-gallon swim spa costs about $10. Your own tier rates and sewer charges can raise this, so check your bill." },
+    { "q": "Should I use a volume cutoff or a time cap?", "a": "Volume is better because it ignores pressure changes. Time is fine if you have verified your GPM. Setting both gives a backup, for example 400 gallons or 52 minutes, whichever comes first." },
+    { "q": "Is well water safe for a hot tub fill?", "a": "It can be, but test it first for hardness, iron, and pH. Wells average about 9.0 GPM with rest cycles, so a 400-gallon fill takes around 45 minutes, and you may need a sequestrant for metals before heating." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-4-zone-smart-controllers-for-pool-house-yards/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-timers-with-long-6-to-24-hour-single-run-limits/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-heavy-duty-diaphragm-valves-for-hot-arizona-decks/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

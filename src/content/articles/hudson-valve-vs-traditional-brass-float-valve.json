@@ -1,0 +1,71 @@
+{
+  "slug": "hudson-valve-vs-traditional-brass-float-valve",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/hudson-valve-vs-traditional-brass-float-valve/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "hudson valve vs traditional float valve pool autofill",
+  "title": "Hudson Valve vs. Traditional Float Valve for Pool Autofill: Diaphragm or Arm?",
+  "seoTitle": "Hudson Valve vs Traditional Float Valve Pool Autofill: Which Wins",
+  "metaDescription": "Hudson valve vs traditional float valve pool autofill: diaphragm vs arm, 3/4-inch NPT flow and what a stuck valve costs per 1,000 gallons. Try our estimator.",
+  "excerpt": "A diaphragm level valve and a classic float-arm valve both keep a pool topped off, but they fail in different ways. This comparison covers flow, pressure limits, installation, and the dollar cost of a failure.",
+  "quickAnswer": "The Hudson Valve is a glass-filled nylon diaphragm level valve in 3/4-inch or 1-inch NPT rated to about 100 PSI with no exposed float arm, which suits built-in autofill canisters. A traditional float-arm valve is cheaper and simpler but has a pivot and rod that can snag. A stuck-open valve at 14.5 GPM would add 20,880 gallons a day, about $104 at $5 per 1,000 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead view into an open round green autofill access lid in a pool deck showing a compact nylon diaphragm level valve and copper plumbing sitting above clear water, wet concrete decking around it, bright midday light, no text, no words, no logos, no watermarks",
+    "alt": "Open pool autofill canister on a concrete deck showing a compact diaphragm level valve and supply plumbing"
+  },
+  "blocks": [
+    { "type": "h2", "text": "How a Diaphragm Valve Differs from a Float Arm" },
+    { "type": "p", "text": "A traditional brass float valve, the same design used in old toilet tanks and stock tanks, uses a lever arm and a ball. As water drops, the ball falls, the arm tilts, and a plunger opens. The Hudson Valve, as listed here, is a diaphragm-style level valve in glass-filled nylon with 1-inch or 3/4-inch NPT threads and a pressure ceiling of about 100 PSI. It has no exposed float arm, so there is nothing to bend, tangle in leaves, or knock out of adjustment when you reach in to clear a skimmer." },
+    { "type": "p", "text": "The practical effect is where the valve lives. Float-arm valves need open volume to swing, so they are usually in a skimmer or a dedicated box with room. A compact diaphragm valve fits a small canister built into the deck, hooked to a dedicated supply line, so the autofill is out of sight and out of reach of kids and pets." },
+    { "type": "h2", "text": "Flow Capacity and Pressure Limits" },
+    { "type": "p", "text": "A garden-hose-fed float typically passes whatever the hose supplies, about 8.5 GPM through a 5/8-inch hose at 45 PSI. A hard-plumbed 3/4-inch line can pass more, and a 1-inch NPT valve may move 15 GPM or more at household pressure. Faster refill sounds appealing, but in an autofill the highest flow is not a feature: a smaller orifice and a slower fill keep the waterline stable and reduce the volume discharged if the seat fails." },
+    { "type": "table", "caption": "Autofill valve comparison and failure-cost math for a 16x32 pool (319 gallons per inch)", "headers": ["Attribute", "Hudson diaphragm valve", "Traditional brass float arm"], "rows": [
+      ["Connection", "1-inch or 3/4-inch NPT", "Typically 1/2-inch or 3/4-inch NPT"],
+      ["Pressure rating", "Up to 100 PSI", "Varies; often 60 to 125 PSI by model"],
+      ["Body material", "Glass-filled nylon", "Brass body with metal or plastic arm"],
+      ["Moving parts exposed", "None (diaphragm sealed)", "Arm, pivot, and float ball"],
+      ["Best application", "Built-in autofill canisters", "Open boxes and skimmer-adjacent setups"],
+      ["Stuck-open flow at 8.5 GPM", "12,240 gal/day, $61.20", "12,240 gal/day, $61.20"],
+      ["Stuck-open flow at 14.5 GPM", "20,880 gal/day, $104.40", "20,880 gal/day, $104.40"]
+    ] },
+    { "type": "h2", "text": "Failure Modes and What They Cost" },
+    { "type": "p", "text": "Float arms fail mechanically: a bent rod, a waterlogged ball, or mineral buildup on the pivot. Diaphragm valves fail hydraulically: grit sits on the seat, a diaphragm hardens with age, or a pilot passage clogs. Hard water with 15 grains per gallon of hardness encourages scale in both. Treat the valve as a maintenance item, with a visual inspection every two months in the swimming season." },
+    { "type": "p", "text": "The cost of failure depends on the supply. A pool that keeps overflowing wastes water, and the pool deck may also drain onto a neighbor's lot or a foundation. At $5 per 1,000 gallons, three days of a stuck valve at 8.5 GPM is about 36,720 gallons, or $183.60, plus any damage. If your utility bills in CCF at 748 gallons, that same event is 49.1 CCF." },
+    { "type": "callout", "variant": "compliance", "title": "Check backflow rules before hard-plumbing an autofill", "text": "Many US jurisdictions require an approved backflow preventer, such as a reduced-pressure zone assembly or a hose-bib vacuum breaker, on any line that can contact pool water. A permanent autofill typically needs a licensed plumber and a permit. An air gap between the valve and the water surface is the simplest protection." },
+    { "type": "h2", "text": "Which Setup Fits Your Pool" },
+    { "type": "p", "text": "If you already have a deck canister or you are building a new pool, the Hudson diaphragm valve is a strong fit because it hides the mechanism and tolerates pressure. If you want a cheap and visible solution that you can service by hand, a traditional float valve works, especially paired with a protective timer. For existing pools without plumbing, a deck-mounted hose-fed leveler like the Pool Sentry M-3000 is the retrofit that needs no digging. In every case add a smart timer such as the Orbit B-hyve XD or 2-Zone to bound the worst-case volume." },
+    { "type": "ul", "items": [
+      "Pick a diaphragm valve for concealed deck canisters and up to 100 PSI supply.",
+      "Pick a float arm when you need visibility, serviceability, and a low initial cost.",
+      "Pair either with a timer capped at 2 hours so the worst failure is about 1,020 gallons at 8.5 GPM.",
+      "Install a shutoff valve upstream so you can isolate the autofill for service."
+    ] },
+    { "type": "h2", "text": "Install and Test Procedure" },
+    { "type": "steps", "items": [
+      { "name": "Set the target level", "text": "Fix the water at the skimmer midpoint and mark it with painter's tape on the tile." },
+      { "name": "Mount the valve at that height", "text": "Set the valve seat so it just closes at the tape mark, leaving an air gap above the water surface." },
+      { "name": "Flush the supply line", "text": "Run water through the line for 30 seconds to clear solder flux and sand before the valve is connected." },
+      { "name": "Simulate a drop", "text": "Remove about 319 gallons or one inch and confirm the valve opens and then shuts off." },
+      { "name": "Log the meter", "text": "Read the water meter before bed and after waking with all other water off to check for a stuck seat." }
+    ] },
+    { "type": "cta", "text": "Run your pool's gallons and local rate through the Seasonal Maintenance Estimator to see what a year of autofill top-offs and a possible failure would cost." }
+  ],
+  "faqs": [
+    { "q": "Is a diaphragm valve more reliable than a float arm?", "a": "It removes exposed mechanical parts, but reliability depends on water quality and maintenance. Sediment on a seat can keep either design open. Inspect every two months and keep a timer upstream so a failure is limited to about 1,020 gallons per 2-hour cap at 8.5 GPM." },
+    { "q": "How many gallons does an autofill replace per week?", "a": "A 16x32 pool loses about 1.75 to 2 inches weekly in summer, so 558 to 638 gallons. At $5 per 1,000 gallons that is $2.79 to $3.19. Add a solar cover and it falls by about 78 percent, to roughly $0.70." },
+    { "q": "Do I get a sewer credit for water that evaporates?", "a": "Many US utilities charge sewer based on water use in winter or total consumption, so evaporated pool water can be billed for sewer you never discharged. Some offer a separate irrigation meter or a credit. Ask for the rate in CCF, where 1 CCF is 748 gallons." },
+    { "q": "Can I feed an autofill from a private well?", "a": "Yes, but check the pressure switch settings. A small slow autofill at 3 to 5 GPM is gentle on the pump, and the cost is about $0.25 per 1,000 gallons in electricity. Avoid a large 1-inch feed that runs the pump past a 45-minute run before it rests." }
+  ],
+  "amazonProductIds": ["hudson-valve-pool-autofill", "pool-sentry-m3000-leveler", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-vs-melnor-hydrologic-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-vs-diivoo-wifi-2zone-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/pool-sentry-m3000-vs-fill-o-matic-3000/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "overnight-pool-filling-safety-preventing-flooding",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/overnight-pool-filling-safety-preventing-flooding/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "leaving garden hose in pool overnight overflow",
+  "title": "Overnight Pool Filling Safety: How to Prevent Costly Yard & Foundation Floods",
+  "seoTitle": "Overnight Pool Filling Safety: Prevent Overflow & $800+ Floods",
+  "metaDescription": "Leaving a garden hose in a pool overnight can dump 4,080–9,600 gallons into your yard. Learn safe shutoff rules, timer math, and check our estimator.",
+  "excerpt": "An unattended garden hose running overnight at 8.5 to 20 GPM can dump 4,080 to 9,600 gallons over your coping before sunrise. Using timed auto-shutoff valves, flow meters, and strict depth-margin rules lets you fill overnight without risking foundation or deck damage.",
+  "quickAnswer": "Never leave a pool hose running overnight without an automatic shutoff timer or mechanical float valve unless your remaining pool depth requires at least 120% of your overnight gallon output. At 8.5 GPM (510 GPH), an 8-hour overnight run adds 4,080 gallons—roughly 6.8 inches in a 16x32 pool—while a 14.5 GPM contractor hose adds 6,960 gallons (11.6 inches).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic dusk scene of a US suburban backyard swimming pool with a smart digital hose timer mounted on an exterior brick wall brass spigot and a garden hose secured to pool steps, warm porch light illuminating the water surface safely below the skimmer opening, zero text or logos",
+    "alt": "Smart digital hose timer on a brick exterior spigot safely managing an overnight pool fill"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Math Behind Overnight Pool Overflows"
+    },
+    {
+      "type": "p",
+      "text": "Most backyard pool floods happen for one simple reason: homeowners underestimate how many inches a hose adds per hour, or they go to sleep thinking the pool is only halfway full when the narrow shallow end is already rising rapidly. In a standard 16x32 rectangular pool (512 sq ft surface area), every 1 inch of water depth equals 319.2 gallons. Once water hits the top of the bond beam, every extra hour of flow spills directly under pavers, into turf, or toward your home's foundation."
+    },
+    {
+      "type": "table",
+      "caption": "8-Hour Overnight Water Volume & Depth Added by Hose Flow Rate (16x32 Pool = 319 Gal/Inch)",
+      "headers": [
+        "Hose Setup",
+        "Flow Rate (GPM)",
+        "Gallons Added in 8 Hrs",
+        "Depth Rise (16x32 Pool)",
+        "Water Cost at $8 / 1,000 Gal"
+      ],
+      "rows": [
+        ["Light 1/2\" or 100 ft Hose", "5.5 GPM", "2,640 gal", "8.3 inches", "$21.12"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "4,080 gal", "12.8 inches", "$32.64"],
+        ["Well Pump (45m on / 25m off avg)", "9.0 GPM", "4,320 gal", "13.5 inches", "$1.08 (electricity)"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "6,960 gal", "21.8 inches", "$55.68"],
+        ["Dual Spigots Combined", "20.0 GPM", "9,600 gal", "30.1 inches", "$76.80"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The wasted utility charge is the smallest part of the bill. An 8-hour overflow onto sloped decking can wash out polymeric sand, undermine concrete aprons, saturate retaining walls, or flood a walkout basement—turning a routine top-off into an $800 to $2,500 repair."
+    },
+    {
+      "type": "h2",
+      "text": "Four Hidden Hazards of Unattended Overnight Fills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Nighttime municipal pressure spikes: Between 11:00 PM and 5:00 AM, neighborhood water demand drops, causing street PSI to climb by 10 to 20 PSI. A hose that tested at 8.5 GPM at 4:00 PM can quietly surge to 10.5 GPM overnight.",
+        "Back-siphonage contamination: If a hose end is submerged in chlorinated or algae-ridden pool water and street pressure drops (such as during a nearby fire hydrant flush), dirty pool water can siphon back into your home's drinking lines without a vacuum breaker.",
+        "Vinyl liner float or hydrostatic lift: Overflowing water saturates the soil behind inground walls. If you drain down hastily the next morning, saturated groundwater can float a vinyl liner or crack a fiberglass shell.",
+        "Diluted sanitizer overnight: Dumping 4,000+ gallons of unchlorinated fill water overnight drops free chlorine sharply, inviting an algae bloom if the pump isn't circulating."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Code Requirement: Always Use a Hose-Bibb Vacuum Breaker",
+      "text": "US plumbing codes (IPC/UPC) require an ASSE 1011 or 1019 anti-siphon vacuum breaker on exterior hose bibbs whenever a hose is submerged in a swimming pool. Never remove the vacuum breaker to gain extra flow—it protects your household potable water from back-siphonage."
+    },
+    {
+      "type": "h2",
+      "text": "How to Safely Schedule an Overnight Pool Fill"
+    },
+    {
+      "type": "p",
+      "text": "If a 20,000-gallon fill requires 23 to 39 hours on a single hose, running overnight is often unavoidable. You can eliminate overflow risk by treating the overnight run as a measured, timed block rather than an open-ended fill."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate remaining surface gallons",
+          "text": "Measure how many inches remain from the current waterline to the mid-skimmer target. Multiply pool length x width x 7.48052 / 12 to find gallons per inch (or use 5.87519 for round pools)."
+        },
+        {
+          "name": "Apply the 75% overnight safety cap",
+          "text": "Divide your remaining gallons by your measured GPH, then multiply by 0.75. Even if nighttime municipal pressure surges by 20%, the pool will still finish safely below the skimmer."
+        },
+        {
+          "name": "Program a digital shutoff timer (not just a phone alarm)",
+          "text": "Phone alarms get slept through. Thread a Wi-Fi or mechanical shutoff timer directly onto the spigot and set the exact cycle duration in minutes."
+        },
+        {
+          "name": "Leave the hose nozzle above the waterline or in a weighted bucket",
+          "text": "If you use a vacuum breaker and keep the hose anchored safely, you prevent both back-siphonage and hose whip."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Special Rules for Private Wells Running Overnight"
+    },
+    {
+      "type": "p",
+      "text": "Never leave a private well running continuously overnight. Unlike city water mains, a residential well relies on aquifer recharge. Pumping nonstop for 8 hours can draw the bore dry, overheating the submersible pump motor ($1,200+ replacement). If you must fill overnight on a well, program a smart timer to cycle 45 minutes ON and 25 minutes OFF, or pause well pumping entirely at bedtime and resume at 6:00 AM."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Safety Hardware for Multi-Hour Fills"
+    },
+    {
+      "type": "p",
+      "text": "The single best safeguard against overnight flooding is an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub, which supports 1-minute to 24-hour timed cycles and remote app shutoff. Pair it with a RESTMO Brass Water Flow Meter (3/4-inch GHT) to verify exact gallons delivered, a Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose rated to 150 PSI working pressure so couplings don't blow out at 3:00 AM, and a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter if your overnight fill draws from iron-bearing well water."
+    },
+    {
+      "type": "cta",
+      "text": "Want to see how many gallons per inch your pool holds and estimate your seasonal water and chemical costs? Try our Seasonal Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many inches does a pool rise per hour when filling with a garden hose?",
+      "a": "In a 16x32 rectangular pool (319 gallons per inch), a standard 8.5 GPM hose (510 GPH) raises the water level by 1.6 inches per hour. A 14.5 GPM 3/4-inch contractor hose (870 GPH) raises it by 2.7 inches per hour."
+    },
+    {
+      "q": "Can leaving a hose in the pool overnight crack my pool deck?",
+      "a": "Yes. Overflowing thousands of gallons saturates the compacted gravel base beneath concrete or paver decks, leading to soil washout, void formation, and slab settling or cracking over time."
+    },
+    {
+      "q": "Are mechanical dial timers reliable for overnight pool fills?",
+      "a": "Spring-wound mechanical timers work for short 1-to-2-hour top-offs, but they can stick or drift. A battery-powered digital valve timer with brass swivel threads and Wi-Fi app confirmation is far more reliable for 6-to-12-hour fills."
+    },
+    {
+      "q": "What should I do if my pool overflowed overnight?",
+      "a": "Shut off the spigot immediately, check that your pool pump equipment pad isn't submerged, and lower the pool water back to mid-skimmer using waste/drain mode—routing discharge to a storm drain or downhill away from your foundation."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-many-gallons-lost-when-a-pool-hose-overflows/",
+    "/garden-hose-flow-rate-and-well-water-guides/does-pre-filter-slow-down-garden-hose-flow-rate/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-20-gpm/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

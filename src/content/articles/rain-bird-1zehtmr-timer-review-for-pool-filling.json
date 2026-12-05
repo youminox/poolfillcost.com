@@ -1,0 +1,56 @@
+{
+  "slug": "rain-bird-1zehtmr-timer-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-timer-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "rain bird 1zehtmr professional grade digital hose-end timer pool review",
+  "title": "Rain Bird 1ZEHTMR Professional Grade Digital Hose-End Timer: Pool Filling Review",
+  "seoTitle": "Rain Bird 1ZEHTMR Pool Review: No-App Timer for Well Fills",
+  "metaDescription": "Rain Bird 1ZEHTMR pool review: a 6-hour cap means 5 runs for a 15,000-gal fill at 8.5 GPM (29.4 hrs). See well-pump cycle math, then use our calculator.",
+  "excerpt": "This review looks at the Rain Bird 1ZEHTMR as a no-app, contractor-grade pool fill timer. You will learn how its 6-hour cap shapes fill schedules, well-pump rest cycles, and overflow protection.",
+  "quickAnswer": "The Rain Bird 1ZEHTMR is a 3/4\" GHT high-flow digital timer with a maximum 6-hour cycle, two AA batteries, and no app or Wi-Fi. Filling 15,000 gallons at 8.5 GPM takes 29.4 hours, so expect about five manual restarts, or one run per well-pump rest window.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a rugged black digital hose-end timer threaded on a brass spigot at a suburban backyard, garden hose leading toward a sparkling inground pool in soft afternoon light, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Digital hose-end faucet timer mounted on a brass backyard spigot with a hose leading to a swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The Rain Bird 1ZEHTMR in one paragraph" },
+    { "type": "p", "text": "The 1ZEHTMR is a single-outlet digital hose-end timer with a 3/4\" GHT high-flow body, a weatherproof housing, and two AA batteries. It has no app, no hub, and no Wi-Fi dependency, which is exactly the point. Cycles go up to 6 hours, and there is a manual cancel so you can close the valve without reprogramming. For a backyard pool, that means a simple, predictable shutoff device." },
+    { "type": "p", "text": "Its limits are as important as its strengths. It cannot report gallons, it cannot sense pool level, and a 6-hour ceiling means a full fill is a multi-day task. Treat it as a fail-safe that prevents an overnight overflow, not as a fill manager." },
+    { "type": "h2", "text": "How the 6-hour cap shapes a fill schedule" },
+    { "type": "p", "text": "Fill hours equal gallons divided by GPM, divided by 60. A 15,000-gallon pool takes 29.4 hours at 8.5 GPM, so a 6-hour cap gives five timer cycles with a short sixth. A high-flow 3/4\" hose at 14.5 GPM needs 17.2 hours, which is three cycles. The more flow you can bring, the fewer manual restarts." },
+    { "type": "table", "caption": "Timer cycles needed to fill 15,000 gallons with a 6-hour maximum run", "headers": ["Flow setup", "GPM", "Gallons per 6-hr cycle", "Cycles for 15,000 gal", "Water cost at $5.50/1,000 gal"], "rows": [["Light 1/2\" or 100 ft hose", "5.5", "1,980", "7.6", "$82.50"], ["Standard 5/8\" hose", "8.5", "3,060", "4.9", "$82.50"], ["High-flow 3/4\" hose", "14.5", "5,220", "2.9", "$82.50"], ["Two hoses combined", "20.0", "7,200", "2.1", "$82.50"], ["Private well average", "9.0", "3,240", "4.6", "about $3.75 electricity"]] },
+    { "type": "p", "text": "The gallons per cycle matter for another reason: each 6-hour cycle at 8.5 GPM costs about $16.83 on a municipal bill at $5.50 per 1,000 gallons. That makes every restart a small, bounded financial decision, which is a good safety property for an unattended hose." },
+    { "type": "h2", "text": "Well pump duty and rest cycles" },
+    { "type": "p", "text": "This is where a no-app timer fits well. Residential well pumps tolerate continuous operation poorly, and our benchmark is 45 minutes on and 25 minutes of recovery. Electric cost runs about 1.45 kWh per 1,000 gallons, or about $0.25 per 1,000 gallons at $0.17 per kWh. A 15,000-gallon fill is roughly $3.75 in power, far below a water truck." },
+    { "type": "p", "text": "The 1ZEHTMR does not pulse inside a day, so its use on a well is block scheduling: run a 3-hour cycle in the morning, let the well recover for several hours, then run a second. Measuring recovery by watching the pressure gauge is more reliable than any timer setting. If pressure falls below your normal cut-in or the water clouds, shorten the cycle." },
+    { "type": "ul", "items": ["Morning 3-hour run, midday rest, evening 3-hour run is a gentle pattern for a 9 GPM well.", "Never combine two hoses on a marginal well; you will pull the pump beyond its recovery rate.", "Log the date and cycle time on a card at the spigot so a family member does not double-run it.", "Replace both AA cells at the start of fill season; a weak battery can leave the valve unable to close cleanly."] },
+    { "type": "callout", "variant": "warning", "title": "No volume sensing means you own the math", "text": "The 1ZEHTMR closes on elapsed time only. If the spigot is only half open or the hose is long, delivered gallons drop from 3,060 per 6-hour cycle toward 1,980 without any warning. Run a 5-gallon bucket test and use that GPM, not the nominal 8.5 GPM, to size your cycles." },
+    { "type": "h2", "text": "Setting it up for a first fill" },
+    { "type": "steps", "items": [{ "name": "Determine the target volume", "text": "Multiply length, width, and average depth by 7.48. A 14 x 28 ft pool at 4.5 ft average is 1,764 ft³, or about 13,200 gallons." }, { "name": "Bucket-test the hose", "text": "Time a 5-gallon bucket. At 35 seconds you are near 8.6 GPM. Use that measured value for the schedule." }, { "name": "Pick the cycle length", "text": "Choose 6 hours for a municipal fill and 3 hours for a well fill, then divide required hours by that number." }, { "name": "Anchor the hose", "text": "Weigh the end down so it stays submerged below the water line and cannot siphon back or slip onto the deck." }, { "name": "Verify at the next cycle", "text": "Check the water line against the tile. If it rose less than expected, check for kinks or a partially open valve." }] },
+    { "type": "h2", "text": "How it compares with the alternatives" },
+    { "type": "p", "text": "The Orbit B-hyve XD runs 1 minute to 24 hours and can chain longer fills from the app. The B-hyve 2-Zone lets a single outdoor faucet serve both the pool and the lawn. The LinkTap G2S, with a built-in flow meter and a Zigbee gateway, can close on a gallon target. The Rain Bird gives up all of that in exchange for simplicity and zero network failure modes." },
+    { "type": "table", "caption": "Specification comparison of timers in this review set", "headers": ["Model", "Thread", "Range", "Power", "Best use"], "rows": [["Rain Bird 1ZEHTMR", "3/4\" GHT high-flow", "Up to 6 hr per cycle", "2x AA weatherproof", "Well-pump cycle intervals"], ["Orbit B-hyve XD", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr", "2x AA + hub", "Timed auto-shutoff and top-offs"], ["Orbit B-hyve 2-Zone", "3/4\" GHT dual valve", "Independent 2-zone", "AA + Wi-Fi bridge", "Pool plus yard on one spigot"], ["LinkTap G2S", "3/4\" GHT + gateway", "Volume and time cutoff", "Zigbee gateway + AA", "Exact-gallon shutoff"]] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "Choose the 1ZEHTMR when you want a dependable timed shutoff with no network, especially on a rural property with a well and spotty Wi-Fi at the spigot. Choose a Wi-Fi or volume-metering model when you need remote shutoff, long unattended fills, or gallon-accurate logs." },
+    { "type": "cta", "text": "Run your pool size, hose GPM, and well or municipal cost in the Seasonal Maintenance Estimator to plan how many timer cycles and dollars a full season of top-offs will take." }
+  ],
+  "faqs": [
+    { "q": "How many 6-hour cycles does a 15,000-gallon pool need?", "a": "At 8.5 GPM each cycle delivers 3,060 gallons, so you need five cycles. At 14.5 GPM each cycle delivers 5,220 gallons, so three cycles. Add one if your measured flow is lower than the nominal value." },
+    { "q": "Is a no-app timer enough for a well-fed pool?", "a": "Yes, if you schedule rest windows yourself. Our benchmark is 45 minutes run and 25 minutes rest, and a 3-hour block with several hours of recovery is a practical match for a small timer." },
+    { "q": "Can it prevent an overflow?", "a": "It limits the worst case to one cycle of water, such as 3,060 gallons at 8.5 GPM, but it does not read pool level. Rain or a nearly full pool can still overflow, so lower the cycle when level is high." },
+    { "q": "What does an average fill cost on a municipal supply?", "a": "At $5.50 per 1,000 gallons, which is about $4.11 per CCF at 748 gallons, a 15,000-gallon fill costs $82.50 before any sewer charge. A well costs roughly $3.75 in electricity for the same volume." }
+  ],
+  "amazonProductIds": ["rain-bird-1zehtmr-timer", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/melnor-hydrologic-4zone-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rachio-smart-hose-timer-kit-review-for-pool-filling/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

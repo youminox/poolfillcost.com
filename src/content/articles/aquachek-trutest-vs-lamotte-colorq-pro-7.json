@@ -1,0 +1,83 @@
+{
+  "slug": "aquachek-trutest-vs-lamotte-colorq-pro-7",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/aquachek-trutest-vs-lamotte-colorq-pro-7/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "aquachek trutest vs lamotte colorq digital",
+  "title": "AquaChek TruTest Scanner vs. LaMotte ColorQ 2x PRO 7 Photometer",
+  "seoTitle": "AquaChek TruTest vs LaMotte ColorQ PRO 7: Strip Scanner vs Photometer",
+  "metaDescription": "AquaChek TruTest vs LaMotte ColorQ 2x PRO 7 for an 18,000-gal pool: tests covered, method limits, and season cost logic. Use our fill calculator.",
+  "excerpt": "This guide compares a strip scanner with a true photometer for backyard pool owners, showing what extra parameters the photometer reads and when they matter. An 18,000-gallon example ties testing choices to real fill and balancing costs.",
+  "quickAnswer": "The AquaChek TruTest scans strips for free chlorine or bromine, pH, and total alkalinity in 15 seconds, while the LaMotte ColorQ 2x PRO 7 uses a dual-optic photometer for free and total chlorine, pH, TA, CH, and CYA with Bluetooth. For an 18,000-gallon pool (35.3 hours to fill at 8.5 GPM) the photometer is the better precision tool and the scanner is the faster daily check.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-by-side scene on a poolside teak table: a compact handheld strip scanner on the left and a larger rugged dual-vial photometer in an open foam case on the right, in-ground pool with a stone waterfall softly blurred behind, bright morning light, no text, no words, no logos, no watermarks",
+    "alt": "Handheld strip scanner and a rugged photometer in an open case on a poolside table"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Different tools for different jobs" },
+    { "type": "p", "text": "A strip scanner reads a pre-printed pad with a camera-like sensor. A photometer measures how much light a reagent-treated sample absorbs, then converts that to ppm. The difference is not just price; it is the chemistry. Strips use fixed pad chemistry and a short reaction window. A photometer uses liquid or tablet reagents and a controlled light path, which tends to reproduce lab-type conditions more closely." },
+    { "type": "p", "text": "The AquaChek TruTest is listed with free chlorine or bromine, pH, and total alkalinity readings, using 2 AA batteries and a 25-strip starter. The LaMotte ColorQ 2x PRO 7 is listed as a dual-optic photometer showing free chlorine, total chlorine, pH, TA, CH, and CYA, with Bluetooth and AA power. It removes color-matching guesswork entirely." },
+    { "type": "h2", "text": "Side-by-side specs" },
+    { "type": "table", "caption": "AquaChek TruTest Reader vs. ColorQ 2x PRO 7 (listing specs)", "headers": ["Attribute", "AquaChek TruTest", "ColorQ 2x PRO 7"], "rows": [
+      ["Technology", "Digital strip scanner", "Optical photometer"],
+      ["Parameters", "FC/bromine, pH, TA", "FC, TC, pH, TA, CH, CYA"],
+      ["Combined chlorine", "No direct reading", "Yes, TC minus FC"],
+      ["Power", "2x AA", "Bluetooth + AA"],
+      ["Time per panel", "About 15 seconds", "A few minutes of reagent steps"],
+      ["Best use", "Fast mid-week chlorine checks", "Zero color-matching guesswork"]
+    ] },
+    { "type": "h2", "text": "Why the extra parameters matter" },
+    { "type": "p", "text": "Take an 18,000-gallon pool. Filling it with a 5/8-inch hose at 8.5 GPM takes 18,000 / 8.5 = 2,118 minutes, or 35.3 hours. With dual spigots at 20 GPM it takes 15.0 hours. At $5.25 per 1,000 gallons the fill costs $94.50, or 24.1 CCF. Once filled, the first balance matters: total alkalinity, calcium hardness, and CYA are the three numbers that keep the water from etching or scaling and set your chlorine target." },
+    { "type": "p", "text": "CYA and calcium hardness are the gap. A scanner that reads only FC, pH, and TA leaves you blind on CYA, which determines how much free chlorine you need, and on calcium hardness, which determines whether plaster dissolves or scales. For an 18,000-gallon plaster pool, raising calcium from 150 to 250 ppm requires about 100 ppm x 1.8 x 1.2 lb per 10 ppm, roughly 21 lb of calcium chloride. You want a measured number before you buy that." },
+    { "type": "callout", "variant": "benchmark", "title": "Season-length view for an 18,000-gallon pool", "text": "With the DIY chemical benchmark of about $68 per month, a 7-month season is about $476 in chemicals. A testing error that triggers one 25 percent partial drain of 4,500 gallons adds about $24 in water at $5.25 per 1,000 gallons, a 9-hour refill at 8.5 GPM, and the cost of re-balancing." },
+    { "type": "h2", "text": "Where a scanner wins" },
+    { "type": "ul", "items": [
+      "Speed: 15 seconds from dip to result is hard to beat on a busy Saturday.",
+      "Low learning curve: no reagent counting, no tablets, no vials to rinse.",
+      "Cost of entry: a scanner plus strips is a smaller commitment than a photometer.",
+      "Good fit for secondary checks between weekly photometer or titration tests."
+    ] },
+    { "type": "h2", "text": "Where the photometer wins" },
+    { "type": "ul", "items": [
+      "Six parameters including CYA and calcium hardness with numeric output.",
+      "Combined chlorine from total minus free chlorine, a key indicator for chloramines.",
+      "Reagent-based chemistry with a repeatable light path instead of strip pads.",
+      "Bluetooth logging for a season of trend data, useful for troubleshooting plaster startups."
+    ] },
+    { "type": "table", "caption": "Fill benchmarks for an 18,000-gallon pool", "headers": ["Source", "GPM", "Hours", "Cost basis"], "rows": [
+      ["Light 1/2\" hose or 100 ft run", "5.5", "54.5", "$94.50 at $5.25 / 1,000 gal"],
+      ["Standard 5/8\" hose", "8.5", "35.3", "$94.50"],
+      ["3/4\" high-flow hose", "14.5", "20.7", "$94.50"],
+      ["Dual spigots", "20.0", "15.0", "$94.50"],
+      ["Water truck", "6,500 gal per load", "3 loads", "3 loads at $295 to $525 each"]
+    ] },
+    { "type": "h2", "text": "Using both together" },
+    { "type": "steps", "items": [
+      { "name": "Photometer baseline after the fill", "text": "Run the full ColorQ panel once the pool is filled and circulating: FC, TC, pH, TA, CH, CYA." },
+      { "name": "Balance in order", "text": "Adjust TA first, then pH, then CH, then add CYA, retesting between additions." },
+      { "name": "Scan for daily checks", "text": "Use the TruTest for quick FC, pH, and TA checks during the week." },
+      { "name": "Cross-check monthly", "text": "Once a month, compare scanner and photometer values on the same sample and log the difference." },
+      { "name": "Escalate to titration for SLAM", "text": "Use a Taylor FAS-DPD kit when FC exceeds the photometer's range during shocking." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Reagent shelf life and handling", "text": "Photometer reagents and strips both degrade with heat and moisture. Store them indoors, check expiration dates, and do not use strips whose pads have discolored in the vial." },
+    { "type": "cta", "text": "Work out your pool's fill hours and chemical budget in the Pool Volume & Fill Cost Calculator, then match your test hardware to that budget." }
+  ],
+  "faqs": [
+    { "q": "Is a photometer more accurate than a strip scanner?", "a": "Generally yes, because it uses reagent chemistry and a controlled light path rather than strip pads. A scanner removes the human color-matching error but not the limits of pad chemistry." },
+    { "q": "How long does it take to fill an 18,000-gallon pool?", "a": "About 35.3 hours at 8.5 GPM, 20.7 hours at 14.5 GPM, and 15.0 hours with dual spigots at 20 GPM." },
+    { "q": "Can either tool replace a Taylor FAS-DPD kit?", "a": "Not for SLAM-level chlorine. Titration is the reference for very high free chlorine. Photometers and scanners work best at normal operating levels." },
+    { "q": "Which is better for a new plaster pool?", "a": "The photometer, since CH, TA, and CYA matter in the first month. Pair it with a pH meter for daily pH checks." }
+  ],
+  "amazonProductIds": ["aquachek-trutest-digital-reader", "lamotte-colorq-2x-pro-7", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/sutro-monitor-vs-apera-ph20-plus-k2006/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006-plus-k1766-vs-saltwater-strips/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-vs-colorq-pro-9/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "slug": "cost-to-fill-a-pool-in-savannah-ga",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-savannah-ga/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in savannah ga",
+  "title": "Cost to Fill a Pool in Savannah, GA: Water, Sewer Rates & Truck Math",
+  "seoTitle": "Savannah, GA Pool Fill Cost: Water Rates, Sewer Credit & Trucks",
+  "metaDescription": "Savannah, GA pool fill cost: 15k-20k gal runs $74.25-$99.00 with sewer credit vs $177-$236 billed. Compare 8.5-14.5 GPM hose hours, trucks & calculator.",
+  "excerpt": "Savannah's low base water rates keep pool fills affordable, provided you claim the city's wastewater adjustment and manage an 8.5-month coastal evaporation season. Here is the exact CCF billing breakdown, hose fill schedule, and bulk tanker comparison.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Savannah, GA costs $74.25 with a City of Savannah sewer credit or $177.00 with wastewater charges included ($11.80 per 1,000 gallons combined), while a 20,000-gallon pool runs $99.00 credited versus $236.00 billed. A standard 5/8-inch hose at 8.5 GPM takes 29.4 to 39.2 hours, compared to $710 to $1,065 for 6,500-gallon tanker deliveries.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic coastal Savannah Georgia historic district backyard courtyard shaded by live oaks with Spanish moss, featuring a serene kidney-shaped residential swimming pool filling from a heavy-duty garden hose with a digital flow meter attached to a copper patio spigot, warm golden afternoon sunlight, architectural photography, no text, no words, no logos, no watermarks",
+    "alt": "Kidney-shaped residential swimming pool in Savannah Georgia filling via garden hose under live oak trees"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Savannah Water & Sewer Rate Breakdown by Pool Volume"
+    },
+    {
+      "type": "p",
+      "text": "The City of Savannah meters residential water usage in **CCF (748.052 US gallons per 100 cubic feet)**, charging benchmark rates of **$4.95 per 1,000 gallons ($3.70 per CCF)** for water supply and **$6.85 per 1,000 gallons ($5.12 per CCF)** for wastewater treatment. Combined, an unadjusted pool fill carries an effective rate of **$11.80 per 1,000 gallons ($8.83 per CCF)**."
+    },
+    {
+      "type": "p",
+      "text": "Converting pool dimensions into CCF keeps your utility expectations exact: a 15,000-gallon fill equals **20.05 CCF**, and a 20,000-gallon fill equals **26.74 CCF**. Because Savannah's sewer rate exceeds its water rate by nearly 38%, waiving wastewater fees removes **$102.75** on a 15,000-gallon fill and **$137.00** on a 20,000-gallon fill."
+    },
+    {
+      "type": "table",
+      "caption": "Savannah, GA Pool Fill Cost by Volume (Municipal Hose vs. Sewer Credit vs. Water Truck)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billed Units (CCF)",
+        "Water-Only Cost (With Credit)",
+        "Combined Water + Sewer",
+        "Sewer Credit Savings",
+        "6,500-Gal Truck Equivalent ($355/Load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "$49.50",
+          "$118.00",
+          "$68.50",
+          "2 loads (13,000 gal): $710.00"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "$74.25",
+          "$177.00",
+          "$102.75",
+          "2 loads ($710) + 2,000 gal hose ($9.90-$23.60)"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "$99.00",
+          "$236.00",
+          "$137.00",
+          "3 loads ($1,065) + 500 gal hose ($2.48-$5.90)"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "$123.75",
+          "$295.00",
+          "$171.25",
+          "4 loads (26,000 gal): $1,420.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Seasonal Tier 2 Thresholds in Savannah",
+      "text": "Savannah residential billing applies **Seasonal Tier 2 rates** once total cycle volume crosses the base household threshold. Splitting a 20,000-gallon refill across the turn of a meter-reading cycle or scheduling a **dedicated irrigation/pool submeter** prevents household laundry and shower usage from stacking on top of pool volume in higher tiers."
+    },
+    {
+      "type": "h2",
+      "text": "Claiming Savannah's Pool-Fill Wastewater Adjustment"
+    },
+    {
+      "type": "p",
+      "text": "City of Savannah utility policies allow homeowners to request a wastewater adjustment for documented pool fills so you do not pay sewer treatment fees on water sitting in your backyard. Unlike passive billing rebates, this adjustment requires proactive notice and reliable volume proof."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "City of Savannah Notice Rule",
+      "text": "Notify City of Savannah Utility Billing prior to or immediately around your fill date, and record exact **before-and-after meter readings** alongside your pool's calculated gallonage (length x width x avg depth x **7.48052** for rectangular shells)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Notify Utility Customer Service Before Filling",
+          "text": "Call or submit your Savannah utility notice with your account number and target fill window so customer service notes the one-time volume spike on your meter."
+        },
+        {
+          "name": "Measure Flow at the Hose Bibb or Street Meter",
+          "text": "Attach a **RESTMO Brass Water Flow Meter** directly to the 3/4-inch GHT spigot or strap a **Flume 2 Smart Home Water Monitor** onto your street register to log total gallons down to **0.01 gal/min**."
+        },
+        {
+          "name": "Automate Shutoff to Guard Against Overflow",
+          "text": "Program an **Orbit B-hyve XD Smart Hose Watering Timer** for your estimated fill duration so high coastal water tables or overnight pressure surges never overtop the coping."
+        },
+        {
+          "name": "Submit Ending Meter Evidence",
+          "text": "Capture a time-stamped photo of the ending street meter dial and submit your completed adjustment documentation for the wastewater credit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Speed, Dual Spigots & Coastal Well Rest Cycles"
+    },
+    {
+      "type": "p",
+      "text": "In Savannah's historic Ardsley Park, Isle of Hope, and Skidaway Island neighborhoods, outdoor hose bibs often sit far from the pool pad. A **100-foot 1/2-inch hose** drops delivery to **5.5 GPM**, stretching a 15,000-gallon fill to **45.5 hours**—nearly two full days. Upgrading to a short **3/4-inch contractor hose at 14.5 GPM** trims that same 15,000-gallon fill to **17.2 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Savannah Pool Fill Hours by Supply Hose Diameter & Private Well Cycle",
+      "headers": [
+        "Supply Configuration",
+        "Flow Rate (GPM)",
+        "10,000 Gal Time",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "25,000 Gal Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or Long 100ft Run",
+          "5.5 GPM",
+          "30.3 hr",
+          "45.5 hr",
+          "60.6 hr",
+          "75.8 hr"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hr",
+          "29.4 hr",
+          "39.2 hr",
+          "49.0 hr"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest avg)",
+          "9.0 GPM",
+          "18.5 hr",
+          "27.8 hr",
+          "37.0 hr",
+          "46.3 hr"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hr",
+          "17.2 hr",
+          "23.0 hr",
+          "28.7 hr"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hr",
+          "12.5 hr",
+          "16.7 hr",
+          "20.8 hr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Homeowners on unincorporated Chatham County **shallow or deep private wells** bypass municipal billing completely, paying roughly **$0.25 per 1,000 gallons** for pump electricity (**1.45 kWh/1,000 gal** at **$0.17/kWh**, or **$5.00** total for 20,000 gallons). To avoid thermal overload or drawing coastal iron/sediment into your plaster, cycle well fills at **45 minutes running / 25 minutes recovery rest**, averaging **9.0 GPM** over **27.8 hours** for 15,000 gallons."
+    },
+    {
+      "type": "h2",
+      "text": "Savannah Hose Fill vs. 6,500-Gallon Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Bulk pool water trucks in coastal Georgia average **$355 per 6,500-gallon load** (**$54.62 per 1,000 gallons**), unloading in about **45 minutes per truck**. Compared against Savannah's **$4.95/1,000 gal** water-only rate or **$11.80/1,000 gal** combined rate, hose filling wins easily on price:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Full 15,000-gal fill cost comparison:** Municipal hose with sewer credit is **$74.25** (**$177.00** without credit) versus **$710.00** for two 6,500-gal truckloads plus **$9.90-$23.60** to hose-fill the final 2,000 gallons.",
+        "**Full 20,000-gal fill cost comparison:** Municipal hose with sewer credit is **$99.00** (**$236.00** without credit) versus **$1,065.00** for three truckloads (19,500 gallons in ~2.25 hours) plus **$2.48-$5.90** for the remaining 500 gallons.",
+        "**When a Savannah tanker still makes sense:** If your home runs on a low-yield coastal well prone to iron staining or high hardness, trucking in balanced municipal water eliminates metal sequestration headaches and finishes a fresh vinyl-liner seating in under two hours."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Savannah's 8.5-Month Evaporation Loss & Seasonal Operating Math"
+    },
+    {
+      "type": "p",
+      "text": "Savannah's long **8.5-month swim season** (~36.8 weeks from mid-March through November) combined with warm Atlantic breezes produces **1.50 inches of weekly evaporation**. Across a 16-by-32-foot pool (**512 sq ft**), that steals **479 gallons every week**—totaling **17,621 gallons per season**, or **$87.22** at water-only rates and **$207.92** if sewer charges apply to ongoing top-offs."
+    },
+    {
+      "type": "p",
+      "text": "Covering the water overnight with a solar cover trims evaporation by **78%**, holding back **373 gallons per week** (**13,744 gallons per season**) and saving **$68.03 to $162.18** annually in make-up water alone. Pair that with a variable-speed pump (**135 kWh/month** or **$22.95/mo** vs. **420 kWh/month** or **$71.40/mo** on a single-speed motor at $0.17/kWh), **$145** base startup chemicals for 15,000 gallons, and **$68/month** DIY chemical maintenance (**$48/mo** amortized salt cell or **$215/mo** pro weekly service) to keep seasonal operating costs predictable."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Metering, Shutoff & Fresh-Fill Test Hardware"
+    },
+    {
+      "type": "p",
+      "text": "To document Savannah's wastewater credit, guard against overflows, and dial in chlorine and calcium hardness after a fresh fill, use hardware built for US 3/4-inch garden hose threads and municipal meters:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter:** Solid **3/4-inch GHT brass** swivel meter rated at **+/- 5% accuracy (0.3-12 GPM)** with **IPX6 waterproofing**, logging cumulative gallons up to 99,999 gal for utility adjustment claims.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer:** App-controlled **3/4-inch GHT** timer with **Wi-Fi Hub** and **1-minute to 24-hour cycle control**, ideal for unattended top-offs or well pump rest cycles.",
+        "**Flume 2 Smart Home Water Monitor:** Clips onto your municipal water meter via a **magnetic meter strap** with **0.01 gal/min sensitivity**, separating routine evaporation refills from underground pool pipe leaks.",
+        "**Taylor K-2006C Complete FAS-DPD Test Kit:** Large **2 oz reagent bottles** using **FAS-DPD drop titration (0.2 or 0.5 ppm FC)** to balance Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA immediately after fill."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to model your Savannah pool's exact shape, seasonal Tier 2 water cost, and fill duration? Run the numbers in our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), compare tanker speed in the [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/), or estimate annual upkeep with the [Seasonal Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Savannah, GA?",
+      "a": "At Savannah's benchmark rates of $4.95 per 1,000 gallons for water and $6.85 per 1,000 gallons for sewer (billed per 748-gallon CCF), a 15,000-gallon fill (20.05 CCF) costs $177.00 with sewer billed or $74.25 after applying a City of Savannah pool-fill wastewater adjustment."
+    },
+    {
+      "q": "Does Savannah offer a sewer credit for filling a swimming pool?",
+      "a": "Yes. The City of Savannah grants a pool-fill wastewater adjustment when homeowners provide utility notice and document the fill volume with before-and-after meter readings. On a 20,000-gallon pool, that adjustment saves $137.00 on your sewer bill."
+    },
+    {
+      "q": "How long does a garden hose take to fill a 20,000-gallon pool in Savannah?",
+      "a": "At 8.5 GPM through a standard 5/8-inch garden hose, filling 20,000 gallons takes 39.2 hours. Switching to a 3/4-inch contractor hose at 14.5 GPM cuts the job to 23.0 hours, and combining two spigots at 20.0 GPM finishes in 16.7 hours."
+    },
+    {
+      "q": "How much water does a Savannah pool lose to coastal heat and wind each summer?",
+      "a": "Over Savannah's 8.5-month swim season, pools average 1.50 inches of evaporation per week—about 479 gallons weekly or 17,621 gallons per season on a 16-by-32-foot (512 sq ft) pool. Using a solar cover cuts that evaporation loss by 78%, saving 373 gallons every week."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-augusta-ga/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-charlotte-nc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-atlanta-ga/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

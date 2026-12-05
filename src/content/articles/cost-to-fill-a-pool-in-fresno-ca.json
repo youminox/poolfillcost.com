@@ -1,0 +1,188 @@
+{
+  "slug": "cost-to-fill-a-pool-in-fresno-ca",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fresno-ca/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in fresno ca",
+  "title": "Cost to Fill a Pool in Fresno, CA: CCF Tiers & Watering-Day Rules",
+  "seoTitle": "Fresno, CA Pool Fill Cost: CCF Rates, Conservation Tiers & Time",
+  "metaDescription": "Fresno, CA pool fills cost $174.00 for 15,000 gal or $232.00 for 20,000 gal ($11.60/1k combined), or 17.2 hrs at 14.5 GPM. Plan your fill in our calculator.",
+  "excerpt": "Filling a 15,000-gallon (20.05 CCF) pool in Fresno, CA runs $174.00 at combined municipal rates ($11.60 per 1,000 gal), while a 20,000-gallon fill totals $232.00 before conservation tier surcharges over 20 CCF. Learn how Stage 3 watering rules, hose GPM speeds, and Central Valley evaporation shape your true annual cost.",
+  "quickAnswer": "A 15,000-gallon (20.05 CCF) pool fill in Fresno, CA costs $174.00 ($93.75 water + $80.25 sewer at $11.60 per 1,000 gal combined), and a 20,000-gallon (26.74 CCF) fill costs $232.00 before tiered over-20-CCF pricing. Filling 15,000 gallons takes 29.4 hours at 8.5 GPM (17.2 hours at 14.5 GPM), whereas three 6,500-gallon water trucks average $1,245.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic summer daylight shot of a Fresno, California Central Valley backyard concrete swimming pool with stamped concrete decking, stucco patio wall, and a brass digital water flow meter attached inline to a 3/4-inch garden hose resting cleanly on a submerged pool step, zero text or logos.",
+    "alt": "Fresno Central Valley backyard concrete pool filling with a metered 3/4-inch garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Fresno Water & Sewer Rates: The 20-CCF Conservation Line"
+    },
+    {
+      "type": "p",
+      "text": "The City of Fresno meters residential water and sewer in **CCF** (`748.052 gallons` per 100 cubic feet). On a per-thousand-gallon basis, Fresno's benchmark is **$6.25 per 1,000 gallons** (`$4.68/CCF`) for water and **$5.35 per 1,000 gallons** (`$4.00/CCF`) for wastewater, making the combined rate **$11.60 per 1,000 gallons** (`$8.68/CCF`)."
+    },
+    {
+      "type": "p",
+      "text": "That places a **15,000-gallon (20.05 CCF)** pool fill at **$174.00** (`$93.75` water + `$80.25` sewer) and a **20,000-gallon (26.74 CCF)** fill at **$232.00** (`$125.00` water + `$107.00` sewer). Note two local rules (`sewerPoolCreditAvailable: false`): Fresno provides **no automatic sewer rebate** for standard pool fills, and **tiered conservation pricing kicks in above 20 CCF** (`14,961 gallons`). Because a 15,000-gallon fill lands right on that 20 CCF line—and a 20,000-gallon fill pushes **6.69 CCF** past it before counting indoor household water—single-cycle fills face conservation surcharges unless split across billing dates."
+    },
+    {
+      "type": "table",
+      "caption": "Fresno, CA Pool Fill Cost Breakdown: Municipal Hose vs. Water Truck",
+      "headers": [
+        "Pool Volume",
+        "Fresno Units (CCF)",
+        "Water ($6.25/1k)",
+        "Sewer ($5.35/1k)",
+        "Combined Hose Total",
+        "Water Truck (Avg $415/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$62.50", "$53.50", "$116.00", "$830.00 (2 loads)", "$455.60"],
+        ["15,000 gal", "20.05 CCF", "$93.75", "$80.25", "$174.00", "$1,245.00 (3 loads)", "$513.60"],
+        ["20,000 gal", "26.74 CCF", "$125.00", "$107.00", "$232.00", "$1,660.00 (4 loads)", "$571.60"],
+        ["25,000 gal", "33.42 CCF", "$156.25", "$133.75", "$290.00", "$1,660.00 (4 loads)", "$629.60"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Fresno Stage 3 Watering Days & 20-CCF Tier Alert",
+      "text": "Fresno enforces strict outdoor watering-day restrictions during Stage 3 conservation periods and raises commodity rates over 20 CCF. Avoid filling during restricted daytime hours, verify current municipal exceptions for new plaster startups, and split 20,000-gallon refills across two meter cycles whenever possible."
+    },
+    {
+      "type": "h2",
+      "text": "Pool Gallonage Math for Fresno Backyards"
+    },
+    {
+      "type": "p",
+      "text": "Because 20 CCF equals **14,961 gallons**, knowing your pool's true gallonage within a few hundred gallons determines whether you stay inside base tiers. Measure interior walls and average water depth (`(Shallow ft + Deep ft) / 2`) to mid-skimmer, then multiply by the shape factor:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-shape, or spa:** `Length x Width x Avg Depth x 7.48052` (a 15x30 ft pool at 4.45 ft average depth equals 15,000 gal or 20.05 CCF).",
+        "**Kidney or freeform pool:** `Length x Width x Avg Depth x 6.73247`.",
+        "**Oval pool:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round above-ground pool:** `Diameter^2 x Avg Depth x 5.87519`."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Flow Rates & Overnight Fill Windows"
+    },
+    {
+      "type": "p",
+      "text": "To fit a multi-hour fill inside Fresno's cooler overnight watering windows, hose diameter matters. A standard **5/8-inch hose at 45 PSI (8.5 GPM)** takes **29.4 hours** for 15,000 gallons and **39.2 hours** for 20,000 gallons. Upgrading to a **3/4-inch high-flow contractor hose (14.5 GPM)** cuts 15,000 gallons to **17.2 hours**, while dual spigots (**20.0 GPM**) finish in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Fresno Pool Fill Time by Hose Configuration & Well Pump",
+      "headers": [
+        "Supply Configuration",
+        "Flow Rate (GPM)",
+        "10,000 gal",
+        "15,000 gal",
+        "20,000 gal"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "30.3 hrs", "45.5 hrs", "60.6 hrs"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "19.6 hrs", "29.4 hrs", "39.2 hrs"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "11.5 hrs", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots (Two Hoses Combined)", "20.0 GPM", "8.3 hrs", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "18.5 hrs", "27.8 hrs", "37.0 hrs"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "County properties around Clovis, Sanger, and rural Fresno on **private wells** spend roughly **$0.25 per 1,000 gallons** in pump electricity (`1.45 kWh/1,000 gal` at `$0.17/kWh`), or **$3.75** for 15,000 gallons. Program a **45-minute run / 25-minute recovery rest** cycle to prevent pump overheating during long fills."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. Bulk Water Trucks in Fresno"
+    },
+    {
+      "type": "p",
+      "text": "Bulk water deliveries in the Fresno area average **$415 per 6,500-gallon load**, unloading in **45 minutes** per truck. Three loads for 15,000 gallons total **$1,245.00**, and four loads for 20,000 gallons run **$1,660.00**—over **7.1x the municipal combined cost** (`$174.00` / `$232.00`)."
+    },
+    {
+      "type": "p",
+      "text": "A **hybrid fill** (`$513.60` for 15,000 gal) uses one 6,500-gallon tanker ($415) to cover fresh gunite or plaster bowls quickly without violating heat-of-day curing limits, then finishes the remaining 8,500 gallons via metered hose overnight."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "San Joaquin Valley Heat: 22,198 Gal/Season Evaporation",
+      "text": "Across Fresno's 8.5-month swim season, hot valley afternoons evaporate 2.15 inches/week—603 gallons weekly or 22,198 gallons/season ($257.49 combined / $138.74 water-only) on an uncovered 450 sq ft pool. A solar cover cuts evaporation by 78%, saving 17,314 gallons ($200.84/year) and keeping stabilizer levels steady."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Fresno Pool Fill & Chemistry Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Stage 3 Rules and Meter Read Dates",
+          "text": "Confirm City of Fresno watering-day schedules and time your fill across two billing periods so monthly CCF stays close to or below the 20 CCF threshold."
+        },
+        {
+          "name": "Meter Gallons Directly at the Spigot",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) onto the hose bibb to track exact gallon totals and verify hose GPM."
+        },
+        {
+          "name": "Schedule Overnight Auto-Shutoffs",
+          "text": "Use an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) to run high-flow overnight fills or automated 45-min/25-min well recovery cycles."
+        },
+        {
+          "name": "Catch Evaporation vs. Underground Leaks",
+          "text": "Strap a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) onto your water meter to tell normal 603 gal/week valley evaporation apart from skimmer or main-drain leaks."
+        },
+        {
+          "name": "Test Valley Tap Water Before Dosing",
+          "text": "Run a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) baseline on pH, Alkalinity, Calcium Hardness, and Free Chlorine before adding ~$145 in startup chemicals."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Fresno pool volume in CCF, compare hose vs. water truck pricing, and estimate your annual San Joaquin Valley evaporation savings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Fresno give a sewer credit for filling a swimming pool?",
+      "a": "No. Fresno does not offer an automatic sewer rebate for standard pool fills, so both water ($6.25/1,000 gal) and sewer ($5.35/1,000 gal) apply on metered accounts, totaling $174.00 for 15,000 gallons or $232.00 for 20,000 gallons."
+    },
+    {
+      "q": "What happens when a Fresno pool fill crosses 20 CCF?",
+      "a": "Twenty CCF equals 14,961 gallons. Because Fresno applies tiered conservation pricing over 20 CCF, filling a 15,000- or 20,000-gallon pool in a single billing cycle pushes your total household usage into higher per-CCF rate blocks."
+    },
+    {
+      "q": "How long does it take to fill a 15,000-gallon pool in Fresno?",
+      "a": "A 5/8-inch garden hose at 8.5 GPM requires 29.4 hours, whereas a 3/4-inch contractor hose at 14.5 GPM finishes in 17.2 hours. Running dual spigots at 20.0 GPM combined fills 15,000 gallons in 12.5 hours."
+    },
+    {
+      "q": "How much water does a Fresno pool lose to evaporation every summer?",
+      "a": "Over Fresno's 8.5-month swim season at 2.15 inches of weekly evaporation, an uncovered 450 sq ft pool loses 603 gallons per week, or 22,198 gallons annually ($257.49 combined). A solar cover reduces evaporation by 78%, saving 17,314 gallons and $200.84 per year."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-bakersfield-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-riverside-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-sacramento-ca/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

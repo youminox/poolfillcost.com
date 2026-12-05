@@ -1,0 +1,57 @@
+{
+  "slug": "pleatco-purestart-vs-culator-metal-prefilter",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/pleatco-purestart-vs-culator-metal-prefilter/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "pleatco purestart vs culator metal prefilter",
+  "title": "Pleatco PureStart vs. CuLator Metal-Removing Pre-Filter: Iron, Copper, and Capacity Compared",
+  "seoTitle": "Pleatco PureStart vs CuLator Metal Pre-Filter for Pool Fills",
+  "metaDescription": "PureStart (40,000 gal, carbon + KDF) vs CuLator (20,000 gal, metal-binding resin) for well or copper-main pool fills. Capacity per fill math. Run your numbers.",
+  "excerpt": "A pool fill with dissolved iron or copper can leave brown, green, or blue-gray stains within days. This comparison shows when the CuLator's metal-binding resin beats the PureStart's carbon plus KDF blend and how many gallons each can actually treat.",
+  "quickAnswer": "The CuLator uses metal-binding resin rated for up to 20,000 gallons and targets dissolved copper, iron, and manganese, while the Pleatco PureStart uses carbon plus KDF and is rated up to 40,000 gallons. A 20,000-gallon pool consumes the CuLator's full rating in one fill, so use it for high-iron wells and plan for a spare, while the PureStart covers two such fills on typical municipal water.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a rust-tinted well-water stream from a green garden hose running through a compact inline resin filter cartridge into a clear aqua in-ground swimming pool, a plaster pool wall with faint orange iron staining at the waterline in the background, overhead camera angle at midday, natural sunlight, no text, no logos, no watermarks",
+    "alt": "Inline metal-removing hose filter feeding well water into a backyard pool with slight rust tint on the plaster waterline"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why metals matter during a pool fill" },
+    { "type": "p", "text": "Dissolved iron and copper do not look like problems in a glass of water. They become problems when chlorine oxidizes them. Iron turns into rust-colored particles, and copper plates onto plaster as blue-green stains. On a 20,000-gallon pool, even 0.5 ppm of iron is about 38 grams of metal sitting in the water (20,000 gal x 3.785 L x 0.5 mg/L), enough to discolor surfaces after shocking." },
+    { "type": "p", "text": "Metal control is cheaper before the water enters the pool than after. Sequestrants can hold metals in solution for weeks, but they must be re-dosed and they interfere with chlorine demand. A pre-filter at the hose end removes some of the load before it reaches the pool." },
+    { "type": "h2", "text": "Spec comparison" },
+    { "type": "table", "caption": "PureStart vs. CuLator listing specs", "headers": ["Spec", "Pleatco PureStart", "CuLator Metal Eliminator"], "rows": [["Thread", "3/4\" GHT inline", "3/4\" GHT inline"], ["Rated capacity", "Up to 40,000 gal", "Up to 20,000 gal"], ["Media", "Carbon + KDF", "Metal-binding resin"], ["Best use", "Fresh fills and well water", "High-iron well water fills"], ["20,000-gal fills per unit (rated)", "2.0", "1.0"], ["Typical high-iron derating (50%)", "1.0 fill", "0.5 fill"]] },
+    { "type": "p", "text": "The derating row is our planning assumption, not a manufacturer claim. Metal loading consumes resin capacity faster than ordinary chlorine or sediment loading, so a 20,000-gallon rating on clean water may be half that with 1 to 2 ppm iron. If your well water leaves orange stains in sinks or toilets, assume you are in that category." },
+    { "type": "h2", "text": "Matching the filter to your water source" },
+    { "type": "p", "text": "Start with a water test. A lab test or reliable test strips will give iron, copper, manganese, hardness, and pH. For wells, test the water at the hose bib after the pressure tank, not at the wellhead." },
+    { "type": "ul", "items": ["Under 0.3 ppm iron and no copper issue: PureStart carbon plus KDF is typically adequate and gives more capacity per cartridge.", "0.3 to 1.0 ppm iron or any measurable manganese: CuLator's metal-binding resin is the more targeted pick.", "Older copper municipal mains or new copper plumbing with acidic water: CuLator, plus check pH and aim for 7.4 to 7.6 afterward.", "Chloramine-treated city water with no metals concern: neither is ideal; consider the Boogie Blue Plus instead.", "Over 2 ppm iron: a whole-house iron filter or a hauled water truck load is more economical than a series of cartridges."] },
+    { "type": "h2", "text": "Cost math: cartridges versus water truck versus doing nothing" },
+    { "type": "p", "text": "Take a 20,000-gallon fill on a well. The well pump costs about $0.25 per 1,000 gallons in electricity at 1.45 kWh per 1,000 gallons and $0.17 per kWh, which is $5.00 for the whole fill. Flow averages 9 GPM with rest cycles, so the fill takes 37 hours; the recommended pump cycle is 45 minutes of running and 25 minutes of rest." },
+    { "type": "table", "caption": "20,000-gal fill comparison for a high-iron well (planning estimates)", "headers": ["Option", "Time", "Water or power cost", "Metal outcome"], "rows": [["Well + hose, no filter", "37.0 hr at 9 GPM", "$5.00 pump power", "Iron and copper pass into the pool"], ["Well + PureStart", "about 37 to 40 hr", "$5.00 pump power + cartridge", "Partial metal reduction"], ["Well + CuLator, 2 cartridges", "about 37 to 40 hr", "$5.00 pump power + 2 cartridges", "Stronger metal binding, capacity limited"], ["Water truck, 3 loads at $385 average", "about 2.3 hr unloading", "$1,155", "Municipal-quality water, metals depend on source"]] },
+    { "type": "p", "text": "The truck figure puts the cartridge decision in perspective. Even with two resin cartridges, the well fill costs a small fraction of $1,155, which is why metal filters are popular with well owners, provided they do not slow the fill so much that the well pump runs past its duty cycle." },
+    { "type": "callout", "variant": "warning", "title": "Respect the well pump duty cycle", "text": "Follow the 45-minute run and 25-minute rest pattern. A filter that restricts flow can cause the pump to short cycle, which wears the pressure switch. If the well drops pressure, pause rather than push." },
+    { "type": "h2", "text": "How to verify the filter is working" },
+    { "type": "p", "text": "Do not trust the cartridge rating alone. Test water out of the hose after 10 minutes of flow, then again at the halfway mark of the fill. If iron or copper readings climb back toward the source level, the media is exhausted and the cartridge needs replacement." },
+    { "type": "steps", "items": [{ "name": "Test the source", "text": "Record iron, copper, manganese, pH, and hardness at the hose bib." }, { "name": "Calculate gallons", "text": "Multiply pool length x width x average depth x 7.48 to find fill gallons." }, { "name": "Install the cartridge", "text": "Thread it on after a sediment screen, flow arrow pointing toward the pool." }, { "name": "Test at 10 minutes", "text": "Sample the outlet and compare to your source test." }, { "name": "Replace at the halfway mark if readings rebound", "text": "Swap in a fresh cartridge when metal readings climb, then continue the fill." }] },
+    { "type": "callout", "variant": "tip", "title": "Add a sequestrant after the fill", "text": "Even with a pre-filter, some pool owners add a metal sequestrant dose after filling to buy margin before the first shock. Follow label dosing and retest after 24 hours." },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "Pick the CuLator when metals are the problem and you can accept a smaller 20,000-gallon rating, buying a spare cartridge if your pool is that size or larger. Pick the PureStart when your water is mostly municipal, your metals are modest, and the 40,000-gallon rating gives you more headroom for two fills or frequent top-offs. Both fit 3/4\" GHT hoses, so the decision is about chemistry, not plumbing." },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare a filtered well or hose fill against a 6,500-gallon truck delivery for your pool." }
+  ],
+  "faqs": [
+    { "q": "How much iron can a pool handle before stains appear?", "a": "Staining depends on pH, chlorine level, and surfaces, but readings above about 0.2 to 0.3 ppm iron are a common stain threshold once chlorine oxidizes the metal. For a 20,000-gallon pool, each 0.1 ppm is about 7.6 grams of iron, so small differences add up." },
+    { "q": "Is the CuLator's 20,000-gallon rating enough for my pool?", "a": "For a 20,000-gallon pool, it is exactly one fill on paper, and less on high-iron water. Plan on a second cartridge or on replacing it halfway through if metal readings rebound. For pools under 10,000 gallons, one cartridge may cover the fill and a top-off or two." },
+    { "q": "Can I use both filters in series?", "a": "In principle yes, but the restriction adds up and may drop you from 14.5 GPM to under 10 GPM, stretching a 20,000-gallon fill to 33 hours or more. If you need to stack them, put the metal resin first and measure GPM with a bucket." },
+    { "q": "What does well pumping cost for a pool fill?", "a": "Our benchmark is 1.45 kWh per 1,000 gallons at $0.17 per kWh, about $0.25 per 1,000 gallons. A 20,000-gallon fill costs roughly $5 in pump electricity, but the well may need rest cycles of about 25 minutes after each 45 minutes of running, which stretches the fill to a day and a half." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/boogie-blue-plus-vs-camco-tastepure-hose-filter/",
+    "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-3-4-vs-continental-rubber-3-4-hose/",
+    "/hose-pre-filters-hoses-and-draining-pumps/pleatco-purestart-vs-boogie-blue-plus-hose-filter/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

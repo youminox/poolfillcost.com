@@ -1,0 +1,53 @@
+{
+  "slug": "best-high-capacity-kdf-filters-for-city-chloramines",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/best-high-capacity-kdf-filters-for-city-chloramines/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best kdf carbon hose filter chloramines pool",
+  "title": "Best KDF/Carbon Hose Filters for Stripping City Chloramines Before a Pool Fill",
+  "seoTitle": "KDF/Carbon Hose Filters for City Chloramines: Capacity & Flow Math",
+  "metaDescription": "KDF carbon hose filters for chloramines: match 40,000-45,000 gal capacity to a 15,000 gal fill at 14.5 GPM. Compare four filters, then use the calculator.",
+  "excerpt": "Chloramine is why city tap water eats through your first week of chlorine. This guide shows how much a KDF/carbon hose filter can treat, at what flow, and what it saves.",
+  "quickAnswer": "Most US utilities disinfect with chloramine at roughly 1 to 4 ppm, and a KDF-55 plus catalytic carbon hose filter rated for 40,000 to 45,000 gallons can treat a 15,000-gallon fill at 14.5 GPM in about 17 hours. Expect partial rather than total chloramine removal at high flow, so verify with a Taylor FAS-DPD test.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a blue and black inline carbon KDF hose filter connected between a brass outdoor spigot and a green garden hose, hose running to a backyard swimming pool filling in the background, soft morning light, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Inline KDF and carbon hose filter attached to an outdoor spigot feeding a green hose toward a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why chloramine matters for a pool fill" },
+    { "type": "p", "text": "Free chlorine is hypochlorous acid, which oxidizes algae in minutes. Chloramine, which is chlorine bonded to ammonia, is a weak oxidizer by design, so it persists through miles of distribution pipe. Utilities typically target 2 to 4 ppm total chlorine at the tap. When you fill a pool with that water, the chloramine becomes part of your combined chlorine reading, and it consumes sanitizer without killing much. A 15,000-gallon pool filled with 3 ppm chloramine tap water carries about 0.38 pounds of chloramine-equivalent chlorine (15,000 x 8.34 x 3 / 1,000,000)." },
+    { "type": "p", "text": "That is a small mass, but it affects the startup: your first shock dose is consumed oxidizing the ammonia fraction, and your Taylor FAS-DPD test will read combined chlorine until it is broken. Removing it at the hose is easier than chasing it later." },
+    { "type": "h2", "text": "How KDF-55 and catalytic carbon work together" },
+    { "type": "ul", "items": ["KDF-55 is a copper-zinc alloy that converts free chlorine to chloride through a redox reaction and inhibits bacterial growth in the cartridge.", "Catalytic carbon is treated activated carbon with a more active surface, and it is the media that actually breaks the chloramine bond. Standard granular carbon is weaker against chloramine.", "Contact time is the limiting variable. Chloramine removal depends on how many seconds the water spends in the media, so a high-flow filter that passes 14.5 GPM removes less than the same unit at 4 GPM.", "Cartridges rated in gallons assume typical chlorine, not chloramine. Chloramine consumes the media faster, so derate the label by 30 to 50 percent when your tap runs 3 ppm or more."] },
+    { "type": "h2", "text": "Capacity math: how many fills does one cartridge handle" },
+    { "type": "table", "caption": "Cartridge life and fill time at rated capacity (assumes 40 percent derating for chloramine; flows from hose presets)", "headers": ["Filter", "Rated gal", "Derated gal", "Fills of 15,000 gal", "Fill hours at 8.5 GPM", "Fill hours at 14.5 GPM"], "rows": [["Pleatco PureStart (carbon + KDF)", "40,000", "24,000", "1.6", "29.4", "17.2"], ["Boogie Blue Plus (KDF-55 + carbon)", "45,000", "27,000", "1.8", "29.4", "17.2"], ["CuLator metal eliminator", "20,000", "n/a (metal resin)", "Metals, not chloramine", "29.4", "17.2"], ["Camco TastePURE 2-pack", "Seasonal top-off", "n/a", "Top-offs only", "n/a", "n/a"]] },
+    { "type": "p", "text": "The table shows that a single cartridge handles about one full fill of a 15,000-gallon pool with derating, and that fill hours depend only on the spigot. A filter cannot make a hose faster. At best it keeps flow near what the hose can already deliver." },
+    { "type": "h2", "text": "Does it pay off? A cost comparison" },
+    { "type": "p", "text": "A 15,000-gallon fill is 20.05 CCF. At $5.00 per 1,000 gallons, the water costs $75. The downside of chloramine is not the water bill. It is the extra chlorine and time required at startup. If chloramine adds 0.38 pounds of demand, and 10 percent liquid chlorine costs about $4 per gallon at roughly 1.25 pounds of available chlorine per gallon, the direct chemical cost is about $1.20. That is small. The real argument for filtering is the speed of getting to a stable free chlorine reading, and avoiding combined chlorine and mild odor in the first week." },
+    { "type": "callout", "variant": "benchmark", "title": "Honest benchmark", "text": "For a standard city fill, a KDF/carbon filter saves under $5 in chemicals and some testing time. It pays off most when your fill water also has copper or iron, or when you refill a plaster pool that is sensitive to staining, or when you fill a spa where odor matters." },
+    { "type": "h2", "text": "How to choose between the four filters" },
+    { "type": "ul", "items": ["Pleatco PureStart: 3/4-inch GHT inline, carbon + KDF, rated up to 40,000 gallons. A balanced choice for a pool fill with mixed chlorine, sediment, and metals.", "Boogie Blue Plus: 3/4-inch GHT high-flow, KDF-55 + carbon, rated 45,000 gallons. The strongest capacity of the four for chloramine and the one designed for 3/4-inch hoses.", "CuLator: 3/4-inch GHT inline, metal-binding resin, up to 20,000 gallons. This is a metals tool for wells, not a chloramine tool.", "Camco TastePURE 2-pack: 3/4-inch GHT, GAC + KDF, for seasonal top-offs. Cheap enough to replace often on spas and small pools."] },
+    { "type": "callout", "variant": "warning", "title": "Do not run hot water or freezing water through it", "text": "KDF/carbon housings are plastic and rated for cold water only, often around 40 to 100 degrees Fahrenheit. A hose lying in 110 degree Arizona sun can deliver 120 degree water at the first gallons. Drain the hose before connecting, and store the filter indoors in freezing weather." },
+    { "type": "h2", "text": "How to install and verify" },
+    { "type": "steps", "items": [ { "name": "Measure the baseline", "text": "Test total and free chlorine at the spigot with a Taylor FAS-DPD kit. Record the total chlorine in ppm." }, { "name": "Flush the cartridge", "text": "Run 2 to 3 minutes of water to a drain to clear carbon fines. Never let carbon dust enter the pool." }, { "name": "Connect at the spigot", "text": "Put the filter at the spigot, not at the pool end, so the housing stays cooler and out of the sun. Use a hose washer on both threads." }, { "name": "Test the outlet", "text": "After 5 minutes of flow, test total chlorine again. A drop from 3 ppm to under 0.5 ppm indicates adequate removal." }, { "name": "Log gallons", "text": "Track the meter reading so you know when you reach about 60 percent of rated capacity and swap the cartridge." } ] },
+    { "type": "cta", "text": "Run the Pool Volume & Fill Cost Calculator with your pool shape and a 14.5 GPM hose to see fill hours and cost, then check the Seasonal Maintenance Estimator for chlorine demand." }
+  ],
+  "faqs": [
+    { "q": "Does a hose filter remove all chloramine?", "a": "Not at high flow. Catalytic carbon needs contact time, so at 14.5 GPM you may remove only a portion. Test with FAS-DPD before and after. A drop from 3 ppm to under 0.5 ppm is a strong result." },
+    { "q": "How many pool fills can one filter handle?", "a": "With a 40,000 to 45,000 gallon rating and a 30 to 50 percent derating for chloramine, expect about 1.6 to 1.8 fills of a 15,000-gallon pool per cartridge." },
+    { "q": "Will a filter slow down my fill?", "a": "It can. A restrictive cartridge on a 5/8-inch hose at 45 PSI may drop flow from 8.5 GPM to around 6, adding hours to a fill. Pick a 3/4-inch high-flow design and check the flow rate with a bucket test." },
+    { "q": "Can I just use sodium thiosulfate or sunlight instead?", "a": "Thiosulfate neutralizes chlorine and chloramine at the cost of the dose, and sunlight breaks free chlorine only, not chloramine. A hose filter is easiest for the fill, and thiosulfate is typically used for discharge water." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-heavy-duty-brass-shutoff-valves-at-pool-end/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-weighted-hose-diffusers-for-vinyl-and-plaster/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-bottom-suction-pumps-to-drain-a-pool-completely/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

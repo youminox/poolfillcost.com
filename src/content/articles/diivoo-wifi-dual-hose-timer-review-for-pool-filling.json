@@ -1,0 +1,196 @@
+{
+  "slug": "diivoo-wifi-dual-hose-timer-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/diivoo-wifi-dual-hose-timer-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "diivoo wi-fi sprinkler timer 2-zone brass inlet pool review",
+  "title": "Diivoo Wi-Fi 2-Zone Brass Inlet Timer: Pool Filling & Top-Off Review",
+  "seoTitle": "Diivoo Wi-Fi 2-Zone Timer Review: Pool Fill GPM, Well Cycles & Shutoff",
+  "metaDescription": "Diivoo Wi-Fi 2-Zone Brass Inlet review for US pools: 8.5–20 GPM dual-hose math, well recovery cycles, overflow prevention & fill cost calculator.",
+  "excerpt": "This technical review evaluates the Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet for residential US pool top-offs, dual-hose fills, and private well duty cycling. Learn how its 3/4-inch GHT brass swivel, 2.4 GHz hub scheduling, and independent zone valves protect your coping, well pump, and municipal water bill.",
+  "quickAnswer": "The Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet handles two independent 3/4-inch GHT lines from one outdoor spigot, making it practical for pairing a dedicated pool fill hose (8.5 GPM on a 5/8-inch line or 14.5 GPM on a 3/4-inch line) with a lawn or patio zone. For a 15,000-gallon pool losing 1 inch per week (roughly 280 gallons on a 15x30 ft surface), a scheduled 33-minute cycle on Zone 1 replaces evaporation without risking an overnight overflow. On private wells, its programmable intervals let you enforce a 45-minute run / 25-minute recovery cycle at roughly $0.25 per 1,000 gallons in pump electricity.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a brass-inlet dual-zone smart hose timer mounted on a brick wall exterior spigot in a sunlit American backyard, two green and black garden hoses connected, clear blue inground swimming pool visible in soft focus background, morning sunlight, crisp architectural photography, no text or logos",
+    "alt": "Dual-zone brass-inlet smart hose timer mounted on an outdoor brick wall spigot with garden hoses leading toward a backyard swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a Dual-Zone Brass Inlet Timer Matters for Pool Hydraulics"
+    },
+    {
+      "type": "p",
+      "text": "Most residential pools share an outdoor hose bibb with turf irrigation, raised beds, or patio washdown lines. Unthreading a pool fill hose every three days wears out plastic female couplings and invites cross-threading. The Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet solves that mechanical bottleneck with a 3/4-inch GHT brass swivel inlet feeding two independently actuated solenoid valves."
+    },
+    {
+      "type": "p",
+      "text": "From a hydraulic standpoint, running a single 5/8-inch standard garden hose at 45 PSI delivers roughly 8.5 GPM (510 gallons per hour), while a 3/4-inch high-flow contractor hose delivers roughly 14.5 GPM (870 gallons per hour). Keep in mind that splitting one residential 1/2-inch or 3/4-inch copper sillcock into two hoses simultaneously does not double your flow—because both zones share the same supply pipe friction loss, running Zone 1 and Zone 2 together typically yields 11 to 13 GPM total rather than 20.0 GPM (which requires two separate spigots). For pool owners, the real advantage of dual zones is keeping Zone 1 permanently dedicated to the pool fill line while Zone 2 handles landscaping on non-overlapping schedules."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Specs & Pool-Filling Benchmark Comparison"
+    },
+    {
+      "type": "p",
+      "text": "Before installing any battery-powered solenoid valve on a multi-hour pool fill, check its thread material, wireless protocol, and shutoff logic. Below is how the Diivoo 2-Zone unit compares against three competing smart hose timers commonly used on US residential pools."
+    },
+    {
+      "type": "table",
+      "caption": "Smart Hose Timer Specifications for Residential Pool Top-Offs & Fills",
+      "headers": [
+        "Model",
+        "Inlet / Thread Type",
+        "Control & Shutoff Method",
+        "Power & Connectivity",
+        "Best Pool Use Case"
+      ],
+      "rows": [
+        [
+          "Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet",
+          "3/4\" GHT Brass Swivel (Dual Outlet)",
+          "Timed Cycles + Rain Delay",
+          "2.4 GHz Wi-Fi Hub + AA Batteries",
+          "Budget smart pool top-offs & yard split"
+        ],
+        [
+          "Orbit B-hyve XD Smart Hose Watering Timer",
+          "3/4\" GHT Brass Swivel (Single)",
+          "1 min to 24 hr Timed Cycles",
+          "2x AA Batteries + Wi-Fi Hub",
+          "Multi-hour timed auto-shutoff"
+        ],
+        [
+          "Orbit B-hyve 2-Zone Smart Hose Timer",
+          "3/4\" GHT Dual Valve",
+          "Independent 2-Zone Schedules",
+          "AA Batteries + Wi-Fi Bridge",
+          "Pool fill + yard on 1 spigot"
+        ],
+        [
+          "LinkTap G2S Wireless Water Timer",
+          "3/4\" GHT + Built-In Flow Meter",
+          "Exact-Gallon Volume & Time Cutoff",
+          "Zigbee Gateway + AA Batteries",
+          "Precision volume shutoff without Wi-Fi drop"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Solenoid Pressure Loss & Minimum Operating PSI",
+      "text": "Diaphragm solenoid valves require positive line pressure (typically 7 to 115 PSI) to snap shut cleanly. If your home runs on a low-pressure rural water system below 25 PSI, or if you split flow across two long 100-foot 1/2-inch hoses (5.5 GPM each), verify that the valve seats completely with zero drip after the app reports 'Closed.'"
+    },
+    {
+      "type": "h2",
+      "text": "Overflow Prevention Math: Turning Minutes into Exact Inches"
+    },
+    {
+      "type": "p",
+      "text": "A forgotten open hose is one of the costliest mistakes in backyard pool ownership. At 8.5 GPM, leaving a hose running for 8 hours overnight dumps 4,080 gallons into the basin—enough to raise a 15x30 ft rectangular pool (450 sq ft surface area) by more than 12 inches, flooding the skimmer throat, saturating deck expansion joints, and washing out $68/month worth of balanced sanitizer and stabilizer."
+    },
+    {
+      "type": "p",
+      "text": "Because the Diivoo 2-Zone timer operates on duration rather than a built-in turbine flow meter, you must convert your pool's surface area into gallons per inch first. Using the standard hydraulic multiplier of 7.48052 gallons per cubic foot, 1 inch of water depth equals 0.6234 gallons per square foot of surface area:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "12x24 ft rectangular pool (288 sq ft): 1 inch = 180 gallons (21 minutes at 8.5 GPM; 12 minutes at 14.5 GPM).",
+        "15x30 ft rectangular pool (450 sq ft): 1 inch = 281 gallons (33 minutes at 8.5 GPM; 19 minutes at 14.5 GPM).",
+        "18x36 ft rectangular pool (648 sq ft): 1 inch = 404 gallons (48 minutes at 8.5 GPM; 28 minutes at 14.5 GPM).",
+        "24 ft round above-ground pool (452 sq ft): 1 inch = 282 gallons (33 minutes at 8.5 GPM; 19 minutes at 14.5 GPM)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you use a solar cover, evaporation drops by roughly 78%, cutting weekly top-offs from 2 inches down to under half an inch. Program Zone 1 for short, repeatable 20-to-35-minute morning windows rather than a single marathon fill, and always verify your municipal bill's billing unit—many US utilities bill in CCF (748.052 gallons per CCF) rather than per 1,000 gallons, and some offer a seasonal sewer-credit meter or pool-fill adjustment if you log your fill volume."
+    },
+    {
+      "type": "h2",
+      "text": "Private Well Duty Cycling & Pump Protection"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners on private wells face a different risk than city-water customers: burning out a submersible well pump during a 10,000-to-20,000-gallon spring fill. Continuous pumping draws down the static water level in the casing and overheats the motor windings. Our benchmark well-pump schedule is 45 minutes ON followed by 25 minutes OFF for aquifer recovery, averaging 9.0 GPM across the full duty cycle."
+    },
+    {
+      "type": "p",
+      "text": "At 1.45 kWh per 1,000 gallons and the US average electricity rate of $0.17/kWh, well water costs roughly $0.25 per 1,000 gallons in power—far cheaper than a 6,500-gallon bulk water truck averaging $385 per load ($295 to $525 depending on haul distance). With the Diivoo 2-Zone app, you can stack multiple non-overlapping 45-minute start times on Zone 1 separated by 25-minute rest gaps, automating an entire weekend fill without babysitting the spigot."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Setup for Safe Pool Top-Offs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush the spigot and install a vacuum breaker",
+          "text": "Run the outdoor faucet for 10 seconds to clear pipe sediment that could jam the solenoid diaphragm. Thread a code-compliant hose-bibb vacuum breaker onto the sillcock before attaching the Diivoo 3/4-inch GHT brass swivel to prevent pool water back-siphonage."
+        },
+        {
+          "name": "Measure actual bucket GPM",
+          "text": "Time how many seconds it takes your Zone 1 hose to fill a 5-gallon bucket. Divide 300 by that second count to get your true site GPM (for example, 35 seconds = 8.6 GPM)."
+        },
+        {
+          "name": "Pair the 2.4 GHz Wi-Fi hub within 50 feet",
+          "text": "Plug the indoor gateway into an outlet on the pool-facing side of the house. Confirm 2.4 GHz Wi-Fi signal strength before mounting fresh alkaline AA batteries inside the timer."
+        },
+        {
+          "name": "Anchor the hose above the waterline",
+          "text": "Clip or weight the discharge end of the Zone 1 hose so it rests 2 inches above the tile line or skimmer throat rather than submerged in chlorinated water, adding a second layer of backflow protection."
+        },
+        {
+          "name": "Set a rain delay and battery alert",
+          "text": "Use the app's rain-delay toggle ahead of summer thunderstorms so you do not pay to pump water you are about to waste to the overflow drain, and swap AA cells every spring opening."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "When to Upgrade to a Flow-Meter Timer",
+      "text": "If you need exact-gallon shutoffs for salt-cell startup dilutions or municipal sewer-credit documentation, consider pairing your setup with the LinkTap G2S Wireless Water Timer, which tracks actual gallons via an integrated flow meter rather than estimating by minutes."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to dial in exact runtimes for your basin? Run your length, width, depth, and hose GPM through our Pool Volume & Fill Cost Calculator or compare hose vs. 6,500-gallon bulk delivery in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I run both zones of the Diivoo 2-Zone timer into my pool at the same time to double fill speed?",
+      "a": "You can attach two hoses to Zone 1 and Zone 2, but sharing a single residential spigot will not double your flow rate. A standard 1/2-inch or 3/4-inch sillcock hits a hydraulic ceiling around 11 to 13 GPM total. To reach 20.0 GPM, you must run two hoses from two separate outdoor spigots fed by different branch lines."
+    },
+    {
+      "q": "How many gallons does 1 inch of evaporation equal in a typical US backyard pool?",
+      "a": "Using 7.48052 gallons per cubic foot, 1 inch of depth equals 0.6234 gallons per square foot of water surface. A 15x30 ft rectangular pool (450 sq ft) loses about 281 gallons per inch, while an 18x36 ft pool (648 sq ft) loses about 404 gallons per inch. At 8.5 GPM, replacing 1 inch takes 33 to 48 minutes."
+    },
+    {
+      "q": "Is the Diivoo timer safe for a private well during a full 15,000-gallon spring fill?",
+      "a": "Yes, provided you program intermittent start times that respect your well's recovery rate. A safe baseline is 45 minutes of pumping followed by 25 minutes of rest, which averages about 9.0 GPM and keeps well-pump electricity near $0.25 per 1,000 gallons at $0.17/kWh."
+    },
+    {
+      "q": "Will a Wi-Fi hose timer fail open if my home router loses power?",
+      "a": "No. Battery-operated latching solenoid valves hold their last mechanical state until commanded otherwise—if power to your router drops while the valve is closed, it stays closed. However, if the valve is open and the AA batteries die completely, it may remain open, which is why fresh alkaline cells and a backup mechanical timer or float leveler are smart safeguards."
+    }
+  ],
+  "amazonProductIds": [
+    "diivoo-wifi-dual-hose-timer",
+    "orbit-bhyve-xd-smart-timer",
+    "orbit-bhyve-2zone-timer",
+    "linktap-g2s-wireless-timer"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-mechanical-shutoff-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/pool-sentry-m3000-leveler-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-timer-review-for-pool-filling/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "how-many-gallons-and-fill-time-12ft-x-26ft-inground-rectangular",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-26ft-inground-rectangular/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 12x26 ft inground pool",
+  "title": "12x26 ft Inground Pool: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "12x26 ft Inground Pool: 10,503 Gallons, Fill Time & Cost",
+  "metaDescription": "A 12x26 ft inground pool (3.5–5.5 ft) holds 10,503 US gallons. Compare 12.1–20.6 hr hose fill times, $55–$165 utility costs, and run our fill calculator.",
+  "excerpt": "A standard 12x26 ft rectangular inground pool with a 3.5 to 5.5 ft slope holds 10,503 US gallons, or 14.04 CCF on a municipal water meter. Learn how hose diameter, dual spigots, sewer-credit metering, and startup chemical dosages shape your total fill time and budget.",
+  "quickAnswer": "A 12x26 ft inground rectangular pool with a 3.5 ft shallow end and 5.5 ft deep end (4.5 ft average depth) holds 10,503 US gallons. Filling it takes 20.6 hours with a standard 5/8-inch garden hose at 8.5 GPM or 12.1 hours with a 3/4-inch high-flow hose at 14.5 GPM, typically adding $55 to $165 to a municipal water bill depending on local tier rates and sewer credits.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a compact 12x26 ft rectangular inground swimming pool in a sunlit American suburban backyard, fresh crystal-clear water filling from a bright green 3/4-inch garden hose resting on travertine coping, brass inline flow meter attached to a brick-wall spigot in the background, late afternoon natural sunlight, crisp reflections, no text or logos",
+    "alt": "12x26 ft rectangular inground swimming pool filling with a high-flow garden hose in a residential US backyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Exact Gallon Math for a 12x26 ft Inground Pool"
+    },
+    {
+      "type": "p",
+      "text": "Rectangular inground pools are straightforward to calculate because their horizontal footprint stays uniform from wall to wall. For a 12x26 ft layout with a 3.5 ft shallow end sloping evenly to a 5.5 ft deep end, you first establish the average depth: (3.5 + 5.5) / 2 = 4.5 ft. Multiplying length by width by average depth yields 12 x 26 x 4.5 = 1,404 cubic feet of water capacity."
+    },
+    {
+      "type": "p",
+      "text": "To convert cubic feet to US liquid gallons, multiply by the hydraulic constant 7.48052 gallons per cubic foot: 1,404 x 7.48052 = 10,502.65, or 10,503 US gallons. On a residential utility bill measured in hundred cubic feet (CCF, where 1 CCF = 748.052 gallons), that full fill registers as 14.04 CCF. Keep in mind that if your pool includes a 6-inch-deep tanning ledge or wide Roman steps, actual water volume may sit 200 to 350 gallons lower than the pure box-slope calculation."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "12x26 ft Hydraulic & Utility Baseline",
+      "text": "Surface area: 312 sq ft | Volume: 1,404 cu ft (10,503 US gal / 14.04 CCF) | Skimmer operating level: ~3 inches below coping | Evaporation loss without a cover: ~35–55 gal/day in peak July sun, cut by 78% with a solar cover."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Time by Flow Rate and Spigot Setup"
+    },
+    {
+      "type": "p",
+      "text": "At just over 10,500 gallons, a 12x26 ft pool sits right at the threshold where hose selection decides whether you finish in a single daylight window or run overnight. Friction loss inside a narrow 1/2-inch hose or a 100-foot coiled run throttles residential 45 PSI spigots down to roughly 5.5 GPM, stretching the fill past 31 hours. Upgrading to a true 3/4-inch internal-diameter contractor hose such as a 50-foot Flexzilla 3/4-inch hybrid polymer hose removes that bottleneck, delivering around 14.5 GPM and trimming fill time by more than 8 hours."
+    },
+    {
+      "type": "table",
+      "caption": "12x26 ft Inground Pool (10,503 Gallons) Fill Time & Delivery Comparison",
+      "headers": [
+        "Fill Method / Hose Setup",
+        "Flow Rate",
+        "Total Fill Time",
+        "Practical Notes"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "31.8 hours",
+          "High friction loss; requires overnight monitoring"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "20.6 hours",
+          "Typical single-spigot residential pace"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg cycle",
+          "24.5 hours",
+          "Includes mandatory recovery pauses to protect pump"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "12.1 hours",
+          "Achievable in one 6 AM–6 PM daytime session"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.8 hours",
+          "Requires two separate outdoor hose bibs"
+        ],
+        [
+          "Bulk Water Truck (6,500 gal/load)",
+          "~145 GPM",
+          "1.6 loads (~73 min)",
+          "2 deliveries or 1 truck + 4,003 gal hose top-off"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Bill, Sewer Credits, and Well vs. Truck Math"
+    },
+    {
+      "type": "p",
+      "text": "Municipal water rates across the United States typically range from $4.00 to $12.00 per 1,000 gallons ($3.00 to $9.00 per CCF) before sewer surcharges. For 10,503 gallons, the potable water portion alone runs $42 to $126. However, if your city ties wastewater billing directly to metered water consumption, an unadjusted sewer charge of $6.00 to $11.00 per 1,000 gallons can double the invoice into the $105 to $240 range."
+    },
+    {
+      "type": "p",
+      "text": "Before turning on the sillcock, call your utility billing office to ask about a one-time summer pool-fill sewer credit or an auxiliary irrigation sub-meter. Many municipalities require documented gallon proof rather than pool dimensions alone. Threading a solid-brass inline flow meter like the RESTMO Brass Water Flow Meter (3/4-inch GHT, +/- 5% accuracy across 0.3–12 GPM) directly onto your spigot records exact totalized gallons on an LCD screen for photo verification."
+    },
+    {
+      "type": "p",
+      "text": "On a private well, electricity is inexpensive—averaging 1.45 kWh per 1,000 gallons at $0.17/kWh, or roughly $0.25 per 1,000 gallons ($2.63 total for 10,503 gallons)—but continuous 20-hour pumping risks overheating submersible motors or drawing down low-yield aquifers. Bulk water hauling avoids well stress and municipal tier spikes: at 6,500 gallons per tanker ($295 low, $385 average, $525 high), a 12x26 ft pool equals 1.6 loads. Ordering one 6,500-gallon tanker ($385 average) and finishing the remaining 4,003 gallons via garden hose is often the cleanest hybrid strategy."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Prevent Overflows and Vinyl/Plaster Damage During Fill",
+      "text": "Never stop a fill halfway on a fresh plaster finish (it leaves a permanent tide ring) and never leave a 12-hour hose run unattended near the skimmer line. Pair an app-controlled Orbit B-hyve XD Smart Hose Watering Timer with your calculated fill duration so the valve shuts off automatically before water tops the tile line."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Fill and Fresh-Water Startup Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush Sediment and Attach Inline Metering",
+          "text": "Run the outdoor spigot for 60 seconds to clear rusty pipe scale, then thread your RESTMO brass flow meter and Orbit B-hyve XD smart timer onto the bib before connecting a 3/4-inch hose."
+        },
+        {
+          "name": "Pad the Hose Nozzle Inside the Deep End",
+          "text": "Wrap the brass hose end in a clean microfiber towel or rest it inside a plastic bucket at the 5.5 ft deep end so high-velocity 14.5 GPM flow never etches fresh plaster or shifts vinyl liner seams."
+        },
+        {
+          "name": "Monitor Mid-Skimmer Target Level",
+          "text": "Set your shutoff timer 1.5 hours shy of the 12.1-hour (3/4-inch) or 20.6-hour (5/8-inch) mark, then manually top off the final 2 inches until water sits squarely at the midpoint of the skimmer throat."
+        },
+        {
+          "name": "Test Baseline Tap Chemistry Immediately",
+          "text": "Once circulation starts, use a Taylor K-2006C FAS-DPD drop-titration test kit to measure pH, Total Alkalinity, and Calcium Hardness before adding sanitizer or stabilizer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Startup Chemical Dosages for 10,503 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Fresh municipal or well water contains zero cyanuric acid (CYA) and zero salt. Using the Taylor K-2006C kit's 0.2/0.5 ppm FAS-DPD precision, balance Total Alkalinity (80–120 ppm) and pH (7.4–7.6) first, then add stabilizer and chlorine. For 10,503 gallons, reaching a baseline 40 ppm CYA level requires roughly 3.5 lbs of granular cyanuric acid dissolved in a skimmer sock."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Cyanuric Acid (CYA) Startup Dose: 3.5 lbs to establish ~40 ppm UV protection for chlorine.",
+        "Saltwater Chlorinator Startup: Seven 40-lb bags (280 lbs total) of 99.8% pure pool salt to reach ~3,200 ppm salinity.",
+        "Initial Free Chlorine Shock (10% Liquid): ~1.0 gallon to hit 10 ppm initial sanitizing demand, or ~0.3 gallons for a 3 ppm daily target.",
+        "Estimated Startup Chemical Budget: ~$100–$120 for chlorine, stabilizer, and acid/bicarb adjustments."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Have slightly different shallow or deep-end depths, or want to plug in your city's exact $/CCF rate? Run your custom numbers in the Pool Volume & Fill Cost Calculator or compare hose vs. tanker pricing in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons are in a 12x26 ft inground pool if the deep end is 6 ft instead of 5.5 ft?",
+      "a": "Increasing the deep end from 5.5 ft to 6.0 ft raises the average depth from 4.5 ft to 4.75 ft (3.5 + 6.0 divided by 2). Multiply 12 x 26 x 4.75 x 7.48052 to get 11,086 US gallons—an extra 583 gallons that adds roughly 40 minutes to a 3/4-inch hose fill."
+    },
+    {
+      "q": "Can I fill a 10,503-gallon pool on a private well without burning out the pump?",
+      "a": "Yes, provided you respect recovery rest cycles. Instead of running the well continuously for 19+ hours, run 45 minutes on and 25 minutes off, which averages roughly 9.0 GPM over a 24.5-hour window and keeps the submersible motor cool while letting the aquifer recharge."
+    },
+    {
+      "q": "Is a water truck worth it for a 10,503-gallon 12x26 ft pool?",
+      "a": "Usually only if you have a low-yield well, strict municipal drought tiers, or a plaster crew requiring an immediate single-day fill. Because 10,503 gallons equals 1.6 tanker loads (6,500 gal each), paying for two full truck deliveries ($590–$1,050) costs significantly more than a $55–$165 municipal hose fill."
+    },
+    {
+      "q": "How much water does a 12x26 ft pool lose to evaporation each week?",
+      "a": "With 312 sq ft of surface area, an uncovered 12x26 ft pool in warm, breezy summer weather loses roughly 1/4 inch per day, or about 48 gallons daily (336 gallons per week). Installing a solar blanket cuts that evaporation loss by up to 78%, saving over 260 gallons a week."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-28ft-inground-rectangular/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-28ft-deep-inground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-24ft-inground-rectangular/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

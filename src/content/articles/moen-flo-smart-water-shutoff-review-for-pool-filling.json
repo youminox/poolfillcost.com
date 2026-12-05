@@ -1,0 +1,174 @@
+{
+  "slug": "moen-flo-smart-water-shutoff-review-for-pool-filling",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/moen-flo-smart-water-shutoff-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "moen flo 3/4-inch smart home water monitor & automatic shutoff pool fill review",
+  "title": "Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff: Pool Fill Review",
+  "seoTitle": "Moen Flo 3/4-Inch Smart Shutoff: Pool Fill Accuracy & GPM Review",
+  "metaDescription": "Moen Flo 3/4-Inch Smart Water Shutoff review for US pool fills: ultrasonic GPM limits, 15,000-gal CCF logging & sewer credit tips. Run our fill calculator.",
+  "excerpt": "Evaluate how the Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff handles multi-hour swimming pool fills, GPM pressure drop, and municipal sewer credit documentation. Learn how to configure its automated shutoff thresholds so a 15,000-gallon fill does not trigger a false emergency valve closure.",
+  "quickAnswer": "The Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff uses an ultrasonic turbine to track whole-house and outdoor spigot volume without mechanical paddle drag, handling standard 8.5 GPM (5/8-inch hose) to 14.5 GPM (3/4-inch hose) pool fills smoothly. Because a 15,000-gallon fill (20.05 CCF) runs 17.2 to 29.4 continuous hours, you must switch the app into Sleep or Manual Override mode to prevent the automatic shutoff valve from tripping mid-fill and to export clean gallon logs for municipal sewer credit claims.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a sleek smart inline ultrasonic water shutoff valve installed on a copper residential main water line in a bright US utility room with a backyard swimming pool visible through a nearby window, crisp natural daylight, sharp focus, zero text or logos",
+    "alt": "Smart inline ultrasonic water shutoff valve mounted on residential copper plumbing near a sunlit backyard pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How the Moen Flo 3/4-Inch Ultrasonic Valve Performs During Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Unlike hose-end impeller meters that spin only at the outdoor bib, the Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff installs directly on your home's 3/4-inch NPT main supply line. Because it relies on ultrasonic acoustic sensing rather than a mechanical turbine wheel in the flow path, it introduces minimal friction loss during long pool fills. On a standard 45 PSI residential line feeding a 5/8-inch garden hose at 8.5 GPM, the internal bore sustains steady flow without throttling your spigot."
+    },
+    {
+      "type": "p",
+      "text": "Where homeowners run into trouble is not hydraulic restriction—it is the built-in leak-prevention algorithm. A typical 15,000-gallon rectangular pool (20.05 CCF at 748.052 gallons per CCF) requires 29.4 hours at 8.5 GPM or 17.2 hours on a high-flow 3/4-inch contractor hose at 14.5 GPM. Left in default Home mode, the Moen Flo flags sustained multi-hour flow above 5 GPM as a catastrophic pipe burst and closes its motorized ball valve. Before opening the hose bib, toggling the app to Sleep Mode keeps the valve open while still recording every gallon."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Fill Duration, CCF Volume, and Moen Flo Monitoring Behavior (15,000-Gal Pool)",
+      "headers": [
+        "Hose Setup",
+        "Flow Rate (GPM)",
+        "15,000-Gal Fill Time",
+        "Billed Volume (CCF)",
+        "Moen Flo Mode Required"
+      ],
+      "rows": [
+        [
+          "Compact 1/2\" Hose (100 ft)",
+          "5.5 GPM",
+          "45.5 hours",
+          "20.05 CCF",
+          "Sleep Mode (24h/72h override)"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hours",
+          "20.05 CCF",
+          "Sleep Mode + Hourly Check"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hours",
+          "20.05 CCF",
+          "Sleep Mode (Single Overnight)"
+        ],
+        [
+          "Dual Spigots Combined",
+          "20.0 GPM",
+          "12.5 hours",
+          "20.05 CCF",
+          "Sleep Mode (Watch Indoor Drop)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Mainline Logging vs. Dedicated Hose-End Sewer Credit Proof"
+    },
+    {
+      "type": "p",
+      "text": "Many US water utilities offer a seasonal sewer credit or pool-fill adjustment when you prove that 5,000 to 25,000 gallons bypassed the sanitary sewer. Because the Moen Flo sits on the main supply, its daily total combines your pool fill with showers, laundry, and dishwasher cycles. To isolate the pool fill for a utility rebate form, fill overnight when indoor usage is near zero, or pair the mainline monitor with a dedicated 3/4-inch GHT hose-end meter such as the RESTMO Brass Water Flow Meter at the outdoor spigot."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Utility Sewer Credit Documentation Tip",
+      "text": "Before starting a large refill, photograph your municipal curb meter dial and record the Moen Flo cumulative total. Most utilities require before-and-after timestamps plus proof that indoor consumption stayed baseline during the fill window."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Setup for Safe Multi-Hour Pool Fills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate Target Pool Gallons",
+          "text": "Multiply rectangular pool length by width by average depth and by 7.48052 gallons per cubic foot (or use 5.87519 for round pools and 6.73247 for kidney shapes) so you know your exact stop point."
+        },
+        {
+          "name": "Enable Sleep Mode in the App",
+          "text": "Open the Moen Smart Water app and select a 24-hour or 72-hour Sleep window before turning on the outdoor spigot so automated shutoff alerts do not interrupt the fill."
+        },
+        {
+          "name": "Run a Pressure-Drop Baseline Check",
+          "text": "Confirm your hose couplings are tight; if a hose pops off the pool deck, you can still trigger the motorized shutoff remotely from your phone."
+        },
+        {
+          "name": "Re-Arm Protection Immediately After",
+          "text": "Once the water reaches mid-skimmer level, shut the hose bib, exit Sleep Mode, and let the Moen Flo run its nightly micro-leak pressure test."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Moen Flo Against Hose-End Pool Meters"
+    },
+    {
+      "type": "p",
+      "text": "If your primary goal is whole-home flood protection alongside seasonal pool top-offs, the Moen Flo excels because it runs on AC power with Wi-Fi telemetry and guards against burst indoor lines or stuck pool autofill valves. However, if you only want to track 1,500-gallon summer evaporation top-offs at the hose bib without hiring a plumber to cut into 3/4-inch copper or PEX, a 3/4-inch GHT meter like the RESTMO Wi-Fi Smart Water Flow Meter or RESTMO O-Flow Digital Water Meter delivers dedicated spigot-only totals in minutes."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Best fit: Homeowners with automatic pool-leveler lines tied into household plumbing who want 24/7 burst and stuck-valve protection.",
+        "Flow capacity: 3/4-inch NPT full-bore ultrasonic chamber handles typical 8.5 to 20.0 GPM residential fill rates without turbine wear.",
+        "Limitation: Combines indoor and outdoor water in one log, so heavy household laundry during a fill blurs your exact pool gallon total.",
+        "Well pump note: On private wells running 45 minutes on and 25 minutes off (averaging 9.0 GPM at $0.25 per 1,000 gallons), Moen Flo logs each pump cycle cleanly."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a Bulk Water Truck Beats Your Mainline Meter"
+    },
+    {
+      "type": "p",
+      "text": "Even with a smart shutoff guarding your plumbing, filling a 20,000-gallon pool at 8.5 GPM takes 39.2 hours and pushes your municipal bill into top conservation tiers. In high-tier cities, comparing a 6,500-gallon bulk water truck load (typically $295 low-end, $385 average, and $525 high-end, unloading in 45 minutes) against your metered CCF rate often favors trucking in at least the first two loads."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to compare your municipal CCF rate against a 6,500-gallon water truck? Run your exact pool dimensions and hose GPM in our Pool Volume & Fill Cost Calculator or Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will the Moen Flo 3/4-inch valve restrict my garden hose GPM when filling a pool?",
+      "a": "No. Because the Moen Flo uses an unobstructed ultrasonic flow tube rather than a narrow mechanical paddle wheel, it maintains standard 8.5 GPM flow on a 5/8-inch hose and up to 14.5 GPM on a 3/4-inch contractor hose at 45 PSI."
+    },
+    {
+      "q": "Why did my Moen Flo shut off the water halfway through filling my swimming pool?",
+      "a": "The default Home mode interprets continuous multi-hour flow—such as 17 to 29 hours for a 15,000-gallon fill—as a ruptured pipe. Switch the app to Sleep Mode before opening your outdoor spigot, then re-enable Home mode once the pool is full."
+    },
+    {
+      "q": "Can I use Moen Flo logs alone to claim a municipal sewer credit?",
+      "a": "Some utilities accept smart-meter graphs if you fill overnight with zero indoor usage, while others require a dedicated hose-bib sub-meter. Pairing Moen Flo with a 3/4-inch GHT brass meter at the spigot gives you an indisputable pool-only gallon receipt."
+    },
+    {
+      "q": "Does Moen Flo work if my pool fill is fed by a private well pump?",
+      "a": "Yes, provided it is installed downstream of the pressure tank on a 3/4-inch NPT line. It will track your intermittent 45-minute run and 25-minute recovery cycles, which average roughly 9.0 GPM and cost around $0.25 per 1,000 gallons at $0.17/kWh."
+    }
+  ],
+  "amazonProductIds": [
+    "moen-flo-smart-water-shutoff",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/gpi-tm075-digital-turbine-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/fill-rite-digital-inline-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/flume-2-smart-water-monitor-review-for-pool-filling/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

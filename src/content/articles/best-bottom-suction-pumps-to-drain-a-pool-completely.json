@@ -1,0 +1,55 @@
+{
+  "slug": "best-bottom-suction-pumps-to-drain-a-pool-completely",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/best-bottom-suction-pumps-to-drain-a-pool-completely/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best bottom suction submersible pump pool drain",
+  "title": "Best Bottom-Suction Submersible Pumps for Draining a Pool Down to 1/8 Inch",
+  "seoTitle": "Bottom-Suction Pool Drain Pump: Residual Depth, GPM & Refill Cost",
+  "metaDescription": "Bottom-suction pool drain pumps leave 1/8 inch of water. See GPM drain times for 15,000 gal, refill cost, and fill pre-filters. Use our calculator.",
+  "excerpt": "Bottom-suction submersible pumps pull a pool down to a film of water that standard top-intake pumps leave behind. This guide shows residual depth, drain hours, and the refill math that follows.",
+  "quickAnswer": "A bottom-suction submersible pump with a 1/4 to 1/2 HP motor typically moves 30 to 45 GPM and can leave only 1/8 to 1/4 inch of water, draining 15,000 gallons in roughly 6 to 8 hours. The refill is the slow step: 15,000 gallons is 20.05 CCF and takes about 17 hours on a 3/4-inch hose at 14.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead angled shot of a low-profile flat-bottom submersible utility pump sitting in the deep end of a nearly drained plaster swimming pool, thin film of water around it, discharge hose leading up the steps, late afternoon sun, no text, no logos, no watermarks",
+    "alt": "Low-profile submersible pump resting on the floor of a nearly empty plaster pool with a discharge hose leading out"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What bottom suction actually changes" },
+    { "type": "p", "text": "Most submersible utility pumps pull water through side or top screens set one to two inches above the floor. They run dry and overheat below roughly 1 to 2 inches of water, so the last 200 to 500 gallons of a residential pool stay behind. A bottom-suction (flat-intake) pump draws from the base plate, so it keeps pumping until the water film is around 1/8 to 1/4 inch deep. For a pool you plan to acid wash, patch, re-plaster, or refinish, that residual depth is the difference between a mop-up and a hand-bailing job." },
+    { "type": "h2", "text": "How much water is left behind" },
+    { "type": "p", "text": "Residual volume equals the wetted floor area times the water depth divided by 12, times 7.48 gallons per cubic foot. A 16 x 32 foot rectangle has about 512 square feet of floor. At 1/8 inch depth that is 512 x 0.0104 ft x 7.48, about 40 gallons. At 1.5 inches it is about 480 gallons. Slopes and the deep-end sump change this, so treat it as an estimate, but it shows how much a lower cutoff matters." },
+    { "type": "table", "caption": "Residual water for a 512 sq ft floor by pump cutoff depth", "headers": ["Pump cutoff depth", "Approx. gallons left", "Cleanup method", "Typical use"], "rows": [["1/8 inch", "~40 gal", "Squeegee and sponge", "Acid wash, epoxy patching"], ["1/4 inch", "~80 gal", "Squeegee", "Plaster prep"], ["1 inch", "~320 gal", "Second pump or wet vac", "General cleaning"], ["1.5 inches", "~480 gal", "Wet vac and bailing", "Winterizing only"]] },
+    { "type": "h2", "text": "Specs that matter when comparing pumps" },
+    { "type": "ul", "items": ["Flow rating: look for the GPH at 0 feet and at 10 feet of head. A pump listed at 2,400 GPH at zero head is about 40 GPM, but may deliver 25 GPM or less when it lifts water 10 feet.", "Outlet size: 1.25 or 1.5 inch outlets pair with lay-flat hose and avoid the choke point of a 3/4-inch garden hose adapter.", "Thermal protection: look for automatic shutoff, because running near the cutoff depth is when motors overheat.", "Solids handling: leaf and silt can clog a flat intake. Pump through a mesh bag at the start of a muddy drain.", "Cord length and GFCI: use a GFCI outlet and keep the plug out of standing water. Do not extend with household cords unless rated for outdoor wet use."] },
+    { "type": "callout", "variant": "warning", "title": "Hydrostatic pressure can lift an empty pool", "text": "Do not drain a plaster or fiberglass pool when the water table is high or after heavy rain. A pool shell displacing groundwater can float or crack. In many areas, a pool contractor checks the hydrostatic relief valve first. Never leave a drained pool unattended for more than a day." },
+    { "type": "h2", "text": "Drain time and cost" },
+    { "type": "p", "text": "A 0.33 HP unit drawing about 5 amps at 120 V uses roughly 0.6 kW. Over 7 hours that is about 4.2 kWh, which at $0.17 per kWh costs about $0.71. The electricity for draining is negligible. The real costs are the water to refill and the chemistry to restart." },
+    { "type": "table", "caption": "15,000-gallon drain and refill example (pump 35 GPM; $5.00 per 1,000 gal illustrative rate)", "headers": ["Step", "Quantity", "Time", "Cost estimate"], "rows": [["Drain with bottom-suction pump", "15,000 gal", "7.1 h", "$0.71 electricity"], ["Refill on 5/8\" hose (8.5 GPM)", "20.05 CCF", "29.4 h", "$75.00 municipal"], ["Refill on 3/4\" hose (14.5 GPM)", "20.05 CCF", "17.2 h", "$75.00 municipal"], ["Refill by water truck (6,500 gal loads)", "2.3 loads", "~35 min unloading each", "$385 average per load, about $890"], ["Startup chemicals (15k base)", "-", "-", "$145"]] },
+    { "type": "p", "text": "Add a sewer charge if your utility bills sewer on metered usage and does not offer a credit for pool water. That could add $4 to $8 per 1,000 gallons in some cities, tripling the cost of a refill. Ask first." },
+    { "type": "h2", "text": "Planning the refill so the pool does not stain" },
+    { "type": "p", "text": "A freshly plastered or bare pool is the most vulnerable to metals. Copper from older pipes, or iron from a well, can plate onto new plaster in hours and leave a blue-green or rust stain. The refill is where you control that. A 3/4-inch GHT inline filter at the spigot is the cheapest control available." },
+    { "type": "table", "caption": "Spigot-end filters to pair with a refill (specs from product metadata)", "headers": ["Filter", "Thread", "Capacity", "Media", "Notes"], "rows": [["Pleatco PureStart", "3/4\" GHT inline", "Up to 40,000 gal", "Carbon + KDF", "Odors, iron, copper, sediment"], ["CuLator metal eliminator", "3/4\" GHT inline", "Up to 20,000 gal", "Metal-binding resin", "Well water with iron, manganese"], ["Boogie Blue Plus", "3/4\" GHT high-flow", "45,000 gal", "KDF-55 + carbon", "Chlorine and chloramine, trace metals"], ["Camco TastePURE 2-pack", "3/4\" GHT", "Seasonal top-offs", "GAC + KDF", "Small top-offs, spas"]] },
+    { "type": "callout", "variant": "tip", "title": "Test before you trust the cartridge", "text": "Draw a sample after the filter has run 5 minutes and test copper and iron with a metals kit. If the reading is above 0.2 ppm copper or 0.3 ppm iron, add a sequestrant and swap or add a second cartridge." },
+    { "type": "h2", "text": "Step-by-step: finishing a drain with a bottom-suction pump" },
+    { "type": "steps", "items": [ { "name": "Do the bulk drain first", "text": "Use a larger pump or the main pump on waste until the water is about 1 foot deep." }, { "name": "Place the pump at the low point", "text": "Set it in the deep end sump on a flat spot, with the cord and hose secured outside the pool." }, { "name": "Run until it loses prime", "text": "Watch it. When it starts to gurgle, shut it off. Do not let it run dry." }, { "name": "Squeegee remaining water", "text": "Push residual water to the pump and repeat the short run." }, { "name": "Log the meter and refill", "text": "Photograph your water meter before the refill so you can verify gallons used on the bill." } ] },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to enter your pool shape and depth, then check the Seasonal Maintenance Estimator for the startup chemical cost after a drain." }
+  ],
+  "faqs": [
+    { "q": "How much water does a bottom-suction pump leave behind?", "a": "Typically 1/8 to 1/4 inch of depth, which is about 40 to 80 gallons on a 16 x 32 foot floor. A standard top-intake pump often stops at 1 to 2 inches and leaves 300 to 500 gallons." },
+    { "q": "How long does it take to drain a 15,000-gallon pool?", "a": "At 35 GPM it is about 7.1 hours. If your pump delivers 25 GPM after lift and hose losses, expect 10 hours." },
+    { "q": "Is it cheaper to drain and refill or to treat the water?", "a": "A refill at $5 per 1,000 gallons costs about $75 for 15,000 gallons, plus around $145 in startup chemicals, so about $220. Treating with a stabilizer reducer and dilution can be cheaper if only cyanuric acid is high, but only a drain fixes high calcium or TDS." },
+    { "q": "Do I need a filter on the refill hose?", "a": "On a well or in an old copper-plumbed home, yes. A carbon + KDF filter rated for 40,000 gallons is sized for one full fill, but test the metals afterward." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-high-capacity-kdf-filters-for-city-chloramines/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-heavy-duty-brass-shutoff-valves-at-pool-end/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-1-5-inch-lay-flat-discharge-hoses-for-drain-pumps/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

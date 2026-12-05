@@ -1,0 +1,70 @@
+{
+  "slug": "gardena-smart-water-control-vs-linktap-g2s",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/gardena-smart-water-control-vs-linktap-g2s/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "gardena smart water control vs linktap g2s",
+  "title": "Gardena Smart Water Control vs. LinkTap G2S: Timed Runs or Exact-Gallon Shutoff for Pools",
+  "seoTitle": "Gardena Smart Water Control vs LinkTap G2S: Pool Fill Shutoff",
+  "metaDescription": "Gardena Smart Water Control vs LinkTap G2S for pools: 10-hour timed runs vs exact-gallon cutoff, 8.5 GPM math and cost per 1,000 gallons. Run our calculator.",
+  "excerpt": "Gardena's gateway-based timer and LinkTap's flow-metered valve take different approaches to the same overflow risk. Compare time-based and volume-based shutoff using real pool gallon math.",
+  "quickAnswer": "The Gardena Smart Water Control is a gateway-linked 3/4-inch GHT timer with runs from 1 minute to 10 hours and a frost alert, while the LinkTap G2S has a built-in flow meter and closes at a target gallon count or time. To add exactly 638 gallons to a 16x32 pool, LinkTap can stop at 638 gallons regardless of pressure; Gardena needs 75 minutes at a measured 8.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a wireless smart water valve with a small flow-meter body attached to a brass spigot beside a raised flower bed, a garden hose leading across lawn grass to a swimming pool edge, morning dew and soft sunlight, no text, no words, no logos, no watermarks",
+    "alt": "Wireless smart water valve on a backyard spigot with a hose leading across the lawn to a swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Time-Based vs. Volume-Based: The Decision That Matters" },
+    { "type": "p", "text": "The Gardena Smart Water Control Set, as listed, is a 3/4-inch GHT valve with a gateway, 3 AA batteries, a frost alert, and runs from 1 minute to 10 hours. It is a time-based device: you tell it how long to run. The LinkTap G2S has a built-in flow meter, a Zigbee-style gateway, and AA power, and supports both volume and time cutoff. You can tell it to deliver 638 gallons, and it closes when the meter says 638." },
+    { "type": "p", "text": "Why does this matter for a pool? Because service pressure drifts. A spigot at 55 PSI may supply 9.5 GPM, while the same line at 38 PSI during peak neighborhood demand drops closer to 6 GPM. A 75-minute timed run that would deliver 638 gallons at 8.5 GPM delivers only 450 gallons at 6 GPM, leaving the pool about 0.6 inch low. A volume cutoff removes that error." },
+    { "type": "h2", "text": "Pressure Drift Cost, Calculated" },
+    { "type": "table", "caption": "Delivered gallons from a 75-minute timed run at different flow rates versus a 638-gallon volume cutoff (16x32 pool, 319 gallons per inch)", "headers": ["Condition", "Flow", "Timed 75 min delivers", "Inches added", "Volume cutoff delivers"], "rows": [
+      ["Low pressure, long 100 ft hose", "5.5 GPM", "413 gal", "1.29 in", "638 gal (2.0 in)"],
+      ["Neighborhood demand dip", "6.0 GPM", "450 gal", "1.41 in", "638 gal (2.0 in)"],
+      ["Standard 5/8-inch hose, 45 PSI", "8.5 GPM", "638 gal", "2.00 in", "638 gal (2.0 in)"],
+      ["Dual spigots combined", "20.0 GPM", "1,500 gal", "4.70 in", "638 gal (2.0 in)"],
+      ["3/4-inch contractor hose", "14.5 GPM", "1,088 gal", "3.41 in", "638 gal (2.0 in)"]
+    ] },
+    { "type": "p", "text": "Overshoot is the real hazard. If you move the hose to a higher-flow 3/4-inch contractor hose, a timed run intended for 2 inches puts in 3.4 inches. That is 450 extra gallons, about $2.25 at $5 per 1,000 gallons, which is cheap, but it also pushes water past the skimmer throat on many pools." },
+    { "type": "h2", "text": "Where Gardena Still Makes Sense" },
+    { "type": "p", "text": "Gardena's gateway ecosystem and automated seasonal schedules are strong when the valve is also running a lawn or garden program. A 10-hour limit is enough for a large top-off or a slow overnight fill, and its frost alert is valuable in shoulder seasons when you leave hoses out. For a pool owner who wants a predictable daily evaporation program, such as 15 minutes each morning at a known flow, time-based control is sufficient." },
+    { "type": "p", "text": "Where it falls short is exact-volume work. Starting a refill of 8,000 gallons requires you to divide by GPM and trust your measurement: 8,000 divided by 8.5 is 15.7 hours, which is more than one 10-hour run. Plan it as two runs and inspect the pool between them." },
+    { "type": "callout", "variant": "benchmark", "title": "Benchmark: gallons per inch", "text": "Surface area in square feet x 0.0833 x 7.48 equals gallons per inch. A 16x32 pool is 319 gallons per inch, a round 24-foot pool (452 ft²) is about 282 gallons per inch, and a 12x24 pool is about 179 gallons per inch." },
+    { "type": "h2", "text": "Gateway Dependency and Offline Behavior" },
+    { "type": "p", "text": "Both devices depend on a gateway. Before trusting either for an unattended fill, test a short run while the gateway is unplugged. Volume-cutoff logic that runs on the valve itself is valuable here because the close command does not need to travel through your router. Confirm the behavior in the app settings and in a live test. Gardena's schedule storage and LinkTap's local meter logic should both be verified rather than assumed." },
+    { "type": "ul", "items": [
+      "Gardena: 1 minute to 10 hours, 3 AA, frost alert, good for seasonal programs.",
+      "LinkTap G2S: volume and time cutoff, flow meter, AA power, gateway required.",
+      "Use LinkTap when exact gallons matter, such as vacation top-offs and well pump protection.",
+      "Use Gardena when the same valve runs lawn programs and pool fill is a secondary job."
+    ] },
+    { "type": "h2", "text": "Well Pump and Cost Considerations" },
+    { "type": "p", "text": "On a well, a volume cutoff also protects the pump. Setting 3,000 gallons per cycle at about 9 GPM averaged gives roughly 5.6 hours including rests, and electricity is about $0.25 per 1,000 gallons, or $0.75 for the cycle. On municipal water, a 3,000-gallon cycle at $5 per 1,000 gallons costs $15, or about 4.0 CCF at 748 gallons each." },
+    { "type": "steps", "items": [
+      { "name": "Calculate the target", "text": "Multiply inches needed by gallons per inch. 2 inches on a 16x32 pool is 638 gallons." },
+      { "name": "Choose cutoff type", "text": "Select volume on the G2S, or convert to minutes on the Gardena using a measured GPM." },
+      { "name": "Add a time backstop", "text": "On the G2S, also set a maximum time of 2 hours in case the meter stalls." },
+      { "name": "Test the waterline", "text": "Mark tile, run once, and measure the actual inches added." },
+      { "name": "Review monthly", "text": "Compare the app's logged gallons to your utility meter and adjust." }
+    ] },
+    { "type": "cta", "text": "Run your pool's dimensions through the Pool Volume & Fill Cost Calculator to get exact gallons per inch and a dollar figure for each top-off." }
+  ],
+  "faqs": [
+    { "q": "Is exact-gallon shutoff worth it for a pool?", "a": "It is worth it when pressure varies or when you are away. A timed run can swing from 413 to 1,500 gallons depending on flow. For a 16x32 pool that is a range of 1.3 to 4.7 inches. A volume cutoff holds the same result every time." },
+    { "q": "How do I find my hose GPM without a meter?", "a": "Time a 5-gallon bucket. At 35 seconds, flow is about 8.6 GPM. A long 1/2-inch run may be near 5.5 GPM, and a 3/4-inch contractor hose can reach 14.5 GPM. Do this at the same time of day you plan to fill." },
+    { "q": "Will a smart timer reduce my water bill?", "a": "It will not change the rate, but it can prevent overflow. A single 3-day stuck hose at 8.5 GPM wastes 36,720 gallons, or $183.60 at $5 per 1,000 gallons, which is about 49.1 CCF. Preventing one event pays for most hardware." },
+    { "q": "Is a solar cover worth pairing with a smart valve?", "a": "Yes. A solar cover cuts evaporation by about 78 percent in benchmark models, so weekly top-off drops from 638 gallons to roughly 140. That is about $0.70 per week at $5 per 1,000 gallons and cuts the valve's duty cycle too." }
+  ],
+  "amazonProductIds": ["gardena-smart-water-control", "linktap-g2s-wireless-timer", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-mechanical-timer-vs-digital-hose-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-vs-orbit-bhyve-2zone/",
+    "/smart-hose-timers-and-auto-shutoff-valves/eve-aqua-thread-vs-rachio-smart-hose-timer/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

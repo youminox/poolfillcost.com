@@ -1,0 +1,187 @@
+{
+  "slug": "how-many-gallons-and-fill-time-25000-gallon-inground-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-25000-gallon-inground-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 25,000-gallon large pool benchmark",
+  "title": "25,000-Gallon Large Pool Benchmark: Fill Time, Cost & Dosages",
+  "seoTitle": "25,000-Gallon Pool Benchmark: Fill Time (28.7–49.0 Hrs) & Cost",
+  "metaDescription": "A 25,000-gallon pool (18x38 ft, 4.9 ft avg) takes 28.7–49.0 hours to fill by hose and costs $150–$375 in tap water. Compare 3.8 tanker loads in our calculator.",
+  "excerpt": "A 25,000-gallon large pool benchmark—typically 18x38 ft with a 4.9 ft average depth—takes more than two full days on a standard 5/8-inch hose. Review exact GPM fill hours, CCF billing tiers, 3.8-load tanker math, and startup chemical dosages.",
+  "quickAnswer": "A 25,000-gallon large pool benchmark (approx. 18x38 ft, 3.5 to 6.3 ft depth, 4.9 ft average) equals 3,342.0 cubic feet or 33.42 CCF. Filling via a standard 5/8-inch garden hose at 8.5 GPM takes 49.0 hours, while a 3/4-inch high-flow hose at 14.5 GPM cuts fill time to 28.7 hours; municipal water typically runs $150 to $375, compared to $1,120 to $2,000 for 3.8 bulk tanker loads (6,500 gal each).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic shot of a spacious 18x38 ft 25,000-gallon rectangular inground swimming pool in a US backyard, flagstone coping, two garden hoses filling the deep end connected to a brass flow meter on a stone wall, warm golden afternoon light, no text or watermarks.",
+    "alt": "25,000-gallon 18x38 ft large inground swimming pool filling with garden hoses in a US backyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dimensions & Hydraulic Math for a 25,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "A 25,000-gallon large residential pool typically measures 18x38 ft (684 sq ft) with a 3.5 ft shallow end and a 6.3 ft deep end (4.9 ft average depth). Multiplying 18 ft x 38 ft x 4.9 ft produces 3,351.6 cubic feet, which converts at 7.48052 gallons per cubic foot to 25,072 gallons—making 18x38 ft the classic 25,000-gallon benchmark."
+    },
+    {
+      "type": "p",
+      "text": "Across a 684 sq ft surface footprint, every 1 vertical inch of water equals 426.4 US gallons. Keeping that 426.4 gal/inch ratio handy helps you time the final inches of a fill and estimate weekly evaporation top-offs."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "33.42 CCF Billing Benchmark",
+      "text": "25,000 US gallons equals 33.42 CCF (hundred cubic feet) or 25.0 thousand-gallon units. Adding 33.42 CCF in a single month almost always triggers top-tier water rates, so check your utility's pool-fill sewer credit policy before starting."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Times Across Five Flow Rates"
+    },
+    {
+      "type": "p",
+      "text": "At 45 PSI, a standard 5/8-inch garden hose delivers 8.5 GPM (510 gal/hr), requiring 49.0 continuous hours—just over two full days—to fill 25,000 gallons. Upgrading to a 3/4-inch high-flow contractor hose at 14.5 GPM (870 gal/hr) cuts 20.3 hours off the schedule, finishing in 28.7 hours. Running dual hoses on separate branch lines (20.0 GPM) completes the fill in 20.8 hours."
+    },
+    {
+      "type": "table",
+      "caption": "Fill Time & Cost Comparison for a 25,000-Gallon Large Pool",
+      "headers": [
+        "Fill Method / Hose Setup",
+        "Flow Rate",
+        "Total Fill Time",
+        "Estimated Cost (USD)"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "75.8 hrs (3.2 days)",
+          "$150 – $375 (Municipal)"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "49.0 hrs (2.0 days)",
+          "$150 – $375 (Municipal)"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg",
+          "46.3 hrs (1.9 days)",
+          "$6.16 – $10.00 (Electricity)"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "28.7 hrs (1.2 days)",
+          "$150 – $375 (Municipal)"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "20.8 hrs (0.9 days)",
+          "$150 – $375 (Municipal)"
+        ],
+        [
+          "Bulk Water Truck (6,500-gal loads)",
+          "~144 GPM unload",
+          "3.8 loads (~2.9 hrs)",
+          "$1,121 – $1,995 (Delivered)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Bills vs. 3.8 Bulk Tanker Loads"
+    },
+    {
+      "type": "p",
+      "text": "On municipal water at $6.00 to $15.00 per 1,000 gallons combined water and sewer, a 25,000-gallon fill costs $150.00 to $375.00. Securing a sewer credit (typically 50% to 65% of the combined rate) saves $75 to $215 on that billing cycle."
+    },
+    {
+      "type": "p",
+      "text": "By comparison, 25,000 gallons equals 3.8 loads from a 6,500-gallon bulk water truck ($295 low, $385 average, $525 high per load), costing $1,121 to $1,995 delivered. Tankers are primarily justified for new vinyl-liner installations that need rapid ballast or homes on low-yield wells."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Private Well Duty-Cycle Protection",
+      "text": "Pumping 25,000 gallons from a private well requires a 45-minute run / 25-minute recovery rest cycle to prevent motor overheating and aquifer drawdown. Electricity cost is only ~$6.16 total at 1.45 kWh/1,000 gal and $0.17/kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Startup Chemical Dosages & Recommended Equipment"
+    },
+    {
+      "type": "p",
+      "text": "Bringing 25,000 gallons from 0 ppm to a 40 ppm Cyanuric Acid (CYA) baseline takes 8.2 lbs of stabilizer. If you run a saltwater chlorine generator targeting 3,200 ppm salinity, plan on sixteen 40-lb bags of pool salt (640 lbs). Use proven metering and testing hardware:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "RESTMO Brass Water Flow Meter: 3/4\" GHT solid brass swivel with +/- 5% accuracy across 0.3–12 GPM and Total Gallons LCD mode to document exact volume for municipal sewer credits.",
+        "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose: 3/4\" ID hybrid polymer rated at 150 PSI working pressure, boosting flow to ~14.5 GPM and saving 20.3 hours vs. a 5/8\" hose.",
+        "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit: 2 oz reagent bottles performing 0.2 or 0.5 ppm FAS-DPD Free Chlorine drop titration alongside pH, Alkalinity, Calcium Hardness, and CYA.",
+        "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: App-controlled 3/4\" GHT valve with 1-minute to 24-hour cycles to prevent overflows during multi-day fills."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install flow meter and smart timer",
+          "text": "Attach the RESTMO meter and Orbit B-hyve XD timer to your exterior spigot, photograph the zeroed LCD, and connect a 3/4\" high-flow hose."
+        },
+        {
+          "name": "Anchor the hose end in the deep end",
+          "text": "Place the nozzle inside a clean bucket or wrapped in a towel in the 6.3 ft deep end so water pressure never scours fresh plaster or vinyl."
+        },
+        {
+          "name": "Schedule timed shutoffs past 22,000 gallons",
+          "text": "Use the Wi-Fi timer to pause flow overnight, then monitor the final 3,000 gallons (about 7 vertical inches) until water reaches mid-skimmer."
+        },
+        {
+          "name": "Test baseline and add 8.2 lbs CYA",
+          "text": "Run a Taylor K-2006C test panel, balance pH and alkalinity, and dissolve 8.2 lbs of stabilizer via a skimmer sock."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare hose vs. water truck pricing for your exact ZIP code in our Garden Hose vs. Water Truck Calculator, or forecast annual chemical and pump electricity costs in the Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to fill a 25,000-gallon pool with a garden hose?",
+      "a": "A standard 5/8-inch hose at 8.5 GPM takes 49.0 hours. Upgrading to a 3/4-inch high-flow hose at 14.5 GPM cuts fill time to 28.7 hours, and dual hoses on separate lines (20.0 GPM) finish in 20.8 hours."
+    },
+    {
+      "q": "How much does 25,000 gallons of city water cost?",
+      "a": "At US combined water and sewer rates of $6.00 to $15.00 per 1,000 gallons, 25,000 gallons (33.42 CCF) costs $150 to $375. A one-time sewer credit can save $75 to $215."
+    },
+    {
+      "q": "How many tanker trucks does a 25,000-gallon pool require?",
+      "a": "At 6,500 gallons per truck, 25,000 gallons equals 3.8 loads ($1,121 to $1,995). Many owners order 3 full loads (19,500 gallons) and fill the remaining 5,500 gallons by garden hose in 6.3 hours at 14.5 GPM."
+    },
+    {
+      "q": "How much salt and CYA does a 25,000-gallon pool need?",
+      "a": "From 0 ppm on a fresh fill, a 25,000-gallon pool needs 8.2 lbs of Cyanuric Acid to reach 40 ppm and sixteen 40-lb bags of pool salt (640 lbs) for a saltwater chlorinator."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-30000-gallon-inground-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-350-gallon-portable-hot-tub/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20000-gallon-inground-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

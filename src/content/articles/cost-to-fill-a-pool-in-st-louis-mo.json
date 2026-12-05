@@ -1,0 +1,124 @@
+{
+  "slug": "cost-to-fill-a-pool-in-st-louis-mo",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-louis-mo/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in st. louis mo",
+  "title": "Cost to Fill a Pool in St. Louis, MO: Water & Sewer Rates",
+  "seoTitle": "St. Louis Pool Fill Cost: $207.75 per 15k Gal, Sewer Credit",
+  "metaDescription": "St. Louis pool fill cost: $207.75 for 15,000 gal with sewer, $78.75 with a credit, vs $1,035 by tanker. Run your own numbers in our calculator.",
+  "excerpt": "You will see exactly how St. Louis water at $5.25 and sewer at $8.60 per 1,000 gallons translate into a fill bill for 15,000 and 20,000-gallon pools. You will also learn how CCF billing, sewer adjustments, hose GPM, and tanker pricing change the total.",
+  "quickAnswer": "Filling a 15,000-gallon pool in St. Louis costs about $207.75 at the combined $13.85 per 1,000 gallons ($5.25 water plus $8.60 sewer), or $78.75 if your sewer charge is adjusted for the fill. A 20,000-gallon pool runs $277.00 with sewer or $105.00 with a credit, while 6,500-gallon tanker loads at about $345 each push the same fills to roughly $1,035 and $1,380. On a standard 5/8-inch hose at 8.5 GPM, 15,000 gallons takes about 29 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic eye-level view of a freshly filled in-ground rectangular backyard pool in a brick-lined St. Louis suburban yard at golden hour, a brass inline flow meter threaded onto a green garden hose lying across the concrete coping with water trickling in, mature oak trees in the background, no text, no words, no logos, no watermarks",
+    "alt": "Garden hose with a brass flow meter filling a backyard swimming pool in a St. Louis suburb at sunset"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The St. Louis fill math: water, sewer, and CCF" },
+    { "type": "p", "text": "A 15,000-gallon pool holds 2,005 cubic feet of water (15,000 divided by 7.48 gallons per cubic foot). St. Louis bills on the CCF, which is 100 cubic feet or 748 gallons, so that fill registers as roughly 20.05 CCF. Converting the published rates to the billing unit gives about $3.93 per CCF for water, $6.43 per CCF for sewer, and $10.36 per CCF combined. Your meter reads in whole units, so a 15,000-gallon fill usually lands on 20 or 21 CCF, a swing of about $10 depending on where your last read fell." },
+    { "type": "p", "text": "The benchmark rates used here are $5.25 per 1,000 gallons for water and $8.60 per 1,000 gallons for sewer, for $13.85 combined. Sewer is the larger share of the bill, which is why the sewer question matters more than the water question when you plan a fill." },
+    {
+      "type": "table",
+      "caption": "St. Louis fill cost by pool volume at benchmark rates",
+      "headers": ["Pool volume", "CCF billed", "Water only ($5.25/1,000)", "Water + sewer ($13.85/1,000)", "Sewer dollars at stake"],
+      "rows": [
+        ["10,000 gal", "13.37", "$52.50", "$138.50", "$86.00"],
+        ["15,000 gal", "20.05", "$78.75", "$207.75", "$129.00"],
+        ["20,000 gal", "26.74", "$105.00", "$277.00", "$172.00"],
+        ["25,000 gal", "33.42", "$131.25", "$346.25", "$215.00"]
+      ]
+    },
+    { "type": "h2", "text": "How sewer adjustments work for a pool fill" },
+    { "type": "p", "text": "Pool water never enters the sanitary sewer on the way in, so billing it as wastewater overstates what you send downstream. For St. Louis, the working rule is that STL Water and MSD offer pool-fill sewer adjustments on metered accounts. That is the reason the credit column in this article sits at the water-only price: $78.75 for 15,000 gallons and $105.00 for 20,000 gallons." },
+    { "type": "p", "text": "Treat the credit as something you request, not something you receive automatically. Utility programs change, and the details of how an adjustment is calculated, capped, or documented are set by the utility and MSD, not by this site. Call before you open the valve, ask what proof they accept, and write down the answer with the date." },
+    {
+      "type": "ul",
+      "items": [
+        "Photograph the house meter register right before you start and right after you stop, with the date visible in the frame.",
+        "Log the hose-end gallon total from an inline meter as a cross-check, since a 3/4-inch GHT brass meter accurate to about 5 percent will land close to the utility read.",
+        "Keep the fill inside a single billing period if the adjustment is applied per bill, and ask whether partial fills are treated differently.",
+        "Ask whether the adjustment covers only the initial fill or also summer top-offs and a post-repair refill."
+      ]
+    },
+    { "type": "callout", "variant": "warning", "title": "Verify the MSD seasonal cap dates", "text": "St. Louis sewer charges can be tied to seasonal capping periods. If your fill falls outside the window your account is set up for, the adjustment may not apply, and the full $8.60 per 1,000 gallons could hit the bill. Confirm the cap dates before you schedule a May opening fill." },
+    { "type": "h2", "text": "Garden hose fill time at typical St. Louis pressure" },
+    { "type": "p", "text": "Hose throughput sets how long the meter runs, and it also determines how many hours you are exposed to a runaway overflow. The presets below assume typical residential pressure. On a 15-by-30 foot pool with 450 square feet of surface, 8.5 GPM raises the level about 1.8 inches per hour." },
+    {
+      "type": "table",
+      "caption": "Fill hours by hose setup for St. Louis pools",
+      "headers": ["Setup", "GPM", "15,000 gal", "20,000 gal"],
+      "rows": [
+        ["Light 1/2-inch hose or long 100 ft run", "5.5", "45.5 hr", "60.6 hr"],
+        ["Standard 5/8-inch hose at 45 PSI", "8.5", "29.4 hr", "39.2 hr"],
+        ["High-flow 3/4-inch contractor hose", "14.5", "17.2 hr", "23.0 hr"],
+        ["Dual spigots, two hoses combined", "20.0", "12.5 hr", "16.7 hr"]
+      ]
+    },
+    { "type": "p", "text": "A smart hose timer with a 3/4-inch GHT fitting and a 24-hour cycle limit is the cheap insurance here. Set the run to about 80 percent of the calculated hours, check the level, then finish by hand. An unattended 30-hour fill with no shutoff is how a 15,000-gallon job turns into a 17,000-gallon bill." },
+    { "type": "h2", "text": "Tanker truck versus hose in St. Louis" },
+    { "type": "p", "text": "A bulk water truck carries about 6,500 gallons and averages roughly $345 per load in the St. Louis area, with a 45-minute unload per load. A 15,000-gallon pool needs 2.3 loads, which in practice means three deliveries, and a 20,000-gallon pool needs 3.1 loads, which means four. The tanker price covers hauling, not your water meter, so it never touches a sewer line, but the premium is steep." },
+    {
+      "type": "table",
+      "caption": "Municipal hose fill versus tanker delivery in St. Louis",
+      "headers": ["Method", "15,000 gal cost", "20,000 gal cost", "Hands-on time"],
+      "rows": [
+        ["Hose, water + sewer", "$207.75", "$277.00", "Setup plus checks over 29 to 39 hr"],
+        ["Hose, sewer adjusted", "$78.75", "$105.00", "Same, plus meter photos"],
+        ["Tanker, 3 and 4 loads at $345", "$1,035.00", "$1,380.00", "2.25 hr and 3 hr unloading"]
+      ]
+    },
+    { "type": "p", "text": "Even against the full $207.75 hose price, the truck costs about five times more, and against an adjusted bill it costs about 13 times more. Trucks make sense when a well cannot keep up, when a municipal main is restricted, or when you need the pool full before a deadline." },
+    { "type": "h2", "text": "Evaporation, top-offs, and solar cover savings" },
+    { "type": "p", "text": "St. Louis loses about 1.35 inches of surface water per week during a swim season of roughly 5.5 months. On a 450-square-foot pool that is about 379 gallons per week, or around 9,050 gallons over about 24 weeks. At the $5.25 water rate that is about $47.50 per season for top-offs, and more if sewer applies to those gallons on your account." },
+    { "type": "p", "text": "A solar cover cuts evaporation by about 78 percent. On this example that saves roughly 7,060 gallons, or about $37 at water-only rates, plus heat retention and less chemical dilution. Leave the cover on whenever nobody is swimming." },
+    { "type": "h2", "text": "A fill-day sequence that protects the bill" },
+    {
+      "type": "steps",
+      "items": [
+        { "name": "Call the utility", "text": "Confirm the pool-fill sewer adjustment, the seasonal cap dates, and the proof they require." },
+        { "name": "Read and photograph the meter", "text": "Capture the register and your hose-end meter totals before you open the spigot." },
+        { "name": "Set the timer low", "text": "Program a shutoff at about 80 percent of the calculated fill hours for your hose GPM." },
+        { "name": "Check the level", "text": "Stop at the skimmer midpoint, not above it, and let the water settle before measuring." },
+        { "name": "Photograph the end read", "text": "Record the final meter read and compare it to your hose-end total to confirm both agree within about 5 percent." }
+      ]
+    },
+    { "type": "h2", "text": "Chemistry after a fresh fill" },
+    { "type": "p", "text": "Fresh municipal water starts with a different chlorine and stabilizer baseline than an existing pool. Test the fill water for calcium hardness, alkalinity, and pH before you add anything, then build up cyanuric acid and free chlorine in steps. A Taylor FAS-DPD drop-count kit resolves free chlorine in 0.2 or 0.5 ppm increments, which matters when you are chasing a target like 3 to 5 ppm at 30 to 50 ppm CYA. Skipping the test and dumping chemicals by volume guesses is the most common startup mistake." },
+    { "type": "cta", "text": "Plug your actual pool dimensions and St. Louis rates into the Pool Volume & Fill Cost Calculator to see your gallons, your CCF, and your cost with and without a sewer adjustment." }
+  ],
+  "faqs": [
+    {
+      "q": "How many CCF is a 15,000-gallon pool in St. Louis?",
+      "a": "One CCF equals 748 gallons, so 15,000 gallons is about 20.05 CCF and 20,000 gallons is about 26.74 CCF. Meters bill in whole units, so expect 20 or 21 CCF for the smaller pool and 27 CCF for the larger one. At the combined $10.36 per CCF, that is about $207.75 and $277.00."
+    },
+    {
+      "q": "Is the St. Louis sewer charge really avoidable on a pool fill?",
+      "a": "Water that fills a pool does not go down the sewer, and the working rule is that STL Water and MSD offer pool-fill sewer adjustments on metered accounts. You have to ask for it and document the gallons with before-and-after meter readings. If approved, a 15,000-gallon fill drops from $207.75 to $78.75."
+    },
+    {
+      "q": "Should I hire a water truck instead of using my hose?",
+      "a": "Usually not. A 6,500-gallon load averages about $345, so 15,000 gallons costs about $1,035 against $207.75 by hose. Trucks only win when the hose is too slow, such as a 5.5 GPM run needing 45 hours, or when a deadline forces a same-day fill."
+    },
+    {
+      "q": "How much does a solar cover save on St. Louis evaporation?",
+      "a": "With about 1.35 inches lost per week, a 450-square-foot pool evaporates roughly 9,050 gallons over a 5.5-month season. A solar cover reducing losses by 78 percent saves about 7,060 gallons, worth about $37 in water at $5.25 per 1,000 gallons, before counting heat and chemical savings."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-omaha-ne/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-des-moines-ia/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-kansas-city-mo/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

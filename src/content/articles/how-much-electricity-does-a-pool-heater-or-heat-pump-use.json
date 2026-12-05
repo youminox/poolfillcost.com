@@ -1,0 +1,173 @@
+{
+  "slug": "how-much-electricity-does-a-pool-heater-or-heat-pump-use",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/how-much-electricity-does-a-pool-heater-or-heat-pump-use/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool gas heater vs heat pump monthly cost",
+  "title": "Gas Heater vs. Electric Heat Pump: Monthly Swim-Season Cost",
+  "seoTitle": "Pool Gas Heater vs Heat Pump Monthly Cost & kWh Math (2026)",
+  "metaDescription": "Pool gas heater vs heat pump monthly cost breakdown: kWh draw at $0.17/kWh, 100k BTU thermal math, and solar cover savings. Run our Seasonal Estimator.",
+  "excerpt": "Compare real US utility bills for natural gas pool heaters and electric heat pumps across a 5-month swim season. Learn how COP, thermal efficiency, and evaporation control dictate your monthly kWh and therm spend.",
+  "quickAnswer": "An electric pool heat pump for a 15,000-gallon pool draws 5.0 to 6.5 kW per hour and uses roughly 450 to 750 kWh per month ($76.50 to $127.50 at $0.17/kWh) to maintain 82°F, whereas a 250,000 BTU natural gas heater burns $190 to $340 per month in gas depending on ambient wind and cover use. Pairing either heater with a 12-mil solar cover cuts evaporative heat loss by 78%, which slashes monthly heating runtime in half.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard swimming pool equipment pad in late afternoon natural sunlight, showing a modern electric pool heat pump unit next to PVC plumbing manifolds, a variable-speed pump, and a solar-covered rectangular inground pool in the background, eye-level 35mm photography, crisp focus, zero text, zero logos, zero watermarks.",
+    "alt": "Residential pool equipment pad with an electric heat pump and PVC plumbing beside a covered inground pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Thermal Physics Behind Pool Heating Bills"
+    },
+    {
+      "type": "p",
+      "text": "Heating a residential swimming pool is a mass-and-evaporation problem, not just a thermostat setting. One US gallon of water weighs 8.34 pounds, and raising 1 pound of water by 1°F requires 1 British Thermal Unit (BTU). For a standard 15,000-gallon pool (125,100 pounds of water), raising the entire basin by just 1°F demands 125,100 BTU of delivered heat. To bring a 15,000-gallon pool up from 68°F to 82°F—a 14°F jump—takes 1,751,400 BTU of net energy before accounting for overnight wind and evaporative losses."
+    },
+    {
+      "type": "p",
+      "text": "Once the pool reaches 82°F, your monthly bill is governed by how fast the water loses heat to the night air. Roughly 70% to 75% of total pool heat loss happens through surface evaporation, where every single gallon of evaporated water carries away roughly 8,700 BTU of latent heat. That means an uncovered 16x32-foot pool losing 1/4 inch of water per day (about 80 gallons) sheds nearly 700,000 BTU every 24 hours—forcing your heater or heat pump to replace that energy daily."
+    },
+    {
+      "type": "h2",
+      "text": "Electric Heat Pump kWh Draw vs. Natural Gas Therm Burn"
+    },
+    {
+      "type": "p",
+      "text": "Electric heat pumps do not generate heat by burning fuel; they move ambient heat from the surrounding air into pool water using a refrigerant compressor. At 75°F to 80°F ambient air, a 110,000 to 140,000 BTU heat pump operates at a Coefficient of Performance (COP) of 5.0 to 6.0, delivering 5 to 6 units of heat energy for every 1 unit of electrical energy consumed. A 115,000 BTU heat pump typically draws 5.6 kW while running, costing $0.95 per hour at the US benchmark electricity rate of $0.17/kWh."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a 250,000 BTU natural gas heater has an 84% thermal efficiency rating, meaning it puts 210,000 BTU per hour into the pool water while burning 2.5 therms of gas per hour. At a typical US residential natural gas rate of $1.45 per therm, running that gas heater costs $3.63 per hour. Gas heats water nearly twice as fast as a heat pump—ideal for weekend-only spa or pool warmups—but costs roughly 2.2 to 2.8 times more per delivered million BTU during steady, season-long heating."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Heating Cost Comparison: 15,000-Gallon Pool Maintained at 82°F (Uncovered vs. Solar Cover)",
+      "headers": [
+        "Heater Type & Rating",
+        "Hourly Energy Draw",
+        "Avg. Daily Runtime (Covered)",
+        "Monthly Cost (With Solar Cover)",
+        "Monthly Cost (Uncovered)"
+      ],
+      "rows": [
+        [
+          "115,000 BTU Heat Pump (COP 5.5)",
+          "5.6 kW ($0.95/hr @ $0.17/kWh)",
+          "2.8 hrs/day (470 kWh/mo)",
+          "$79.90 / month",
+          "$178.50 / month"
+        ],
+        [
+          "140,000 BTU Heat Pump (COP 5.8)",
+          "6.4 kW ($1.09/hr @ $0.17/kWh)",
+          "2.3 hrs/day (442 kWh/mo)",
+          "$75.14 / month",
+          "$169.80 / month"
+        ],
+        [
+          "250,000 BTU Natural Gas (84% Eff.)",
+          "2.5 therms/hr ($3.63/hr @ $1.45/therm)",
+          "1.3 hrs/day (98 therms/mo)",
+          "$142.10 / month",
+          "$318.40 / month"
+        ],
+        [
+          "400,000 BTU Propane Heater (84% Eff.)",
+          "4.37 gal/hr ($12.24/hr @ $2.80/gal)",
+          "0.8 hrs/day (105 gal/mo)",
+          "$294.00 / month",
+          "$645.00 / month"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Electricity Benchmark: Heater Draw vs. Circulation Pump Draw",
+      "text": "Do not forget that any pool heater requires water flow to operate. A single-speed circulation pump draws roughly 420 kWh/month ($71.40 at $0.17/kWh), while a variable-speed pump running at low-to-medium RPM draws around 135 kWh/month ($22.95 at $0.17/kWh). Upgrading to a variable-speed pump saves $48.45/month in circulation electricity—often offsetting more than half of a heat pump's monthly kWh bill."
+    },
+    {
+      "type": "h2",
+      "text": "How Ambient Air Temperature Breaks a Heat Pump's Efficiency"
+    },
+    {
+      "type": "p",
+      "text": "Heat pumps rely on warm air to extract BTUs. When night air drops below 50°F in April or October in northern states, a heat pump's COP falls from 5.5 down to 3.0 or lower, and its output drops sharply. In 45°F weather, a heat pump may run 10 to 14 hours straight just to hold 78°F, driving monthly electricity usage above 1,200 kWh ($204/month). Gas and propane heaters deliver full rated BTUs regardless of whether the air is 35°F or 85°F, which is why hybrid setups or gas units remain dominant in short-season northern climates and attached spas."
+    },
+    {
+      "type": "h2",
+      "text": "Slashing Heating Costs & Evaporation Refills Simultaneously"
+    },
+    {
+      "type": "p",
+      "text": "The single highest-ROI upgrade for either a gas heater or an electric heat pump is a 12-mil thermal solar blanket. Using a Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover reduces daily surface evaporation by 78% (and up to 90% in sheltered yards). That delivers a double utility dividend: it stops the 700,000 BTU/day evaporative heat bleed, and it prevents 1,800+ gallons per month of evaporation makeup water."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Cover the Pool Every Night",
+          "text": "Rolling a 12-mil UV-stabilized resin solar blanket over the water at dusk traps daytime solar gain and blocks wind-driven evaporative cooling overnight."
+        },
+        {
+          "name": "Step 2: Optimize Variable-Speed Flow Rate",
+          "text": "Set your variable-speed pump just high enough (typically 35 to 45 GPM) to satisfy the heater's pressure switch without wasting wattage on excessive head loss."
+        },
+        {
+          "name": "Step 3: Track Makeup Water & Sewer Credits",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) onto your fill hose to log refill gallons and document non-sewer water usage if your municipal utility offers a pool credit."
+        },
+        {
+          "name": "Step 4: Keep Heat Exchanger Scale-Free",
+          "text": "Test Calcium Hardness, pH, and Total Alkalinity weekly with a Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz bottles, 0.2 or 0.5 ppm FC resolution) so calcium scale does not insulate your cupro-nickel or titanium heat exchanger and kill thermal transfer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Partial Draining & Refilling Impacts Your Heating Budget"
+    },
+    {
+      "type": "p",
+      "text": "If Cyanuric Acid (CYA) climbs above 80 ppm from stabilized chlorine pucks, you may need to drain 30% to 50% of the pool using a Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump (1,745 GPH or ~29 GPM, 1\" NPT + 3/4\" adapter) and refill with 55°F to 65°F municipal tap water. Refilling 7,500 gallons of 60°F tap water into an 82°F pool drops the blended pool temperature to 71°F—requiring 1,376,000 BTU to reheat. On a 115,000 BTU heat pump, that single dilution recovery adds 12 hours of runtime (67.2 kWh, or $11.42). Always schedule CYA dilution refills during warm late-spring afternoons rather than cool evenings."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to model your exact pump kWh, heater fuel burn, and seasonal chemical budget? Run your pool dimensions in our Seasonal Pool Maintenance Cost Calculator to compare heat pump vs. gas operating totals."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a pool heat pump use per day?",
+      "a": "A standard 115,000 to 140,000 BTU electric pool heat pump draws 5.0 to 6.5 kW per hour of compressor runtime. With a 12-mil solar cover reducing evaporation by 78%, most 15,000-gallon pools require 2.3 to 3.0 hours of daily maintenance heating—using 14 to 19 kWh per day ($2.38 to $3.23/day at $0.17/kWh). Without a cover, daily runtime often doubles to 5–7 hours (30 to 42 kWh/day)."
+    },
+    {
+      "q": "Is it cheaper to run a pool heat pump continuously or only on weekends?",
+      "a": "For electric heat pumps, maintaining a steady target temperature (such as 80°F–82°F) with a solar cover is usually more efficient than letting the pool drop 10°F and forcing the compressor to run 24 hours straight on Friday—especially if cold nights drop the heat pump's COP. Gas heaters, however, are cheaper to fire up strictly for weekend use because their high BTU output (250,000–400,000 BTU/hr) heats water rapidly regardless of air temperature."
+    },
+    {
+      "q": "How much water evaporates from a heated pool each week?",
+      "a": "Heating a pool to 82°F–84°F increases the vapor pressure differential between the warm water and cooler night air, accelerating evaporation. An uncovered 16x32-foot heated pool commonly loses 1/4 to 3/8 inch per day, or 560 to 840 gallons per week (2,400 to 3,600 gallons per month). Using a solar cover cuts that loss by 75% to 90%, saving both municipal refill water (3.2 to 4.8 CCF/month at 748 gal/CCF) and the 8,700 BTU lost per evaporated gallon."
+    },
+    {
+      "q": "Does a variable-speed pump save enough electricity to pay for running a heat pump?",
+      "a": "Yes, in many US utility territories. Replacing a single-speed pump (avg. 420 kWh/month, or $71.40 at $0.17/kWh) with a variable-speed pump (avg. 135 kWh/month, or $22.95) frees up $48.45 per month in electrical savings—covering roughly 60% of a covered heat pump's monthly kWh cost."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/annual-water-cost-for-pool-refills-and-backwashing/",
+    "/seasonal-pool-maintenance-costs/gunite-plaster-pool-10-year-maintenance-and-resurface-budget/",
+    "/seasonal-pool-maintenance-costs/fall-pool-closing-and-winterizing-cost-breakdown/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

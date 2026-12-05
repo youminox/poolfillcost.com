@@ -1,0 +1,155 @@
+{
+  "slug": "how-long-to-fill-pool-at-8-gpm",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-8-gpm/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how long to fill pool at 8 gpm",
+  "title": "Pool Fill Time Chart at 8 GPM (Standard 5/8\" Residential Hose)",
+  "seoTitle": "How Long to Fill a Pool at 8 GPM? Standard 5/8\" Hose Chart",
+  "metaDescription": "Check exact hours for how long to fill pool at 8 GPM (480 gal/hr) with a standard 5/8\" hose. See 5k–30k gal times, sewer credit tips, and our pool calculator.",
+  "excerpt": "Eight gallons per minute (480 gallons per hour) is the classic US residential benchmark for a standard 50-foot 5/8-inch garden hose at 45 PSI. At 8 GPM, a 15,000-gallon pool takes 31 hours and 15 minutes—meaning you can finish a complete refill in one weekend if you manage overnight shutoffs and chemical startup properly.",
+  "quickAnswer": "At 8 GPM (480 US gallons per hour), filling a 10,000-gallon pool takes 20.8 hours, a 15,000-gallon pool takes 31.25 hours, and a 20,000-gallon pool takes 41.7 hours. That 8 to 8.5 GPM rate matches a typical 50-foot 5/8-inch residential hose on 45 PSI municipal water, making it the baseline for most US backyard fill estimates.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Realistic daytime photograph of a standard 5/8-inch residential garden hose weighted down on the steps of a clean rectangular backyard inground swimming pool, clear blue water rising midway up the tiled waterline, suburban patio furniture in soft background focus, bright natural sunlight, zero text or logos.",
+    "alt": "Standard 5/8-inch garden hose filling a rectangular backyard inground swimming pool in bright sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Exact 8 GPM Pool Fill Time Chart (5,000 to 30,000 Gallons)"
+    },
+    {
+      "type": "p",
+      "text": "When US pool builders and municipal water utilities estimate a backyard fill, 8 to 8.5 GPM is the standard baseline. At 8 GPM, your spigot delivers 480 gallons per hour, or 11,520 gallons every 24 hours. Use the table below to plan your start time, overnight shutoff schedule, and CCF billing volume."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Fill Time, Rise Rate & CCF Volume at 8 GPM (480 Gal/Hr)",
+      "headers": [
+        "Pool Size (US Gallons)",
+        "Typical Pool Shape",
+        "CCF (748.052 Gal)",
+        "Exact Fill Time at 8 GPM",
+        "6,500-Gal Truck Equivalent"
+      ],
+      "rows": [
+        [
+          "5,000 gal",
+          "15' Round Above-Ground",
+          "6.68 CCF",
+          "10 hrs 25 min (10.4 hrs)",
+          "0.77 truck loads"
+        ],
+        [
+          "10,000 gal",
+          "12' x 24' Rectangular",
+          "13.37 CCF",
+          "20 hrs 50 min (20.8 hrs)",
+          "1.54 truck loads"
+        ],
+        [
+          "15,000 gal",
+          "16' x 32' Rectangular",
+          "20.05 CCF",
+          "31 hrs 15 min (31.3 hrs)",
+          "2.31 truck loads"
+        ],
+        [
+          "20,000 gal",
+          "18' x 36' Rectangular",
+          "26.74 CCF",
+          "41 hrs 40 min (41.7 hrs)",
+          "3.08 truck loads"
+        ],
+        [
+          "25,000 gal",
+          "20' x 40' Rectangular",
+          "33.42 CCF",
+          "52 hrs 05 min (52.1 hrs)",
+          "3.85 truck loads"
+        ],
+        [
+          "30,000 gal",
+          "Large Deep-End Inground",
+          "40.10 CCF",
+          "62 hrs 30 min (62.5 hrs)",
+          "4.62 truck loads"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Weekend Fill Scheduling Tip for 15,000-Gallon Pools",
+      "text": "At 8 GPM, a 15,000-gallon pool takes 31.25 hours. Start filling at 7:00 AM Saturday and you will hit full skimmer height around 2:15 PM Sunday—giving you daylight hours to prime the circulation pump, test water with a Taylor FAS-DPD kit, and balance startup chemicals."
+    },
+    {
+      "type": "h2",
+      "text": "How Much Does an 8 GPM Fill Cost on Municipal Water vs. Truck?"
+    },
+    {
+      "type": "p",
+      "text": "At 8 GPM, a 15,000-gallon fill consumes 20.05 CCF (or 15 units of 1,000 gallons). Depending on your city's tiered water and sewer rates, that municipal bill typically lands between $75 and $165—or $45 to $95 if your utility grants a pool-fill sewer credit. By comparison, ordering 6,500-gallon bulk water trucks averages $385 per load ($295–$525) and requires 2.3 loads (about $885+ total) for 15,000 gallons, though each truck unloads in 45 minutes instead of 13.5 hours per load."
+    },
+    {
+      "type": "h2",
+      "text": "Verifying You Are Actually Getting 8 GPM (Not 5.5 GPM)"
+    },
+    {
+      "type": "p",
+      "text": "Many homeowners assume their 5/8-inch hose is running at 8 GPM when friction loss, a partially closed basement ball valve, or a fouled anti-siphon vacuum breaker has dropped real flow to 5.5 GPM. Before leaving the hose running overnight, run a 60-second bucket check: time how many seconds it takes to fill a 5-gallon bucket. Exactly 37.5 seconds equals 8.0 GPM (300 / 37.5 = 8.0). If it takes 55 seconds, you are only getting 5.45 GPM and your 15,000-gallon fill will take 45.8 hours instead of 31.25."
+    },
+    {
+      "type": "h2",
+      "text": "Four Simple Upgrades to Push 8 GPM Toward 12–14.5 GPM"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Swap to a true 3/4-inch hose: Upgrading from a 5/8-inch hose to a Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose (150 PSI working pressure) cuts friction loss and can jump output toward ~14.5 GPM, trimming a 31.25-hour fill down to ~17.2 hours.",
+        "Track exact gallons for sewer credits: Thread a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy across 0.3–12 GPM) at the spigot so you have photo proof of totalized gallons for your city utility's sewer-abatement form.",
+        "Automate overnight shutoff: Use an Orbit B-hyve XD Smart Hose Watering Timer (3/4\" GHT + Wi-Fi hub, 1 min to 24 hr cycles) to pause flow at 11:00 PM or shut off right before the coping overflows.",
+        "Pre-filter fill metals: Snap on a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (carbon + KDF media rated up to 40,000 gallons) if your municipal water has elevated iron, copper, or calcium sediment."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact pool dimensions and local $/1,000 gal or $/CCF rate in our Pool Volume & Fill Cost Calculator to get a custom cost and time breakdown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How fast does the water level rise at 8 GPM in a 16' x 32' pool?",
+      "a": "A 16' x 32' rectangular pool has 512 square feet of surface area, holding 3,830 gallons per vertical foot (319 gallons per inch). At 8 GPM (480 gal/hr), the water level rises roughly 1.50 inches per hour."
+    },
+    {
+      "q": "Is 8 GPM safe for a private well without rest cycles?",
+      "a": "Only if your well's sustained recovery rate is greater than 8 GPM and your pump is sized for continuous duty. Most residential well owners should still follow a 45-minute run / 25-minute recovery rest cycle, which brings effective fill speed to roughly 5.1 GPM."
+    },
+    {
+      "q": "Should I add a solar cover while filling at 8 GPM?",
+      "a": "No—wait until the pool is completely full, balanced, and shocked before putting on a solar cover. Once filled, a solar cover reduces daily evaporation by roughly 78%, saving thousands of gallons of top-off water over the swim season."
+    },
+    {
+      "q": "How much chlorine and startup chemicals do I need after an 8 GPM fill?",
+      "a": "For a fresh 15,000-gallon fill, budget roughly $145 for startup chemicals (cyanuric acid stabilizer, liquid chlorine or cal-hypo, pH/alkalinity balancers, and calcium increaser if needed) and verify levels with a Taylor FAS-DPD test kit."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-10-gpm/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-12-gpm/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-5-gpm/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

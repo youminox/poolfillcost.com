@@ -1,0 +1,82 @@
+{
+  "slug": "best-drain-pumps-for-lowering-cya-before-fresh-refills",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/best-drain-pumps-for-lowering-cya-before-fresh-refills/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best pump to lower pool water for cya dilution",
+  "title": "Best Utility Pumps for Controlled 30%–50% CYA Dilution Drains",
+  "seoTitle": "Utility Pumps for CYA Dilution Drains: 30-50% Math and Refill Cost",
+  "metaDescription": "Utility pump sizing for 30-50% CYA dilution drains on a 15,000-gal pool: GPM, drain hours, refill cost, and filters. Run your numbers in our calculator.",
+  "excerpt": "The only reliable way to lower cyanuric acid is dilution, so the drain pump sets your timeline and your refill bill. This guide turns CYA targets into gallons, pump hours, and dollars.",
+  "quickAnswer": "To halve CYA, drain about 50 percent, or 7,500 gal on a 15,000-gal pool; a 30 percent drain removes 4,500 gal. A 3,000 GPH utility pump (50 GPM, about 38 GPM real) drains 7,500 gal in 3.3 hours, and the refill costs about $37 to $60 in water at $5 to $8 per 1,000 gal when diluting by half.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard swimming pool partially lowered with a wet tile line above the water, a compact blue utility submersible pump on a rope in the deep end discharging through a flat layflat hose across a lawn, bright midday sun, high three-quarter camera angle, no text, no logos, no watermarks",
+    "alt": "Utility drain pump lowering water in a backyard pool with a layflat discharge hose across the lawn"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Dilution is the only CYA fix, so the pump sets the plan" },
+    { "type": "p", "text": "Cyanuric acid does not evaporate, burn off, or get filtered out. Chlorine stabilizer from trichlor pucks and dichlor accumulates until the pool reads 100 ppm or higher, where chlorine becomes sluggish. Reverse-osmosis trucks exist, but for most owners the fix is draining and refilling with fresh water. A utility pump turns that from a weekend chore into a controlled operation." },
+    { "type": "p", "text": "The math is simple. If you drain a fraction f and refill with CYA-free water, the new level is old CYA x (1 - f). Draining 50 percent takes 100 ppm to 50 ppm; draining 30 percent takes 100 ppm to 70 ppm. Partial drains in two stages work, but each stage mixes: two 30 percent steps leave 49 ppm of 100, more efficient per gallon than one 50 percent drain." },
+    { "type": "table", "caption": "CYA dilution targets for a 15,000-gal pool starting at 100 ppm", "headers": ["Drain share", "Gallons drained", "CYA after refill", "CCF drained", "Refill cost at $5/1,000 gal"], "rows": [
+      ["30%", "4,500", "70 ppm", "6.0", "$22.50"],
+      ["40%", "6,000", "60 ppm", "8.0", "$30.00"],
+      ["50%", "7,500", "50 ppm", "10.0", "$37.50"],
+      ["70%", "10,500", "30 ppm", "14.0", "$52.50"]
+    ] },
+    { "type": "p", "text": "If your sewer bills on drained volume, the cost roughly doubles. A 7,500-gal drain is 10.0 CCF (7,500 / 748). At a combined water-plus-sewer rate of $10 per 1,000 gal, a 50 percent dilution costs $75 end to end." },
+    { "type": "h2", "text": "Sizing the pump: GPH, head, and real hours" },
+    { "type": "p", "text": "Utility pump labels list GPH at zero lift. Pools are drained over the coping, often 4 to 8 feet of lift plus hose friction, so plan on about 75 percent of nameplate at moderate head and less over a long hose or a rise to the street." },
+    { "type": "table", "caption": "Drain hours by pump size, assuming ~75% of nameplate flow", "headers": ["Pump", "Nameplate GPH", "Real GPM", "4,500 gal drain", "7,500 gal drain"], "rows": [
+      ["1/6 hp sump", "1,800", "~22", "3.4 h", "5.7 h"],
+      ["1/3 hp utility", "3,000", "~38", "2.0 h", "3.3 h"],
+      ["1/2 hp utility", "4,000", "~50", "1.5 h", "2.5 h"],
+      ["3/4 hp utility", "5,500", "~69", "1.1 h", "1.8 h"]
+    ] },
+    { "type": "p", "text": "Drain hours equal gallons divided by real GPM, divided by 60. For 7,500 gal at 38 GPM, that is 197 minutes, or 3.3 hours. A bigger pump saves time but creates a bigger problem if the discharge point cannot absorb the water." },
+    { "type": "h2", "text": "Features to look for" },
+    { "type": "ul", "items": [
+      "Thermoplastic or cast-iron housing with a 3/4 inch GHT adapter and a 1-1/2 inch layflat hose option.",
+      "Low-water pickup within 1/8 to 1/4 inch if you need to clear the bottom; most pool drains stop at about 1 inch of water.",
+      "A strainer base that rejects pebbles and algae mat without clogging.",
+      "A GFCI-protected power cord of at least 10 to 25 feet, and no extension cords at the pool edge.",
+      "Float switches should be disabled or removed for pool draining, so you control the stop point."
+    ] },
+    { "type": "callout", "variant": "compliance", "title": "Discharge rules and hydrostatic safety", "text": "Check local rules before discharging. Many municipalities require dechlorinated water directed to a landscape or sanitary sewer cleanout, not to a storm drain. In high-groundwater areas, never drain below the manufacturer's limit on an in-ground pool: hydrostatic pressure can float or crack the shell, so a 30 to 50 percent drain is the safe range." },
+    { "type": "h2", "text": "The refill side: filters, hose, and chemistry" },
+    { "type": "p", "text": "Draining is half of a CYA dilution. Refilling at 8.5 GPM through a 5/8 inch hose takes 7,500 / 8.5 / 60 = 14.7 hours, and at 14.5 GPM through a 3/4 inch hose takes 8.6 hours. The four 3/4 inch GHT hose filters listed below suit that refill, since fresh fill water can be a source of metals, chloramines, and sediment." },
+    { "type": "table", "caption": "Refill filters for the post-drain top-up (verified specs)", "headers": ["Product", "Thread", "Rated capacity", "Media", "Best use"], "rows": [
+      ["Pleatco PureStart Hose Pre-Filter", "3/4\" GHT inline", "Up to 40,000 gal", "Carbon + KDF", "Fresh fills and well water"],
+      ["CuLator Metal-Removing Pre-Filter", "3/4\" GHT inline", "Up to 20,000 gal", "Metal-binding resin", "High-iron well water"],
+      ["Boogie Blue Plus Hose Filter", "3/4\" GHT high-flow", "45,000 gal", "KDF-55 + carbon", "High-GPM 3/4\" fills"],
+      ["Camco TastePURE 2-Pack", "3/4\" GHT", "Seasonal top-offs", "GAC + KDF", "Spas and small top-offs"]
+    ] },
+    { "type": "h2", "text": "Step-by-step: a controlled CYA dilution" },
+    { "type": "steps", "items": [
+      { "name": "Test CYA", "text": "Use a reliable turbidity test and a Taylor FAS-DPD kit for free chlorine. Calculate the drain share as 1 - (target / current)." },
+      { "name": "Set the pump", "text": "Place the pump on a brick or in the deep end on a rope. Run the discharge hose to an approved landscape area at least 10 feet from the foundation." },
+      { "name": "Drain by measurement", "text": "Mark the water level on the skimmer or tile. A 50 percent drain on a 4.5 ft average depth pool is roughly 2.25 ft of drop." },
+      { "name": "Refill through the filter", "text": "Connect a 3/4 inch hose and filter, and position the hose end under water. Keep an eye on the level." },
+      { "name": "Rebalance", "text": "Retest CYA, pH, alkalinity, and calcium hardness. Switch to liquid chlorine or a salt cell to stop adding stabilizer." }
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Benchmark for a 15,000-gal pool", "text": "Halving CYA moves 7,500 gal out and 7,500 gal in. That's 3.3 hours of pumping at 38 GPM and 8.6 to 14.7 hours of refilling, with water cost near $37.50 at $5 per 1,000 gal before sewer charges." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to compare a one-time dilution drain against a year of adding stabilizer with trichlor pucks." }
+  ],
+  "faqs": [
+    { "q": "How much do I drain to cut CYA from 100 to 50 ppm?", "a": "Drain about 50 percent, which is 7,500 gal on a 15,000-gal pool. Refill with fresh water that has no CYA. Drain in two 30 percent stages and you reach about 49 ppm, with 9,000 gal total moved." },
+    { "q": "What pump size is best?", "a": "A 1/3 hp utility pump rated near 3,000 GPH is the sweet spot for a 15,000-gal pool, draining 7,500 gal in about 3.3 hours at real-world flow. Larger pumps save little time and can outrun your discharge area." },
+    { "q": "Will draining raise my sewer bill?", "a": "It can. Drained water sent to a sanitary line is billed per CCF (748 gal) in many cities, so 7,500 gal is about 10 CCF. Check whether your utility offers a pool credit, or discharge to landscape where allowed." },
+    { "q": "Do I need a hose filter for the refill?", "a": "It is a good idea if your supply carries metals, chloramines, or sediment. A 3/4 inch GHT inline filter rated for 20,000 to 45,000 gal covers a 7,500-gal or 15,000-gal refill. Test with a Taylor FAS-DPD kit afterward." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/pleatco-purestart-hose-prefilter-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/culator-metal-eliminator-prefilter-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-no-memory-hybrid-polymer-hoses-for-spring-cold/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

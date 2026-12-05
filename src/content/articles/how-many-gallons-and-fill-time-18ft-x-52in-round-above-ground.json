@@ -1,0 +1,95 @@
+{
+  "slug": "how-many-gallons-and-fill-time-18ft-x-52in-round-above-ground",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-52in-round-above-ground/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 18 ft x 52 in round above-ground pool",
+  "title": "18 ft x 52 in Round Above-Ground Pool: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "18 ft x 52 in Round Pool: 7,424 Gallons and 14.6 Hr to Fill",
+  "metaDescription": "Fill an 18 ft x 52 in round pool: 7,424 gallons, 14.6 hr at 8.5 GPM or 8.5 hr at 14.5 GPM, $26-$74 in water. Use the fill cost calculator for your rate.",
+  "excerpt": "The 52 in wall version of the 18 ft round pool holds 7,424 gallons at a 3.9 ft water line, about 762 gallons more than the 48 in wall. This guide shows the volume math, hose and tanker fill plans, billing scenarios, and first-week dosing.",
+  "quickAnswer": "An 18 ft x 52 in round above-ground pool at a 3.9 ft water depth holds about 7,424 US gallons (992.4 ft³). A 5/8-inch hose at 8.5 GPM needs about 14.6 hours, a 3/4-inch hose at 14.5 GPM needs about 8.5 hours, and the water bill is roughly $26 to $74 depending on a $3.50 to $10.00 per 1,000 gallon rate. A single 6,500-gallon truck covers 88 percent of the volume.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic late-afternoon backyard photo of an 18 foot round above-ground pool with tall 52 inch wall panels being filled partway, a water truck hose and a garden hose both visible on the grass beside the pool, wet footprints on a paver pad, golden hour light, wide angle from the corner of the yard, no text, no logos, no watermarks",
+    "alt": "A tall-wall 18 foot round above-ground pool half full in a backyard with a garden hose resting over the wall"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why a 52 in wall holds 7,424 gallons" },
+    { "type": "p", "text": "The only difference from the 48 in version of this pool is depth. The footprint is the same 18 ft circle, 254.5 square feet, so every extra foot of water adds 1,904 gallons. A 52 in wall pool is normally run at 3.9 ft (46.8 in) of water, leaving about 5.2 in below the top rail. Volume is 3.1416 x 9² x 3.9 = 992.4 ft³, and 992.4 x 7.48052 equals 7,424 gallons." },
+    { "type": "p", "text": "That is 762 gallons more than the 3.5 ft pool, enough to add about 1.5 hours to an 8.5 GPM fill and nearly $5 at a $6.00 per 1,000 gallon rate. The shortcut multiplier gives the same answer: 5.87519 x 18² x 3.9 = 7,424." },
+    { "type": "table", "caption": "Volume breakdown for an 18 ft x 52 in round pool at a 3.9 ft water line", "headers": ["Quantity", "Value", "Notes"], "rows": [
+      ["Water depth", "3.9 ft (46.8 in)", "52 in wall minus about 5.2 in of freeboard"],
+      ["Volume in cubic feet", "992.4 ft³", "Floor area 254.5 ft² x 3.9 ft"],
+      ["Volume in US gallons", "7,424 gal", "992.4 x 7.48052"],
+      ["Utility meter units", "9.92 CCF", "7,424 / 748.052"],
+      ["Gallons per inch of depth", "159 gal", "Same footprint as the 48 in pool"],
+      ["Gallons vs. the 48 in wall", "+762 gal", "7,424 minus 6,662"],
+      ["Water weight", "about 61,900 lb", "7,424 x 8.34 lb/gal"]
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Know your real water line", "text": "If you run the water at 4 in below the top rail instead of 5.2 in, your volume rises by about 190 gallons, and your fill takes 22 more minutes at 8.5 GPM. Decide on your skimmer mid-point and mark it before you open the spigot." },
+    { "type": "h2", "text": "Hose fill hours for 7,424 gallons" },
+    { "type": "p", "text": "Fill hours scale linearly: 7,424 gallons divided by your GPM, then by 60. The fill window matters more with the taller wall because an unattended 14-hour fill leaves a larger unsupported volume sitting in a liner that is still settling against the sand base. Many owners keep water depth under 12 in until the wrinkles are smoothed, then run the remainder." },
+    { "type": "table", "caption": "Fill hours for 7,424 gallons by water source", "headers": ["Water source", "Flow (GPM)", "Fill hours", "Comment"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "22.5 hr", "Almost a full day"],
+      ["Standard 5/8-inch hose at 45 PSI", "8.5", "14.6 hr", "Start at 6 AM, finish after 8 PM"],
+      ["Private well with rest cycles (average)", "9.0", "13.7 hr", "45 min on, 25 min off"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "8.5 hr", "Fits a normal day"],
+      ["Two hoses on two spigots", "20.0", "6.2 hr", "Confirm both lines flow evenly"]
+    ] },
+    { "type": "p", "text": "Moving from a 5/8-inch hose to a 3/4-inch ID hose saves 6.1 hours on this pool. That is the single cheapest way to compress a fill, and it works best on a hose no longer than 50 ft because friction loss grows with length." },
+    { "type": "h2", "text": "The water bill for a 9.92 CCF fill" },
+    { "type": "p", "text": "At a billing rate of $4.50 per CCF, the pool costs about $45. A utility that bills in 1,000-gallon blocks sees it as 7.4 units. If you pay for sewer on the same meter, add the sewer rate to every gallon; a $10.00 per 1,000 gallon combined rate pushes the fill to $74. Tier rules also matter: filling the pool in a month where you already used 6,000 gallons moves part of the volume into an upper tier." },
+    { "type": "table", "caption": "Water bill for one 7,424-gallon fill", "headers": ["Scenario", "Rate per 1,000 gal", "Fill cost", "Situation"], "rows": [
+      ["Low-cost supply, sewer credit approved", "$3.50", "$26", "Seasonal sewer credit or irrigation meter"],
+      ["Mid-range water with moderate sewer", "$6.00", "$45", "Common suburban rate"],
+      ["Water and sewer on every gallon", "$10.00", "$74", "High-cost metro"],
+      ["Private well (electricity only)", "$0.25", "$1.86", "10.8 kWh at $0.17 per kWh"]
+    ] },
+    { "type": "p", "text": "To claim a credit you usually need proof of volume. Record the house meter reading before and after the fill, or attach a totalizing flow meter and photograph the total. A brass meter with a 0.3 to 12 GPM range handles a standard hose, but a 14.5 GPM 3/4-inch hose runs just above the stated range, so confirm the display or use the house meter for billing." },
+    { "type": "h2", "text": "Truck delivery: 1.14 loads, so use a hybrid plan" },
+    { "type": "p", "text": "The pool needs 1.14 truck loads. One 6,500-gallon delivery costs $295 to $525, averaging $385, and the unload takes about 45 minutes. That leaves 924 gallons, which takes 1.8 hours on a 5/8-inch hose or 1.1 hours on a 3/4-inch hose. Hybrid cost at the average truck price and a $6.00 per 1,000 gallon utility rate is about $385 plus $5.50, compared with $45 from the hose alone." },
+    { "type": "p", "text": "The truck earns its fee when the spigot is the bottleneck: a well that cannot run more than 8 hours, a 4 GPM municipal hookup in an older neighborhood, or a build schedule that needs the pool full by Saturday. Otherwise, the hose is nearly 9 times cheaper." },
+    { "type": "callout", "variant": "warning", "title": "Truck water still needs a chlorine plan", "text": "Delivered water is often non-potable-grade and can carry metals, silt, or low chlorine residual. Test copper and iron before adding chlorine, and consider running a hose pre-filter on the last 924 gallons so the water does not go straight into the liner." },
+    { "type": "h2", "text": "Dosing a new 7,424-gallon fill" },
+    { "type": "p", "text": "At 40 ppm CYA, a 7,424-gallon volume takes about 2.4 lb of stabilizer. For a saltwater generator the target is 3,000 to 3,200 ppm; five 40 lb bags give about 3,230 ppm in this volume, so most owners add four bags, run the cell, and top up after a test. Test free chlorine with a drop-count method and keep it at 3 to 5 ppm while CYA sits near 40 ppm." },
+    { "type": "ul", "items": [
+      "Cyanuric acid: about 2.4 lb to reach 40 ppm",
+      "Salt: 5 bags of 40 lb for roughly 3,230 ppm, or 4 bags for about 2,580 ppm",
+      "Alkalinity: 70 to 90 ppm for vinyl liners",
+      "Calcium hardness: 150 to 250 ppm",
+      "pH: 7.4 to 7.6 before the cell goes live"
+    ] },
+    { "type": "h2", "text": "Run a controlled fill, step by step" },
+    { "type": "steps", "items": [
+      { "name": "Check pressure and flow", "text": "With a flow meter threaded on the spigot, measure GPM. Use the reading in 7,424 / GPM / 60 to get your hours." },
+      { "name": "Spread the first 6 inches", "text": "Let the first 3 to 6 in settle, smooth the wrinkles, and make sure the wall is plumb and the sand base is level." },
+      { "name": "Program an auto-shutoff", "text": "Set a hose timer for 8.5 hours on 3/4-inch hose or 14.6 hours on 5/8-inch hose, then add 30 minutes of margin." },
+      { "name": "Record the meter", "text": "Photograph the house meter and record the totalizer before and after the fill." },
+      { "name": "Balance and dose", "text": "Once the water reaches the skimmer, start the pump and add CYA, then salt, then test with a FAS-DPD kit." }
+    ] },
+    { "type": "cta", "text": "Run your own 7,424-gallon scenario in the Pool Volume & Fill Cost Calculator, or open the Seasonal Maintenance Estimator to project chemicals and evaporation top-offs after the fill." }
+  ],
+  "faqs": [
+    { "q": "How many gallons are in an 18 ft x 52 in round pool?", "a": "About 7,424 US gallons at 3.9 ft of water. That is 992.4 ft³ at 7.48052 gallons per cubic foot. The pool holds about 159 gallons for each inch of depth, so a water line 2 inches lower holds roughly 7,106 gallons." },
+    { "q": "How long does it take to fill with a standard garden hose?", "a": "On a 5/8-inch hose delivering 8.5 GPM, expect 14.6 hours. A 3/4-inch ID hose at 14.5 GPM trims that to 8.5 hours, and two hoses at a combined 20 GPM finish in about 6.2 hours, provided the home supply pressure holds." },
+    { "q": "Is one 6,500-gallon truck enough?", "a": "No. A single load covers 88 percent of the 7,424 gallons and leaves 924 gallons. Finish that with the hose in 1.1 to 1.8 hours instead of paying for a second truck at $295 to $525." },
+    { "q": "What would a well cost to fill this pool?", "a": "About $1.86 in electricity, using 1.45 kWh per 1,000 gallons at $0.17 per kWh. The real cost is pump wear and recharge: use a 45-minute run and 25-minute rest cycle, and check the water level in the well afterward, because a deep draw can stir sediment into the lines." }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-54in-round-resin-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20ft-x-48in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-48in-round-above-ground/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

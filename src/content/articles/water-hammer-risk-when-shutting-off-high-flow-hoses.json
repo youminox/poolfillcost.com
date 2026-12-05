@@ -1,0 +1,166 @@
+{
+  "slug": "water-hammer-risk-when-shutting-off-high-flow-hoses",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/water-hammer-risk-when-shutting-off-high-flow-hoses/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "water hammer smart hose timer pool fill",
+  "title": "Preventing Pipe Water Hammer From High-Flow Pool Fill Timers",
+  "seoTitle": "Stop Water Hammer From Smart Hose Timers During Pool Fills",
+  "metaDescription": "Prevent pipe-banging water hammer when shutting off 14.5 GPM pool fill hoses. Learn how solenoid valves spike PSI and how $18 arrestors protect home plumbing.",
+  "excerpt": "Snapping shut a fast-acting solenoid timer or ball valve on a 14.5 GPM high-flow pool hose sends a 150+ PSI hydraulic shockwave through basement copper or PEX pipes. Learn the physics of water hammer and how a simple 3/4\" GHT arrestor protects your plumbing.",
+  "quickAnswer": "When a fast-closing smart hose timer or quarter-turn ball valve slams shut on a 3/4\" pool fill hose flowing at 14.5 GPM, the sudden momentum stop creates a water hammer pressure spike of 120 to 250+ PSI—enough to bang basement pipes, loosen solder joints, and blow hose washers. Threading a $15–$25 3/4\" GHT water hammer arrestor (ASSE 1010) directly onto the timer inlet absorbs the shockwave without reducing your fill GPM.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a smart Wi-Fi hose watering timer and a brass cylindrical water hammer arrestor threaded onto a residential outdoor brass spigot with a green 3/4-inch garden hose attached, late afternoon sunlight, clean siding background, zero text or watermarks.",
+    "alt": "Smart hose timer with brass water hammer arrestor mounted on an exterior hose bib"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hydraulic Physics Behind Pool-Fill Water Hammer"
+    },
+    {
+      "type": "p",
+      "text": "Water is virtually incompressible. When you run a 3/4\" ID high-flow hose like a 50-foot Flexzilla at 14.5 GPM, a column of water weighing roughly 121 pounds per minute is racing through your 1/2\" or 3/4\" indoor supply pipes at 6 to 10 feet per second. If you turn a traditional multi-turn gate spigot slowly over 3 to 5 seconds, that kinetic energy dissipates smoothly."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, electronic solenoid valves inside smart hose timers—and quarter-turn brass ball valves—snap from 100% open to 100% closed in 20 to 50 milliseconds. That instantaneous stop converts fluid momentum into a high-velocity acoustic pressure wave (Joukowsky's equation) that travels backward through your home plumbing at over 4,000 feet per second, slamming against elbows, water heater connections, and indoor shutoff valves with a loud metallic bang."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Dual-Hose Fills Double the Shockwave",
+      "text": "Running two spigots at a combined 20.0 GPM or closing a 3/4\" hose at 14.5 GPM can spike static pipe pressure from 60 PSI to well over 180 PSI in a fraction of a second—exceeding the 150 PSI working rating of most garden hoses and stressing residential PEX crimp rings and copper sweat joints."
+    },
+    {
+      "type": "h2",
+      "text": "How Flow Rate Dictates Surge Pressure"
+    },
+    {
+      "type": "p",
+      "text": "The severity of water hammer scales directly with fluid velocity and valve closure speed. A slow 1/2\" hose (5.5 GPM) rarely bangs pipes, whereas a 3/4\" contractor hose (14.5 GPM) or an Orbit B-hyve XD Smart Timer shutting off on a 45-minute well cycle creates repeated pressure hammers every hour."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Water Hammer Surge Risk by Pool Fill Flow Rate & Valve Type",
+      "headers": [
+        "Pool Fill Setup",
+        "Typical Flow (GPM)",
+        "Valve Closure Type",
+        "Surge Risk Level",
+        "Recommended Mitigation"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose (100 ft)",
+          "5.5 GPM",
+          "Multi-turn hand spigot",
+          "Low",
+          "Close spigot gradually over 3 seconds"
+        ],
+        [
+          "Standard 5/8\" Hose",
+          "8.5 GPM",
+          "Smart timer solenoid",
+          "Moderate",
+          "Install 3/4\" GHT water hammer arrestor"
+        ],
+        [
+          "3/4\" High-Flow Hose",
+          "14.5 GPM",
+          "Smart timer / 1/4-turn ball valve",
+          "High",
+          "Mandatory ASSE 1010 arrestor + pipe straps"
+        ],
+        [
+          "Well Pump 45/25 Cycle",
+          "9.0 GPM avg (12+ peak)",
+          "Automated solenoid cycles",
+          "High (repetitive)",
+          "Arrestor at spigot + check well pressure tank"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Installing a 3/4\" GHT Water Hammer Arrestor in Two Minutes"
+    },
+    {
+      "type": "p",
+      "text": "You do not need to cut drywall or solder indoor pipes to stop exterior pool-fill water hammer. Hardware and plumbing suppliers sell screw-on 3/4\" GHT (Garden Hose Thread) mini-resters—the exact same ASSE 1010 piston-and-air-cushion technology used behind washing machines. When the smart timer's solenoid snaps shut, the pressure wave compresses the sealed nitrogen or air chamber inside the brass arrestor instead of slamming your indoor copper lines."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Attach a 3/4\" GHT Tee or Inline Arrestor at the Spigot",
+          "text": "Thread the ASSE 1010 hose-thread water hammer arrestor directly onto the outdoor spigot (or onto the inlet tee right ahead of your Orbit B-hyve XD Smart Timer)."
+        },
+        {
+          "name": "Keep the Restmo Flow Meter Downstream of the Timer",
+          "text": "Place your Restmo Brass Water Flow Meter after the timer and arrestor so the turbine wheel never absorbs the full backward pressure spike."
+        },
+        {
+          "name": "Secure Loose Basement Supply Pipes",
+          "text": "If pipes still rattle faintly inside the basement joist bay, snap plastic J-hooks or cushioned pipe clamps onto the copper or PEX supply line leading to the exterior sillcock."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Other Clues Your Home Plumbing Has High Static PSI"
+    },
+    {
+      "type": "p",
+      "text": "Water hammer feels dramatically worse if your home's static water pressure already exceeds 75 PSI due to a failing Pressure Reducing Valve (PRV). Before blaming your smart timer alone, test static spigot pressure with a $12 brass pressure gauge. If static pressure reads 85 to 110 PSI, replacing a worn indoor PRV restores safe 55–65 PSI household pressure and protects your pool fill equipment at the same time."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Always close manual quarter-turn ball valves slowly over 2 to 3 full seconds rather than flicking the lever.",
+        "Never use a bare plastic Y-splitter ahead of a high-flow 3/4\" hose; sudden pressure spikes routinely crack thin ABS splitters.",
+        "If using a Pleatco PureStart Carbon + KDF pre-filter, place it downstream of the smart timer and arrestor so 150+ PSI surge spikes do not stress the filter housing."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare fill hours for 5/8\" (8.5 GPM) vs. 3/4\" (14.5 GPM) hoses and estimate your total water bill in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a smart hose timer break my pipes with water hammer?",
+      "a": "A single shutoff rarely bursts a healthy pipe, but repeated solenoid shutoffs at 10–14.5 GPM—such as hourly well-pump rest cycles—can loosen older solder joints, rattle pipes against framing, and blow out hose gaskets. A screw-on 3/4\" GHT water hammer arrestor eliminates the spike."
+    },
+    {
+      "q": "Does a water hammer arrestor reduce my pool fill GPM?",
+      "a": "No. A tee-mounted 3/4\" GHT water hammer arrestor sits perpendicular to the water stream as a dead-end cushion chamber, so it creates zero flow restriction and preserves your full 14.5 GPM fill speed."
+    },
+    {
+      "q": "Should the water hammer arrestor go before or after the smart hose timer?",
+      "a": "It must go upstream (before) the valve that is closing—between the house spigot and the inlet of your smart timer—because the pressure spike travels backward from the closed valve toward your house pipes."
+    },
+    {
+      "q": "Why do my pipes bang only when filling the pool, not when watering flowers?",
+      "a": "Spray nozzles for flowers restrict flow to 2–3 GPM, whereas an open 3/4\" pool fill hose moves 14.5 GPM—carrying five times the water mass and momentum."
+    }
+  ],
+  "amazonProductIds": [
+    "orbit-bhyve-xd-smart-timer",
+    "flexzilla-3-4-garden-hose-50ft",
+    "restmo-brass-water-flow-meter",
+    "pleatco-purestart-hose-prefilter"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/what-psi-is-normal-for-us-residential-hose-bibs/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-a-bad-pressure-reducing-valve-slows-pool-fills/",
+    "/garden-hose-flow-rate-and-well-water-guides/backflow-preventer-codes-when-filling-a-swimming-pool/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

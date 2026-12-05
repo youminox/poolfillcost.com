@@ -1,0 +1,75 @@
+{
+  "slug": "best-apple-home-and-matter-water-valves-for-pools",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-apple-home-and-matter-water-valves-for-pools/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best apple homekit matter smart hose timer",
+  "title": "Best Apple Home & Matter Smart Hose Valves for Pool Owners",
+  "seoTitle": "Apple Home and Matter Smart Hose Valves for Pool Filling",
+  "metaDescription": "Apple Home and Matter hose valves for pool fills: check certification first. 8.5 GPM gives 510 gal/hr, 20,000 gal in 39 hours. Plan with our calculator.",
+  "excerpt": "Matter and Apple Home integration sounds simple, but support varies by model and region. Here is how to verify what a timer really supports, plus the safe automations for pool fills.",
+  "quickAnswer": "Do not assume a smart hose timer supports Apple Home or Matter; confirm the exact model on the maker's compatibility page before buying. Whatever the platform, a pool fill still needs on-device caps: at 8.5 GPM a 20,000-gallon fill runs about 39 hours and costs roughly $100 at $5 per 1,000 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic evening patio scene with a person holding a smartphone showing a blurred home-automation dashboard without readable text, a small smart hose timer on a spigot in the background and a hose leading to an inground pool lit softly from below, medium shot over the shoulder, warm dusk light, no text, no words, no logos, no watermarks",
+    "alt": "Person using a phone to manage a smart hose timer on a spigot feeding an inground pool at dusk"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What Apple Home and Matter add to a hose timer" },
+    { "type": "p", "text": "Matter is a cross-vendor smart home standard. A Matter-certified device can be added to Apple Home, Google Home, Amazon Alexa, and others, and a Matter water valve device type exists for on/off control. Apple Home is Apple's own platform and lets you run a valve from the Home app, Siri, and automations. In practice, support differs by model, firmware, and hub, and some timers expose only simple on/off while keeping run-time limits inside the maker's own app." },
+    { "type": "p", "text": "For a pool owner this distinction is practical. A platform that can open a valve but cannot enforce a stored time or volume limit is a convenience, not a protection. The safest design keeps the cap on the device and uses Apple Home for status, voice, and sequencing." },
+    { "type": "h2", "text": "Verify support before you buy" },
+    { "type": "p", "text": "The four timers in this batch are specified by their makers for 3/4-inch GHT connections with hubs, bridges, or gateways, and their listed features focus on timed cycles, zones, and flow metering. None of the supplied specs mention Apple Home or Matter, so treat compatibility as unconfirmed for each until you check the current manufacturer page and product listing for your exact hardware version." },
+    { "type": "table", "caption": "Compatibility checklist before buying any smart hose valve for Apple Home or Matter", "headers": ["Question", "Where to find it", "What a good answer looks like"], "rows": [
+      ["Is the exact model Matter-certified?", "Maker's compatibility page, CSA certification listing", "Lists the model number and device type 'water valve'"],
+      ["Does Apple Home show it natively?", "Maker's support article for Apple Home", "States the hub or firmware version required"],
+      ["Where is the run-time limit stored?", "App manual", "On the device, not only in the cloud"],
+      ["Does it need a Thread border router?", "Maker's setup guide", "Names Apple TV, HomePod mini, or the maker's hub"],
+      ["Does it report flow or only on/off?", "Spec sheet", "Flow meter listed, as with the LinkTap G2S"]
+    ] },
+    { "type": "h2", "text": "How the four timers line up" },
+    { "type": "ul", "items": [
+      "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: 3/4-inch GHT, cycles from 1 minute to 24 hours, app-controlled through a Wi-Fi hub; check Orbit's current compatibility list for Apple Home or Matter.",
+      "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge: independent two-zone control, useful for pool plus lawn; verify whether both zones appear as separate valves in your platform.",
+      "LinkTap G2S Wireless Water Timer: built-in flow meter, volume and time cutoff, gateway-based; confirm gateway integration options on LinkTap's compatibility page.",
+      "LinkTap Q1 4-Zone Smart Hose Timer and Flow Sensor: four zones and per-zone flow data; confirm whether flow data appears in third-party apps or only in LinkTap's own app."
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Platform support is firmware dependent", "text": "A model that supports Matter today may lose a feature after an update, and a model without support may gain it. Read the maker's current page, not a review from two years ago, and keep the original app installed for limits and diagnostics." },
+    { "type": "h2", "text": "Safe automations for a pool fill" },
+    { "type": "p", "text": "If your valve appears in Apple Home, use the platform for sequencing and the device for limits. Good automations include: open the pool valve at 7 AM for the first block, send a notification at four hours, and close the valve at sunset. Poor automations include an open command with no stored stop, since a lost connection after the open command leaves water running." },
+    { "type": "steps", "items": [
+      { "name": "Set the cap in the maker's app first", "text": "Create a run time of 4.5 hours or a volume cap that matches your block size before linking anything to Apple Home." },
+      { "name": "Add the device to Home and name it clearly", "text": "Use a name such as Pool Fill Valve so Siri does not confuse it with lawn zones." },
+      { "name": "Build the open automation", "text": "Trigger at a fixed time, and limit the action to the valve, not to a scene that opens all zones." },
+      { "name": "Build a close automation as a second stop", "text": "Add a close at the end of the block plus a notification so you see the status." },
+      { "name": "Test with the router off", "text": "Start a short cycle, disconnect the internet, and confirm the valve still closes on its own." }
+    ] },
+    { "type": "h2", "text": "The numbers that matter regardless of platform" },
+    { "type": "p", "text": "A 5/8-inch hose at 8.5 GPM delivers 510 gallons per hour. In a 4.5-hour block that is 2,295 gallons. A 20,000-gallon pool needs about nine blocks, or roughly 39 hours. At an illustrative municipal rate of $5.00 per 1,000 gallons the fill costs $100, which is 26.7 CCF at 748 gallons per CCF. With a 3/4-inch hose at 14.5 GPM the same pool takes about 23 hours." },
+    { "type": "table", "caption": "Voice or automation block plan for a 20,000-gallon pool", "headers": ["Hose", "GPM", "4.5-hour block gallons", "Blocks needed", "Water cost at $5/1,000 gal"], "rows": [
+      ["5/8-inch", "8.5", "2,295", "9", "$100"],
+      ["3/4-inch", "14.5", "3,915", "5.1", "$100"],
+      ["Dual spigot", "20.0", "5,400", "3.7", "$100"],
+      ["Private well", "9.0", "2,430", "8.2", "About $5 power"]
+    ] },
+    { "type": "p", "text": "Voice commands are most useful for stopping, not starting. Saying close the pool valve is a quick safeguard when you see water at the wrong place. Compare the cost of a missed stop: at 8.5 GPM, one night of 10 unplanned hours is 5,100 gallons, or $25.50 at $5 per 1,000. A water truck at a $385 average per 6,500 gallons would cost about $59 per 1,000, so mistakes on municipal hose filling are small relative to delivery, but they add up across a season." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to see how scheduled fills, top-offs, and evaporation add up across your swim season." }
+  ],
+  "faqs": [
+    { "q": "Do these four timers support Apple Home or Matter?", "a": "The product specs we have list 3/4-inch GHT connections, hubs or gateways, and timing or flow features, not Apple Home or Matter. Check each maker's current compatibility page for your exact model before buying." },
+    { "q": "Is it safe to control a pool fill only through Siri or Apple Home?", "a": "Not without an on-device cap. If the open command succeeds and the connection drops, the valve stays open. Store a run time or volume limit on the timer first; at 8.5 GPM the leak is 510 gallons per hour." },
+    { "q": "Does Matter change the amount of water or the bill?", "a": "No. Billing depends on gallons, at $ per 1,000 gallons or per CCF of 748 gallons. Smart control changes only whether you can start, stop, and verify the fill." },
+    { "q": "What about private wells and Apple Home automations?", "a": "Build repeating cycles that respect the 45 minutes on, 25 minutes recovery guideline, with each cycle capped on the device. Continuous automation without rest can overheat the pump even if the platform shows the valve closing normally." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-smart-timers-with-burst-hose-and-fall-off-alerts/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-dual-spigot-timer-kits-for-20000-gallon-fills/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

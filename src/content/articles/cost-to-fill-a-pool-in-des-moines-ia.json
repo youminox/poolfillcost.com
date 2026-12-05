@@ -1,0 +1,124 @@
+{
+  "slug": "cost-to-fill-a-pool-in-des-moines-ia",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-des-moines-ia/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in des moines ia",
+  "title": "Cost to Fill a Pool in Des Moines, IA: Water & Sewer Rates",
+  "seoTitle": "Des Moines Pool Fill Cost: $188.25 per 15k Gal, Pool Credit",
+  "metaDescription": "Des Moines pool fill cost: $188.25 for 15,000 gal with sewer, $81.00 with the pool credit, vs $1,020 by tanker. Use our fill calculator.",
+  "excerpt": "This article prices a Des Moines pool fill at $5.40 water and $7.15 sewer per 1,000 gallons for 15,000 and 20,000-gallon pools. You will see how the annual pool-fill sewer credit works, why meter readings matter, and how hose and tanker costs compare.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Des Moines costs about $188.25 at the combined $12.55 per 1,000 gallons ($5.40 water plus $7.15 sewer), or $81.00 once the annual pool-fill sewer credit is applied. A 20,000-gallon pool costs $251.00 with sewer or $108.00 with the credit. A 5/8-inch hose at 8.5 GPM needs about 29 hours for 15,000 gallons, while tanker loads at roughly $340 each would run $1,020 or more.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic late-afternoon photo of a rectangular vinyl-liner pool in an Iowa backyard with corn-belt skyline light, a brass flow meter on a hose bib beside a house foundation, a smartphone-free clipboard with a blank notepad resting on a patio table, green lawn and a white picket fence, no text, no words, no logos, no watermarks",
+    "alt": "Backyard rectangular pool in Des Moines, Iowa being filled by hose with a brass meter on the spigot"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Des Moines fill math at $5.40 water and $7.15 sewer" },
+    { "type": "p", "text": "Des Moines bills in units of 1,000 gallons, which makes the arithmetic straightforward. A 15,000-gallon fill is 15 units, so water at $5.40 costs $81.00, sewer at $7.15 costs $107.25, and the two together cost $188.25. A 20,000-gallon fill is 20 units for $251.00. If you want the volume in cubic feet, divide by 7.48: 15,000 gallons is 2,005 ft³ and 20,000 gallons is 2,674 ft³." },
+    { "type": "p", "text": "The sewer share of the combined $12.55 is 57 percent. It is the biggest single lever on the bill, and Des Moines Water Works grants an annual pool-fill sewer credit, which is why the realistic cost for most owners lands near $81 to $108 rather than $188 to $251." },
+    {
+      "type": "table",
+      "caption": "Des Moines fill cost by pool volume at benchmark rates",
+      "headers": ["Pool volume", "1,000-gal units", "Water only ($5.40)", "Water + sewer ($12.55)", "Sewer dollars at stake"],
+      "rows": [
+        ["10,000 gal", "10", "$54.00", "$125.50", "$71.50"],
+        ["15,000 gal", "15", "$81.00", "$188.25", "$107.25"],
+        ["20,000 gal", "20", "$108.00", "$251.00", "$143.00"],
+        ["25,000 gal", "25", "$135.00", "$313.75", "$178.75"]
+      ]
+    },
+    { "type": "h2", "text": "How the annual pool-fill credit works" },
+    { "type": "p", "text": "The program acknowledges that water sent into a pool never reaches the sanitary sewer. In practice the utility wants evidence, and the instruction attached to the Des Moines benchmark is to submit before and after meter readings online. That turns the credit into a short paperwork task rather than a negotiation." },
+    { "type": "p", "text": "Because the credit is annual, plan around one claim per year. Fill, take both readings, and submit before the next billing cycle closes, and ask in advance whether top-offs and partial refills fall under the same credit or need a separate submission." },
+    {
+      "type": "ul",
+      "items": [
+        "Photograph the house meter register before opening the spigot and again after the last gallon, with the date and time on your phone.",
+        "Submit the readings online as soon as the fill is done, not at the end of the season.",
+        "Use a hose-end gallon meter only as a cross-check, since the utility will rely on its own register.",
+        "Keep a copy of the confirmation and the next bill to confirm the credit actually posted."
+      ]
+    },
+    { "type": "callout", "variant": "compliance", "title": "Meter readings are the proof", "text": "A hose-end meter with plus or minus 5 percent accuracy is great for planning, but it is not what the utility bills against. Submit the house meter readings, and use the hose meter to catch a mismatch. If the two differ by more than about 5 percent, check for a running toilet or irrigation zone that shared the meter during your fill." },
+    { "type": "h2", "text": "Hose fill hours for Des Moines pools" },
+    { "type": "p", "text": "Residential pressure in the Des Moines area usually supports a standard 5/8-inch hose at about 8.5 GPM. On a 450-square-foot pool that raises the water level about 1.8 inches per hour, so a 4-foot average depth fill takes the better part of two days." },
+    {
+      "type": "table",
+      "caption": "Fill hours by hose setup for Des Moines pools",
+      "headers": ["Setup", "GPM", "15,000 gal", "20,000 gal"],
+      "rows": [
+        ["Light 1/2-inch hose or long 100 ft run", "5.5", "45.5 hr", "60.6 hr"],
+        ["Standard 5/8-inch hose at 45 PSI", "8.5", "29.4 hr", "39.2 hr"],
+        ["High-flow 3/4-inch contractor hose", "14.5", "17.2 hr", "23.0 hr"],
+        ["Dual spigots, two hoses combined", "20.0", "12.5 hr", "16.7 hr"],
+        ["Private well with rest cycles", "9.0", "27.8 hr", "37.0 hr"]
+      ]
+    },
+    { "type": "p", "text": "If you are outside city limits on a well, the pump cost is tiny: 1.45 kWh per 1,000 gallons at $0.17 per kWh is about $0.25 per 1,000 gallons, or $3.70 for 15,000 gallons. The real cost is pump wear, so run 45 minutes and rest 25 minutes." },
+    { "type": "h2", "text": "Water truck versus hose in Des Moines" },
+    { "type": "p", "text": "Bulk delivery in central Iowa averages about $340 per 6,500-gallon load, with roughly 45 minutes to unload each one. That means three loads, or $1,020, for 15,000 gallons and four loads, or $1,360, for 20,000 gallons. Against $188.25 the truck is 5.4 times as expensive, and against the credited $81.00 it is about 12.6 times as expensive." },
+    {
+      "type": "table",
+      "caption": "Municipal fill versus tanker delivery in Des Moines",
+      "headers": ["Method", "15,000 gal cost", "20,000 gal cost", "Notes"],
+      "rows": [
+        ["Hose, water + sewer", "$188.25", "$251.00", "Before any credit"],
+        ["Hose, with pool-fill credit", "$81.00", "$108.00", "Needs before/after readings"],
+        ["Tanker, 3 and 4 loads at $340", "$1,020.00", "$1,360.00", "No municipal meter use"]
+      ]
+    },
+    { "type": "h2", "text": "Evaporation and seasonal top-offs" },
+    { "type": "p", "text": "Des Moines loses roughly 1.25 inches per week over a swim season of about 4.5 months, which is the mildest evaporation in this set of cities. On a 450-square-foot pool that is about 351 gallons per week or roughly 6,850 gallons per season, costing about $37 at the $5.40 water rate. A solar cover trims about 78 percent, saving roughly 5,350 gallons and about $29." },
+    { "type": "p", "text": "Those top-off gallons may not qualify for the same credit as your initial fill. If sewer applies to them, the same 6,850 gallons costs about $86 at the combined rate, which makes the cover look better." },
+    { "type": "h2", "text": "A Des Moines fill-day sequence" },
+    {
+      "type": "steps",
+      "items": [
+        { "name": "Confirm the credit process", "text": "Check the online form and how soon after the fill the readings must be submitted." },
+        { "name": "Record the starting read", "text": "Photograph the meter with the date visible and note your hose-end meter total." },
+        { "name": "Fill with a shutoff", "text": "Use a smart hose timer with 3/4-inch GHT threads and set it at about 80 percent of the run time." },
+        { "name": "Submit the readings", "text": "Upload the ending read promptly and keep the confirmation." },
+        { "name": "Test the water", "text": "Measure fill-water alkalinity, hardness, and pH before dosing anything." }
+      ]
+    },
+    { "type": "h2", "text": "Startup chemistry notes" },
+    { "type": "p", "text": "A fresh fill resets the pool's chemistry. A Taylor FAS-DPD kit measures free and combined chlorine by drop count, so you can distinguish 0.2 ppm differences that strips cannot resolve. Build cyanuric acid to the 30 to 50 ppm range first, then bring free chlorine up in stages." },
+    { "type": "cta", "text": "Enter your pool shape and dimensions in the Pool Volume & Fill Cost Calculator, or open the Seasonal Maintenance Estimator to see how top-offs and chemicals add up through September." }
+  ],
+  "faqs": [
+    {
+      "q": "What is the cost per 1,000 gallons to fill a pool in Des Moines?",
+      "a": "The combined benchmark is $12.55 per 1,000 gallons, made up of $5.40 for water and $7.15 for sewer. With the annual pool-fill sewer credit, the effective rate is the water-only $5.40. That makes 15,000 gallons cost $81.00 instead of $188.25."
+    },
+    {
+      "q": "Do I need a flow meter to get the sewer credit?",
+      "a": "The utility's instruction is to submit before and after meter readings online, which are from the house meter. A 3/4-inch GHT brass meter accurate to about 5 percent is useful as a cross-check, not a substitute. A strap-on monitor on the main meter can also log exact fill gallons."
+    },
+    {
+      "q": "How many hours does a 20,000-gallon fill take on a standard hose?",
+      "a": "At 8.5 GPM, 20,000 gallons takes 39.2 hours, which is about two days with overnight runs. A high-flow 3/4-inch hose at 14.5 GPM cuts that to 23 hours. Dual spigots at 20 GPM reduce it further to about 16.7 hours."
+    },
+    {
+      "q": "Is a solar cover worth it in Des Moines?",
+      "a": "It saves about 5,350 gallons per season on a 450-square-foot pool, which is about $29 at water-only rates or about $67 if sewer applies. Heat retention and lower chemical dilution add value. The payback is slower here than in drier cities like Denver."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-wichita-ks/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-overland-park-ks/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-omaha-ne/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

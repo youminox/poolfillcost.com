@@ -1,0 +1,75 @@
+{
+  "slug": "apera-salt20-digital-salinity-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/apera-salt20-digital-salinity-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "apera instruments ai212 salt20 waterproof salinity tester review",
+  "title": "Apera Instruments AI212 Salt20 Waterproof Salinity Tester Review for Salt Pool Startups",
+  "seoTitle": "Apera AI212 Salt20 Salinity Tester Review: Salt Dosing at Startup",
+  "metaDescription": "Apera AI212 Salt20 salinity tester reviewed for salt pool startups: 0-10,000 ppm range, bag math for 15,000 gal, refill costs, and a calculator link.",
+  "excerpt": "The Apera Salt20 reads conductivity-based salinity from 0 to 10.0 ppt, which is exactly the window a salt chlorine generator cares about. This review shows how to turn a reading into bags of salt for a 15,000-gallon fill, and why a refill changes the math.",
+  "quickAnswer": "The Apera AI212 Salt20 measures salinity from 0 to 10.0 ppt (0 to 10,000 ppm) with a conductivity probe and IP67 body, covering the 2,700 to 3,400 ppm window most salt cells want. For a 15,000-gallon pool, raising salinity from 0 to 3,200 ppm takes about 400 pounds of salt, and an accurate meter prevents both under-dosing and the 50-pound over-additions that can only be fixed by draining.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-angle photo of a compact handheld salinity meter held above a small sample cup of pool water, with unopened 40-pound salt bags stacked on a patio paver near a freshly filled in-ground pool, late afternoon warm light, no text, no logos, no watermarks",
+    "alt": "Handheld salinity meter over a sample cup with stacked salt bags beside a newly filled saltwater pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What a salt pool needs to measure and why" },
+    { "type": "p", "text": "Salt chlorine generators run best in a narrow band, commonly 2,700 to 3,400 ppm depending on the cell manufacturer. Below the minimum the cell shuts off or produces less chlorine. Above the maximum, the cell works fine but you risk corrosion of metal fixtures and a salty taste. Built-in cell displays are estimates, since they infer salinity from conductivity at the cell and are affected by temperature and cell age. An independent meter is how you verify the cell." },
+    { "type": "p", "text": "The Apera Instruments AI212 Salt20 uses a conductivity probe, reads from 0 to 10.0 ppt (0 to 10,000 ppm), and is IP67 waterproof. It ships with calibration buffers, and the point is a direct digital readout in either ppm or ppt so you stop guessing how many bags to add." },
+    { "type": "h2", "text": "Salt bag math for a 15,000-gallon pool" },
+    { "type": "p", "text": "Water weighs 8.34 pounds per gallon, so 15,000 gallons weigh 125,100 pounds. To raise salinity by one ppm you add 0.000001 times that weight, or 0.125 pounds of salt. Getting from 0 to 3,200 ppm therefore takes 125,100 × 0.0032 = 400 pounds, or ten 40-pound bags. Each 50 pounds of salt raises this pool by about 400 ppm." },
+    { "type": "table", "caption": "Salt required to reach 3,200 ppm by pool volume (starting from 0 ppm)", "headers": ["Pool volume", "Salt needed (lb)", "40-lb bags", "Increment per 40-lb bag"], "rows": [
+      ["10,000 gal", "267", "6.7", "About 480 ppm"],
+      ["15,000 gal", "400", "10", "About 320 ppm"],
+      ["20,000 gal", "534", "13.4", "About 240 ppm"],
+      ["30,000 gal", "801", "20", "About 160 ppm"]
+    ] },
+    { "type": "p", "text": "The meter matters most with partial fills and top-ups. If a rainstorm drops salinity from 3,200 to 2,800 ppm, you need 400 ppm × 0.125 lb per ppm = 50 pounds, about 1.25 bags. Without a meter, owners tend to add two bags and overshoot to 3,450 ppm." },
+    { "type": "h2", "text": "Why a refill changes your salt budget" },
+    { "type": "p", "text": "Every gallon of water you add dilutes salt. Splash-out, backwashing, and draining take salt with them. A backwash of 300 gallons from a 15,000-gallon pool takes 2 percent of the salt with it, about 64 ppm. The same goes for fills: if you drain 3,000 gallons to correct high CYA and refill from the hose, you lose 20 percent of the salt, or about 640 ppm, which is 80 pounds to replace." },
+    { "type": "p", "text": "Refilling 3,000 gallons at 8.5 GPM takes 353 minutes, almost 5.9 hours. At $5.50 per 1,000 gallons it costs $16.50 in water. Add 80 pounds of salt, roughly two bags, and the true cost of draining a salt pool is higher than the water bill suggests. Use the Pool Volume & Fill Cost Calculator to price the water side before you decide to dilute." },
+    { "type": "table", "caption": "Fill logistics for a 15,000-gallon salt pool startup", "headers": ["Source", "Flow (GPM)", "Fill time", "Water cost basis"], "rows": [
+      ["5/8-inch hose", "8.5", "29.4 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Light 1/2-inch or long 100-ft hose", "5.5", "45.5 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Dual spigots", "20.0", "12.5 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Water truck", "6,500 gal per load", "About 2.3 loads", "$295 low, $385 average, $525 high per load"]
+    ] },
+    { "type": "h2", "text": "Using the Salt20 correctly" },
+    { "type": "steps", "items": [
+      { "name": "Calibrate before the first salt addition", "text": "Use the supplied buffers, rinse the probe with clean water, and confirm the meter reads correctly at the standard point before you trust a reading." },
+      { "name": "Pour salt into the shallow end and brush it", "text": "Add salt with the pump running, brush it to dissolve, and let the pump circulate for 24 hours. Salt settles on the floor if you do not brush." },
+      { "name": "Sample from mid-depth after circulation", "text": "Take a cup sample at about 18 inches down, away from the return jets, then wait for the reading to settle." },
+      { "name": "Compare to the cell display", "text": "If the meter and cell differ by more than 200 ppm, trust the calibrated meter and recheck cell cleanliness." },
+      { "name": "Record and top up in 50-pound increments", "text": "Each 50 pounds raises a 15,000-gallon pool by about 400 ppm, so add less than you think you need and retest." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Keep salinity probes out of cold storage extremes", "text": "Conductivity meters compensate for temperature automatically within a range, but a probe left in a freezing shed or a hot car can produce erratic readings. Store the meter indoors, rinse it after each use, and keep the protective cap on." },
+    { "type": "h2", "text": "Where it falls short" },
+    { "type": "ul", "items": [
+      "It measures conductivity-based salinity only. It does not measure free chlorine, pH, alkalinity, or CYA.",
+      "Total dissolved solids from calcium, bicarbonate, and CYA also contribute to conductivity, so very old, high-TDS water can read a few hundred ppm high.",
+      "It does not replace a Taylor FAS-DPD kit, which gives free chlorine at 0.2 or 0.5 ppm resolution and also measures CYA to guard against chlorine lock.",
+      "You need calibration discipline. A drift of 200 ppm on a 15,000-gallon pool equals 25 pounds of salt of wasted or missing dosing."
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Spec summary", "text": "Conductivity probe, 0 to 10.0 ppt (0 to 10,000 ppm) range, IP67 waterproof, calibration buffers included, best use is saltwater startup and refills." },
+    { "type": "cta", "text": "Compare hose and truck fill logistics for your pool in the Garden Hose vs. Water Truck Calculator, then plan your salt bags around the gallons you actually add." }
+  ],
+  "faqs": [
+    { "q": "How many pounds of salt does a 15,000-gallon pool need?", "a": "To reach 3,200 ppm from zero you need about 400 pounds of salt, which is ten 40-pound bags. Each 50 pounds raises the pool by roughly 400 ppm, since 15,000 gallons weigh 125,100 pounds and 1 ppm equals 0.125 pounds." },
+    { "q": "Is a separate salinity meter worth it if my cell has a display?", "a": "Usually yes. Cell displays estimate salinity from conductivity at the cell and drift as the cell scales. An independent meter such as the Apera Salt20 with a 0 to 10,000 ppm range lets you cross-check and avoid costly over-salting." },
+    { "q": "How much salt do I lose when I drain and refill part of the pool?", "a": "You lose a proportional share. Draining 3,000 gallons of a 15,000-gallon pool removes 20 percent of the salt, about 640 ppm or 80 pounds. Refilling at 8.5 GPM takes about 5.9 hours and costs roughly $16.50 at $5.50 per 1,000 gallons." },
+    { "q": "Does well water change salinity testing?", "a": "It can. Well water can carry its own dissolved solids, which add to the conductivity reading. Test the source water in a cup before adding salt, and on a well at 9 GPM with rest cycles expect a 15,000-gallon fill to take about 27.8 hours." }
+  ],
+  "amazonProductIds": ["apera-salt20-digital-salinity", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-smart-monitor-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/apera-ph20-waterproof-tester-review-for-pool-startups/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

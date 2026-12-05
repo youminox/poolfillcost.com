@@ -1,0 +1,151 @@
+{
+  "slug": "how-to-fill-a-pool-from-a-private-well-safely",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-a-pool-from-a-private-well-safely/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how to fill swimming pool from private well",
+  "title": "How to Fill a Swimming Pool From a Private Well Without Burning the Pump",
+  "seoTitle": "Fill a Pool From a Private Well Safely: Pump & Metal Guide",
+  "metaDescription": "Fill a 15k-20k gal pool from a private well without burning out your pump or staining plaster. See 9.0 GPM rest-cycle math and iron pre-filter steps.",
+  "excerpt": "Protect your submersible well pump, water table, and pool finish when filling a swimming pool from a private well. Learn the safe 45-minute run / 25-minute rest duty cycle, how to strip iron and copper with an inline pre-filter, and when a water truck is cheaper than pump wear.",
+  "quickAnswer": "To fill a pool from a private well safely, run the hose on a 45-minute ON / 25-minute OFF duty cycle (averaging ~9.0 GPM effective flow, or 347 gallons per hour including rest breaks) and attach an inline carbon/KDF pre-filter to strip dissolved iron before chlorinating. At that effective pace, a 15,000-gallon fill takes ~43 hours across 2–3 days and uses just ~$3.70 in electricity ($0.25 per 1,000 gallons).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic suburban backyard with a residential well-head casing in the distance and a lime-green garden hose connected to an inline blue-and-white pool pre-filter cartridge filling a clean inground swimming pool, natural daylight, crisp focus, zero text or logos",
+    "alt": "Garden hose with inline pre-filter filling a residential swimming pool from a private well"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Three Risks of Continuous Well-Water Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Unlike municipal water mains that deliver endless pressurized water from a city tower, a private well relies on a finite underground aquifer recharge rate (measured in GPM recovery) and a submerged electric pump cooled by water flowing past its motor jacket. Running a garden hose wide open for 24 to 48 hours straight creates three distinct failure modes:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dry-run motor burnout: If your hose pulls 10 GPM while your well aquifer only recharges at 5 GPM, the static water level drops below the pump intake. Without water flowing around the casing to cool it, a submersible motor can overheat and trip—or weld its impellers—within minutes.",
+        "Rapid pressure-switch short-cycling: If your well pump outputs 15 GPM while a restricted 5/8-inch hose only lets 6 GPM escape, the pressure tank hits 60 PSI cut-out, shuts off, drains to 40 PSI in 45 seconds, and restarts—hammering the start capacitor dozens of times per hour.",
+        "Iron and copper staining: Most US private wells carry 0.3 to 3.0+ ppm of dissolved ferrous iron or manganese. The instant you add chlorine shock to raw well water, invisible dissolved iron oxidizes into rust-brown ferric iron, turning the entire pool green-brown or staining plaster and vinyl."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Shock Raw Well Water Before Filtering Metals",
+      "text": "Always fill through a carbon + KDF inline pre-filter (such as a Pleatco PureStart rated for 40,000 gallons), test iron/copper levels, and add a metal sequestrant BEFORE adding your first dose of liquid chlorine or shock."
+    },
+    {
+      "type": "h2",
+      "text": "Private Well Pool Fill Benchmarks: Time, Duty Cycle & Electricity"
+    },
+    {
+      "type": "p",
+      "text": "Using a safe 45-minute run / 25-minute recovery rest schedule (a 64% duty cycle) on a typical 14 GPM well pump yields an effective blended rate of roughly 9.0 GPM across the active and rest periods—or 540 gallons during each 45-minute run window (about 630 gallons per 70-minute cycle, ~540 GPH average). The table below shows realistic multi-day timelines and pump electricity costs at $0.17/kWh (1.45 kWh per 1,000 gallons = $0.25 per 1,000 gallons)."
+    },
+    {
+      "type": "table",
+      "caption": "Private Well Pool Fill Timeline & Electricity Cost (9.0 GPM Effective Avg with Rest Cycles)",
+      "headers": [
+        "Pool Volume",
+        "Effective Well Rate",
+        "Total Elapsed Hours",
+        "Recommended Schedule",
+        "Pump kWh Used",
+        "Electricity Cost ($0.17/kWh)"
+      ],
+      "rows": [
+        ["5,000 gal (Above-Ground)", "9.0 GPM avg", "9.3 hrs", "1 daytime session (8 cycles)", "7.3 kWh", "$1.23"],
+        ["10,000 gal (Small Inground)", "9.0 GPM avg", "18.5 hrs", "2 days (9–10 hrs/day)", "14.5 kWh", "$2.47"],
+        ["15,000 gal (Midsize Inground)", "9.0 GPM avg", "27.8 hrs", "2–3 days (10–12 hrs/day)", "21.8 kWh", "$3.70"],
+        ["20,000 gal (Standard Inground)", "9.0 GPM avg", "37.0 hrs", "3 days (12 hrs/day)", "29.0 kWh", "$4.93"],
+        ["25,000 gal (Large Inground)", "9.0 GPM avg", "46.3 hrs", "4 days (11–12 hrs/day)", "36.3 kWh", "$6.16"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "7-Step Protocol to Fill a Pool From a Private Well Safely"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Look up your well log GPM recovery rate",
+          "text": "Check your state well-driller completion report for 'sustained yield' or 'recovery rate' in GPM. Never draw faster than 75% to 80% of your well's sustained recharge rate."
+        },
+        {
+          "name": "2. Match hose size to prevent short-cycling",
+          "text": "Use a 3/4-inch ID high-flow hose (like a 50-ft Flexzilla 3/4-inch hose) if your pump is 12+ GPM so the pump stays in a steady continuous run during each 45-minute window rather than snapping on and off every minute."
+        },
+        {
+          "name": "3. Thread on an inline metal pre-filter and flow meter",
+          "text": "Attach a RESTMO Brass Water Flow Meter at the spigot to log exact gallons, and screw a Pleatco PureStart hose pre-filter onto the pool end of the hose to capture iron, copper, and sediment."
+        },
+        {
+          "name": "4. Program an automated 45-min ON / 25-min OFF timer",
+          "text": "Use an Orbit B-hyve XD smart hose timer to enforce automatic 45-minute run / 25-minute recovery rest intervals so you never forget to shut the spigot off while working or sleeping."
+        },
+        {
+          "name": "5. Watch for cloudy water, air sputtering, or sediment",
+          "text": "If the hose spits air bubbles or turns sandy/muddy during a 45-minute run, you have drawn the well casing down near the pump. Cut run time to 25 minutes and extend rest to 35 minutes."
+        },
+        {
+          "name": "6. Pause filling during household peak water hours",
+          "text": "Shut the pool hose off during morning showers and evening laundry so your family does not lose pressure or stir up sediment at the bottom of the well."
+        },
+        {
+          "name": "7. Test metals and sequester before chlorinating",
+          "text": "Once full, circulate the pool pump for 12 hours, test pH (7.2–7.4), alkalinity, calcium hardness, and iron/copper. Add an HEDP/phosphonic-acid metal sequestrant before raising free chlorine."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to Hybrid-Fill With a Bulk Water Truck Instead"
+    },
+    {
+      "type": "p",
+      "text": "While well electricity costs just $0.25 per 1,000 gallons ($4.93 for a 20,000-gallon pool), a low-yield well (under 5 GPM recovery) or high-iron aquifer (>1.5 ppm iron) makes a full well fill risky for both your pump and your plaster. Ordering two 6,500-gallon municipal water truckloads ($295 to $525 per load, $385 average, unloaded in 45 minutes each) delivers 13,000 gallons of clean, low-metal water immediately—leaving your well to top off only the final 2,000 to 7,000 gallons safely."
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your multi-day well fill schedule and compare it against local bulk water truck quotes in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I fill a brand-new plaster pool from a private well?",
+      "a": "Be cautious. Fresh plaster requires a continuous fill without long pauses so hydration rings do not form on the walls. If your well needs 25-minute rest cycles every 45 minutes, consider ordering bulk water trucks for the initial fill and using your well only for routine evaporation top-offs."
+    },
+    {
+      "q": "How do I know if my well pump is overheating during a pool fill?",
+      "a": "Warning signs include warm water coming out of the hose, tripped thermal overload breakers in the well control box (pump shuts off for 10–15 minutes then restarts on its own), or a sudden drop in hose pressure accompanied by air sputtering."
+    },
+    {
+      "q": "Will a Pleatco PureStart hose pre-filter remove 100% of well iron?",
+      "a": "Inline carbon + KDF hose pre-filters remove a substantial share of oxidized sediment, copper, and moderate dissolved iron (up to 40,000 gallons capacity), but very high-iron wells (2.0+ ppm) should still be followed up with a pool-grade metal sequestrant before adding chlorine shock."
+    },
+    {
+      "q": "Does filling a pool from a well deplete my neighbor's well?",
+      "a": "A single 15,000-gallon fill spread over 3 days rarely affects neighboring deep-bedrock wells, though shallow sand-point wells sharing a tight aquifer can experience temporary drawdown during drought months. Spacing your fill over 3 to 4 days minimizes aquifer drawdown."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/well-pump-duty-cycle-schedule-for-filling-a-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-much-electricity-does-a-well-pump-use-filling-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-a-y-splitter-vs-two-separate-house-spigots/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

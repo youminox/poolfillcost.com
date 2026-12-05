@@ -1,0 +1,78 @@
+{
+  "slug": "sutro-monitor-vs-apera-ph20-plus-k2006",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/sutro-monitor-vs-apera-ph20-plus-k2006/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "sutro smart monitor vs manual digital testing",
+  "title": "Sutro Floating Monitor vs. Manual Taylor + Apera Digital Kit",
+  "seoTitle": "Sutro Monitor vs Manual Apera PH20 + Taylor K-2006 Testing Setup",
+  "metaDescription": "Sutro smart monitor vs a manual Apera PH20 plus Taylor K-2006 setup for a 14,000-gal pool: cadence, accuracy, labor. Estimate your fill in our calculator.",
+  "excerpt": "You will compare a floating monitor that tests three times a day with a hands-on pairing of a +/-0.1 pH pocket meter and a drop-titration kit. A 14,000-gallon example shows what each approach costs in time and mistakes.",
+  "quickAnswer": "Sutro floats and reports free chlorine, pH, and alkalinity three times daily via Wi-Fi, while the manual combo pairs an Apera PH20 glass-probe meter at +/-0.1 pH with a Taylor K-2006 or K-2006C for FAS-DPD chlorine, TA, CH, and CYA. For a 14,000-gallon pool (27.5 hours to fill at 8.5 GPM), the manual setup is more precise and the monitor is more convenient.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic poolside composition: a small round floating monitor drifting on bright blue backyard pool water in the background while in the foreground a slim waterproof pH pocket meter rests on a wet stone coping beside an open drop-count reagent kit, low angle, strong afternoon sun glints, no text, no words, no logos, no watermarks",
+    "alt": "Pocket pH meter and drop-count test kit on pool coping with a floating monitor on the water behind"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Convenience versus control" },
+    { "type": "p", "text": "The Sutro Smart Pool & Spa Water Chemistry Monitor floats in your pool and tests free chlorine, pH, and alkalinity three times per day using LaMotte-style reagents, sending results over Wi-Fi through a hub. The manual alternative is two instruments: the Apera Instruments AI209 PH20 Value, a waterproof (IP67) glass-bulb pH tester rated at +/-0.1 pH over 0 to 14, and a Taylor K-2006 or K-2006C FAS-DPD kit." },
+    { "type": "p", "text": "These approaches overlap on free chlorine, pH, and alkalinity, but they diverge on what you can verify. Sutro hands you a trend. The manual kit hands you a trusted number that you can calibrate, rinse, and repeat. The best owners treat the two as complementary, though your budget may force a choice." },
+    { "type": "h2", "text": "Spec comparison" },
+    { "type": "table", "caption": "Sutro monitor vs. Apera PH20 + Taylor K-2006 (listing specs)", "headers": ["Attribute", "Sutro Smart Monitor", "Apera PH20 + Taylor K-2006"], "rows": [
+      ["Mounting / use", "Floating reagent hub", "Handheld, manual"],
+      ["Parameters", "Free chlorine, pH, alkalinity", "pH, FC, combined Cl, TA, CH, CYA"],
+      ["Cadence", "3 tests per day", "As often as you test"],
+      ["pH method", "Reagent chemistry", "Glass bulb probe, +/-0.1 pH"],
+      ["Chlorine method", "Reagent chemistry", "FAS-DPD, 0.2 ppm resolution"],
+      ["Power", "Rechargeable + hub", "Meter battery; kit needs none"],
+      ["Best use", "Automated sanitizer tracking", "New plaster pH control and startup"]
+    ] },
+    { "type": "h2", "text": "pH on a new plaster pool is the deciding case" },
+    { "type": "p", "text": "A fresh plaster pool releases calcium hydroxide as it cures, and pH can climb from 7.4 to 8.0 or higher in a day. Over the first 28 days you may be adding acid daily. A phenol red drop test resolves pH in steps of about 0.2, which is coarse when you are chasing 7.4 to 7.6. The glass-bulb PH20 resolves to 0.1 and gives a number you can act on." },
+    { "type": "p", "text": "Take a 14,000-gallon plaster pool. At 8.5 GPM it fills in 14,000 / 8.5 = 1,647 minutes, or 27.5 hours. At $5.00 per 1,000 gallons that is $70 (18.7 CCF). If you misjudge pH and trigger scale or etching, your cost is not the $70 of water; it is plaster life. With muriatic acid, lowering pH by 0.2 in 14,000 gallons takes roughly 10 to 15 fluid ounces depending on alkalinity, so small corrections need precise measurement." },
+    { "type": "callout", "variant": "benchmark", "title": "Plaster startup testing frequency", "text": "During the first 28 days, many builders recommend testing pH daily and brushing the surface. At one meter reading per day, that is 28 readings. A Sutro monitor logs three reagent readings daily, 84 over the same period, but it does not measure calcium hardness or CYA." },
+    { "type": "h2", "text": "Time and labor math" },
+    { "type": "p", "text": "A manual routine takes about 8 minutes with a pH meter plus FAS-DPD chlorine and TA, and 12 minutes with calcium hardness. Three times a week over a 30-week season is 90 sessions, or 12 to 18 hours of testing time. A monitor shifts most of that to a weekly verification, saving perhaps 9 to 12 hours a season. Whether that is worth the cost depends on your hourly valuation, your travel schedule, and how often you forget." },
+    { "type": "table", "caption": "14,000-gallon pool fill and drain references", "headers": ["Scenario", "Gallons", "Hours at 8.5 GPM", "Water at $5 / 1,000 gal"], "rows": [
+      ["Full fill", "14,000", "27.5", "$70"],
+      ["20% partial drain", "2,800", "5.5", "$14"],
+      ["33% partial drain", "4,620", "9.1", "$23.10"],
+      ["Truck delivery", "6,500 per load", "3 loads", "3 loads at $295 to $525 each"]
+    ] },
+    { "type": "h2", "text": "How to decide" },
+    { "type": "ul", "items": [
+      "Buy the manual pair if you are filling a new plaster pool this season, since pH precision is worth more than daily convenience.",
+      "Buy the Sutro if you travel frequently or have a family member who forgets to test; three readings a day catches sanitizer collapse.",
+      "Buy both if your pool is above 20,000 gallons or you run a salt cell, and use the manual tools to calibrate the monitor.",
+      "Pick the K-2006C over the compact K-2006 if you SLAM often or the pool exceeds 15,000 gallons."
+    ] },
+    { "type": "h2", "text": "Keeping a pH meter accurate" },
+    { "type": "steps", "items": [
+      { "name": "Calibrate on schedule", "text": "Use fresh pH 7.00 and 4.01 or 10.01 buffers; a glass bulb drifts over weeks." },
+      { "name": "Rinse with clean water between samples", "text": "Rinse the probe in tap or distilled water, never wipe the glass bulb." },
+      { "name": "Store the electrode wet", "text": "Keep the bulb in storage solution, not dry and not in distilled water." },
+      { "name": "Read at pool temperature", "text": "Let the meter stabilize in the sample for the time stated before reading." },
+      { "name": "Verify with a drop test", "text": "Every few weeks, check the meter against a phenol red comparator as a sanity test." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Smart monitors need verification too", "text": "If the monitor and the Taylor kit disagree by 2 ppm on free chlorine, trust the titration. Do not shock or drain based on a single unverified monitor reading." },
+    { "type": "cta", "text": "Estimate your fill hours and cost in the Garden Hose vs. Water Truck Calculator before setting a testing budget for the new season." }
+  ],
+  "faqs": [
+    { "q": "Is the Apera PH20 more accurate than the Sutro for pH?", "a": "The PH20 is listed at +/-0.1 pH with a glass-bulb probe. A reagent-based monitor may resolve pH more coarsely, so the meter is the better tool for plaster startups when calibrated." },
+    { "q": "How long does it take to fill a 14,000-gallon pool?", "a": "About 27.5 hours at 8.5 GPM, 16.1 hours at 14.5 GPM, and 11.7 hours with dual spigots at 20 GPM." },
+    { "q": "Does Sutro measure CYA or calcium hardness?", "a": "No, per its listing it tests free chlorine, pH, and alkalinity. Use a Taylor K-2006 or K-2006C for CYA and calcium hardness." },
+    { "q": "Do I need both a Taylor kit and a monitor?", "a": "Most owners benefit from a titration kit as the reference even if they use a monitor. It also covers SLAM, combined chlorine, and well-fill startup testing." }
+  ],
+  "amazonProductIds": ["sutro-smart-water-monitor", "apera-ph20-waterproof-tester", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006-plus-k1766-vs-saltwater-strips/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1106-phosphate-kit-vs-strip-tests/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-trutest-vs-lamotte-colorq-pro-7/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

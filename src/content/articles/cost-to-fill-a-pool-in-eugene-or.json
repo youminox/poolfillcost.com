@@ -1,0 +1,178 @@
+{
+  "slug": "cost-to-fill-a-pool-in-eugene-or",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-eugene-or/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in eugene or",
+  "title": "Cost to Fill a Pool in Eugene, OR: Water & Sewer Rates",
+  "seoTitle": "Eugene, OR Pool Fill Cost: $79.50–$269 Water & Sewer Breakdown",
+  "metaDescription": "Eugene, OR pool fill cost runs $79.50–$201.75 for 15,000 gal ($5.30 water + $8.15 sewer per 1k gal) and 29.4 hrs at 8.5 GPM. Run our fill calculator.",
+  "excerpt": "Filling a residential pool in Eugene, OR costs $79.50 to $269.00 depending on pool capacity and whether you secure a summer sewer adjustment from EWEB. This guide breaks down Eugene's 1,000-gallon billing math, hose GPM fill durations, water truck pricing, and seasonal evaporation control.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Eugene, OR costs $79.50 with an EWEB sewer adjustment ($5.30 per 1,000 gallons for water) or $201.75 at the combined water-and-sewer rate of $13.45 per 1,000 gallons. A 20,000-gallon pool totals $106.00 water-only or $269.00 with sewer included, taking 29.4 to 39.2 hours on a 5/8-inch garden hose at 8.5 GPM.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard in Eugene Oregon on a sunny summer morning, a medium-sized kidney-shaped swimming pool filling with a garden hose attached to an exterior brass spigot and digital flow meter, tall Douglas fir trees in the background, clear natural daylight, wide shot, zero text or watermarks",
+    "alt": "Kidney-shaped backyard swimming pool in Eugene, OR filling from a metered garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Eugene (EWEB) Water and Sewer Rates for Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Eugene Water & Electric Board (EWEB) bills residential water in 1,000-gallon increments, making pool fill math direct without CCF conversions. Potable water averages $5.30 per 1,000 gallons, while wastewater/sewer charges run $8.15 per 1,000 gallons—producing a combined volumetric rate of $13.45 per 1,000 gallons."
+    },
+    {
+      "type": "p",
+      "text": "At $5.30 per 1,000 gallons, Eugene enjoys moderate municipal water rates compared to larger West Coast metros. However, because wastewater charges are 54% higher than fresh water charges, failing to notify EWEB for a sewer adjustment more than doubles your fill bill."
+    },
+    {
+      "type": "table",
+      "caption": "Eugene, OR Pool Fill Cost by Volume and Sewer Adjustment Status",
+      "headers": [
+        "Pool Size (US Gal)",
+        "1,000-Gal Units",
+        "Water Only ($5.30/1k gal)",
+        "Combined Water + Sewer ($13.45/1k gal)",
+        "5/8\" Hose Time (8.5 GPM)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Compact / Above-Ground)",
+          "10.0 units",
+          "$53.00",
+          "$134.50",
+          "19.6 hours"
+        ],
+        [
+          "15,000 gal (Standard Inground)",
+          "15.0 units",
+          "$79.50",
+          "$201.75",
+          "29.4 hours"
+        ],
+        [
+          "20,000 gal (Large Rectangular)",
+          "20.0 units",
+          "$106.00",
+          "$269.00",
+          "39.2 hours"
+        ],
+        [
+          "25,000 gal (Deep-End Pool)",
+          "25.0 units",
+          "$132.50",
+          "$336.25",
+          "49.0 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How EWEB Summer Pool Sewer Adjustments Work"
+    },
+    {
+      "type": "p",
+      "text": "EWEB offers a summer pool sewer adjustment when homeowners provide utility notice and verify that the water did not enter the sanitary sewer system. On a 15,000-gallon fill, securing that adjustment saves $122.25; on a 20,000-gallon pool, it saves $163.00."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Document Every Gallon Before Calling EWEB",
+      "text": "Take a photo of your municipal meter before and after filling, or attach a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) to your hose bib. Having an exact gallon log speeds up EWEB's summer sewer adjustment review."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Times and Hardware Setup"
+    },
+    {
+      "type": "p",
+      "text": "Most Eugene homes see 45 to 55 PSI at outdoor spigots. A standard 5/8-inch garden hose delivers roughly 8.5 GPM (510 gallons per hour), taking 29.4 hours for a 15,000-gallon pool and 39.2 hours for 20,000 gallons. If you use a 1/2-inch hose or a 100-foot line, flow drops to 5.5 GPM, extending a 15,000-gallon fill to 45.5 hours."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "3/4-Inch Contractor Hose (14.5 GPM): Delivers 870 gallons per hour, cutting a 15,000-gallon fill to 17.2 hours and a 20,000-gallon fill to 23.0 hours.",
+        "Dual-Spigot Fill (20.0 GPM): Running two hoses simultaneously finishes 15,000 gallons in 12.5 hours and 20,000 gallons in 16.7 hours.",
+        "Smart Shutoff & Leak Tracking: Use an Orbit B-hyve XD Smart Hose Watering Timer (1 min to 24 hr cycles) to prevent overflows, and a Flume 2 Smart Home Water Monitor (0.01 gal/min sensitivity) to catch hidden pool leaks versus normal evaporation.",
+        "McKenzie River Water Startup: Eugene's McKenzie River supply is soft and low in minerals; test Free Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA with a Taylor K-2006C FAS-DPD kit immediately after filling."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Water Truck Delivery vs. Tap Water in Eugene"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water tankers serving Eugene and Lane County average $420 per 6,500-gallon load, unloading in about 45 minutes. For a 15,000-gallon pool, two full tanker loads ($840 for 13,000 gallons) plus a 2,000-gallon hose top-off ($10.60 water-only) costs $850.60—or $1,260 for three full truckloads."
+    },
+    {
+      "type": "p",
+      "text": "Even without an EWEB sewer credit ($201.75), municipal hose filling saves nearly $650 over a tanker-plus-top-off approach. With a sewer credit ($79.50), tap water saves $771.10. Bulk water trucks in Eugene only pay off for rural Lane County properties on low-yield wells."
+    },
+    {
+      "type": "h2",
+      "text": "Eugene Swim Season Evaporation and Operating Costs"
+    },
+    {
+      "type": "p",
+      "text": "Eugene's brief 3.5-month summer swim window averages 1.05 inches of evaporation per week. Across a 16-by-32-foot pool (512 square feet, 319 gallons per inch), weekly water loss is roughly 335 gallons—totaling about 5,025 gallons over a 15-week season."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate uncovered top-off costs",
+          "text": "Replacing 5,025 gallons at $5.30 per 1,000 gallons costs $26.63 per season water-only, or $67.59 if sewer charges apply."
+        },
+        {
+          "name": "Use a solar cover to save 78% of makeup water",
+          "text": "A solar cover cuts weekly evaporation to 0.23 inches (~1,105 gallons per season, $5.86) while extending Eugene's 3.5-month swim window by retaining daytime heat."
+        },
+        {
+          "name": "Lower circulation electricity",
+          "text": "Switching from a single-speed pump (420 kWh/month) to a variable-speed pump (135 kWh/month) at $0.17/kWh cuts monthly pump power from $71.40 to $22.95."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact pool dimensions, hose GPM, and EWEB rate in our Pool Volume & Fill Cost Calculator to get an instant gallon and dollar breakdown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Eugene, OR?",
+      "a": "Filling a 15,000-gallon pool in Eugene costs $79.50 for water alone at $5.30 per 1,000 gallons. If billed at the combined water-and-sewer rate of $13.45 per 1,000 gallons, the total is $201.75."
+    },
+    {
+      "q": "Does EWEB offer a sewer credit for pool fills in Eugene?",
+      "a": "Yes. EWEB offers a summer pool sewer adjustment when you notify the utility and provide documentation of the fill volume. That adjustment saves $122.25 on a 15,000-gallon fill and $163.00 on a 20,000-gallon fill."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool in Eugene?",
+      "a": "With a standard 5/8-inch garden hose at 8.5 GPM, a 20,000-gallon pool takes 39.2 hours. Using a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 23.0 hours, and two hoses running together at 20.0 GPM finish in 16.7 hours."
+    },
+    {
+      "q": "Is a water delivery truck cheaper than city water in Eugene?",
+      "a": "No. Bulk water trucks in Eugene average $420 per 6,500-gallon load, so two loads plus a hose top-off for a 15,000-gallon pool cost over $850—more than $648 higher than EWEB's unadjusted combined rate and $771 higher than water-only."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-honolulu-hi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsboro-al/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-portland-or/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "cost-to-maintain-a-10000-gallon-pool-per-season",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/cost-to-maintain-a-10000-gallon-pool-per-season/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to maintain 10000 gallon pool",
+  "title": "Monthly & Seasonal Cost to Maintain a 10,000-Gallon Pool",
+  "seoTitle": "Cost to Maintain a 10,000-Gallon Pool: Monthly & Seasonal Budget",
+  "metaDescription": "Cost to maintain 10000 gallon pool: $82–$138/mo DIY ($585–$920 per season) including chemicals, VS pump kWh, and 10,400-gal refills. Try our Calculator.",
+  "excerpt": "Get an exact monthly and 6-month seasonal budget for a 10,000-gallon US residential pool. Compare DIY liquid chlorine vs. salt cells, single-speed vs. variable-speed electricity, and hose vs. water truck refill costs.",
+  "quickAnswer": "Maintaining a 10,000-gallon pool (typical 12x24 ft inground or 21 ft round above-ground) costs $82 to $138 per month DIY—or $585 to $920 for a full 6-month US swim season including spring startup chemicals ($115), chlorine/balancers ($48/mo), variable-speed pump power ($18–$23/mo at $0.17/kWh), and evaporation top-offs ($15–$22/mo). Hiring a weekly pro service raises seasonal costs to $1,550–$1,950.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US suburban backyard with a compact 12x24 foot rectangular 10,000-gallon inground swimming pool, clean concrete patio, lounge chairs, and a drop-count FAS-DPD water test kit on a side table, bright afternoon sunlight, 35mm photography, zero text, zero logos, zero watermarks.",
+    "alt": "Compact 10,000-gallon rectangular residential swimming pool with a water test kit on the patio"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What a 10,000-Gallon Pool Looks Like & Why Size Scales Costs"
+    },
+    {
+      "type": "p",
+      "text": "A 10,000-gallon pool is the sweet spot for compact suburban yards, plunge pools, 12x24-foot rectangular fiberglass shells (4.5 ft average depth: 12 x 24 x 4.5 x 7.48052 = 9,695 gal), and 21-foot round above-ground pools (4.0 ft water depth: 21 x 21 x 4.0 x 5.87519 = 10,364 gal). Because sanitizer demand, alkalinity adjustments, and heating BTUs scale linearly with water volume, a 10,000-gallon basin uses 33% fewer chemicals than a 15,000-gallon pool and half the chemicals of a 20,000-gallon pool."
+    },
+    {
+      "type": "p",
+      "text": "Water loss also stays modest. With roughly 288 to 346 square feet of surface area, an uncovered 10,000-gallon pool loses about 45 to 55 gallons per day to summer evaporation—roughly 8,600 gallons across a 150-day season—plus 1,500 to 1,800 gallons from filter backwashing and swimmer splash-out."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly & 6-Month Seasonal Budget for a 10,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "The table below breaks down monthly and seasonal operating expenses for a 10,000-gallon pool using US benchmark utility rates ($0.17/kWh electricity and $10.50 per 1,000 gallons municipal water+sewer)."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly & 6-Month Seasonal Maintenance Cost: 10,000-Gallon Pool (USD)",
+      "headers": [
+        "Budget Line Item",
+        "DIY (Variable-Speed Pump)",
+        "DIY (Single-Speed Pump)",
+        "Weekly Pro Service (VS Pump)"
+      ],
+      "rows": [
+        [
+          "Spring Startup Chemicals (Shock, CYA, Algaecide)",
+          "$115 (one-time)",
+          "$115 (one-time)",
+          "$165 (incl. opening visit)"
+        ],
+        [
+          "Monthly Chemicals (Liquid Chlorine/Acid or Salt)",
+          "$48 / mo ($288/season)",
+          "$48 / mo ($288/season)",
+          "$195 / mo ($1,170/season)"
+        ],
+        [
+          "Pump Electricity (@ $0.17/kWh)",
+          "$20 / mo (118 kWh, $120/season)",
+          "$62 / mo (365 kWh, $372/season)",
+          "$20 / mo ($120/season)"
+        ],
+        [
+          "Evaporation & Backwash Water (~10,400 gal / 13.9 CCF)",
+          "$18 / mo ($108/season)",
+          "$18 / mo ($108/season)",
+          "$18 / mo ($108/season)"
+        ],
+        [
+          "Fall Closing & Winterizing Kit",
+          "$65 (DIY kit)",
+          "$65 (DIY kit)",
+          "$275 (Pro blowout & close)"
+        ],
+        [
+          "Total 6-Month Season Cost",
+          "$696 / season ($116/mo avg)",
+          "$948 / season ($158/mo avg)",
+          "$1,838 / season ($306/mo avg)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Pump Electricity Warning: Single-Speed Motors Eat 3x More Watts",
+      "text": "Even on a small 10,000-gallon pool, an older 1.5 HP single-speed pump running 8 hours a day consumes roughly 365–420 kWh per month ($62–$71/month at $0.17/kWh)—costing more than your monthly chlorine budget. Running a variable-speed pump at low RPM for 6–8 hours drops monthly draw to 110–135 kWh ($19–$23/month), saving $250+ every swim season."
+    },
+    {
+      "type": "h2",
+      "text": "Full Refill & Partial Dilution Math for 10,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are doing a fresh spring fill on an above-ground liner or draining 40% (4,000 gallons) to lower high Cyanuric Acid, 10,000 gallons equals 13.37 CCF (at 748.052 gallons per CCF). On municipal water at $8 to $11 per 1,000 gallons, a full 10,000-gallon fill costs $80 to $110—compared to roughly $590 to $770 for two 6,500-gallon bulk water trucks ($295–$385 per load)."
+    },
+    {
+      "type": "p",
+      "text": "Hose fill time is manageable for a 10,000-gallon basin: a standard 5/8\" garden hose at 8.5 GPM fills the entire pool in 19.6 hours, while a high-flow 3/4\" contractor hose at 14.5 GPM finishes in 11.5 hours. On a private well using a 45-minute run / 25-minute recovery rest cycle (9.0 GPM average), a full 10,000-gallon fill takes 18.5 hours and consumes just 14.5 kWh of pump electricity ($2.47 at $0.17/kWh)."
+    },
+    {
+      "type": "h2",
+      "text": "Four Low-Cost Gear Upgrades for 10,000-Gallon Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cut Evaporation 78% With a Trimmable Solar Blanket",
+          "text": "Trim a Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover to fit your 10,000-gallon footprint. It prevents ~6,700 gallons of summer evaporation and holds 8°F–10°F of free solar heat."
+        },
+        {
+          "name": "Dose Chemicals Precisely With Drop-Count Testing",
+          "text": "Small 10,000-gallon pools swing out of balance fast when overdosed. A Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz bottles, 0.2 or 0.5 ppm FC resolution) prevents expensive acid/alkalinity bounce."
+        },
+        {
+          "name": "Log Refill Gallons for Sewer Credits",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) onto your spigot to document spring fills and top-offs for utility wastewater credits."
+        },
+        {
+          "name": "Drain Excess Rain or CYA Fast",
+          "text": "Use a Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump (1,745 GPH or ~29 GPM, 1\" NPT + 3/4\" adapter) to drop water 4,000 gallons in just 2.3 hours when CYA dilution is needed."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to verify how fast your garden hose fills 10,000 gallons or compare bulk water truck quotes? Run your numbers in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does chlorine cost per month for a 10,000-gallon pool?",
+      "a": "Using liquid chlorine (10%–12.5% sodium hypochlorite) and maintaining CYA at 30–40 ppm, a 10,000-gallon pool typically consumes $35 to $55 per month in sanitizer and minor pH balancer during peak summer—or ~$48/month amortized for a salt chlorine generator cell."
+    },
+    {
+      "q": "How long does it take to fill a 10,000-gallon pool with a garden hose?",
+      "a": "At 8.5 GPM (standard 5/8\" hose at 45 PSI), 10,000 gallons takes 19.6 hours. Upgrading to a 3/4\" high-flow hose (14.5 GPM) cuts fill time to 11.5 hours, and dual spigots (20.0 GPM) finish in 8.3 hours."
+    },
+    {
+      "q": "Is it worth hiring a weekly pool service for a 10,000-gallon pool?",
+      "a": "Most weekly pool routes charge a flat minimum of $175 to $215 per month regardless of how small the pool is. Because a 10,000-gallon pool only takes 20–30 minutes per week to test, skim, and dose DIY, doing it yourself saves roughly $1,100+ per swim season."
+    },
+    {
+      "q": "How much water does a 10,000-gallon pool lose per week in summer?",
+      "a": "With ~300 square feet of surface area, an uncovered 10,000-gallon pool loses roughly 1/4 inch per day, or 45–55 gallons daily (315–385 gallons per week). Adding a 12-mil solar cover cuts that loss by 78%, down to ~70–85 gallons per week."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-15000-gallon-pool-per-season/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-20000-gallon-pool-per-season/",
+    "/seasonal-pool-maintenance-costs/fiberglass-pool-10-year-maintenance-cost-advantage/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

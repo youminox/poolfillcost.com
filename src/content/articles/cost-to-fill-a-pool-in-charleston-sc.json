@@ -1,0 +1,267 @@
+{
+  "slug": "cost-to-fill-a-pool-in-charleston-sc",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-charleston-sc/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in charleston sc",
+  "title": "Cost to Fill a Pool in Charleston, SC: Water, Sewer Rates & Truck Math",
+  "seoTitle": "Charleston, SC Pool Fill Cost: Water, Sewer Credit & Truck Math",
+  "metaDescription": "Charleston, SC pool fill cost: 15k-20k gal runs $81-$108 with sewer credit vs $210-$280 billed. Compare 8.5-14.5 GPM hose times, trucks & calculator.",
+  "excerpt": "Charleston Water System charges more than 1.5 times as much for sewer as for fresh water, making documented pool-fill sewer credits essential across the Lowcountry. Here is the exact CCF math, hose fill timing, coastal evaporation breakdown, and water truck comparison.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Charleston, SC costs $81.00 with a Charleston Water System sewer credit or $210.00 with wastewater billed ($14.00 per 1,000 gallons combined), while a 20,000-gallon pool runs $108.00 credited versus $280.00 billed. On a 5/8-inch garden hose at 8.5 GPM, expect 29.4 to 39.2 hours compared to $730 to $1,095 for 6,500-gallon water trucks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Charleston South Carolina Mount Pleasant coastal backyard with palmetto palms and white louvered privacy fencing, a rectangular saltwater swimming pool filling from a blue 3/4-inch garden hose connected to a solid brass water flow meter on a travertine coping deck, bright coastal daylight, wide shot, no text, no words, no logos, no watermarks",
+    "alt": "Coastal saltwater swimming pool in Charleston South Carolina filling via garden hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charleston Water & Sewer Rates by Pool Volume"
+    },
+    {
+      "type": "p",
+      "text": "Charleston Water System bills residential meters in **CCF (748.052 US gallons per 100 cubic feet)**, applying benchmark rates of **$5.40 per 1,000 gallons ($4.04 per CCF)** for potable water and **$8.60 per 1,000 gallons ($6.43 per CCF)** for sewer service. Unadjusted, every 1,000 gallons entering a Lowcountry pool carries a combined charge of **$14.00 ($10.47 per CCF)**."
+    },
+    {
+      "type": "p",
+      "text": "Notice the lopsided rate structure: Charleston's sewer charge is **1.59 times higher** than its water supply charge, representing **61.4%** of an uncredited pool fill bill. Securing a sewer credit removes **$129.00** on a 15,000-gallon fill (**20.05 CCF**) and **$172.00** on a 20,000-gallon fill (**26.74 CCF**)."
+    },
+    {
+      "type": "table",
+      "caption": "Charleston, SC Pool Fill Cost by Volume (CCF Billing vs. Sewer Credit vs. Water Truck)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billed Units (CCF)",
+        "Water-Only Cost (With Credit)",
+        "Combined Water + Sewer",
+        "Sewer Credit Savings",
+        "6,500-Gal Truck Equivalent ($365/Load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "$54.00",
+          "$140.00",
+          "$86.00",
+          "2 loads (13,000 gal): $730.00"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "$81.00",
+          "$210.00",
+          "$129.00",
+          "2 loads ($730) + 2,000 gal hose ($10.80-$28.00)"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "$108.00",
+          "$280.00",
+          "$172.00",
+          "3 loads ($1,095) + 500 gal hose ($2.70-$7.00)"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "$135.00",
+          "$350.00",
+          "$215.00",
+          "4 loads (26,000 gal): $1,460.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Charleston Sewer Charge Is 1.59x Water Supply Cost",
+      "text": "In Charleston, wastewater billing (**$8.60 per 1,000 gallons**) exceeds potable water (**$5.40 per 1,000 gallons**) by more than 50%. Skipping the sewer credit turns a **$108.00** 20,000-gallon water fill into a **$280.00** utility bill—making pre-fill meter documentation essential."
+    },
+    {
+      "type": "h2",
+      "text": "How Charleston Water System's Pool Sewer Credit Works"
+    },
+    {
+      "type": "p",
+      "text": "Charleston Water System allows a **sewer credit for documented pool fills**, stripping out the **$8.60/1,000 gal** wastewater charge when you prove that the water stayed in your pool rather than going down a household drain. Clean meter readings and verified pool dimensions keep approval straightforward."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Charleston Documented Pool-Fill Rule",
+      "text": "Record your street meter reading before and after the fill, measure inline hose volume if possible, and verify pool gallonage using **length x width x avg depth x 7.48052** (rectangular) or **6.73247** (kidney) so your Charleston Water System sewer adjustment matches meter records."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log Starting Meter Dial & Pause Irrigation",
+          "text": "Shut off lawn sprinklers for the fill window and take a clear, time-stamped photo of your Charleston Water System meter dial."
+        },
+        {
+          "name": "Attach Inline Flow Metering",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** onto your 3/4-inch GHT spigot or clip a **Flume 2 Smart Home Water Monitor** onto the curb meter to capture exact total gallons."
+        },
+        {
+          "name": "Prevent Unattended Overflow & Hydrostatic Mistakes",
+          "text": "Use an **Orbit B-hyve XD Smart Hose Watering Timer** to stop multi-hour fills cleanly at mid-skimmer—and never leave a coastal Lowcountry gunite shell empty long during high-water-table storms."
+        },
+        {
+          "name": "Submit Ending Meter Evidence for Credit",
+          "text": "Take an ending street meter photo the moment you close the valve and submit your documentation to Charleston Water System for the **$8.60/1,000 gal** sewer credit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Flow Rates & Lowcountry Well Duty Cycles"
+    },
+    {
+      "type": "p",
+      "text": "From West Ashley and James Island to Mount Pleasant and Daniel Island, hose sizing controls how fast your pool fills. A **1/2-inch hose or 100-foot run at 5.5 GPM** stretches 20,000 gallons to **60.6 hours**, while a **3/4-inch contractor hose at 14.5 GPM** cuts fill time to **23.0 hours**—and dual spigots (**20.0 GPM**) finish in **16.7 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Charleston Pool Fill Hours Across Hose Presets & Private Well Duty Cycles",
+      "headers": [
+        "Water Supply Setup",
+        "Measured Flow (GPM)",
+        "10,000 Gal Time",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "25,000 Gal Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or Long 100ft Run",
+          "5.5 GPM",
+          "30.3 hr",
+          "45.5 hr",
+          "60.6 hr",
+          "75.8 hr"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hr",
+          "29.4 hr",
+          "39.2 hr",
+          "49.0 hr"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest avg)",
+          "9.0 GPM",
+          "18.5 hr",
+          "27.8 hr",
+          "37.0 hr",
+          "46.3 hr"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hr",
+          "17.2 hr",
+          "23.0 hr",
+          "28.7 hr"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hr",
+          "12.5 hr",
+          "16.7 hr",
+          "20.8 hr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Outer Johns Island, Wadmalaw, and rural Berkeley County homes operating on a **private well** spend roughly **$0.25 per 1,000 gallons** in pump electricity (**1.45 kWh/1,000 gal** at **$0.17/kWh**, or **$5.00** for 20,000 gallons). Run well fills at **45 minutes on and 25 minutes recovery rest** (**9.0 GPM** average) to protect the pump and minimize Lowcountry iron or hydrogen sulfide draw."
+    },
+    {
+      "type": "h2",
+      "text": "Charleston Hose Fill vs. 6,500-Gallon Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Bulk water trucks serving Charleston average **$365 per 6,500-gallon load** (**$56.15 per 1,000 gallons**), unloading in about **45 minutes per truck**. On pure cost, municipal tap water wins decisively—even before applying the sewer credit:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**15,000-gallon fill:** **$81.00** via municipal hose with sewer credit (**$210.00** without credit) versus **$730.00** for two 6,500-gallon truckloads (13,000 gallons) plus **$10.80-$28.00** by hose for the remaining 2,000 gallons.",
+        "**20,000-gallon fill:** **$108.00** via municipal hose with sewer credit (**$280.00** without credit) versus **$1,095.00** for three truckloads (19,500 gallons in ~2.25 hours) plus **$2.70-$7.00** by hose for the last 500 gallons.",
+        "**Coastal water-table & well exception:** In high-water-table neighborhoods where a freshly resurfaced shell needs immediate hydrostatic ballast—or on rural island wells high in dissolved iron—bringing in **2 truckloads (13,000 gal for $730)** prevents shell float or metal staining."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Charleston's 8.5-Month Evaporation Loss & Seasonal Operating Math"
+    },
+    {
+      "type": "p",
+      "text": "Charleston's long **8.5-month swim season** (~36.8 weeks from March into November) and steady coastal breeze drive **1.50 inches of evaporation per week**. On a 16-by-32-foot (**512 sq ft**) pool, that equals **479 gallons lost every week**—totaling **17,621 gallons per season**, costing **$95.15** at water-only rates or **$246.69** at combined water-and-sewer rates."
+    },
+    {
+      "type": "p",
+      "text": "Using a solar bubble cover reduces evaporation by **78%**, saving **373 gallons per week** (**13,744 gallons per season**) and **$74.22 to $192.42** every year in top-off bills. Combine that with **$145** base startup chemicals for 15,000 gallons, **$68/month** DIY chemicals (**$48/mo** amortized salt cell or **$215/mo** pro weekly service), and a variable-speed pump (**135 kWh/mo** = **$22.95/mo** vs. **420 kWh/mo** = **$71.40/mo** single-speed at $0.17/kWh)."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Metering, Timer & Startup Water Testing Gear"
+    },
+    {
+      "type": "p",
+      "text": "Tracking every gallon into the pool protects your Charleston Water System credit, while drop-count titration dials in fresh-fill salinity, chlorine, and calcium hardness:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter:** **3/4-inch GHT brass** swivel body rated at **+/- 5% accuracy (0.3-12 GPM)** with **IPX6 protection** and CR2032 power, tracking up to 99,999 gallons for sewer credit records.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer:** **3/4-inch GHT** brass swivel with **Wi-Fi hub** and **1-minute to 24-hour cycles** (2x AA batteries) to automate well recovery rests or shut off unattended fills.",
+        "**Flume 2 Smart Home Water Monitor:** **Magnetic meter strap** with **0.01 gal/min sensitivity** and Wi-Fi bridge—logs total street-meter fill gallons and separates coastal evaporation from underground plumbing leaks.",
+        "**Taylor K-2006C Complete FAS-DPD Test Kit:** **FAS-DPD drop titration (0.2 or 0.5 ppm FC)** with **2 oz large reagents** measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Charleston pool dimensions, hose GPM, and Lowcountry evaporation rate into our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/) or compare ongoing seasonal expenses with the [Seasonal Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 20,000-gallon pool in Charleston, SC?",
+      "a": "At Charleston Water System's benchmark rates of $5.40 per 1,000 gallons for water and $8.60 per 1,000 gallons for sewer (billed per 748-gallon CCF), a 20,000-gallon fill (26.74 CCF) costs $280.00 before adjustments. Claiming Charleston's sewer credit removes $172.00, dropping the total to $108.00."
+    },
+    {
+      "q": "Why is the sewer credit so important for Charleston pool fills?",
+      "a": "Charleston's sewer rate of $8.60 per 1,000 gallons is 1.59 times higher than its $5.40 water supply rate. Documenting your pool fill with before-and-after meter readings saves $129.00 on a 15,000-gallon pool and $172.00 on a 20,000-gallon pool."
+    },
+    {
+      "q": "How long does a garden hose take vs. a water truck in Charleston?",
+      "a": "A 5/8-inch garden hose at 8.5 GPM fills 15,000 gallons in 29.4 hours and 20,000 gallons in 39.2 hours, while a 3/4-inch hose at 14.5 GPM takes 17.2 to 23.0 hours. A 6,500-gallon bulk water truck unloads in 45 minutes per load at an average cost of $365 per load."
+    },
+    {
+      "q": "How much water does a Charleston pool lose to evaporation over an 8.5-month season?",
+      "a": "Charleston pools average 1.50 inches of evaporation per week, losing roughly 479 gallons weekly or 17,621 gallons across an 8.5-month season on a 16-by-32-foot (512 sq ft) pool. Using a solar bubble cover cuts evaporation by 78%, saving 373 gallons every week."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-columbia-sc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-greenville-sc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-greensboro-nc/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

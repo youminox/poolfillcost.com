@@ -1,0 +1,190 @@
+{
+  "slug": "converting-from-baquacil-biguanide-to-chlorine-cost",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/converting-from-baquacil-biguanide-to-chlorine-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "convert baquacil to chlorine drain refill cost",
+  "title": "Converting Baquacil to Chlorine: Full Drain-and-Refill Cost Math",
+  "seoTitle": "Convert Baquacil to Chlorine: Drain & Refill Cost Math",
+  "metaDescription": "Converting a 15,000-gal Baquacil pool to chlorine costs $185–$460 via drain-and-refill vs. $380–$750+ in shock. Compare hose vs. truck math in our calculator.",
+  "excerpt": "Switching a 15,000-gallon Baquacil (biguanide) pool to chlorine by draining and refilling typically costs $185 to $460 all-in—often half the price and a fraction of the headache of chemically oxidizing biguanide in place. Here is the complete water, filter-media, and startup chemical breakdown.",
+  "quickAnswer": "For a 15,000-gallon pool, a full drain-and-refill conversion from Baquacil (PHMB biguanide) to chlorine costs roughly $185 to $290 using a municipal garden hose ($90–$150 for 20.05 CCF of water, $145 startup chemicals, plus $150–$220 if replacing sand or cartridge media) or $915 to $1,250 if hiring two 6,500-gallon water trucks ($385 avg per load). By comparison, oxidizing biguanide in place without draining can burn 40 to 70+ gallons of liquid chlorine ($240–$490+) and take 10 to 21 days.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard inground swimming pool during a clean water refill with a heavy-duty 3/4 inch garden hose connected to a brass inline water flow meter resting on concrete coping, clear fresh water rising halfway up the pool wall, bright daylight, zero text or logos",
+    "alt": "Garden hose with brass flow meter refilling a residential inground pool during water replacement"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Draining Beats Oxidizing Baquacil in Place"
+    },
+    {
+      "type": "p",
+      "text": "Biguanide sanitizers (sold as Baquacil, SoftSwim, or Revacil) use polyhexamethylene biguanide (PHMB) paired with hydrogen peroxide shock. While biguanide is chlorine-free, it eventually develops stubborn white water mold or pink slime biofilms, and annual chemical costs routinely hit $700 to $1,100. When pool owners decide to switch to chlorine, they face two choices: chemically oxidize the biguanide in place using massive doses of liquid chlorine, or drain the pool, swap filter media, and refill with fresh water."
+    },
+    {
+      "type": "p",
+      "text": "Oxidizing PHMB in place triggers a dramatic, messy reaction. As chlorine attacks biguanide polymers and accumulated hydrogen peroxide, the water turns neon green, muddy brown, and milky white, shedding sticky polymer goo that clogs filters every few hours. Hydrogen peroxide also neutralizes chlorine 1-for-1, meaning you can easily pour 40 to 70 gallons of 10%–12.5% liquid chlorine ($240 to $490) into a 15,000-gallon pool over two weeks before Free Chlorine finally holds overnight."
+    },
+    {
+      "type": "h2",
+      "text": "Full Cost Breakdown: Drain-and-Refill vs. In-Place Oxidation (15,000 Gal)"
+    },
+    {
+      "type": "p",
+      "text": "In most US municipalities where water runs $5.00 to $9.50 per 1,000 gallons (roughly $3.75 to $7.10 per CCF at 748.052 gallons per CCF), draining 90% to 95% of the pool and refilling with fresh water is faster, cleaner, and cheaper than buying dozens of jugs of bleach."
+    },
+    {
+      "type": "table",
+      "caption": "15,000-Gallon Baquacil-to-Chlorine Conversion Cost Comparison",
+      "headers": [
+        "Cost Component",
+        "Drain & Refill (City Hose)",
+        "Drain & Refill (Private Well)",
+        "Drain & Refill (Water Trucks)",
+        "In-Place Oxidation (No Drain)"
+      ],
+      "rows": [
+        [
+          "15,000-Gal Water Cost",
+          "$115 ($7.67/1,000 gal avg)",
+          "$3.75 ($0.25/1,000 gal power)",
+          "$890 (2.3 loads @ $385 avg)",
+          "$0"
+        ],
+        [
+          "Conversion Chlorine / Shock",
+          "$45 (initial SLAM residual)",
+          "$45 (initial SLAM residual)",
+          "$45 (initial SLAM residual)",
+          "$360 (60 gal 10% liquid chlorine)"
+        ],
+        [
+          "Fresh-Fill Startup Chems (CYA/Acid/CH)",
+          "$145 (baseline 15k startup)",
+          "$145 (baseline 15k startup)",
+          "$145 (baseline 15k startup)",
+          "$55 (CYA + pH rebalance)"
+        ],
+        [
+          "New Filter Media (Sand/Cartridge/DE)",
+          "$165 (required after conversion)",
+          "$165 (required after conversion)",
+          "$165 (required after conversion)",
+          "$165 (required after conversion)"
+        ],
+        [
+          "Total Conversion Budget",
+          "$470",
+          "$359",
+          "$1,245",
+          "$580"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Regardless of whether you drain or oxidize in place, you must budget for fresh filter media ($110 for 200–300 lbs of silica sand, or $140–$220 for a new cartridge set). Biguanide residue binds permanently inside old sand beds and pleated polyester cartridges, continuously eating chlorine if left behind."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hydrostatic Pop Risk on High-Water-Table Inground Pools",
+      "text": "Never fully drain a concrete, fiberglass, or vinyl-liner inground pool if groundwater sits above the deep-end floor. If local water tables are high, use a Little Giant APCP-1700 submersible pump to drain 50% at a time (or execute a tarp-separated exchange) so the shell never floats or shifts."
+    },
+    {
+      "type": "h2",
+      "text": "Drain and Refill Hydraulics: Hose GPM vs. Water Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Draining 15,000 gallons with a Little Giant APCP-1700 utility pump (rated at 1,745 GPH, or roughly 29 GPM) takes about 8.6 hours. Refilling speed depends entirely on your water source:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Standard 5/8\" garden hose (8.5 GPM at 45 PSI): 29.4 hours to refill 15,000 gallons.",
+        "High-flow 3/4\" contractor hose (14.5 GPM): 17.2 hours to refill 15,000 gallons.",
+        "Dual spigots / two hoses combined (20.0 GPM): 12.5 hours to refill 15,000 gallons.",
+        "Private well with duty/rest cycles (9.0 GPM effective average, 45 min run / 25 min recovery rest): 27.8 hours total, consuming 21.75 kWh (~$3.75 at $0.17/kWh).",
+        "Bulk water trucks (6,500 gal per load, 45 min unload): Requires 2 full loads plus a 2,000-gal top-off from your hose, costing $590 to $1,050 in truck fees."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you refill via a municipal hose, install a RESTMO Brass Water Flow Meter at the spigot before turning the valve. Many US utilities grant a one-time sewer-charge credit when you submit flow-meter photos proving those 20.05 CCF went into a swimming pool rather than the sanitary sewer—often saving $60 to $140 on the next water bill."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Baquacil-to-Chlorine Drain-and-Refill Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Let biguanide & peroxide drop naturally",
+          "text": "Stop adding Baquacil sanitizer and oxidizer for 7 to 10 days before draining so residual peroxide dissipates."
+        },
+        {
+          "name": "Pump down and remove old filter media",
+          "text": "Use a submersible pump to drain the basin safely, then discard old filter sand, DE grids, or cartridges so trapped PHMB cannot re-contaminate fresh water."
+        },
+        {
+          "name": "Refill and log gallons with a flow meter",
+          "text": "Refill using a 3/4\" hose and RESTMO Brass Water Flow Meter, then add fresh filter media and prime the pump."
+        },
+        {
+          "name": "Perform an Overnight Chlorine Loss Test (OCLT)",
+          "text": "Use a Taylor K-2006C FAS-DPD kit to bring Free Chlorine to 10–12 ppm with zero CYA initially; once FC holds within 1.0 ppm overnight and Combined Chlorine is <= 0.5 ppm, add 30–40 ppm CYA."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Long-Term Payback After Leaving Biguanide"
+    },
+    {
+      "type": "p",
+      "text": "Even if your conversion costs $470 total, switching from Baquacil to liquid chlorine drops your ongoing DIY chemical budget from roughly $160–$220/month down to $68/month—saving $450 to $750 in your very first full swim season. Adding a Sun2Solar 12-Mil Solar Cover further reduces evaporation refill costs by 78%, locking in both water and sanitizer savings."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to compare municipal hose fill hours against bulk water truck delivery for your pool size? Run your exact dimensions in our Seasonal Maintenance Estimator or Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I convert from Baquacil to saltwater chlorine instead of liquid chlorine?",
+      "a": "Yes, but always complete the drain-and-refill and pass an Overnight Chlorine Loss Test using liquid chlorine first. Never turn on a saltwater chlorine generator cell until all residual biguanide and peroxide are gone and your Taylor K-2006C kit shows zero unusual chlorine demand."
+    },
+    {
+      "q": "Why do I have to replace my pool filter sand or cartridge after converting?",
+      "a": "Biguanide forms a gummy, insoluble polymer film inside sand beds and cartridge pleats when it meets chlorine. Even if you drain 95% of the pool water, leaving old filter media in place will continue releasing trapped PHMB and consuming chlorine for weeks."
+    },
+    {
+      "q": "How long does it take to refill a 15,000-gallon pool after draining Baquacil?",
+      "a": "On a standard 5/8\" garden hose at 8.5 GPM, refilling 15,000 gallons takes 29.4 hours. Upgrading to a 3/4\" contractor hose at 14.5 GPM cuts fill time to 17.2 hours, while running two spigots at 20.0 GPM finishes in 12.5 hours."
+    },
+    {
+      "q": "Can I get a sewer credit on my water bill when refilling after a Baquacil conversion?",
+      "a": "Many US water utilities offer a seasonal pool-fill sewer adjustment if you notify them in advance and document exact fill gallons with an inline flow meter like the RESTMO Brass Water Flow Meter. Sewer charges often make up 50% to 65% of a municipal water bill."
+    }
+  ],
+  "amazonProductIds": [
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter",
+    "taylor-k2006c-fas-dpd-kit",
+    "sun2solar-12mil-rect-16x32"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/converting-chlorine-pool-to-saltwater-first-year-budget/",
+    "/seasonal-pool-maintenance-costs/draining-and-replacing-an-above-ground-pool-liner-cost/",
+    "/seasonal-pool-maintenance-costs/enzyme-and-phosphate-remover-budgets-needed-or-optional/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

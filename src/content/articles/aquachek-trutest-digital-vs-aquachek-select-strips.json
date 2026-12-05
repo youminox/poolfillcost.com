@@ -1,0 +1,77 @@
+{
+  "slug": "aquachek-trutest-digital-vs-aquachek-select-strips",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/aquachek-trutest-digital-vs-aquachek-select-strips/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "aquachek trutest digital vs visual test strips",
+  "title": "AquaChek TruTest Digital Reader vs. Visual 7-in-1 Strips",
+  "seoTitle": "AquaChek TruTest Digital vs Select 7-in-1 Strips: Which to Buy",
+  "metaDescription": "AquaChek TruTest digital reader vs Select 7-in-1 visual strips for a 12,000-gal pool: parameters, accuracy limits, strip cost per test. Calculator inside.",
+  "excerpt": "You will learn what a digital strip scanner fixes, what it cannot fix, and why seven parameters on a visual strip still matter for a backyard pool. A 12,000-gallon example shows how strip testing fits next to a titration kit.",
+  "quickAnswer": "The AquaChek TruTest reader scans a strip optically in about 15 seconds and displays free chlorine or bromine, pH, and total alkalinity as numbers, removing color-matching guesswork. The Select 7-in-1 strip adds total hardness, total chlorine, and CYA but you read it by eye. For a 12,000-gallon pool that took about 23.5 hours to fill at 8.5 GPM, use strips for quick spot checks and a Taylor FAS-DPD kit for decisions.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a hand dipping a multi-pad pool test strip into a glass of clear pool water beside a small handheld digital strip scanner resting on a stone coping, backyard in-ground pool softly blurred behind, bright midday sun, no text, no words, no logos, no watermarks",
+    "alt": "Hand holding a wet multi-pad test strip next to a handheld digital strip reader at the edge of a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What each product measures" },
+    { "type": "p", "text": "The AquaChek TruTest Digital Reader is a strip scanner. Per the listing it reads free chlorine or bromine, pH, and total alkalinity in about 15 seconds and ships with 25 strips and uses 2 AA batteries. The AquaChek Select 7-in-1 is a 50-count visual strip that checks total hardness, total chlorine, free chlorine, bromine, pH, total alkalinity, and CYA, with a desiccant vial to protect the pads. One gives you numbers on three parameters; the other gives you color blocks on seven." },
+    { "type": "p", "text": "The trade is easy to state: the digital reader removes the biggest strip weakness, subjective color matching under changing light, but narrows the panel. The visual strip keeps the full panel including CYA and hardness, but you must compare pad colors to a chart, and poor light at dusk can shift your reading by a full step." },
+    { "type": "h2", "text": "Comparison table" },
+    { "type": "table", "caption": "AquaChek TruTest Digital Reader vs. Select 7-in-1 visual strips", "headers": ["Spec", "TruTest Digital Reader", "Select 7-in-1 Strips"], "rows": [
+      ["Reading method", "Optical strip scanner", "Visual color chart"],
+      ["Parameters", "Free chlorine/bromine, pH, TA", "Hardness, total Cl, free Cl, bromine, pH, TA, CYA"],
+      ["Time per test", "About 15 seconds", "About 15 seconds"],
+      ["Power", "2x AA + 25 strips", "None, desiccant vial, 50 strips"],
+      ["Best use", "Fast mid-week chlorine checks", "Daily quick spot-checks"],
+      ["Main weakness", "No CYA or hardness reading", "Subjective color matching"]
+    ] },
+    { "type": "h2", "text": "Where strips fit in a 12,000-gallon pool routine" },
+    { "type": "p", "text": "Consider a 12,000-gallon round or oval pool. A 5/8-inch hose at 8.5 GPM needs 12,000 / 8.5 = 1,412 minutes, or 23.5 hours, to fill it. With a 3/4-inch high-flow hose at 14.5 GPM it takes 13.8 hours. At $4.50 per 1,000 gallons the fill costs $54, or 16.0 CCF at a billing of $3.37 per CCF. The point: each test mistake that leads to a drain risks this $54 plus labor, so the test method has to be good enough for the decision it triggers." },
+    { "type": "p", "text": "Strips are well suited to the decision, is the pool safe to swim this afternoon? They are poorly suited to the decision, how many ounces of acid or bleach do I add right now? A strip pad for total alkalinity might show 80, 120, or 180 ppm bands; a titration gives a number to the nearest 10 ppm or better. When the band spacing is 40 ppm, a dosing calculation inherits the full uncertainty." },
+    { "type": "callout", "variant": "benchmark", "title": "Strip resolution vs. dosing precision", "text": "Raising total alkalinity by 10 ppm in a 12,000-gallon pool takes about 1.4 lb of baking soda per 10 ppm per 10,000 gallons scaled, roughly 2.0 lb. A strip that reports only 80, 120, or 180 ppm could hide a 40 ppm gap, which equals about 8 lb of baking soda in the wrong direction." },
+    { "type": "h2", "text": "Known strip limitations to plan around" },
+    { "type": "ul", "items": [
+      "High chlorine bleaching: strips can bleach or read low at very high free chlorine, so they are unreliable during a SLAM.",
+      "CYA reads are coarse: CYA pads are banded, so a reading of 50 versus 70 matters for the FC target but is hard to resolve.",
+      "Moisture damage: a vial left open in a humid shed degrades pads; keep the cap tight and the desiccant intact.",
+      "Dip technique: swishing, shaking, or holding too long changes results, and the digital reader needs the strip placed within its timing window.",
+      "Salt and high-TDS water can shift pad colors, which affects both visual and optical reading."
+    ] },
+    { "type": "h2", "text": "Cost per test and why it matters" },
+    { "type": "p", "text": "A 50-count strip vial gives 50 tests, but a typical season of 30 weeks with three tests a week uses 90. That means about two vials of Select strips. The digital reader's 25 strips cover about 8 weeks at three tests weekly, so plan for strip refills. A Taylor K-2006 drop kit uses reagents per test, but each reagent bottle covers dozens of tests. Check current listing pricing before buying; this article does not quote a price because Amazon prices change." },
+    { "type": "table", "caption": "Season test count vs. package size, 30-week season, 3 tests per week", "headers": ["Item", "Tests in package", "Tests needed (90)", "Packages needed"], "rows": [
+      ["TruTest 25-strip starter", "25", "90", "3.6, so 4"],
+      ["Select 7-in-1, 50 count", "50", "90", "1.8, so 2"],
+      ["Taylor K-2006 reagents", "Dozens per bottle", "90", "Refill as bottles empty"]
+    ] },
+    { "type": "h2", "text": "How to run strips accurately" },
+    { "type": "steps", "items": [
+      { "name": "Sample at elbow depth", "text": "Collect water 12 to 18 inches below the surface, away from returns and skimmers, in a clean cup." },
+      { "name": "Dip once, hold level", "text": "Submerge the strip for the instructed time, remove it without shaking, and hold it flat." },
+      { "name": "Read within the window", "text": "Match colors or scan within the time on the vial; pads continue to change." },
+      { "name": "Confirm anything unusual", "text": "If chlorine reads zero in a sunny pool or pH reads at an extreme, run a drop test before dosing." },
+      { "name": "Store dry and cool", "text": "Close the vial immediately and keep it out of the pool shed heat." }
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Best pairing for most backyard pools", "text": "Use the digital reader or visual strips for the daily is it okay check, and keep a Taylor K-2006 or K-2006C to verify weekly and to measure CYA and calcium hardness accurately. This gives you speed and a reference without paying for a full photometer." },
+    { "type": "cta", "text": "Know your fill before you balance it: run your volume and cost in the Seasonal Maintenance Estimator to see how testing supplies fit in your yearly budget." }
+  ],
+  "faqs": [
+    { "q": "Is the TruTest digital reader more accurate than visual strips?", "a": "It removes subjective color matching, which improves repeatability for free chlorine, pH, and alkalinity. It does not improve the strip chemistry itself, and it does not measure CYA or hardness." },
+    { "q": "Can I use strips right after filling a new pool?", "a": "Yes for a first look, but fresh fills benefit from titration. A 12,000-gallon pool takes 23.5 hours at 8.5 GPM, and balancing before 1 inch of water remains at the skimmer is a good point to run a drop kit." },
+    { "q": "Why does my strip show zero chlorine in a pool that smells strongly of chlorine?", "a": "A strong odor usually signals chloramines, meaning combined chlorine. Many strips cannot separate free from combined chlorine well, so a FAS-DPD test is the right check." },
+    { "q": "Do strips work in well water fills?", "a": "They can show pH and alkalinity, but they do not detect iron or copper. Screen well water with metal strips or a photometer before adding chlorine to a fresh fill." }
+  ],
+  "amazonProductIds": ["aquachek-trutest-digital-reader", "aquachek-select-7in1-strips", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1004-vs-taylor-k2006-for-above-ground/",
+    "/pool-water-test-kits-and-digital-testers/taylor-speedstir-vs-manual-swirling-accuracy/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-vs-taylor-k2006c-accuracy/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

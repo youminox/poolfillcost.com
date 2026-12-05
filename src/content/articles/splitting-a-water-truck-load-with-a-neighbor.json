@@ -1,0 +1,196 @@
+{
+  "slug": "splitting-a-water-truck-load-with-a-neighbor",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/splitting-a-water-truck-load-with-a-neighbor/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "split bulk water truck load with neighbor pool",
+  "title": "Splitting a 6,500-Gallon Water Truck Load With a Neighbor: Cost, Metering & Logistics",
+  "seoTitle": "Splitting a 6,500-Gallon Water Truck Load With a Neighbor (Cost & Math)",
+  "metaDescription": "Split a 6,500-gallon pool water truck load ($385 avg) with a neighbor to drop your cost to $192.50 each. Compare GPM, metering, and run our fill calculator.",
+  "excerpt": "Splitting a single 6,500-gallon bulk water truck delivery with an adjacent neighbor cuts per-household truck fees in half when neither pool needs a full tanker. Learn how to meter the split accurately, avoid driveway weight damage, and verify whether a hose top-off beats a second truck.",
+  "quickAnswer": "A standard 6,500-gallon potable water truck averages $385 per load ($295 low to $525 high) and unloads in roughly 45 minutes (~144 GPM). Splitting one load evenly gives each homeowner 3,250 gallons for about $192.50 ($59.23 per 1,000 gallons) instead of paying $295–$385 each for minimum-load charges—provided both pools are within 150 feet of the curb and the hauler allows a two-stop drop.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic aerial three-quarter view of two adjacent US suburban backyards separated by a cedar privacy fence, each with a turquoise inground swimming pool, a heavy-duty lay-flat delivery hose extending from the front street toward the pool decks in bright late-morning sunlight, natural shadows, crisp architectural photography, no text or watermarks",
+    "alt": "Two adjacent US residential backyards with inground pools and a bulk water delivery hose running from the street"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Partial Pool Refills Trigger Full-Load Minimums"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water haulers price deliveries by the truckload, not strictly by the gallon. Whether you need 2,500 gallons after a heavy backwash and liner tuck or 6,500 gallons for a major top-off, the dispatcher still sends a 25-ton to 30-ton tandem-axle tanker with a commercial driver, fuel burn, and 45-minute pump-out window. Across US markets, a typical 6,500-gallon load runs $295 on the low end, $385 on average, and $525 in high-cost metros or peak summer weeks."
+    },
+    {
+      "type": "p",
+      "text": "If you only need 3,000 gallons, ordering a dedicated truck pushes your effective water cost to $128.33 per 1,000 gallons at the $385 average—nearly ten times a typical municipal tier rate of $6 to $14 per 1,000 gallons (or $4.49 to $10.47 per CCF at 748.052 gallons per CCF). When a next-door neighbor also needs 2,500 to 3,500 gallons for spring opening or high-CYA dilution, combining both drops onto one manifest restores the baseline $59.23 per 1,000 gallons rate."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Two-Drop Dispatch Rule",
+      "text": "Most potable haulers allow a split drop between adjacent properties only if the truck can reach both pools from a single street parking position (typically within 150 to 200 feet of lay-flat hose). If the driver has to stow hoses, climb back in the cab, and drive around the block, expect a $50 to $100 second-stop fee."
+    },
+    {
+      "type": "h2",
+      "text": "Cost & Time Math: Solo Truck vs. Split Load vs. Garden Hose"
+    },
+    {
+      "type": "p",
+      "text": "Before coordinating with your neighbor, compare the split-truck economics against running a garden hose from your own exterior spigot. A standard 5/8-inch garden hose at 45 PSI delivers 8.5 GPM (510 gallons per hour), while a high-flow 3/4-inch contractor hose delivers 14.5 GPM (870 gallons per hour) and dual spigots reach 20.0 GPM (1,200 gallons per hour). For a 3,250-gallon top-off, a single 5/8-inch hose takes 6.4 hours, whereas the truck pumps those 3,250 gallons in roughly 22.5 minutes."
+    },
+    {
+      "type": "table",
+      "caption": "3,250-Gallon Top-Off Comparison per Household (6,500-Gal Truck Split Evenly)",
+      "headers": [
+        "Fill Method (3,250 Gal Share)",
+        "Flow Rate (GPM)",
+        "Fill Time",
+        "Typical Cost per Home",
+        "Effective $/1,000 Gal"
+      ],
+      "rows": [
+        [
+          "Solo 6,500-Gal Truck (Minimum Load)",
+          "144 GPM",
+          "23 min",
+          "$385.00",
+          "$118.46"
+        ],
+        [
+          "Split 6,500-Gal Truck (50/50 Share)",
+          "144 GPM",
+          "23 min each",
+          "$192.50",
+          "$59.23"
+        ],
+        [
+          "Split Truck + $75 Second-Stop Fee",
+          "144 GPM",
+          "30 min total",
+          "$230.00",
+          "$70.77"
+        ],
+        [
+          "High-Flow 3/4\" Hose (Municipal @ $8/1k)",
+          "14.5 GPM",
+          "3.7 hrs",
+          "$26.00 (no sewer credit)",
+          "$8.00"
+        ],
+        [
+          "Standard 5/8\" Hose (Municipal @ $12/1k)",
+          "8.5 GPM",
+          "6.4 hrs",
+          "$39.00",
+          "$12.00"
+        ],
+        [
+          "Private Well (45m run / 25m rest)",
+          "9.0 GPM avg",
+          "6.0 hrs",
+          "$0.81 electricity",
+          "$0.25"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure the Split Fairly Without Arguments"
+    },
+    {
+      "type": "p",
+      "text": "Tanker trucks rarely carry digital batch totalizers accurate to the single gallon on residential drops; many rely on sight-glass tubes or mechanical flow gauges calibrated in 100-gallon increments. If you and your neighbor eyeball the water level, one pool almost always ends up 400 to 600 gallons ahead. You can lock in an exact split using pool geometry before the truck arrives."
+    },
+    {
+      "type": "p",
+      "text": "Calculate your surface area in square feet and multiply by 7.48052 gallons per cubic foot, then divide by 12 to get gallons per inch of depth. For a 16-by-32-foot rectangular pool (512 sq ft), every inch of water equals 319.2 gallons. A 3,250-gallon share raises that pool by 10.18 inches. On a 24-foot round pool (452.4 sq ft, using the 5.87519 round multiplier on diameter squared times depth), every inch equals 282.0 gallons, so 3,250 gallons raises the waterline 11.52 inches."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mark target waterlines with painter's tape",
+          "text": "Place a strip of blue painter's tape on the skimmer throat or tile line at your exact inch target (for example, 10.2 inches above the starting waterline) before the driver unreels the hose."
+        },
+        {
+          "name": "Confirm hose reach and fence access",
+          "text": "Measure from the curb to both pools. Most trucks carry 100 to 150 feet of 2-inch or 2.5-inch lay-flat discharge hose. Ask if passing the hose over or under a shared side-yard gate saves a truck reposition."
+        },
+        {
+          "name": "Fill the lower-volume or higher-risk pool first",
+          "text": "Pump into Pool A until its waterline hits the tape mark, shut the discharge valve at the truck manifold, move the lay-flat hose to Pool B, and empty the remaining tank capacity into Pool B."
+        },
+        {
+          "name": "Verify post-fill chemistry separately",
+          "text": "Even though both pools receive identical tanker water, Pool A and Pool B have different starting CYA, calcium hardness, and pH. Test each pool independently with a Taylor K-2006C FAS-DPD kit after 2 hours of pump circulation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Driveway, Septic, and Liability Risks on Shared Drops"
+    },
+    {
+      "type": "p",
+      "text": "Never let a loaded 6,500-gallon water truck pull onto either residential driveway to shorten the hose run. Water weighs 8.34 pounds per gallon, meaning the payload alone weighs 54,210 pounds—plus another 22,000 to 26,000 pounds for the cab and steel or stainless tank. At roughly 78,000 pounds gross vehicle weight, the rear tandems will crack standard 4-inch unreinforced residential concrete and crush shallow septic drain fields or irrigation mains."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Park strictly on municipal asphalt at the curb and verify no low-hanging oak limbs or service drop wires sit above the truck's 11-to-12-foot height.",
+        "Assign one primary billing contact on the hauler's invoice and settle the split via Venmo or Zelle before the truck leaves so the driver is not caught between two checks.",
+        "If one homeowner is topping off via garden hose for the remaining 1,000 gallons, thread a RESTMO brass water flow meter onto the 3/4-inch GHT spigot and a Pleatco PureStart inline pre-filter if the neighborhood has hard municipal water or iron.",
+        "Add a phosphonic acid sequestrant such as Jack's Magic The Purple Stuff during circulation if either pool is saltwater or shows elevated metals on initial fill."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Splitting a Truck Does Not Make Financial Sense"
+    },
+    {
+      "type": "p",
+      "text": "Splitting a bulk tanker is only a clear win when both homeowners face municipal drought restrictions, severe well recovery limits, or a tight weekend deadline. If your city charges $7.50 per 1,000 gallons and offers a summer pool-fill sewer credit, 3,250 gallons through a 3/4-inch contractor hose costs $24.38 and finishes in under 4 hours—saving roughly $168 per household compared to a split $385 truckload."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to compare your exact split-truck share against your local municipal water rate? Run your pool dimensions and local CCF or 1,000-gallon rate in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do bulk water truck companies charge extra to split one load between two neighbors?",
+      "a": "Most haulers charge no extra fee if the truck stays parked in one curb spot and the driver simply moves the discharge hose from Yard A to Yard B. If the truck must retract hoses and drive to a second address, expect a $50 to $100 split-stop surcharge."
+    },
+    {
+      "q": "How many inches of water does half of a 6,500-gallon truck add to a 16x32 pool?",
+      "a": "Half of a 6,500-gallon load is 3,250 gallons. A 16x32 rectangular pool holds 319.2 gallons per inch of depth (512 sq ft x 7.48052 / 12), so 3,250 gallons raises the water level by 10.18 inches."
+    },
+    {
+      "q": "Can we split a 6,500-gallon load 70/30 instead of 50/50?",
+      "a": "Yes. Convert each pool's gallon target into inches of depth and mark both skimmers with tape before pumping starts. For a 70/30 split, Pool A takes 4,550 gallons and Pool B takes the remaining 1,950 gallons."
+    },
+    {
+      "q": "Should we use a flow meter if we finish the last few inches with a garden hose?",
+      "a": "Yes. Threading a 3/4-inch GHT brass water flow meter onto your spigot tracks exact top-off gallons—useful both for settling costs with a neighbor and for documenting non-sewer pool water if your utility offers a sewer credit."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/weekend-and-rush-fees-for-summer-water-deliveries/",
+    "/water-truck-delivery-vs-garden-hose/water-truck-for-partial-cya-drain-and-refill/",
+    "/water-truck-delivery-vs-garden-hose/water-truck-vs-fire-hydrant-meter-rental-cost/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

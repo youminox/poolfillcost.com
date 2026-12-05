@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "pool-fill-cost-by-city",
+    "name": "Pool Fill Cost by US City",
+    "shortName": "City Water Rates",
+    "icon": "📍",
+    "isTransactional": false,
+    "targetArticles": 120,
+    "description": "Exact municipal water and sewer rates, CCF vs. 1,000-gallon tiers, and pool-fill sewer credit rules across 120 US cities."
+  },
+  {
+    "slug": "pool-volume-and-fill-time-by-size",
+    "name": "Pool Volume & Fill Time by Size",
+    "shortName": "Volume & Sizes",
+    "icon": "📏",
+    "isTransactional": false,
+    "targetArticles": 85,
+    "description": "Exact gallon capacities, 8 GPM vs. 14 GPM garden hose fill durations, and startup chemical dosages for 85 standard US pool sizes."
+  },
+  {
+    "slug": "water-truck-delivery-vs-garden-hose",
+    "name": "Water Truck Delivery vs. Garden Hose",
+    "shortName": "Truck vs. Hose",
+    "icon": "🚛",
+    "isTransactional": false,
+    "targetArticles": 50,
+    "description": "Side-by-side cost, speed, vinyl-liner seating, plaster cure, and private well safety comparisons for bulk tanker water vs. garden hoses."
+  },
+  {
+    "slug": "garden-hose-flow-rate-and-well-water-guides",
+    "name": "Hose Flow Rate & Well Water Guides",
+    "shortName": "Hose GPM & Wells",
+    "icon": "💧",
+    "isTransactional": false,
+    "targetArticles": 55,
+    "description": "Practical residential hydraulics for measuring spigot GPM, upgrading to 3/4-inch hoses, running dual spigots, and protecting well pumps."
+  },
+  {
+    "slug": "pool-evaporation-and-refill-cost-guides",
+    "name": "Pool Evaporation & Refill Costs",
+    "shortName": "Evaporation & Leaks",
+    "icon": "☀️",
+    "isTransactional": false,
+    "targetArticles": 50,
+    "description": "How much water and money US pools lose weekly to evaporation, bucket test leak checks, autofill pros/cons, and solar cover savings."
+  },
+  {
+    "slug": "seasonal-pool-maintenance-costs",
+    "name": "Seasonal Pool Maintenance Costs",
+    "shortName": "Seasonal Budgets",
+    "icon": "📅",
+    "isTransactional": false,
+    "targetArticles": 55,
+    "description": "Complete annual and monthly US pool ownership budgets covering refill water, variable-speed pump kWh, chlorine vs. salt, and opening/closing."
+  },
+  {
+    "slug": "fresh-fill-water-chemistry-and-startup",
+    "name": "Fresh-Fill Water Chemistry & Startup",
+    "shortName": "Fresh-Fill Startup",
+    "icon": "🧪",
+    "isTransactional": false,
+    "targetArticles": 50,
+    "description": "Step-by-step first-week chemistry after filling a pool: stabilizer (CYA), calcium hardness, alkalinity, salt bags, and metal stain prevention."
+  },
+  {
+    "slug": "utility-sewer-credits-and-drought-rules",
+    "name": "Sewer Credits & Water Utility Rules",
+    "shortName": "Sewer Credits",
+    "icon": "🏛️",
+    "isTransactional": false,
+    "targetArticles": 35,
+    "description": "How to read US water bills (CCF vs. kgal), claim annual pool-fill sewer credits, navigate drought stages, and drain pool water legally."
+  },
+  {
+    "slug": "water-flow-meters-and-smart-monitors",
+    "name": "Water Flow Meters & Smart Monitors",
+    "shortName": "Flow Meters",
+    "icon": "⏱️",
+    "isTransactional": true,
+    "targetArticles": 60,
+    "description": "Amazon US buying guides and comparisons for brass garden hose gallon meters, Wi-Fi smart flow sensors, and whole-home water monitors."
+  },
+  {
+    "slug": "smart-hose-timers-and-auto-shutoff-valves",
+    "name": "Smart Hose Timers & Auto-Shutoff Valves",
+    "shortName": "Smart Hose Timers",
+    "icon": "🎛️",
+    "isTransactional": true,
+    "targetArticles": 60,
+    "description": "Amazon US reviews and head-to-head guides for Wi-Fi hose timers, gallon-cutoff valves, and automatic pool water levelers."
+  },
+  {
+    "slug": "pool-water-test-kits-and-digital-testers",
+    "name": "Pool Water Test Kits & Digital Testers",
+    "shortName": "Water Test Kits",
+    "icon": "🔬",
+    "isTransactional": true,
+    "targetArticles": 65,
+    "description": "Amazon US buying guides for FAS-DPD drop-count kits, digital photometers, salt & pH meters, and fresh-fill reagent refills."
+  },
+  {
+    "slug": "hose-pre-filters-hoses-and-draining-pumps",
+    "name": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+    "shortName": "Filters, Hoses & Pumps",
+    "icon": "🔌",
+    "isTransactional": true,
+    "targetArticles": 60,
+    "description": "Amazon US product guides for iron-removing hose pre-filters, heavy-duty 3/4-inch high-flow hoses, Y-splitters, and submersible drain pumps."
+  },
+  {
+    "slug": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "name": "Solar Covers, Startup Chemicals & Pool Gear",
+    "shortName": "Covers & Startup Gear",
+    "icon": "🛡️",
+    "isTransactional": true,
+    "targetArticles": 55,
+    "description": "Amazon US buying guides for 12-mil/16-mil anti-evaporation solar blankets, aluminum reels, metal sequestrants, CYA stabilizer, and skimmers."
+  }
+]

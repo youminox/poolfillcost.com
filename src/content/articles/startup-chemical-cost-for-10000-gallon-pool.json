@@ -1,0 +1,195 @@
+{
+  "slug": "startup-chemical-cost-for-10000-gallon-pool",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/startup-chemical-cost-for-10000-gallon-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fresh fill startup chemical cost 10000 gallons",
+  "title": "Exact Startup Chemical Shopping List & Cost for a 10,000-Gallon Pool",
+  "seoTitle": "10,000-Gallon Pool Startup Chemical Cost & Exact Shopping List",
+  "metaDescription": "10,000-gallon fresh-fill chemical cost: $95–$125 for CYA, liquid chlorine, acid, and sequestering agent. Compare 8.5 vs 14.5 GPM fill times in our calculator.",
+  "excerpt": "Balancing 10,000 gallons of fresh tap water costs $95 to $125 for standard chlorine pools—or $165 to $215 if you are charging a saltwater chlorine generator. Here is the exact pound-for-pound shopping list and dosing sequence so you do not overbuy.",
+  "quickAnswer": "The fresh fill startup chemical cost for 10,000 gallons averages $97 for a standard chlorinated vinyl or fiberglass pool and $192 for a saltwater plaster pool requiring 260 pounds of pool salt and calcium hardness increaser. Filling 10,000 gallons (13.37 CCF) takes 19.6 hours on a standard 5/8\" hose at 8.5 GPM or 11.5 hours on a 3/4\" contractor hose at 14.5 GPM.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead shot of a clean concrete pool deck beside a compact 10,000-gallon US residential plunge swimming pool, showing a drop-titration water test kit case, a bottle of metal sequestrant, a bag of cyanuric acid stabilizer, and a brass water flow meter on a garden hose, bright natural daylight, zero text or logos.",
+    "alt": "Startup water test kit, stabilizer, sequestrant, and hose flow meter beside a 10,000-gallon pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "10,000-Gallon Fill Hydraulics: Time, CCFs, and Baseline Water Cost"
+    },
+    {
+      "type": "p",
+      "text": "A 10,000-gallon pool—typically a 12x24-foot rectangle with a 4.5-foot average depth (1,337 cubic feet x 7.48052 gal/ft³)—is compact enough to fill overnight with a high-flow hose, yet large enough that chemical dosing errors quickly add up. Before you buy a single jug of acid or bag of stabilizer, verify your fill method and utility billing units. Municipal utilities bill either per 1,000 gallons (10 units) or per CCF (100 cubic feet = 748.052 gallons, meaning 10,000 gallons equals 13.37 CCF)."
+    },
+    {
+      "type": "table",
+      "caption": "10,000-Gallon Pool Fill Time & Startup Chemical Cost Breakdown (2026 US Benchmarks)",
+      "headers": [
+        "Item / Supply",
+        "Target Dose (10,000 Gal)",
+        "Quantity Needed",
+        "Est. Cost (USD)",
+        "Notes by Pool Type"
+      ],
+      "rows": [
+        [
+          "Cyanuric Acid (CYA Stabilizer)",
+          "30–40 ppm (70 ppm for SWG)",
+          "3.5 lb (6 lb for SWG)",
+          "$18 – $28",
+          "Puri Tech 7 lb bag leaves half for mid-season top-offs"
+        ],
+        [
+          "Liquid Chlorine (10–12.5% Sodium Hypochlorite)",
+          "3–4 ppm initial FC + Day 1–3 demand",
+          "1.5 – 2 gallons",
+          "$14 – $18",
+          "Never use trichlor pucks to establish initial CYA + FC"
+        ],
+        [
+          "Muriatic Acid (31.45% HCl)",
+          "Lower pH 7.8+ to 7.4 & trim TA",
+          "1 gallon (more for new plaster)",
+          "$12 – $16",
+          "New plaster needs 2–3 gallons over Month 1"
+        ],
+        [
+          "Baking Soda (Sodium Bicarbonate)",
+          "Raise TA +20–30 ppm if tap is soft",
+          "4–5 lb bag",
+          "$8 – $10",
+          "Skip if municipal tap TA is already 80–110 ppm"
+        ],
+        [
+          "Metal & Scale Sequestering Agent",
+          "Initial fill protection",
+          "1 quart",
+          "$25 – $30",
+          "Jack's Magic The Purple Stuff treats 10,000+ gal"
+        ],
+        [
+          "Calcium Hardness Increaser (CaCl2)",
+          "Raise CH to 250–300 ppm (plaster)",
+          "15–20 lb (if tap CH < 100 ppm)",
+          "$28 – $38",
+          "Skip for vinyl liner pools; optional for fiberglass"
+        ],
+        [
+          "Pool Salt (99.8% Pure Evaporated)",
+          "3,000–3,200 ppm (SWG only)",
+          "260 lb (6.5 x 40-lb bags)",
+          "$52 – $65",
+          "Only for saltwater chlorine generator pools"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "10,000-Gallon Total Startup Benchmark",
+      "text": "Scaled from our $145 baseline for a 15,000-gallon pool, a standard 10,000-gallon chlorine pool costs ~$97 in startup chemicals (excluding reusable test kits). Adding salt and calcium increaser for a new saltwater plaster pool brings the total to $165–$215."
+    },
+    {
+      "type": "h2",
+      "text": "Fill Flow Rates: 5/8\" vs. 3/4\" Hose vs. Private Well"
+    },
+    {
+      "type": "p",
+      "text": "Your fill time dictates when you start balancing. On a standard 5/8\" garden hose at 45 PSI (8.5 GPM), 10,000 gallons takes 19 hours and 36 minutes. Upgrading to a 3/4\" contractor hose at 14.5 GPM cuts that to 11 hours and 29 minutes, while running dual spigots at 20.0 GPM finishes in 8 hours and 20 minutes. If you fill from a private well averaging 9.0 GPM across a 45-minute run / 25-minute recovery rest cycle, expect roughly 18.5 hours total and only $2.50 in electricity (1.45 kWh per 1,000 gallons at $0.17/kWh = $0.25/1,000 gal)."
+    },
+    {
+      "type": "p",
+      "text": "Why does fill speed matter for chemistry? A slow 20-hour hose fill in July sunlight leaves shallow water sitting unchlorinated for nearly a full day. Adding your sequestering agent halfway through the fill and testing immediately once the water reaches mid-skimmer keeps algae and metal stains from gaining a foothold."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Dosing Order for a 10,000-Gallon Fresh Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Measure Exact Gallons and Test Source Water",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) onto your spigot to log exact gallons for sewer-credit documentation. Test tap water pH, Total Alkalinity (TA), and Calcium Hardness (CH) with a Taylor K-2006C FAS-DPD drop-count kit."
+        },
+        {
+          "name": "Step 2: Add Metal & Scale Sequestrant During the Fill",
+          "text": "Pour 1 quart of Jack's Magic The Purple Stuff into the rising water once the pool is half full (around 5,000 gallons). This chelates dissolved iron, copper, and calcium before chlorine oxidizes them."
+        },
+        {
+          "name": "Step 3: Adjust Total Alkalinity and pH First",
+          "text": "Once the pump is primed and circulating, raise TA to 70–90 ppm with baking soda (1.5 lb raises 10,000 gallons by 10 ppm) or lower pH to 7.4 with 31.45% muriatic acid (about 16–24 fl oz per 0.2–0.3 pH drop)."
+        },
+        {
+          "name": "Step 4: Dissolve Cyanuric Acid (CYA) in a Skimmer Sock",
+          "text": "Measure 3.5 lb of Puri Tech granular CYA for a standard chlorine pool (35–40 ppm) or 6 lb for a saltwater pool (70 ppm). Hang it in a nylon sock in front of a return jet and squeeze periodically until dissolved."
+        },
+        {
+          "name": "Step 5: Chlorinate and Add Salt Last",
+          "text": "Add 0.5 gallons of 10% liquid chlorine to reach 5 ppm FC initially. If you have a saltwater generator, turn the cell OFF, broadcast 260 lb of pool salt (6.5 bags), brush until dissolved, and wait 24 hours before powering the salt cell."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Avoid These Expensive 10,000-Gallon Startup Mistakes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Buying oversized chemical buckets: A 10,000-gallon pool only needs 3.5 lb of CYA for chlorine startup—buying a 25-lb bucket ties up cash and invites caking in humid sheds.",
+        "Skipping calcium on plaster: Soft municipal water (CH < 100 ppm) will aggressively leach calcium out of new plaster or grout lines; verify CH with your Taylor K-2006C before skipping calcium chloride.",
+        "Turning on the salt cell too early: Running a salt chlorinator before salt is fully dissolved in 10,000 gallons causes localized high-current spikes and premature cell wear.",
+        "Forgetting a solar cover: Covering a 10,000-gallon pool cuts evaporation by 78%, saving thousands of top-off gallons and reducing chemical dilution all summer."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should You Use a 6,500-Gallon Water Truck for a 10,000-Gallon Pool?"
+    },
+    {
+      "type": "p",
+      "text": "At 10,000 gallons, a single 6,500-gallon bulk water truck ($295–$525, averaging $385 per load) still leaves you 3,500 gallons short, forcing either a second partial load or a 7-hour garden hose finish. Unless you are on a fragile private well with low recovery or facing strict municipal drought surcharges, a 3/4\" contractor hose at 14.5 GPM is far more cost-effective for 10,000 gallons."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your local municipal CCF or per-1,000-gallon water rate against bulk truck quotes and verify your exact 10,000-gallon fill time in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill and balance a 10,000-gallon pool in total?",
+      "a": "Startup chemicals run $95–$125 for a standard chlorine pool (or $165–$215 for saltwater). Municipal water for 10,000 gallons (13.37 CCF) typically adds $45–$110 depending on your city's tiered rate and whether you qualify for a sewer credit."
+    },
+    {
+      "q": "How much salt does a 10,000-gallon pool need at startup?",
+      "a": "To reach 3,100 ppm salt in 10,000 gallons of fresh water, you need roughly 260 pounds of 99.8% pure pool salt—equal to six and a half 40-pound bags."
+    },
+    {
+      "q": "Can I use test strips instead of a FAS-DPD kit for a 10,000-gallon startup?",
+      "a": "Test strips lack the precision needed for small 10,000-gallon bodies of water where a 1-quart acid error swings pH drastically. A drop-count Taylor K-2006C FAS-DPD kit measures Free Chlorine to 0.2 or 0.5 ppm and gives exact acid-demand and alkalinity titrations."
+    },
+    {
+      "q": "How long does a garden hose take to fill 10,000 gallons?",
+      "a": "A standard 5/8\" hose at 8.5 GPM takes 19.6 hours, a 1/2\" or 100-ft hose at 5.5 GPM takes 30.3 hours, and a 3/4\" contractor hose at 14.5 GPM finishes in 11.5 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/startup-chemical-cost-for-15000-gallon-pool/",
+    "/fresh-fill-water-chemistry-and-startup/startup-chemical-cost-for-20000-gallon-pool/",
+    "/fresh-fill-water-chemistry-and-startup/brushing-new-plaster-twice-daily-dust-control-math/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

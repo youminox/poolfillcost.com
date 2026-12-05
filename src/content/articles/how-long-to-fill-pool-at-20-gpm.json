@@ -1,0 +1,161 @@
+{
+  "slug": "how-long-to-fill-pool-at-20-gpm",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-20-gpm/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how long to fill pool at 20 gpm",
+  "title": "How Long to Fill a Pool at 20 GPM: Dual-Spigot Setup & Fill Time Chart",
+  "seoTitle": "20 GPM Pool Fill Time Chart: Dual-Spigot Setup & Hourly Math",
+  "metaDescription": "20 GPM pumps 1,200 gallons per hour, filling a 15,000-gal pool in 12.5 hours. Learn dual-spigot hydraulics, pipe limits, and check our fill calculator.",
+  "excerpt": "At 20 GPM (1,200 gallons per hour), a 15,000-gallon swimming pool fills in 12.5 hours and a 20,000-gallon pool finishes in 16 hours 40 minutes. Achieving 20 GPM safely almost always requires splitting the load across two separate exterior spigots.",
+  "quickAnswer": "At 20 GPM (1,200 gallons per hour), a 10,000-gallon pool fills in 8 hours 20 minutes, a 15,000-gallon pool takes 12 hours 30 minutes, and a 24,000-gallon pool takes 20 hours flat. Because a single 1/2-inch or 3/4-inch household hose bibb rarely exceeds 14.5 GPM, reaching 20 GPM requires running two hoses simultaneously from separate front and back spigots.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view of two residential garden hoses—one green 3/4-inch contractor hose and one blue 5/8-inch hose—draped from opposite corners into a clear rectangular US swimming pool during a rapid daytime fill, gentle ripples spreading from both submerged hose ends, bright natural daylight, zero text or logos",
+    "alt": "Two garden hoses running simultaneously into a rectangular US backyard swimming pool for a 20 GPM fill"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20 GPM Pool Fill Time Chart Across Standard US Pool Sizes"
+    },
+    {
+      "type": "p",
+      "text": "Twenty gallons per minute translates to 1,200 gallons per hour (GPH)—fast enough to turn a multi-day hose fill into a single-day project for most residential pools. The table below compares 20 GPM dual-spigot performance against a single 5/8-inch hose at 8.5 GPM (510 GPH) and a single 3/4-inch contractor hose at 14.5 GPM (870 GPH)."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Fill Times at 20 GPM (1,200 Gal/Hr) vs. Single-Hose Setups",
+      "headers": [
+        "Pool Size (US Gallons)",
+        "Time at 20 GPM (Dual Spigot)",
+        "Time at 14.5 GPM (Single 3/4\" Hose)",
+        "Time at 8.5 GPM (Single 5/8\" Hose)",
+        "Time Saved vs. 8.5 GPM"
+      ],
+      "rows": [
+        ["5,000 gal (12'x20' Shallow / Spa)", "4 hr 10 min", "5 hr 45 min", "9 hr 48 min", "5 hr 38 min"],
+        ["10,000 gal (12'x24' / 21' Round)", "8 hr 20 min", "11 hr 30 min", "19 hr 36 min", "11 hr 16 min"],
+        ["15,000 gal (15'x30' / 24' Round)", "12 hr 30 min", "17 hr 14 min", "29 hr 25 min", "16 hr 55 min"],
+        ["20,000 gal (16'x32' Rectangular)", "16 hr 40 min", "22 hr 59 min", "39 hr 13 min", "22 hr 33 min"],
+        ["25,000 gal (18'x36' Inground)", "20 hr 50 min", "28 hr 44 min", "49 hr 1 min", "28 hr 11 min"],
+        ["30,000 gal (20'x40' Deep End)", "25 hr 0 min", "34 hr 29 min", "58 hr 49 min", "33 hr 49 min"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the operational sweet spot: a 15,000-gallon pool started at 7:00 AM at 20 GPM reaches full skimmer height at 7:30 PM the same evening. You avoid leaving water running unsupervised overnight and eliminate the risk of waking up to a flooded lawn or eroded pool deck."
+    },
+    {
+      "type": "h2",
+      "text": "How Dual-Spigot Hydraulics Reach 20 GPM"
+    },
+    {
+      "type": "p",
+      "text": "Can you get 20 GPM out of a single outdoor faucet? Almost never. Residential exterior bibbs are typically fed by 1/2-inch or 3/4-inch branch lines off a 3/4-inch or 1-inch main trunk. Even with 60 PSI at the street meter, a single hose bibb and 50-foot hose encounter enough velocity friction to cap out around 11 to 14.5 GPM."
+    },
+    {
+      "type": "p",
+      "text": "To hit 20 GPM, you need two independent paths—usually your rear patio spigot plus your front garage or side-yard spigot—combined with low-friction hoses. Remember that opening two spigots on the same 3/4-inch main service line causes a slight static pressure drop (often 5 to 10 PSI), so two spigots that individually test at 12 GPM will typically combine for 19 to 21 GPM rather than 24 GPM."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1-inch main service line + two 3/4-inch hoses: Regularly achieves 20 to 23 GPM combined.",
+        "3/4-inch main service line + one 3/4-inch hose + one 5/8-inch hose: Typically delivers 17 to 20 GPM combined.",
+        "Y-splitter on a single spigot: Does NOT reach 20 GPM because both hoses still bottleneck through one 1/2-inch or 3/4-inch wall valve.",
+        "Neighbor's spigot (with permission and reimbursement): Adds an independent service line, easily pushing combined flow to 22–28 GPM."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Water Hammer & Household Pressure Drops at 20 GPM",
+      "text": "Pulling 20 GPM continuously consumes nearly the entire flow capacity of a standard 3/4-inch residential water main. Expect weak shower pressure and slow toilet refills inside the house during the fill, and close hose valves slowly—slamming a quarter-turn valve shut at 20 GPM can trigger damaging water hammer in copper pipes."
+    },
+    {
+      "type": "h2",
+      "text": "20 GPM Hose Fill vs. Hiring a 6,500-Gallon Water Truck"
+    },
+    {
+      "type": "p",
+      "text": "At 20 GPM, your hoses are moving 1,200 gallons per hour—fast enough to compete with bulk water delivery for mid-sized pools, especially when city water is inexpensive. A standard 6,500-gallon water truck costs $295 to $525 per load ($385 average) and unloads in 45 minutes. For a 15,000-gallon pool, you would need three truckloads (or two full loads plus hose top-off), totaling $770 to $1,155."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, 15,000 gallons (20.05 CCF) on municipal water at $6.00 per 1,000 gallons costs just $90.00—and takes 12.5 hours at 20 GPM. Bulk water trucks still win when you need immediate liner-set weight for a new vinyl installation, when your city charges steep tier-4 drought rates above $14 per 1,000 gallons, or when your home relies on a low-yield private well."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Checklist for a Safe 20 GPM Dual-Hose Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test combined GPM with both bibbs open",
+          "text": "Do not test one spigot at a time and add them together. Open both spigots simultaneously and time a 5-gallon bucket on each hose to capture the real shared pressure drop."
+        },
+        {
+          "name": "Anchor submerged hose ends away from vinyl or plaster",
+          "text": "At 10+ GPM per hose, an unsecured nozzle whips around and can scuff fresh plaster or tear a vinyl liner. Tie each hose to a pool ladder or weight it down inside a plastic bucket on the shallow steps."
+        },
+        {
+          "name": "Install inline pre-filters if water has iron or sediment",
+          "text": "Running 20 GPM through municipal mains or well lines can stir up rust sediment. Thread a 3/4-inch GHT carbon/KDF pre-filter onto each hose if your area has hard or iron-rich water."
+        },
+        {
+          "name": "Track total gallons and set a smart shutoff",
+          "text": "Attach a brass flow meter to track total gallons for sewer credit documentation, and set a Wi-Fi hose timer to shut down 90 minutes before full capacity."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Gear for 20 GPM Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "For high-flow dual-spigot fills, pair a Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose on your primary bibb with an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub so you can shut off flow remotely from your phone. Use a RESTMO Brass Water Flow Meter (3/4-inch GHT) to log exact fill gallonage, and add a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000-gallon capacity, carbon + KDF media) when you need to strip metals and calcium sediment before water enters the basin."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your 20 GPM dual-hose fill cost and timeline directly against local bulk water delivery in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I get 20 GPM from a single garden hose?",
+      "a": "In almost all US homes, no. Even a 3/4-inch high-flow contractor hose on a strong 60 PSI residential line tops out around 14.5 to 15.5 GPM because of friction inside the house's 1/2-inch or 3/4-inch copper branch pipe and spigot valve."
+    },
+    {
+      "q": "How long does it take to fill a 24-foot round above-ground pool at 20 GPM?",
+      "a": "A standard 24-foot round above-ground pool with a 48-inch water depth holds roughly 13,500 gallons (5.87519 multiplier). At 20 GPM (1,200 GPH), it fills in 11 hours and 15 minutes."
+    },
+    {
+      "q": "Will running two hoses at 20 GPM hurt my private well pump?",
+      "a": "Yes, if your well's static recovery rate is below 20 GPM. Most residential wells yield 5 to 12 GPM; pulling 20 GPM will rapidly drain the well bore and risk burning out the submersible pump. Well owners should stick to 45-minute run / 25-minute rest cycles."
+    },
+    {
+      "q": "Does my water meter spin faster or charge a penalty at 20 GPM?",
+      "a": "Standard 3/4-inch residential displacement meters are rated up to 25–30 GPM without damage. However, high monthly volume can push your bill into higher inclining-block rate tiers, so check your utility's CCF or 1,000-gallon tier thresholds before filling."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/overnight-pool-filling-safety-preventing-flooding/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-many-gallons-lost-when-a-pool-hose-overflows/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-15-gpm/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

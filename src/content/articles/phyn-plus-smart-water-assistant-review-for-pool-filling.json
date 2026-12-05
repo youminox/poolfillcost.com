@@ -1,0 +1,174 @@
+{
+  "slug": "phyn-plus-smart-water-assistant-review-for-pool-filling",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/phyn-plus-smart-water-assistant-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "phyn plus smart water assistant + shutoff pool fill review",
+  "title": "Phyn Plus Smart Water Assistant + Shutoff (2nd Gen): Pool Fill Review",
+  "seoTitle": "Phyn Plus 2nd Gen Smart Shutoff: Autofill & Pool Fill Review",
+  "metaDescription": "Phyn Plus 2nd Gen Smart Water Assistant review for pool fills: 240Hz ultrasonic flow tracking, 3/4\"–1.25\" mainline fit & autofill leak alerts. Try our calculator.",
+  "excerpt": "Evaluate the Phyn Plus Smart Water Assistant + Shutoff (2nd Gen) for residential pool fills, stuck autofill valve detection, and zero-restriction ultrasonic flow tracking. Learn how its 240Hz pressure sensing behaves during 17-to-30-hour fills.",
+  "quickAnswer": "The Phyn Plus Smart Water Assistant + Shutoff (2nd Gen) fits 3/4-inch to 1.25-inch mainlines and samples water pressure 240 times per second ultrasonically, adding zero mechanical drag during 8.5 to 20.0 GPM pool fills. It excels at catching silent pool autofill leaks that waste thousands of gallons, though you must enable Vacation/Pause Shutoff mode during a multi-hour 15,000-gallon (20.05 CCF) fill so it does not close the main valve.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a sleek white and silver ultrasonic smart water shutoff monitor mounted on a 1-inch copper residential main water pipe in a clean US mechanical room, soft natural window light, sharp detail, zero text or watermarks",
+    "alt": "Ultrasonic smart water shutoff monitor mounted on a 1-inch copper main water line in a utility room"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "240Hz Ultrasonic Sensing & Pool Autofill Leak Detection"
+    },
+    {
+      "type": "p",
+      "text": "An automatic pool water leveler (autofill) tied into your home's irrigation or domestic plumbing is convenient—until its float valve sticks open and quietly dumps 300 to 800 gallons a day straight out of your pool's overflow drain. The Phyn Plus Smart Water Assistant + Shutoff (2nd Gen) samples pressure waves at 240Hz through an unobstructed ultrasonic tube on 3/4-inch to 1.25-inch mainlines, spotting abnormal continuous Trickle or High-Flow signatures that indicate a stuck autofill or leaking pool supply line."
+    },
+    {
+      "type": "p",
+      "text": "Because there is no spinning impeller inside the Phyn Plus, it introduces zero mechanical restriction whether you are filling a pool with a single 5/8-inch hose at 8.5 GPM or running dual spigots at 20.0 GPM. On a 1.25-inch residential main, even simultaneous indoor showers and outdoor pool filling remain well within hydraulic capacity."
+    },
+    {
+      "type": "table",
+      "caption": "Phyn Plus 2nd Gen Behavior Across Residential Pool Fill & Autofill Events",
+      "headers": [
+        "Water Event",
+        "Typical Flow Rate",
+        "Duration / Volume",
+        "Phyn Plus Detection Behavior",
+        "Recommended Setting"
+      ],
+      "rows": [
+        [
+          "15,000-Gal Fill (5/8\" Hose)",
+          "8.5 GPM",
+          "29.4 hours (20.05 CCF)",
+          "Triggers High-Flow Shutoff Alert",
+          "Disable Auto-Shutoff / Pause Alerts"
+        ],
+        [
+          "15,000-Gal Fill (3/4\" Hose)",
+          "14.5 GPM",
+          "17.2 hours (20.05 CCF)",
+          "Triggers High-Flow Shutoff Alert",
+          "Disable Auto-Shutoff / Pause Alerts"
+        ],
+        [
+          "Normal Pool Autofill Top-Off",
+          "1.5–3.0 GPM",
+          "20–45 min (50–120 gal)",
+          "Learns as normal outdoor fixture",
+          "Standard Protection Active"
+        ],
+        [
+          "Stuck Autofill Float Valve",
+          "2.0 GPM continuous",
+          "2,880 gal/day (3.85 CCF)",
+          "Flags continuous flow & shuts off",
+          "Standard Protection Active"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Managing Auto-Shutoff During Full Pool Refills"
+    },
+    {
+      "type": "p",
+      "text": "Just like other whole-home smart valves, Phyn Plus is trained to stop catastrophic leaks—not to ignore a 20-hour garden hose running into a swimming pool. If you start a 15,000-gallon fill without pausing Auto-Shutoff in the Phyn app, the system will close the main valve after sustained high-GPM flow, leaving your household faucets dry until you reopen it. Once you pause Auto-Shutoff for the fill window, Phyn still logs total gallons used."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Separating Mainline Totals for Sewer Credits",
+      "text": "Because Phyn Plus meters the entire house, pair it with a dedicated 3/4-inch GHT hose-bib meter if your water utility requires isolated outdoor-only gallon proof for a seasonal sewer credit."
+    },
+    {
+      "type": "h2",
+      "text": "Best Practices for Pool Owners Using Phyn Plus"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Let Phyn Learn Your Autofill",
+          "text": "During the first two weeks after installation, label short 20-minute autofill top-offs in the app so the 240Hz AI distinguishes them from indoor toilet leaks."
+        },
+        {
+          "name": "Pause Auto-Shutoff Before Big Fills",
+          "text": "When draining and refilling a pool, disable Auto-Shutoff for your calculated fill hours (e.g., 17.2 hours at 14.5 GPM for 15,000 gallons)."
+        },
+        {
+          "name": "Use Nightly Plumbing Checks",
+          "text": "Phyn's automated nightly pressure-drop test can reveal weeping check valves or underground PVC leaks feeding a pool house."
+        },
+        {
+          "name": "Add a Spigot Sub-Meter for Credits",
+          "text": "Thread a brass hose-end meter onto the outdoor bib when doing manual refills so you have an exact pool-only receipt."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Phyn Plus vs. Hose-End Meters for Pool Budgeting"
+    },
+    {
+      "type": "p",
+      "text": "Phyn Plus is a whole-home plumbing guardian powered by AC and Wi-Fi—it is overkill if you only want to measure how many gallons went into your above-ground pool this Saturday. For quick spigot-only metering without a plumber, the RESTMO Brass Water Flow Meter or RESTMO Wi-Fi Smart Water Flow Meter with App Hub deliver dedicated hose-end gallon tracking. Used together, Phyn protects the house and autofill line while RESTMO documents your exact hose-fill sewer credit."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Fits 3/4-inch to 1.25-inch mainlines with zero internal turbine drag.",
+        "240Hz ultrasonic pressure analysis catches stuck pool autofill valves before your water bill spikes.",
+        "Requires temporary Auto-Shutoff pause during multi-hour full pool fills.",
+        "Logs whole-home consumption; pair with a 3/4-inch GHT meter for isolated pool receipts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Your Seasonal Pool Budget"
+    },
+    {
+      "type": "p",
+      "text": "A stuck autofill running 2.0 GPM unnoticed for five days wastes 14,400 gallons (19.25 CCF) and dilutes your sanitizer and stabilizer, forcing extra chemical spend on top of $145 average startup chemicals. Combining smart mainline leak alerts with a solar cover (78% evaporation reduction) keeps seasonal water and chemical costs predictable."
+    },
+    {
+      "type": "cta",
+      "text": "Want to model your annual pool water, pump electricity, and chemical budget? Run your pool specs through our Seasonal Maintenance Estimator or Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Phyn Plus restrict flow on a 1-inch or 1.25-inch main when filling a pool?",
+      "a": "No. Its ultrasonic chamber has no moving turbine or narrow orifice, so it preserves full household pressure for 8.5 GPM 5/8-inch hoses, 14.5 GPM 3/4-inch hoses, or 20.0 GPM dual-spigot setups."
+    },
+    {
+      "q": "Will Phyn Plus detect a leaking pool autofill valve?",
+      "a": "Yes. If an autofill float valve sticks open and draws continuous water for hours—especially overnight when indoor fixtures are idle—Phyn Plus flags the abnormal pressure and flow signature and can shut off the main."
+    },
+    {
+      "q": "Do I need to turn off Phyn's shutoff feature during a full pool fill?",
+      "a": "Yes. A 15,000-gallon fill runs 17.2 to 29.4 hours continuously, which triggers Phyn's emergency burst-pipe protection unless you pause Auto-Shutoff in the app beforehand."
+    },
+    {
+      "q": "Is Phyn Plus enough on its own for municipal sewer credit claims?",
+      "a": "Usually not by itself, because it combines indoor and outdoor water. Using a dedicated 3/4-inch GHT meter at the outdoor spigot gives you an isolated pool-only gallon log that utilities accept more readily."
+    }
+  ],
+  "amazonProductIds": [
+    "phyn-plus-smart-water-assistant",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/quick-connect-brass-hose-set-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/twinkle-star-hose-pressure-gauge-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/brass-y-splitter-full-port-review-for-pool-filling/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

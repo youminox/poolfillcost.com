@@ -1,0 +1,267 @@
+{
+  "slug": "cost-to-fill-a-pool-in-charlotte-nc",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-charlotte-nc/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in charlotte nc",
+  "title": "Cost to Fill a Pool in Charlotte, NC: Water, Sewer Rates & Truck Math",
+  "seoTitle": "Charlotte, NC Pool Fill Cost: CCF Tiers, Credits & Truck Math",
+  "metaDescription": "Charlotte, NC pool fill cost: 15k-20k gal runs $78-$104 with sewer credit vs $196.50-$262.00 billed. See Tier 3/4 warnings, GPM hours & truck calculator.",
+  "excerpt": "Charlotte Water uses 748-gallon CCF tiers where filling a pool in one billing cycle can push your household past the 16-CCF threshold into Tier 3 and Tier 4 pricing. This guide covers exact fill math, Charlotte's 5,000-gallon sewer adjustment rule, hose hours, and tanker comparisons.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Charlotte, NC costs $78.00 with Charlotte Water's sewer credit or $196.50 with sewer billed ($13.10 per 1,000 gallons combined), while a 20,000-gallon pool runs $104.00 credited versus $262.00 billed. A 5/8-inch garden hose at 8.5 GPM finishes in 29.4 to 39.2 hours, compared to $700 to $1,050 for 6,500-gallon bulk water trucks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Charlotte North Carolina Myers Park Craftsman backyard with mature hardwoods, a sparkling rectangular saltwater swimming pool filling from a blue 3/4-inch garden hose connected to a brass water flow meter on a flagstone patio, crisp morning sunlight, wide architectural view, no text, no words, no logos, no watermarks",
+    "alt": "Rectangular residential pool in Charlotte North Carolina filling from a garden hose with brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charlotte Water & Sewer Rates by Pool Gallonage"
+    },
+    {
+      "type": "p",
+      "text": "Charlotte Water meters residential accounts in **CCF (748.052 US gallons per 100 cubic feet)**, applying benchmark charges of **$5.20 per 1,000 gallons ($3.89 per CCF)** for water and **$7.90 per 1,000 gallons ($5.91 per CCF)** for sewer. Together, unadjusted pool water carries a combined rate of **$13.10 per 1,000 gallons ($9.80 per CCF)**."
+    },
+    {
+      "type": "p",
+      "text": "Because wastewater fees account for **60.3%** of Charlotte's combined utility rate, failing to claim the pool-fill credit adds $118.50 on a 15,000-gallon pool (**20.05 CCF**) and $158.00 on a 20,000-gallon pool (**26.74 CCF**). Even more important in Mecklenburg County is watching where your fill volume lands relative to Charlotte's steep upper consumption tiers."
+    },
+    {
+      "type": "table",
+      "caption": "Charlotte, NC Pool Fill Cost by Volume (CCF Billing vs. Sewer Credit vs. Bulk Truck)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billed Units (CCF)",
+        "Water-Only Cost (With Credit)",
+        "Combined Water + Sewer",
+        "Sewer Credit Savings",
+        "6,500-Gal Truck Equivalent ($350/Load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "$52.00",
+          "$131.00",
+          "$79.00",
+          "2 loads (13,000 gal): $700.00"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "$78.00",
+          "$196.50",
+          "$118.50",
+          "2 loads ($700) + 2,000 gal hose ($10.40-$26.20)"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "$104.00",
+          "$262.00",
+          "$158.00",
+          "3 loads ($1,050) + 500 gal hose ($2.60-$6.55)"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "$130.00",
+          "$327.50",
+          "$197.50",
+          "4 loads (26,000 gal): $1,400.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Tier 3 & Tier 4 Cliff Past 16 CCF (11,969 Gallons)",
+      "text": "Charlotte Water's **Tier 3 and Tier 4 water + sewer rates jump sharply past 16 CCF (11,969 gallons)** in a single billing period. A normal 4-person household already uses 6 to 8 CCF monthly—meaning a single-month 20,000-gallon fill (**26.74 CCF**) pushes total metered usage well past 32 CCF unless you split filling across two billing cycles or verify your sewer credit."
+    },
+    {
+      "type": "h2",
+      "text": "Charlotte Water's >5,000-Gallon Sewer Adjustment Rule"
+    },
+    {
+      "type": "p",
+      "text": "Charlotte Water grants a **once-yearly sewer adjustment for pools larger than 5,000 gallons**, removing wastewater billing on the documented volume that stays in your pool rather than flowing to a Mecklenburg County treatment plant. To keep the adjustment smooth, document exact start and stop volume and confirm your pool meets the 5,000-gallon minimum."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Charlotte Water Eligibility & Meter Proof",
+      "text": "Verify your pool exceeds **5,000 gallons** (roughly 668 cubic feet, or a 15-foot round above-ground pool at 45 inches of water depth), capture starting and ending street meter readings, and submit Charlotte Water's annual pool-fill sewer adjustment request."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Your Billing Cycle Date",
+          "text": "Review your Charlotte Water meter-read date so you either capture the full fill cleanly inside one adjustment window or split water-supply tiers across two cycles."
+        },
+        {
+          "name": "Log Baseline & Inline Gallons",
+          "text": "Photograph your curb meter register and attach a **RESTMO Brass Water Flow Meter** to the 3/4-inch hose bibb (or pair a **Flume 2 Smart Home Water Monitor** to the street meter)."
+        },
+        {
+          "name": "Automate Fill Windows",
+          "text": "Set an **Orbit B-hyve XD Smart Hose Watering Timer** to prevent overnight overflows while managing **23.0 to 39.2 hours** of continuous municipal hose flow."
+        },
+        {
+          "name": "File Your Once-Yearly Credit",
+          "text": "Submit your ending street meter reading, pool geometry (**length x width x avg depth x 7.48052**), and flow totalizer log to claim your wastewater credit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Flow Rates & Lake Norman / Rural Well Cycles"
+    },
+    {
+      "type": "p",
+      "text": "Hose sizing determines whether your Charlotte fill finishes overnight or drags across an entire weekend. A **1/2-inch hose or 100-foot run** at **5.5 GPM** stretches a 20,000-gallon pool to **60.6 hours**, while upgrading to a **3/4-inch contractor hose at 14.5 GPM** drops it to **23.0 hours**—or **16.7 hours** using dual outdoor spigots (**20.0 GPM**)."
+    },
+    {
+      "type": "table",
+      "caption": "Charlotte Pool Fill Times by Hose Size, Dual Spigots & Private Well",
+      "headers": [
+        "Water Supply Setup",
+        "Measured Flow (GPM)",
+        "10,000 Gal Time",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "25,000 Gal Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or Long 100ft Run",
+          "5.5 GPM",
+          "30.3 hr",
+          "45.5 hr",
+          "60.6 hr",
+          "75.8 hr"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hr",
+          "29.4 hr",
+          "39.2 hr",
+          "49.0 hr"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest avg)",
+          "9.0 GPM",
+          "18.5 hr",
+          "27.8 hr",
+          "37.0 hr",
+          "46.3 hr"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hr",
+          "17.2 hr",
+          "23.0 hr",
+          "28.7 hr"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hr",
+          "12.5 hr",
+          "16.7 hr",
+          "20.8 hr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Outer Mecklenburg, Union, and Iredell county properties relying on a **private well** avoid Charlotte Water's Tier 3/4 charges completely, paying roughly **$0.25 per 1,000 gallons** (**1.45 kWh/1,000 gal** at **$0.17/kWh**, or **$3.75** for 15,000 gallons). Always operate well pumps on a **45-minute run / 25-minute recovery rest** schedule (**9.0 GPM** average) to protect pump windings and avoid pulling red Piedmont clay fines."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. 6,500-Gallon Water Truck Delivery in Charlotte"
+    },
+    {
+      "type": "p",
+      "text": "Bulk water haulers serving Charlotte average **$350 per 6,500-gallon tanker load** (**$53.85 per 1,000 gallons**), discharging in roughly **45 minutes per truck**. Even if a pool misses the sewer credit and pays **$13.10/1,000 gal**, municipal water remains more than four times cheaper than tanker delivery:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**15,000-gallon cost comparison:** **$78.00** by hose with sewer credit (**$196.50** without credit) versus **$700.00** for two 6,500-gallon truckloads (13,000 gallons) plus **$10.40-$26.20** for the final 2,000 gallons via hose.",
+        "**20,000-gallon cost comparison:** **$104.00** by hose with sewer credit (**$262.00** without credit) versus **$1,050.00** for three truckloads (19,500 gallons in ~2.25 hours) plus **$2.60-$6.55** for the remaining 500 gallons.",
+        "**When trucks win:** Freshly plastered pebble-tec pools in July heat sometimes bring in **2 truckloads (13,000 gallons for $700)** to submerge the deep end and slope rapidly before differential drying creates mottling, finishing the shallow steps with dual hoses."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Charlotte Evaporation Top-Offs, Solar Covers & Seasonal Operating Costs"
+    },
+    {
+      "type": "p",
+      "text": "Across Charlotte's **7.0-month swim season** (~30.3 weeks), pools lose an average of **1.40 inches of water per week** to Piedmont summer sun and dry breezes. On a 16-by-32-foot (**512 sq ft**) pool, that equals **447 gallons per week**—totaling **13,544 gallons across the season**, which adds **$70.43** at water-only rates or **$177.42** at combined rates (before Tier 3/4 multipliers)."
+    },
+    {
+      "type": "p",
+      "text": "Using a fitted solar cover cuts evaporative water loss by **78%**, saving **349 gallons weekly** (**10,564 gallons per season**) and **$54.93 to $138.39** on utility bills while keeping your family out of Tier 3/4 brackets. Factor in **$145** base startup chemicals for 15,000 gallons, **$68/month** DIY chemicals (**$48/mo** amortized salt cell or **$215/mo** pro weekly service), and switching from a single-speed pump (**420 kWh/mo** = **$71.40/mo**) to a variable-speed pump (**135 kWh/mo** = **$22.95/mo** at $0.17/kWh) for full-season clarity."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware for Flow Tracking, Overflow Control & Water Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "Accurate gallon measurement and drop-count chemical testing ensure your Charlotte Water sewer credit goes through cleanly and your Catawba River source water reaches balanced Langelier Saturation Index targets:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter:** **3/4-inch GHT brass** swivel meter with **+/- 5% accuracy (0.3-12 GPM)**, **IPX6 weather sealing**, CR2032 battery, and 99,999-gallon totalizer mode for sewer credit proof.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer:** **3/4-inch GHT** brass-swivel timer with **Wi-Fi hub** and **1-minute to 24-hour cycles** (2x AA) to enforce well rest intervals or stop fills remotely.",
+        "**Flume 2 Smart Home Water Monitor:** **Magnetic meter strap** delivering **0.01 gal/min sensitivity** over Wi-Fi—monitors dual-hose fills directly at the street register and separates pool leaks from evaporation.",
+        "**Taylor K-2006C Complete FAS-DPD Test Kit:** **FAS-DPD drop titration (0.2 or 0.5 ppm FC)** with **2 oz large reagents** for exact chlorine, pH, Alkalinity, Calcium Hardness, and CYA startups."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact Charlotte pool dimensions, avoid Tier 3/4 bill shocks, and compare fill speeds in the [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/) or [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 20,000-gallon pool in Charlotte, NC?",
+      "a": "At Charlotte Water's benchmark rates of $5.20 per 1,000 gallons for water and $7.90 per 1,000 gallons for sewer (billed per 748-gallon CCF), a 20,000-gallon fill (26.74 CCF) costs $262.00 before credits. Applying Charlotte Water's once-yearly sewer adjustment removes $158.00, reducing the fill to $104.00 plus any Tier 3/4 water overage."
+    },
+    {
+      "q": "What is Charlotte Water's minimum pool size for a sewer credit?",
+      "a": "Charlotte Water grants a once-yearly wastewater adjustment for pools larger than 5,000 gallons. Be prepared to provide pool dimensions and before-and-after meter readings to verify the volume."
+    },
+    {
+      "q": "How can I avoid Charlotte's Tier 3 and Tier 4 rate jump when filling a pool?",
+      "a": "Tier 3 and Tier 4 rates trigger sharply past 16 CCF (11,969 gallons) in a single billing cycle. Splitting a 20,000-gallon fill across the end of one meter cycle and the start of the next—or running only a partial refill at a time—keeps combined household plus pool usage below the steepest tier thresholds."
+    },
+    {
+      "q": "How long does a garden hose take vs. a water truck for a 15,000-gallon pool in Charlotte?",
+      "a": "A standard 5/8-inch hose (8.5 GPM) takes 29.4 hours and a 3/4-inch hose (14.5 GPM) takes 17.2 hours, costing $78.00 with sewer credit. Two 6,500-gallon bulk water trucks unload 13,000 gallons in roughly 90 minutes for $700.00, leaving 2,000 gallons to finish by hose."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-raleigh-nc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-durham-nc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-augusta-ga/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "slug": "cost-to-fill-a-pool-in-durham-nc",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-durham-nc/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in durham nc",
+  "title": "Cost to Fill a Pool in Durham, NC: Water, Sewer Rates & Truck Math",
+  "seoTitle": "Durham, NC Pool Fill Cost: Summer Tiers, Credits & Truck Rates",
+  "metaDescription": "Durham, NC pool fill cost: 15k-20k gal runs $87.75-$117.00 with sewer credit vs $204-$272 billed. See 15-CCF tier rules, GPM times & calculator.",
+  "excerpt": "Durham Water Management bills in 748-gallon CCF units and applies steep summer rate tiers once household usage exceeds 15 CCF. Here is the exact pool-fill cost math, sewer adjustment process, hose GPM timing, and bulk water truck comparison.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Durham, NC costs $87.75 with a sewer credit or $204.00 with wastewater billed ($13.60 per 1,000 gallons combined), while a 20,000-gallon pool costs $117.00 credited versus $272.00 billed. On a standard 5/8-inch garden hose at 8.5 GPM, filling takes 29.4 to 39.2 hours compared to $710 to $1,065 for 6,500-gallon water trucks.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Durham North Carolina Hope Valley backyard framed by tall pine and oak trees, an oval gunite residential swimming pool filling from a blue 3/4-inch garden hose attached to a brass inline flow meter on a brick coping patio, warm midday sunlight, wide shot, no text, no words, no logos, no watermarks",
+    "alt": "Oval gunite swimming pool in Durham North Carolina filling from a garden hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Durham Water & Sewer Rates Across Pool Volumes"
+    },
+    {
+      "type": "p",
+      "text": "Durham Water Management bills residential customers in **CCF (748.052 US gallons per 100 cubic feet)**, applying benchmark charges of **$5.85 per 1,000 gallons ($4.38 per CCF)** for water supply and **$7.75 per 1,000 gallons ($5.80 per CCF)** for sewer service. Unadjusted, a pool fill carries a combined rate of **$13.60 per 1,000 gallons ($10.17 per CCF)**."
+    },
+    {
+      "type": "p",
+      "text": "Wastewater makes up **57.0%** of Durham's combined utility rate. Claiming a pool-fill sewer adjustment saves **$116.25** on a 15,000-gallon pool (**20.05 CCF**) and **$155.00** on a 20,000-gallon pool (**26.74 CCF**)—and planning your fill date around Durham's summer tier threshold prevents extra surcharges on the water-supply side."
+    },
+    {
+      "type": "table",
+      "caption": "Durham, NC Pool Fill Cost by Volume (CCF Billing vs. Sewer Credit vs. Bulk Truck)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billed Units (CCF)",
+        "Water-Only Cost (With Credit)",
+        "Combined Water + Sewer",
+        "Sewer Credit Savings",
+        "6,500-Gal Truck Equivalent ($355/Load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "$58.50",
+          "$136.00",
+          "$77.50",
+          "2 loads (13,000 gal): $710.00"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "$87.75",
+          "$204.00",
+          "$116.25",
+          "2 loads ($710) + 2,000 gal hose ($11.70-$27.20)"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "$117.00",
+          "$272.00",
+          "$155.00",
+          "3 loads ($1,065) + 500 gal hose ($2.93-$6.80)"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "$146.25",
+          "$340.00",
+          "$193.75",
+          "4 loads (26,000 gal): $1,420.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Durham Summer Rate Tiers Above 15 CCF (11,221 Gallons)",
+      "text": "Durham enforces **high summer consumption tiers above 15 CCF (11,221 gallons)** in a single billing cycle. Since even a 15,000-gallon fill (**20.05 CCF**) exceeds 15 CCF on its own before normal household showers and laundry, scheduling fills during shoulder months or splitting large refills across two meter cycles avoids peak tier surcharges."
+    },
+    {
+      "type": "h2",
+      "text": "How Durham Water Management's Sewer Adjustment Application Works"
+    },
+    {
+      "type": "p",
+      "text": "Durham Water Management allows residential account holders to apply for a pool-fill sewer adjustment so wastewater fees are backed out for metered water that fills a swimming pool instead of entering sanitary drains. Strong documentation—specifically exact before-and-after meter readings and verifiable pool dimensions—speeds up approval."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Durham Application & Volume Verification",
+      "text": "Submit your Durham Water Management pool-fill adjustment application promptly after filling, attaching starting and ending meter readings alongside pool dimensions calculated at **7.48052 gal/ft3** (rectangular) or **6.73247 gal/ft3** (kidney)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Your Meter Cycle & Pause Lawn Sprinklers",
+          "text": "Pause automatic irrigation for the duration of the fill and record a time-stamped baseline photo of your street meter register."
+        },
+        {
+          "name": "Track Exact Hose Gallons",
+          "text": "Connect a **RESTMO Brass Water Flow Meter** at the 3/4-inch GHT spigot (or monitor whole-home usage with a **Flume 2 Smart Home Water Monitor**) so your fill total matches street meter delta."
+        },
+        {
+          "name": "Control Multi-Hour Flow with a Smart Timer",
+          "text": "Program an **Orbit B-hyve XD Smart Hose Watering Timer** in timed blocks so unattended overnight fills shut off cleanly before overtopping tile or coping."
+        },
+        {
+          "name": "Submit Durham Sewer Credit Application",
+          "text": "Photograph the ending meter reading at target depth and file your Durham Water Management sewer adjustment application with both readings."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Flow Rates & Rural Durham County Well Cycles"
+    },
+    {
+      "type": "p",
+      "text": "Your hose setup dictates how quickly you cross the finish line. A **1/2-inch hose or 100-foot run at 5.5 GPM** turns a 20,000-gallon Durham fill into a **60.6-hour** wait, whereas a **3/4-inch contractor hose at 14.5 GPM** drops it to **23.0 hours**—and dual spigots (**20.0 GPM**) complete the fill in **16.7 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Durham Pool Fill Duration by Supply Hose Size & Private Well Cycle",
+      "headers": [
+        "Supply Setup",
+        "Flow Rate (GPM)",
+        "10,000 Gal Time",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "25,000 Gal Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or Long 100ft Run",
+          "5.5 GPM",
+          "30.3 hr",
+          "45.5 hr",
+          "60.6 hr",
+          "75.8 hr"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hr",
+          "29.4 hr",
+          "39.2 hr",
+          "49.0 hr"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest avg)",
+          "9.0 GPM",
+          "18.5 hr",
+          "27.8 hr",
+          "37.0 hr",
+          "46.3 hr"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hr",
+          "17.2 hr",
+          "23.0 hr",
+          "28.7 hr"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hr",
+          "12.5 hr",
+          "16.7 hr",
+          "20.8 hr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Properties in northern Durham County or Orange County running on a **private well** skip municipal tiers entirely, spending roughly **$0.25 per 1,000 gallons** in electricity (**1.45 kWh/1,000 gal** at **$0.17/kWh**, or **$5.00** for 20,000 gallons). Always enforce a **45-minute run / 25-minute recovery rest** duty cycle (**9.0 GPM** average) so the well recovers safely without pulling iron or silt."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. 6,500-Gallon Bulk Water Trucks in Durham"
+    },
+    {
+      "type": "p",
+      "text": "Commercial water tankers serving Durham average **$355 per 6,500-gallon load** (**$54.62 per 1,000 gallons**), unloading in about **45 minutes per truck**. Even compared against Durham's uncredited combined rate (**$13.60/1,000 gal**), tanker water costs **4.0 times more** per gallon—and **9.3 times more** than Durham's credited water-only rate (**$5.85/1,000 gal**):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**15,000-gal municipal vs. truck:** **$87.75** by hose with sewer credit (**$204.00** without credit) versus **$710.00** for two 6,500-gallon truckloads (13,000 gallons) plus **$11.70-$27.20** via hose for the last 2,000 gallons.",
+        "**20,000-gal municipal vs. truck:** **$117.00** by hose with sewer credit (**$272.00** without credit) versus **$1,065.00** for three truckloads (19,500 gallons in ~2.25 hours) plus **$2.93-$6.80** via hose for the final 500 gallons.",
+        "**Smart hybrid exception:** If you are resurfacing plaster during peak July heat or seating a fresh vinyl liner over shifting clay, **one 6,500-gal load ($355)** stabilizes the deep end in 45 minutes before hoses handle the rest."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Durham Evaporation Loss, Solar Covers & Annual Upkeep Math"
+    },
+    {
+      "type": "p",
+      "text": "Over Durham's **6.5-month swim season** (~28.1 weeks), open pools average **1.35 inches of evaporation per week**. On a 16-by-32-foot (**512 sq ft**) pool, that equals **431 gallons per week**—or **12,127 gallons per season**, adding **$70.94** at water-only rates or **$164.93** at combined water-and-sewer rates."
+    },
+    {
+      "type": "p",
+      "text": "A properly fitted solar cover reduces evaporation by **78%**, holding back **336 gallons per week** (**9,459 gallons per season**) and saving **$55.34 to $128.64** per year while keeping summer top-offs below Durham's 15-CCF tier line. Combine that with **$145** base startup chemicals for 15,000 gallons, **$68/month** DIY chemicals (**$48/mo** amortized salt cell or **$215/mo** pro weekly service), and a variable-speed pump (**135 kWh/mo** = **$22.95/mo** vs. **420 kWh/mo** = **$71.40/mo** single-speed at $0.17/kWh)."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Metering, Timer & Chemistry Gear for Durham Pools"
+    },
+    {
+      "type": "p",
+      "text": "Pairing accurate inline flow metering with drop-count water testing protects your Durham sewer adjustment claim and keeps fresh fill water balanced from day one:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter:** Solid **3/4-inch GHT brass** swivel meter with **+/- 5% accuracy (0.3-12 GPM)**, **IPX6 waterproofing**, and CR2032 power to track single fills and cumulative gallons up to 99,999 gal.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer:** **3/4-inch GHT** brass swivel with **Wi-Fi hub** and **1-minute to 24-hour cycles** (2x AA batteries) to automate well recovery rests or shut off municipal fills remotely.",
+        "**Flume 2 Smart Home Water Monitor:** **Magnetic meter strap** offering **0.01 gal/min sensitivity** over Wi-Fi—monitors street-meter usage live so you stay aware of Durham's 15-CCF threshold and spot hidden leaks.",
+        "**Taylor K-2006C Complete FAS-DPD Test Kit:** **FAS-DPD drop titration (0.2 or 0.5 ppm FC)** with **2 oz large reagents** for Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your Durham pool dimensions, 15-CCF tier timing, and hose GPM against local tanker delivery using our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/) or [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 20,000-gallon pool in Durham, NC?",
+      "a": "At Durham's benchmark rates of $5.85 per 1,000 gallons for water and $7.75 per 1,000 gallons for sewer (billed per 748-gallon CCF), a 20,000-gallon fill (26.74 CCF) costs $272.00 before adjustments. With Durham Water Management's pool-fill sewer credit applied, the cost drops by $155.00 to $117.00."
+    },
+    {
+      "q": "Why does Durham's 15-CCF tier matter for pool owners?",
+      "a": "Because 15 CCF equals 11,221 gallons, filling a 15,000-gallon (20.05 CCF) or 20,000-gallon (26.74 CCF) pool in one summer billing cycle pushes total metered consumption into Durham's higher summer tiers. Filling across the turn of a billing cycle or during shoulder months minimizes tier exposure."
+    },
+    {
+      "q": "How fast does a garden hose fill a 15,000-gallon pool in Durham?",
+      "a": "A standard 5/8-inch hose at 8.5 GPM takes 29.4 hours to deliver 15,000 gallons. Upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 17.2 hours, while two hoses on separate spigots at 20.0 GPM finish in 12.5 hours."
+    },
+    {
+      "q": "Is a bulk water truck cheaper than city water in Durham, NC?",
+      "a": "No. At $355 per 6,500-gallon load ($54.62 per 1,000 gallons), two loads for a 15,000-gallon pool cost $710 before topping off the last 2,000 gallons by hose—compared to $87.75 with a sewer credit or $204.00 without one from Durham Water Management."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-greensboro-nc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-charleston-sc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-raleigh-nc/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

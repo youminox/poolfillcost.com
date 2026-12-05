@@ -1,0 +1,172 @@
+{
+  "slug": "npc-28-day-startup-guide-for-new-plaster-pools",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "new plaster pool 28 day startup chemistry",
+  "title": "New Plaster & Pebble Pool 28-Day Startup Water Chemistry Guide",
+  "seoTitle": "New Plaster Pool 28-Day Startup Chemistry Guide (NPC Rules)",
+  "metaDescription": "Follow NPC 28-day startup chemistry for new plaster pools: continuous 15,000-gal fill rules, brushing schedule, LSI targets, and Fill Cost Calculator.",
+  "excerpt": "The first 28 days after filling a newly plastered, quartz, or pebble-finish pool determine whether your surface cures smooth and uniform or develops permanent calcium mottling and etching. This guide breaks down the National Plasterers Council (NPC) traditional startup timeline, brushing frequency, and daily water chemistry targets.",
+  "quickAnswer": "A new plaster or pebble pool must be filled continuously without stopping (29.4 hours at 8.5 GPM on a 15,000-gallon pool, or ~2.3 loads from a 6,500-gallon water truck) to avoid permanent waterline rings. During the NPC 28-day startup window, brush twice daily, hold pH at 7.2–7.6, keep Total Alkalinity at 80–100 ppm, raise Calcium Hardness to 200+ ppm by Day 4, and wait the full 28 days before adding pool salt or running robotic wheel cleaners.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle view of a newly plastered residential swimming pool in the US actively filling with two garden hoses wrapped in clean white rags at the deep end, shimmering fresh water halfway up the tiled steps, nylon wall brush resting on the deck, soft morning sunlight, zero text or logos",
+    "alt": "Newly plastered swimming pool filling continuously with garden hoses wrapped in cloth at the deep end"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the Fill Process Itself Makes or Breaks New Plaster"
+    },
+    {
+      "type": "p",
+      "text": "Freshly troweled white plaster, exposed-aggregate pebble, and quartz finishes cure through cement hydration—a chemical reaction that continues underwater for months, with the most fragile phase occurring in the first 28 days. Once the plaster crew finishes acid-washing or exposing the aggregate, you must start filling immediately and never turn off the water until the pool reaches the center of the tile line. Stopping the fill overnight creates a permanent horizontal hydration ring that cannot be brushed away."
+    },
+    {
+      "type": "p",
+      "text": "For a 15,000-gallon pool (20.05 CCF), a single 5/8-inch garden hose at 8.5 GPM takes 29.4 hours. Running dual spigots at 20.0 GPM cuts that to 12.5 hours, while ordering two to three 6,500-gallon water trucks ($385 average per load, 45 minutes per unload) completes the fill in a single afternoon—a smart move in 95°F summer heat when exposed wet plaster dries too fast. Wrap hose ends in clean white cloth and secure them in the deep end so water pressure never scours soft plaster."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Protect Your Plaster Warranty During the 28-Day Cure",
+      "text": "Most US plaster applicators void surface warranties if you pause the fill, run a wheeled automatic cleaner during the first 28 days, heat the water before plaster dust clears, or dump pool salt before Day 28. Log every FAS-DPD test and chemical dose daily."
+    },
+    {
+      "type": "h2",
+      "text": "The NPC 28-Day Traditional Startup Schedule"
+    },
+    {
+      "type": "table",
+      "caption": "NPC Traditional 28-Day Startup Chemistry and Maintenance Milestones",
+      "headers": [
+        "Startup Window",
+        "Circulation & Brushing",
+        "pH & Alkalinity Targets",
+        "Calcium, CYA & Sanitizer Rules"
+      ],
+      "rows": [
+        [
+          "Day 1 (Fill Complete)",
+          "Start pump immediately; brush entire pool twice daily to suspend plaster dust.",
+          "Test source water; add sequesterant (Jack's Magic Purple Stuff); lower pH to 7.2–7.6.",
+          "Zero chlorine, zero CYA, zero salt on Day 1. Adjust TA toward 80 ppm."
+        ],
+        [
+          "Days 2–3",
+          "Pump runs 24/7; brush walls, steps, and floor twice daily; clean cartridge/DE filter as pressure rises.",
+          "Hold pH 7.2–7.6 using diluted muriatic acid as curing plaster pushes pH up daily.",
+          "Begin raising Calcium Hardness toward 150–200 ppm if fill water is soft."
+        ],
+        [
+          "Days 4–7",
+          "Continue 24/7 circulation and 2x daily brushing; vacuum with brush-head manual vacuum only.",
+          "Maintain TA 80–100 ppm and pH 7.2–7.6; re-test with Taylor K-2006C daily.",
+          "Add granular CYA in skimmer sock (target 30–40 ppm); start liquid chlorine to 1.5–3 ppm."
+        ],
+        [
+          "Days 8–14",
+          "Drop brushing to once daily as plaster dust subsides; run pump 12–16 hours/day.",
+          "Keep pH 7.4–7.6 and TA 80–100 ppm; watch Langelier Saturation Index (-0.3 to +0.3).",
+          "Bring Calcium Hardness to 200–300 ppm; maintain Free Chlorine 2–3 ppm."
+        ],
+        [
+          "Days 15–28",
+          "Brush 2–3 times per week; still NO wheeled robotic or suction cleaners until Day 28.",
+          "Stabilize pH 7.4–7.6; plaster pH rise slows noticeably by Week 4.",
+          "Hold CYA 30–50 ppm (or wait until Day 28 to raise CYA to 70 ppm and add salt)."
+        ],
+        [
+          "Day 29+ (Normal Op)",
+          "Resume normal variable-speed pump schedule and wheeled cleaners; turn on heater if dust-free.",
+          "Maintain balanced LSI year-round to prevent scaling or etching.",
+          "Safe to add 40-lb bags of pool salt (wait 24 hrs, then energize SWG cell)."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Managing Plaster Dust and Calcium Hydroxide Bleed"
+    },
+    {
+      "type": "p",
+      "text": "During the first 10 days, curing cement releases calcium hydroxide ('plaster dust') onto the surface. If you skip twice-daily brushing with a soft nylon brush (never use a stainless-steel brush on new plaster), that dust hardens into rough calcium carbonate scale that feels like sandpaper. Expect to clean your cartridge filter or backwash your sand/DE filter two to three times in the first two weeks as it captures fine white dust."
+    },
+    {
+      "type": "p",
+      "text": "Because calcium hydroxide is strongly alkaline, new plaster pushes pH above 8.0 almost every 24 hours during Week 1. Pre-dilute muriatic acid in a 5-gallon bucket of pool water (always add acid to water, never water to acid) and walk the perimeter to walk pH back down to 7.2–7.4 without crashing Total Alkalinity."
+    },
+    {
+      "type": "h2",
+      "text": "Tracking Fill Volume and Municipal Water Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter the Fill Line with a 3/4-Inch GHT Flow Meter",
+          "text": "Attach a brass flow meter to your spigot before starting the fill. Knowing whether your pool holds 14,200 or 16,800 gallons prevents overdosing muriatic acid or calcium chloride during Week 1."
+        },
+        {
+          "name": "Check Private Well Duty Cycles Before Starting",
+          "text": "If filling from a private well (9.0 GPM average with 45-minute run / 25-minute recovery rest cycles at ~$0.25 per 1,000 gallons), do not start a new plaster fill on a single well pump—supplement with a water truck so the plaster never sits dry."
+        },
+        {
+          "name": "Keep a FAS-DPD Drop Kit Poolside",
+          "text": "Test strips bleach out and misread high pH. Use a Taylor K-2006C kit daily during Days 1–14 to track pH, TA, Calcium Hardness, and Free Chlorine accurately."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Can You Swim, Heat, and Use a Solar Cover?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Swimming: Typically safe once Free Chlorine is 1–3 ppm, pH is 7.2–7.6, and water is clear enough to see the main drain (usually Days 5–7, though soft plaster can dent under sharp heels).",
+        "Pool Heater: Wait at least 14 to 28 days until all plaster dust is gone so calcium dust does not bake onto the copper heat exchanger.",
+        "Solar Cover: Wait until Day 14–21 when daily acid additions taper off; once installed, a solar cover reduces evaporation by 78% and stabilizes water temperature."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your exact plaster pool gallonage, continuous hose fill time, and municipal water bill before plaster day in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why must I wait 28 days to add salt to a new plaster or pebble pool?",
+      "a": "Adding 3,200 ppm of sodium chloride before cement finishes its initial 28-day hydration weakens the surface paste, increases mottling, and can cause premature pitting or aggregate pop-outs. Use unstabilized liquid chlorine for the first four weeks, then add your 40-lb salt bags on Day 29."
+    },
+    {
+      "q": "Can I fill a new plaster pool with a private well?",
+      "a": "A single private well running a 45-minute duty / 25-minute rest cycle (9.0 GPM effective average) takes over 27 hours to fill 15,000 gallons and risks running dry or leaving waterline pauses. Most plasterers recommend bringing in two 6,500-gallon water trucks ($385 average per load) to submerge the plaster rapidly, then topping off the final inches with filtered well water."
+    },
+    {
+      "q": "What happens if my tap water already has 350 ppm Calcium Hardness on Day 1?",
+      "a": "Skip calcium chloride additions completely and focus on keeping pH on the lower side (7.2–7.4) and Total Alkalinity at 70–80 ppm so your Langelier Saturation Index stays balanced. High-calcium tap water combined with curing plaster dust scales rapidly if pH drifts above 7.8."
+    },
+    {
+      "q": "How do I calculate exact chemical doses if my new plaster pool is freeform or kidney-shaped?",
+      "a": "Multiply Length x Average Width x Average Depth x 6.73247 (for kidney pools) to convert cubic feet to US gallons, or read the exact cumulative gallon total from a 3/4-inch GHT brass water flow meter installed on your fill hose."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/",
+    "/fresh-fill-water-chemistry-and-startup/adding-chlorine-to-fresh-fill-tap-water-first-day/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-salt-to-add-to-new-saltwater-pool-fill/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

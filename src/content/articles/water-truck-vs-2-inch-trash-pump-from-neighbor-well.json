@@ -1,0 +1,154 @@
+{
+  "slug": "water-truck-vs-2-inch-trash-pump-from-neighbor-well",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/water-truck-vs-2-inch-trash-pump-from-neighbor-well/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "neighbor hose vs water truck pool fill etiquette",
+  "title": "Borrowing a Neighbor's Spigot or Well vs. Ordering a Water Truck: Cost, Etiquette & Pump Risk",
+  "seoTitle": "Borrowing a Neighbor's Well or Spigot vs. Ordering a Water Truck",
+  "metaDescription": "Compare a neighbor's well or 8.5 GPM spigot ($0.25/1,000 gal electricity) against a $385 6,500-gal water truck. Check duty cycles and run our calculator.",
+  "excerpt": "Running a garden hose from a neighbor's municipal spigot or well sounds like an easy way to double fill speed or skip a $385 water truck—until tiered utility bills, well dry-run damage, or iron staining strain the friendship. Here is the exact math and etiquette for neighbor-assisted fills.",
+  "quickAnswer": "Borrowing a neighbor's municipal spigot adds 8.5 GPM (510 gal/hr) and costs $6 to $14 per 1,000 gallons—plus any tiered sewer surcharge—while a private well costs ~$0.25 per 1,000 gallons in electricity (1.45 kWh at $0.17/kWh) but averages 9.0 GPM with mandatory 45-minute run / 25-minute rest cycles. Ordering a 6,500-gallon water truck ($385 avg, 45 minutes) eliminates neighbor liability and well-burnout risk.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US rural-suburban backyard scene showing a garden hose connected to a brass flow meter at a neighbor's exterior spigot, running across green lawn toward a swimming pool deck in the distance, soft late-afternoon sunlight, natural shadows, no text or watermarks",
+    "alt": "Garden hose with brass water flow meter running from a residential exterior spigot across a lawn toward a pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Cost of Borrowing a Neighbor's Municipal Spigot"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners often ask a next-door neighbor to run a second garden hose across the property line to hit dual-spigot flow (20.0 GPM, or 1,200 gallons per hour) and cut a 13,000-gallon fill from 25.5 hours down to 10.8 hours. While the hydraulics work, the billing math frequently blindsides both households."
+    },
+    {
+      "type": "p",
+      "text": "Most US municipal water utilities use inclining block tiers: the first 3,000 to 5,000 gallons cost $5 to $7 per 1,000 gallons ($3.74 to $5.24 per CCF), while usage above 10,000 gallons jumps into Tier 3 or Tier 4 at $12 to $20 per 1,000 gallons—plus volumetric sewer charges if the utility does not offer a pool-fill credit. Dumping 6,500 gallons through a neighbor's meter can push their normal monthly usage into the highest penalty tier, turning a 'favor' into a $90 to $140 bill spike."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Drop a 2-Inch Trash Pump Into a Neighbor's Well or Pond",
+      "text": "A 2-inch gas trash pump moves 120 to 150 GPM—nearly matching a water truck—but cannot draw from a deep residential cased well (which exceeds the 25-foot suction lift limit of surface pumps) and will rapidly dewater shallow dug wells or muddy retention ponds, pulling silt and iron straight into your pool."
+    },
+    {
+      "type": "h2",
+      "text": "Neighbor Well vs. Neighbor Municipal Hose vs. Water Truck"
+    },
+    {
+      "type": "table",
+      "caption": "6,500-Gallon Fill Comparison: Neighbor's Spigot/Well vs. Bulk Water Truck",
+      "headers": [
+        "Water Source (6,500 Gal)",
+        "Effective Flow (GPM)",
+        "Total Time",
+        "Direct Cost",
+        "Primary Risk"
+      ],
+      "rows": [
+        [
+          "Bulk Potable Water Truck",
+          "144 GPM",
+          "45 min",
+          "$385 avg ($295–$525)",
+          "Curb access / weight on driveway"
+        ],
+        [
+          "Neighbor Municipal Hose (5/8\")",
+          "8.5 GPM",
+          "12.7 hrs",
+          "$52–$130 (tiered + sewer)",
+          "Pushes neighbor into Tier 3/4 rates"
+        ],
+        [
+          "Neighbor High-Flow Hose (3/4\")",
+          "14.5 GPM",
+          "7.5 hrs",
+          "$52–$130 (tiered + sewer)",
+          "Same utility tier jump"
+        ],
+        [
+          "Neighbor Private Well (Rest Cycles)",
+          "9.0 GPM avg",
+          "12.0 hrs",
+          "$1.63 electricity (1.45 kWh/1k)",
+          "Well drawdown, burnt pump, iron stains"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Private Wells Require Strict Duty-Cycle Etiquette"
+    },
+    {
+      "type": "p",
+      "text": "On paper, a private well looks nearly free: at 1.45 kWh per 1,000 gallons and $0.17 per kWh, pumping 6,500 gallons uses just $1.63 in electricity ($0.25 per 1,000 gallons). However, residential submersible well pumps are cooled by the water flowing past the motor housing, and most aquifers only recover at 3 to 10 GPM."
+    },
+    {
+      "type": "p",
+      "text": "Running a neighbor's well hose continuously for 12 hours can draw the casing down to the pump intake, triggering dry-run thermal overload or stirring up iron sediment that turns your pool brown. If you ever use a well, you must enforce a strict 45-minute run / 25-minute recovery rest cycle—and recognize that replacing a burned-out well pump costs $1,500 to $3,500."
+    },
+    {
+      "type": "h2",
+      "text": "Five Etiquette Rules If You Still Borrow a Neighbor's Hose"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Install a RESTMO brass water flow meter on their 3/4-inch GHT spigot before turning the valve so both of you see the exact gallon count down to the tenth.",
+        "Reimburse them at their highest marginal water-plus-sewer tier rate (not their base rate) plus a $25 thank-you buffer—and pay in cash or Venmo the same day.",
+        "Thread a Pleatco PureStart inline hose pre-filter onto the discharge end if their home is on a well or older plumbing to strip iron, copper, and sediment.",
+        "If using a well, set a phone timer for 45 minutes ON / 25 minutes OFF so the aquifer recovers and the pressure switch does not short-cycle.",
+        "Test your pool with a Taylor K-2006C FAS-DPD kit and add Jack's Magic The Purple Stuff sequestrant before chlorinating if any well water enters the pool."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Paying $385 for a Water Truck Is the Better Neighborly Move"
+    },
+    {
+      "type": "p",
+      "text": "If you need more than 3,000 to 4,000 gallons and your neighbor is on a private well or a strict drought-tiered city water utility, ordering a $385 potable water truck protects both your pool finish and your relationship. Even better: ask if your neighbor needs a 2,000-gallon top-off and split one truckload from the street."
+    },
+    {
+      "type": "cta",
+      "text": "Compare the exact cost of a bulk water truck against municipal hose rates and well-pump electricity in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much electricity does it cost to fill 6,500 gallons from a neighbor's well?",
+      "a": "At 1.45 kWh per 1,000 gallons and $0.17/kWh, 6,500 gallons costs roughly $1.63 in electricity ($0.25 per 1,000 gallons). However, you must run 45-minute cycles with 25-minute recovery rests to avoid burning out their pump."
+    },
+    {
+      "q": "How do I calculate what I owe my neighbor for borrowing their garden hose?",
+      "a": "Thread a 3/4-inch GHT brass water flow meter onto their spigot to record exact gallons, then multiply by their highest tier water-plus-sewer rate per 1,000 gallons (or per CCF = 748.052 gallons) on their last utility bill."
+    },
+    {
+      "q": "Can I use a 2-inch gas trash pump to pull water from a neighbor's well faster?",
+      "a": "No. Surface trash pumps cannot lift water deeper than ~25 feet, will not fit inside a standard 4-to-6-inch well casing, and will over-pump most residential wells in minutes."
+    },
+    {
+      "q": "What if my neighbor's well water turns my pool green or brown after adding chlorine?",
+      "a": "That color is oxidized dissolved iron or copper. Use a Pleatco PureStart inline hose pre-filter during future top-offs and dose Jack's Magic The Purple Stuff sequestrant before chlorinating."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/septic-field-protection-heavy-water-truck-parking/",
+    "/water-truck-delivery-vs-garden-hose/can-you-swim-right-after-potable-water-truck-fill/",
+    "/water-truck-delivery-vs-garden-hose/water-truck-delivery-for-saltwater-pool-conversion/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

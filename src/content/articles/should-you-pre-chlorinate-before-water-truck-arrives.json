@@ -1,0 +1,178 @@
+{
+  "slug": "should-you-pre-chlorinate-before-water-truck-arrives",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/should-you-pre-chlorinate-before-water-truck-arrives/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "add chlorine before or after water truck delivery",
+  "title": "Should You Add Chlorine Before or After the Water Truck Arrives?",
+  "seoTitle": "Add Chlorine Before or After a Pool Water Truck Arrives?",
+  "metaDescription": "Never pre-chlorinate an empty pool before a 6,500-gal ($385 avg) water truck arrives. Learn the exact startup sequence and compare fill costs in our calculator.",
+  "excerpt": "Adding liquid chlorine, cal-hypo shock, or trichlor tabs to an empty or half-filled pool before a bulk water truck arrives risks bleached vinyl liners, etched plaster, and oxidized metal stains. Follow the exact hydraulics-first startup sequence after circulation begins.",
+  "quickAnswer": "Never add chlorine before a water truck arrives. Concentrated liquid bleach or granular shock sitting on dry or shallow vinyl, fiberglass, or fresh plaster causes permanent bleaching, etching, and rapid iron or copper precipitation. Because a 6,500-gallon tanker unloads in just 45 minutes, wait until the pool reaches skimmer level, start the circulation pump, sequester metals if needed, and then dose chlorine evenly—budgeting ~$145 in startup chemicals for a 15,000-gallon basin.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a US pool owner holding a drop-count water test kit comparator block beside a newly filled residential swimming pool with clear water and return jets rippling the surface in natural daylight, no text or logos",
+    "alt": "Pool owner testing freshly delivered swimming pool water with a drop-count comparator beside rippling return jets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Pre-Chlorinating an Empty Pool Backfires"
+    },
+    {
+      "type": "p",
+      "text": "Some homeowners try to get ahead of algae by pouring a gallon of 10% or 12.5% sodium hypochlorite—or scattering granular calcium hypochlorite—onto the pool floor minutes before the water truck pulls up. That shortcut creates immediate chemical damage without providing any meaningful sanitation benefit."
+    },
+    {
+      "type": "p",
+      "text": "Undiluted chlorine sitting in 6 inches of stagnant water reaches concentrations above 500 to 2,000 ppm locally. On a patterned vinyl liner, that high-pH bleach solution strips pigment permanently in minutes. On fresh quartz or white plaster, undissolved cal-hypo granules burn brown spots and pit the curing cement paste. Even worse, if the tanker water carries trace dissolved iron or copper, a high-chlorine puddle instantly oxidizes those metals into stubborn rust or teal stains."
+    },
+    {
+      "type": "table",
+      "caption": "Startup Chemical Timing: Pre-Fill vs. Post-Fill Risk Matrix (15,000-Gallon Pool)",
+      "headers": [
+        "Chemical / Step",
+        "Correct Timing",
+        "Risk If Added Before Tanker",
+        "Typical 15k Startup Budget"
+      ],
+      "rows": [
+        [
+          "Metal Sequestering Agent",
+          "During fill (at 25-50% full)",
+          "Low risk, needs mixing to coat basin",
+          "$22 - $30"
+        ],
+        [
+          "Liquid Chlorine (10%-12.5%)",
+          "After pump & returns run (30+ min)",
+          "Vinyl bleaching, metal oxidation",
+          "$18 - $28"
+        ],
+        [
+          "Cyanuric Acid (CYA Stabilizer)",
+          "After fill, via skimmer sock",
+          "Undissolved acid etches plaster/vinyl",
+          "$25 - $35"
+        ],
+        [
+          "Total Alkalinity / pH Adjusters",
+          "After 2-hour circulation & test",
+          "False dosing before full volume mix",
+          "$30 - $45"
+        ],
+        [
+          "Calcium Hardness Increaser",
+          "After fill & baseline test",
+          "Exothermic heat clumps on liner",
+          "$25 - $35"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Speed Advantage: Why Tanker Water Doesn't Need Pre-Sanitizing"
+    },
+    {
+      "type": "p",
+      "text": "The only scenario where homeowners worry about algae during a fill is a slow 5/8-inch garden hose running at 8.5 GPM for 38+ hours in 90°F sun. Even then, pre-chlorinating an empty basin is wrong; you simply wait until the deep end covers the main drain and brush liquid chlorine gently into the rising water."
+    },
+    {
+      "type": "p",
+      "text": "With a bulk water truck unloading 6,500 gallons every 45 minutes, a 15,000-gallon pool fills in roughly 1.75 hours. Municipal potable tanker loads also arrive with 0.5 to 2.0 ppm of residual chlorine or chloramines already present. Algae spores cannot bloom in less than two hours of active turbulent filling."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Exception: Add Sequestering Agent Mid-Fill, Not Chlorine",
+      "text": "If your bulk hauler draws from a spring, rural well, or older cast-iron municipal main, add a phosphonic-acid metal sequestrant once the pool is one-third full. The 144+ GPM tanker discharge naturally mixes the sequestrant before you ever introduce chlorine."
+    },
+    {
+      "type": "h2",
+      "text": "The Exact 5-Step Post-Delivery Startup Sequence"
+    },
+    {
+      "type": "p",
+      "text": "Once the final tanker disconnects and the water reaches the center of the skimmer throat (typically half to two-thirds up the faceplate), your circulation system can take over. Follow this exact sequence to balance a 15,000-gallon basin cleanly within your ~$145 startup chemical budget."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Prime and Run the Circulation Pump for 30 Minutes",
+          "text": "Open skimmer and main drain valves, prime the pump basket, and circulate the newly delivered water for at least 30 minutes so temperature and mineral pockets homogenize."
+        },
+        {
+          "name": "Step 2: Run a Full Baseline Drop-Count Test",
+          "text": "Test Free Chlorine, Combined Chlorine, pH, Total Alkalinity, and Calcium Hardness using a Taylor K-2006C FAS-DPD kit (0.2 or 0.5 ppm FC precision). Do not guess—municipal tanker water varies widely by city."
+        },
+        {
+          "name": "Step 3: Sequester Metals If Source Hardness or Iron Is Present",
+          "text": "If you suspect trace iron or copper, add Jack's Magic The Purple Stuff (1 quart treats 10,000+ gallons) and circulate for 4 hours before shocking."
+        },
+        {
+          "name": "Step 4: Adjust Total Alkalinity and pH First",
+          "text": "Bring Total Alkalinity to 80–100 ppm (or 60–80 ppm for salt pools) and pH to 7.4–7.6 before adding sanitizer, as chlorine efficacy drops sharply above pH 7.8."
+        },
+        {
+          "name": "Step 5: Add Liquid Chlorine and Dissolve CYA Stabilizer",
+          "text": "Pour liquid sodium hypochlorite slowly in front of a deep-end return jet to reach 3–4 ppm FC, and hang granular Cyanuric Acid in a skimmer sock to build 30–50 ppm UV protection."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What About Garden Hose Top-Offs After the Truck Leaves?"
+    },
+    {
+      "type": "p",
+      "text": "Because water trucks sell in fixed 6,500-gallon increments, a 15,000-gallon pool often receives two loads (13,000 gallons) and finishes the final 2,000 gallons via garden hose. At 8.5 GPM on a 5/8-inch hose, 2,000 gallons takes 3.9 hours; on a 3/4-inch high-flow hose at 14.5 GPM, it takes just 2.3 hours."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a Pleatco PureStart inline hose pre-filter (3/4\" GHT, 40,000-gallon rating) on any final hose top-off so tap rust never stains fresh water.",
+        "Measure the exact top-off volume with a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) to calculate your pool's true total gallonage for future chemical dosing.",
+        "Wait 24 hours after adding salt (for SWG pools) before turning on the salt cell so concentrated brine never passes through the titanium plates."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 6,500-gallon water truck timing against 8.5 GPM and 14.5 GPM hose fills—plus startup chemical estimates—in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I put chlorine tablets in the skimmer before the water truck arrives?",
+      "a": "No. Trichlor tablets are highly acidic (pH ~2.8) and dissolve poorly in stagnant water. Wait until the pool is full and the pump is running, and use a floating dispenser or inline chlorinator rather than skimmer baskets."
+    },
+    {
+      "q": "How long after a water truck delivery can we swim?",
+      "a": "Once the pump has circulated the water for at least 1–2 hours, pH is balanced between 7.2 and 7.8, and Free Chlorine is verified between 2 and 4 ppm with a drop-count kit, the pool is safe for swimming."
+    },
+    {
+      "q": "How much do startup chemicals cost for a 15,000-gallon fresh fill?",
+      "a": "Expect to spend roughly $145 on startup chemicals for a 15,000-gallon fresh fill, covering liquid chlorine, cyanuric acid stabilizer, alkalinity/pH adjusters, calcium hardness increaser, and metal sequestrant."
+    },
+    {
+      "q": "Should I add salt before or after the water truck fills a saltwater pool?",
+      "a": "Add salt after the pool is filled and the pump is running—never dump salt bags onto a dry vinyl liner or fresh plaster, and keep the salt chlorine generator turned off for 24 hours while brushing salt until fully dissolved."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/above-ground-pool-bulk-water-delivery-risks/",
+    "/water-truck-delivery-vs-garden-hose/how-water-truck-operators-diffuse-high-pressure-flow/",
+    "/water-truck-delivery-vs-garden-hose/questions-to-ask-before-booking-pool-water-truck/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

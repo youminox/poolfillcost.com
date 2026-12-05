@@ -1,0 +1,76 @@
+{
+  "slug": "apera-ph20-vs-taylor-phenol-red-ph-test",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/apera-ph20-vs-taylor-phenol-red-ph-test/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "apera ph20 digital vs taylor phenol red ph",
+  "title": "Apera PH20 Digital pH Meter vs. Taylor Phenol Red Drop Test",
+  "seoTitle": "Apera PH20 vs Taylor Phenol Red pH Test: Digital or Drops?",
+  "metaDescription": "Apera PH20 vs Taylor phenol red pH test: plus or minus 0.1 pH meter vs color drops for new plaster and 15,000-gal fills. Use our fill calculator.",
+  "excerpt": "Phenol red reads pH by color in 0.2 steps, while a glass-bulb meter resolves 0.1. This article shows when that difference changes your acid dose, your plaster cure, and your water bill.",
+  "quickAnswer": "The Apera PH20 is an IP67 glass-bulb pH tester with plus or minus 0.1 pH accuracy across 0-14, while the phenol red drop test in Taylor kits reads pH by color in steps of about 0.2 within 6.8 to 8.2. On a 15,000-gallon new plaster pool, a 0.2 pH error is about 12 fluid ounces of muriatic acid, so the meter helps most during the 28-day plaster cure.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic macro-style scene of a hand holding a slim waterproof digital pH pen with its glass probe dipped into a clear pool water sample cup at a freshly plastered backyard pool, a color comparator vial with orange-red sample sitting on the coping, bright soft daylight, 30 degree downward camera angle, no text, no words, no logos, no watermarks",
+    "alt": "Waterproof pH pen dipped in a pool water sample beside a phenol red color comparator vial at a new plaster pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Color versus voltage" },
+    { "type": "p", "text": "Taylor kits measure pH with phenol red indicator. You add drops to a sample and match the orange-to-red color against a comparator, typically across a 6.8 to 8.2 range in steps of about 0.2. The Apera PH20 uses a glass-bulb electrode and shows pH numerically with plus or minus 0.1 accuracy over 0-14. One is optical judgment, the other is electrochemical measurement." },
+    { "type": "p", "text": "Phenol red has two known quirks. High chlorine bleaches it, so a sample with high free chlorine, such as during SLAM, reads falsely low or yellowish unless a thiosulfate neutralizer is added. A second quirk is color perception, since lighting and sample cell cleanliness shift the match by a step." },
+    { "type": "table", "caption": "Apera PH20 vs Taylor phenol red by verified specification", "headers": ["Spec", "Apera PH20", "Taylor phenol red drops"], "rows": [
+      ["Method", "Glass bulb pH probe", "Phenol red colorimetric"],
+      ["Accuracy", "Plus or minus 0.1 pH", "About 0.2 pH color step"],
+      ["Range", "0-14", "About 6.8 to 8.2"],
+      ["Environment", "IP67 waterproof", "Plastic comparator"],
+      ["Chlorine interference", "None", "Bleaches at high chlorine"],
+      ["Best use", "New plaster pH control", "Included in Taylor kits"]
+    ] },
+    { "type": "h2", "text": "Why 0.1 pH matters on new plaster" },
+    { "type": "p", "text": "Fresh plaster leaches calcium hydroxide, which pushes pH up quickly during the first 28 days. Many builders ask owners to hold pH near 7.2 to 7.4 and brush daily. Dosing acid on a 0.2 step error means swinging between 7.0 and 7.6, which can etch or scale a surface during cure." },
+    { "type": "p", "text": "A common dosing guide is about 12 fluid ounces of 31.45% muriatic acid to lower pH by roughly 0.2 in 10,000 gallons, depending on alkalinity. For a 15,000-gallon pool, that scales to roughly 18 fluid ounces per 0.2 step. A color error of one step is therefore an 18 ounce dose mistake, or about half a quart." },
+    { "type": "table", "caption": "Approximate acid per 0.2 pH drop at 80 ppm alkalinity (31.45% muriatic acid)", "headers": ["Pool volume", "Fill hours at 8.5 GPM", "Acid per 0.2 pH"], "rows": [
+      ["10,000 gal", "19.6 hrs", "12 fl oz"],
+      ["15,000 gal", "29.4 hrs", "18 fl oz"],
+      ["20,000 gal", "39.2 hrs", "24 fl oz"],
+      ["30,000 gal", "58.8 hrs", "36 fl oz"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Fill water pH can surprise you", "text": "Utility water is often pH 7.8 to 9.0 after treatment because it is pH-adjusted for pipes, and a 15,000-gallon fill at 8.5 GPM takes 29.4 hours before you can test the whole volume. Test the hose water alone first and plan acid for the final volume, not at 50% depth." },
+    { "type": "h2", "text": "Meter care decides accuracy" },
+    { "type": "p", "text": "A glass probe is only as good as its calibration. Calibrate with pH 7.00 and 4.01 or 10.01 buffers, depending on the meter, and rinse in clean water between buffers. Store the probe wet in storage solution, never dry or in distilled water. A dried-out bulb reads sluggish and can be off by 0.3 pH." },
+    { "type": "p", "text": "Check calibration monthly during a plaster cure and every two to three months afterward. A meter that reads 7.00 in buffer but shows 7.6 in a sample that phenol red calls 7.2 deserves a recheck, not blind trust." },
+    { "type": "h2", "text": "Using both methods" },
+    { "type": "steps", "items": [
+      { "name": "Calibrate the meter", "text": "Use fresh pH 7.00 and a second buffer that brackets pool pH. Record the date." },
+      { "name": "Collect one sample", "text": "Pull water at elbow depth into a clean cup, and split it for the meter and the phenol red vial." },
+      { "name": "Compare the readings", "text": "They should agree within 0.2. If they differ more, recalibrate or replace phenol red reagent." },
+      { "name": "Dose acid in half steps", "text": "Add half the calculated acid, run the pump for one turnover, and retest." },
+      { "name": "Log alongside alkalinity", "text": "pH drift tracks total alkalinity. Record both, since acid dosing at high alkalinity requires more product." }
+    ] },
+    { "type": "ul", "items": [
+      "Choose the Apera PH20 for new plaster, salt pools with pH creep, and any owner who wants numeric tracking.",
+      "Keep a Taylor K-2006C, K-2006, or K-2005 kit for chlorine, alkalinity, hardness, and CYA anyway.",
+      "Use phenol red drops as a sanity check if the meter is far off.",
+      "Add neutralizer to phenol red samples if free chlorine is above about 5 ppm."
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Do not drain for pH", "text": "pH is not a refill problem. It is adjusted with acid or aeration. A 9,000-gallon partial drain costs about $49.50 at $5.50 per 1,000 gallons and 17.6 hours of hose time, and a pH problem will come back unless alkalinity is fixed." },
+    { "type": "cta", "text": "Build your startup budget, including acid, test supplies, and fill water, in the Seasonal Maintenance Estimator, or check fill hours for your hose in the Pool Volume & Fill Cost Calculator." }
+  ],
+  "faqs": [
+    { "q": "Is a digital pH meter better than phenol red?", "a": "For fine control, yes. A calibrated meter resolves 0.1 pH and is not bleached by chlorine, while phenol red is typically readable to about 0.2. For routine weekly pool care, phenol red is adequate." },
+    { "q": "How much acid does 0.2 pH cost in a 15,000-gallon pool?", "a": "Roughly 18 fluid ounces of 31.45% muriatic acid at 80 ppm alkalinity, which is a modest chemical cost but a visible dose that can overshoot if you misread by a step." },
+    { "q": "Why does my pH rise right after filling?", "a": "Aeration from the hose and the high pH of treated tap water both push pH up. On a 29.4-hour fill at 8.5 GPM, expect to adjust after the water level covers the skimmer." },
+    { "q": "Does well water change pH testing?", "a": "Well water often has low pH and high alkalinity or the opposite. A well averaging 9.0 GPM with a 45 minute run, 25 minute rest cycle fills 15,000 gallons in about 27.8 hours, so test the hose water, then retest at full depth." }
+  ],
+  "amazonProductIds": ["apera-ph20-waterproof-tester", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-vs-sutro-smart-pool-monitor/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-vs-taylor-k2006c-accuracy/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1766-vs-apera-salt20-digital-salt-meter/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

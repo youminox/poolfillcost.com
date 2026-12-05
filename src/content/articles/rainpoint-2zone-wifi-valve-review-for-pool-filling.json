@@ -1,0 +1,70 @@
+{
+  "slug": "rainpoint-2zone-wifi-valve-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/rainpoint-2zone-wifi-valve-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "rainpoint smart+ 2-zone wi-fi hose timer pool review",
+  "title": "RainPoint Smart+ 2-Zone Wi-Fi Hose Timer Pool Review: Overflow Protection by the Gallon",
+  "seoTitle": "RainPoint Smart+ 2-Zone Hose Timer Pool Review: Fill Math & Limits",
+  "metaDescription": "RainPoint Smart+ 2-zone Wi-Fi hose timer pool review: how a 3/4-inch brass inlet handles 8.5 GPM fills of 17,233 gallons. Run your cost in our calculator.",
+  "excerpt": "This review tests the RainPoint Smart+ 2-Zone Wi-Fi hose timer against real pool-fill hydraulics: GPM, run-time caps, well-pump rest cycles, and overflow risk. You will leave knowing exactly how to size a timed cutoff for your pool volume.",
+  "quickAnswer": "The RainPoint Smart+ 2-Zone is a time-based valve, not a volume-based one, so you must convert gallons to minutes yourself: a 17,233-gallon 16x32 pool at 8.5 GPM needs about 33.8 hours of run time. Its 3/4-inch GHT brass inlet is a sound fit for one overflow-protected hose, and the second zone makes a handy backup shutoff.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic low-angle shot of a brass-inlet two-outlet Wi-Fi hose timer threaded onto a backyard spigot with two green garden hoses running across a stone patio toward a clear residential swimming pool, soft early-morning sunlight, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Two-zone Wi-Fi hose timer mounted on a backyard spigot with two hoses leading to a residential swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the RainPoint Smart+ 2-Zone Actually Does at the Spigot" },
+    { "type": "p", "text": "The RainPoint Smart+ 2-Zone Wi-Fi hose timer, as listed, pairs a 3/4-inch GHT brass inlet with two independently scheduled outlets, a Wi-Fi hub, and AA power. For pool owners, the value is simple: it closes the water when a clock says so, even if you forget the hose is running. That matters because a pool does not warn you before it overflows. A 16x32-foot pool has 512 square feet of surface, so every inch of overfill is 319 gallons (512 ft² x 1/12 ft x 7.48 gal/ft³) pushed over the coping or into a skimmer-line equalizer." },
+    { "type": "p", "text": "What it does not do is measure volume. Timers like this open a valve for a set duration. If your spigot pressure sags from 55 PSI to 38 PSI because the neighbor starts irrigating, your 8.5 GPM becomes closer to 6 GPM and the same timed run delivers about 30 percent less water. For a full refill that error is harmless, since you simply run again. For a precise top-off to a skimmer midpoint, it is the main weakness to design around." },
+    { "type": "h2", "text": "Pool Volume and Run-Time Math You Need Before Programming" },
+    { "type": "p", "text": "Volume for a rectangular pool is length x width x average depth x 7.48. A 16x32 pool with a 4.5-foot average depth holds 16 x 32 x 4.5 x 7.48 = 17,233 gallons. A round 24-foot above-ground pool at 4 feet of water holds 24 x 24 x 4 x 5.87519 = 13,537 gallons. Divide gallons by GPM, then by 60, to get hours. Cap each timer run with a margin, because the valve cannot see the water level." },
+    { "type": "table", "caption": "Timed-fill planning with a standard 5/8-inch hose at 8.5 GPM and typical municipal rates", "headers": ["Fill Task", "Gallons", "Run Time at 8.5 GPM", "Cost at $5.00/1,000 gal", "Cost at $4.50/CCF (748 gal)"], "rows": [
+      ["1-inch top-off, 16x32 pool", "319", "37.5 min", "$1.60", "$1.92"],
+      ["Weekly evaporation (about 2 inches)", "638", "75 min", "$3.19", "$3.84"],
+      ["Round 24 ft above-ground refill", "13,537", "26.5 hr", "$67.69", "$81.43"],
+      ["16x32 full refill", "17,233", "33.8 hr", "$86.17", "$103.67"],
+      ["Same refill via 6,500-gal truck, average quote", "17,233 (3 loads)", "about 2.3 hr unloading", "$1,155 (3 x $385)", "n/a"]
+    ] },
+    { "type": "h2", "text": "Using Both Zones: Primary Fill Plus Backup Shutoff" },
+    { "type": "p", "text": "The most useful trick with a two-outlet valve is redundancy. Put your pool hose on Zone 1 with a 4-hour cap and set Zone 2 on a separate hose bib, feeding something harmless like a garden bed, as an unrelated schedule. More important, program the timer so no single run exceeds a number you have verified. A 4-hour cap at 8.5 GPM delivers at most 2,040 gallons, or about 6.4 inches on a 16x32 pool. If something goes wrong, the worst case is a bounded overfill, not an overnight flood." },
+    { "type": "p", "text": "Wi-Fi is the other design question. Hose timers that depend on a hub can fail to receive a close command if your router drops. The shutoff schedule normally lives on the device, but verify this in the app before trusting it for an overnight fill. Test by unplugging the hub mid-run and confirming the valve still closes on time." },
+    { "type": "callout", "variant": "warning", "title": "Time-based cutoff is not level-based cutoff", "text": "A timer cannot sense water height. If a skimmer line, an autofill, or a second hose is also adding water, programmed minutes will overshoot. Cap every run and check the waterline with a tape measure at the tile line before and after the first fill." },
+    { "type": "h2", "text": "Well Pump Duty Cycles and Brass Inlet Durability" },
+    { "type": "p", "text": "On a private well, the schedule matters more than the valve. The benchmark in this site's models is a 45-minute run followed by a 25-minute recovery rest, averaging about 9 GPM including rests and costing roughly $0.25 per 1,000 gallons in electricity (1.45 kWh x $0.17). A single timed run that is longer than the well can sustain risks dry-cycling the pump. Use the two zones as stagger: Zone 1 runs 45 minutes, then you schedule a new run after the rest. Brass inlets resist cross-threading damage better than plastic when you tighten against a hose bib that has seen years of use; hand-tighten plus a quarter turn and always use a fresh washer." },
+    { "type": "ul", "items": [
+      "Fits 3/4-inch GHT spigots; add a pressure-rated hose with a 5/8-inch ID or larger to avoid flow loss.",
+      "Independent schedules per outlet allow a main fill and a short top-off program on the same device.",
+      "Needs AA batteries and a Wi-Fi hub, so budget for battery swaps before a summer vacation.",
+      "Does not meter gallons; pair it with a flow meter or use LinkTap G2S if exact-volume cutoff is the priority."
+    ] },
+    { "type": "h2", "text": "How It Compares With the Alternatives in This Category" },
+    { "type": "p", "text": "The Orbit B-hyve XD offers 1-minute to 24-hour cycles through its own app and hub, and the B-hyve 2-Zone targets the same pool-plus-yard use as the RainPoint. LinkTap G2S differs materially: it carries a built-in flow meter and can close at a target gallon count, which is the right tool when you want to add exactly 638 gallons for a weekly top-off. For a plain full refill where over-running by a few hundred gallons costs under $2, the RainPoint's time-based approach is entirely adequate." },
+    { "type": "steps", "items": [
+      { "name": "Measure your real flow", "text": "Time how long a 5-gallon bucket takes to fill at the spigot. 35 seconds means about 8.6 GPM." },
+      { "name": "Convert volume to minutes", "text": "Divide the gallons you want by measured GPM. For 638 gallons at 8.5 GPM, program 75 minutes." },
+      { "name": "Set a hard cap", "text": "Never allow a single run longer than you would be comfortable overfilling by, usually 4 hours." },
+      { "name": "Verify the waterline", "text": "Mark the tile line, run the first cycle, and measure the change in inches. Adjust minutes accordingly." },
+      { "name": "Test the failure case", "text": "Disconnect the hub and confirm the on-device schedule still closes the valve." }
+    ] },
+    { "type": "cta", "text": "Plug your pool dimensions and local water rate into the Pool Volume & Fill Cost Calculator to turn gallons into exact timer minutes and dollars." }
+  ],
+  "faqs": [
+    { "q": "Can the RainPoint 2-Zone fill a whole pool unattended?", "a": "Yes, if you chain capped runs and accept a bounded overfill risk. A 17,233-gallon pool at 8.5 GPM needs about 33.8 hours, so schedule several 4-hour cycles and check the level between them. Never assume a single long run is safe, since pressure changes shift the delivered volume." },
+    { "q": "Does a 3/4-inch inlet increase my GPM over a standard hose?", "a": "No. Flow is limited by service pressure, the faucet, and the hose inside diameter. A 5/8-inch hose at about 45 PSI delivers roughly 8.5 GPM, while a 3/4-inch contractor hose can reach 14.5 GPM. The timer's inlet thread only needs to match the spigot." },
+    { "q": "How does this timer affect my sewer charges?", "a": "A pool fill is usually billed as water, and many utilities offer no sewer credit unless you have a separate irrigation meter. At 17,233 gallons, or 23.0 CCF at 748 gallons each, a sewer rate of $4 per CCF could add roughly $92. Ask your utility before assuming a credit." },
+    { "q": "Is it safe to use on a well-fed pool?", "a": "It is safe if you honor the pump's rest cycle. Program 45-minute runs with at least a 25-minute pause, which averages about 9 GPM. At 1.45 kWh per 1,000 gallons, a full 17,233-gallon fill costs about $4.25 in power." }
+  ],
+  "amazonProductIds": ["rainpoint-2zone-wifi-valve", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/eve-aqua-thread-water-controller-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/insink-hose-auto-shutoff-nozzle-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/gardena-smart-water-control-review-for-pool-filling/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

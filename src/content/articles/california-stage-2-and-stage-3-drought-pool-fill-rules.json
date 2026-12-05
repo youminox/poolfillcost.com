@@ -1,0 +1,181 @@
+{
+  "slug": "california-stage-2-and-stage-3-drought-pool-fill-rules",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/california-stage-2-and-stage-3-drought-pool-fill-rules/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "california drought stage 2 3 pool filling rules",
+  "title": "California Drought Stages: When Pool Filling & Draining Are Restricted",
+  "seoTitle": "California Stage 2 & 3 Drought Pool Fill & Drain Rules",
+  "metaDescription": "California Stage 2 and Stage 3 drought pool rules: check 15,000-gal refill bans, 8.5 GPM hose timers, and tiered penalties. Run our Fill Cost Calculator.",
+  "excerpt": "Understand how California municipal water districts enforce Stage 2 and Stage 3 drought ordinances on residential pool top-offs, full drains, and high-volume refills. Learn the exact permit steps, tier surcharges, and metered hose hardware needed to stay compliant.",
+  "quickAnswer": "Under California Stage 2 drought restrictions, most water agencies still allow evaporation top-offs and structural repair refills, but require a shutoff nozzle and restrict hose use to designated days. Once a district escalates to Stage 3 (30%+ supply reduction), discretionary full-pool draining and refilling—such as a 15,000-gallon drain-and-refill taking 29.4 hours at 8.5 GPM—are typically prohibited without a written medical, leak-repair, or plaster-warranty variance, and excess CCF usage triggers steep Tier 3 or Tier 4 penalties.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard in Southern California with a clear rectangular concrete swimming pool, a brass water flow meter attached to a dark green 3/4-inch garden hose on travertine coping, warm afternoon sunlight, drought-tolerant agave landscaping, wide-angle eye-level shot, crisp natural shadows, zero text or logos.",
+    "alt": "California residential swimming pool with a brass water flow meter connected to a garden hose on travertine decking"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How California Urban Water Shortage Contingency Plans Regulate Pools"
+    },
+    {
+      "type": "p",
+      "text": "California does not enforce a single statewide pool-filling ban during drought declarations. Instead, the State Water Resources Control Board requires every urban water supplier with more than 3,000 connections to maintain a six-stage Water Shortage Contingency Plan (WSCP). When a local agency—such as LADWP, East Bay MUD, San Diego Public Utilities, or Metropolitan Water District member agencies—declares Stage 2 (20% to 30% shortage) or Stage 3 (30% to 40% shortage), pool rules shift from voluntary conservation to enforceable municipal code."
+    },
+    {
+      "type": "p",
+      "text": "In practical hydraulic terms, a standard 15,000-gallon residential pool represents 20.05 CCF (hundred cubic feet, where 1 CCF equals 748.052 US gallons). A single drain-and-refill for high cyanuric acid (CYA) or calcium hardness consumes roughly the same water volume as two months of indoor household use for a family of four. Because AMI smart water meters now transmit hourly consumption data to utility billing servers, an unpermitted 20-CCF spike over 24 to 36 hours triggers automated drought-enforcement flags."
+    },
+    {
+      "type": "table",
+      "caption": "California Drought Stage Rules & Financial Impact on a 15,000-Gallon (20.05 CCF) Pool",
+      "headers": [
+        "Drought Stage",
+        "Evaporation Top-Offs",
+        "Full Drain & Refill",
+        "Typical Hose & Cover Rule",
+        "Billing / Penalty Exposure"
+      ],
+      "rows": [
+        [
+          "Stage 1 (Up to 10% Cut)",
+          "Allowed any day with auto-shutoff",
+          "Allowed; notify utility for sewer credit",
+          "Nozzle required; solar cover recommended",
+          "Standard Tier 1-2 rates ($6.50-$9.50/CCF)"
+        ],
+        [
+          "Stage 2 (20%-30% Cut)",
+          "Allowed on assigned watering days",
+          "Restricted; repair or CYA variance often required",
+          "Manual or smart timer required; no unattended hose",
+          "Tier 3 rates + drought surcharge ($11-$16/CCF)"
+        ],
+        [
+          "Stage 3 (30%-40% Cut)",
+          "Allowed only to protect pump/skimmer",
+          "Prohibited except structural/health permit",
+          "Solar cover mandatory in several districts",
+          "Excess-use fines ($100-$500) + $14-$22/CCF"
+        ],
+        [
+          "Stage 4+ (40%+ Emergency)",
+          "Capped to minimal equipment protection",
+          "Banned; bulk water truck import only if permitted",
+          "Mandatory pool cover; zero decorative water features",
+          "Flow restrictor installation + escalating citations"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Stage 2 vs. Stage 3: Top-Offs, Partial Dilutions, and Full Refills"
+    },
+    {
+      "type": "p",
+      "text": "Distinguishing between maintenance top-offs and discretionary refills is critical for avoiding citations. Under Stage 2, nearly all California utilities permit homeowners to replace water lost to evaporation—which averages 0.25 inches per day in inland valleys, or roughly 150 gallons per day on a 15-by-30-foot (450 sq ft) surface—so long as the water level stays below the tile overflow and the fill hose is attended or controlled by an automatic shutoff timer."
+    },
+    {
+      "type": "p",
+      "text": "Stage 3 draws a sharp regulatory line against draining for routine chemistry resets. If your cyanuric acid exceeds 100 ppm or total dissolved solids climb past 2,500 ppm, draining 50% (7,500 gallons, or 10.03 CCF) into the sanitary cleanout and refilling via a 5/8-inch garden hose at 8.5 GPM takes 14.7 hours. In Stage 3 districts, you must check whether your utility allows reverse-osmosis (RO) mobile filtration instead of draining, or apply for a one-time health-and-safety variance before turning on the spigot."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Avoid Unmonitored Overnight Fills During Stage 2 and Stage 3",
+      "text": "California drought ordinances uniformly prohibit allowing pool fill water to overflow onto hardscape, driveways, or street gutters. Running a standard 5/8-inch hose at 8.5 GPM for just 20 minutes past full adds 170 gallons onto decking and into storm drains, which triggers immediate water-waste citations. Pair every fill with a programmable 3/4-inch GHT smart timer like the Orbit B-hyve XD and a RESTMO Brass Water Flow Meter to shut off flow at your exact target gallon count."
+    },
+    {
+      "type": "h2",
+      "text": "Evaporation Math and Why Solar Covers Are Often Mandated"
+    },
+    {
+      "type": "p",
+      "text": "Several Southern California and Central Valley water agencies require residential pools to install an evaporation barrier during Stage 2 or Stage 3 declarations. Based on seasonal pool benchmarks, a properly fitted solar cover reduces evaporative water loss by 78%. On a 450-square-foot pool losing 5,400 gallons per month during peak July heat and Santa Ana winds, a cover saves approximately 4,212 gallons (5.63 CCF) every 30 days."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Monthly water saved with a 78% evaporation reduction cover on a 15x30 ft pool: ~4,212 gallons (5.63 CCF).",
+        "At a Stage 3 marginal rate of $14.00 per CCF, covering the pool cuts monthly top-off charges by $78.82.",
+        "If your utility enforces a monthly drought allocation of 12 CCF for outdoor use, an uncovered pool consumes nearly half that budget in evaporation alone."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Apply for a Stage 3 Structural or Plaster-Warranty Variance"
+    },
+    {
+      "type": "p",
+      "text": "When a gunite pool requires replastering, crack injection, or main-drain repair during a Stage 3 drought, utilities do not expect homeowners to leave an empty shell exposed—an empty inground pool risks hydrostatic pop-up or structural shrinkage. Most California agencies grant a written refill exemption if you submit documentation 7 to 14 business days before draining."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Document the Structural or Safety Need",
+          "text": "Obtain a signed work order from a licensed California C-53 swimming pool contractor specifying the repair, replaster date, and exact pool gallonage calculated using length x width x average depth x 7.48052."
+        },
+        {
+          "name": "Submit the Utility Variance & Sewer Credit Form",
+          "text": "File the drought exemption request alongside your one-time pool refill sewer-credit application so the 20+ CCF fill is billed at water-only rates without wastewater charges."
+        },
+        {
+          "name": "Meter the Refill and Log Hourly Flow",
+          "text": "Attach a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy across 0.3 to 12 GPM) to your fill spigot and photograph the starting and ending totalizer readings."
+        },
+        {
+          "name": "Verify Discharge Compliance Before Draining",
+          "text": "Use a Little Giant APCP-1700 pump (~29 GPM) and a 1.5-inch x 50-ft reinforced PVC lay-flat hose to route dechlorinated water to your sanitary sewer cleanout—never to the street gutter."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bulk Water Trucks vs. Municipal Metered Fills in Restricted Tiers"
+    },
+    {
+      "type": "p",
+      "text": "In extreme Stage 3 or Stage 4 tiers where marginal municipal water exceeds $18 per CCF ($24.06 per 1,000 gallons) or where local hydrants are locked to residential customers, some homeowners evaluate bulk potable water delivery. A typical 6,500-gallon tanker load averages $385 (ranging from $295 to $525 depending on haul distance) and unloads in roughly 45 minutes. Filling a 15,000-gallon pool requires two full loads plus a 2,000-gallon top-off—or roughly $950 to $1,150—so trucked water only beats municipal hose fills when drought penalties exceed $50 per 1,000 gallons or when local code strictly bans residential meter usage for refills."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool volume in gallons and CCF, compare Stage 2 and Stage 3 hose fill times at 8.5 GPM vs. 14.5 GPM, and benchmark municipal water costs in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I fill my pool on non-watering days during California Stage 2 drought?",
+      "a": "In most California districts, hand-held or timer-controlled pool top-offs are treated separately from turf irrigation, but several agencies restrict even pool hoses to your assigned two-day or three-day watering window. Always check your local municipal code before running a 5/8-inch hose at 8.5 GPM outside your scheduled hours."
+    },
+    {
+      "q": "Will my water utility shut off my service if I refill a 15,000-gallon pool in Stage 3?",
+      "a": "Utilities rarely shut off service on a first offense, but AMI smart meters flag 20-CCF spikes within hours. Without a pre-approved variance, expect a written warning or immediate $100 to $500 administrative fine, Tier 4 surcharge billing, and potential installation of a flow restrictor on repeat violations."
+    },
+    {
+      "q": "Is a reverse-osmosis (RO) pool service exempt from California Stage 3 drain bans?",
+      "a": "Yes. Mobile RO filtration recycles roughly 85% of your existing pool water while stripping out cyanuric acid, calcium, and salt. Because you only replace about 15% (2,250 gallons on a 15,000-gallon pool, or 3.01 CCF) during the process, RO treatments normally comply with Stage 3 restrictions without a full-drain permit."
+    },
+    {
+      "q": "How do I prove my pool refill water did not enter the sewer for a billing credit?",
+      "a": "Take timestamped photos of your main utility meter before and after the fill, or install an inline 3/4-inch GHT digital flow meter such as the RESTMO Brass Water Flow Meter at the hose bibb. Most California utilities require at least 10 CCF (7,480 gallons) in a single fill to process a sewer-credit adjustment."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/arizona-and-nevada-drought-excessive-use-surcharges/",
+    "/utility-sewer-credits-and-drought-rules/texas-stage-2-watering-restrictions-pool-exemptions/",
+    "/utility-sewer-credits-and-drought-rules/minimum-gallon-threshold-for-city-pool-sewer-credits/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

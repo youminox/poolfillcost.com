@@ -1,0 +1,177 @@
+{
+  "slug": "property-tax-and-water-district-surcharges-in-municipal-bills",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/property-tax-and-water-district-surcharges-in-municipal-bills/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hidden fixed fees vs volumetric rate water bill",
+  "title": "Fixed Base Fees vs. Volumetric Water Tiers: True Marginal Fill Cost",
+  "seoTitle": "Fixed Base Fees vs. Volumetric Water Tiers: True Pool Fill Cost",
+  "metaDescription": "Separate fixed meter fees from volumetric CCF tiers on your water bill before a 15,000-gal pool fill. Calculate true marginal cost in our Fill Calculator.",
+  "excerpt": "Stop dividing your total monthly water bill by total gallons—fixed meter fees, stormwater charges, and district surcharges distort your true cost to fill a pool. Learn how to calculate your exact marginal volumetric rate per CCF or 1,000 gallons.",
+  "quickAnswer": "To find the true cost of filling a 15,000-gallon pool (20.05 CCF), ignore fixed monthly meter charges, stormwater fees, and property-tax district assessments—you pay those whether you fill a pool or not. Only your marginal volumetric water tiers, drought surcharges, and uncredited volumetric sewer rates change your fill bill.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead flat-lay of a US municipal water utility bill paper beside a brass residential hose flow meter, a pen, and a calculator on a sunlit wooden kitchen table, backyard swimming pool blurred softly through a window in the background, natural lighting, zero readable text or brand logos",
+    "alt": "Water bill analysis setup on a table with a brass flow meter and calculator"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Average-Bill Trap: Why Dividing Total Bill by Total Gallons Fails"
+    },
+    {
+      "type": "p",
+      "text": "When homeowners estimate what a 15,000-gallon or 20,000-gallon pool fill will cost, the most common mistake is dividing last month's total water bill ($120, for instance) by last month's usage (6,000 gallons) and assuming water costs $20 per 1,000 gallons. That simple division produces wildly inaccurate pool-fill budgets."
+    },
+    {
+      "type": "p",
+      "text": "In reality, 40% to 65% of a typical US residential water bill consists of fixed monthly readiness-to-serve charges, meter-size fees (5/8-inch vs. 1-inch), stormwater impervious-surface fees, fire-protection charges, and sanitation or trash pass-throughs. Because those fixed charges do not increase when you open your garden hose, your true pool fill cost depends strictly on your marginal volumetric rate—plus any sewer volume charge if your city refuses a sewer credit."
+    },
+    {
+      "type": "h2",
+      "text": "Line-by-Line Breakdown: Fixed Surcharges vs. Volumetric Pool Fill Costs"
+    },
+    {
+      "type": "p",
+      "text": "Pull out your most recent municipal statement and sort every line item into one of two buckets: Fixed (does not change with gallons used) or Marginal Volumetric (scales with every 1 CCF = 748.052 gallons or every 1,000 gallons)."
+    },
+    {
+      "type": "table",
+      "caption": "Sample Municipal Bill Audit: Marginal Cost of a 15,000-Gallon (20.05 CCF) Pool Fill",
+      "headers": [
+        "Bill Line Item",
+        "Charge Type",
+        "Sample Rate",
+        "Baseline 6-CCF Month",
+        "15,000-Gal Fill Impact (+20.05 CCF)"
+      ],
+      "rows": [
+        [
+          "Water Base / Meter Fee (5/8\")",
+          "Fixed Monthly",
+          "$24.00 / mo",
+          "$24.00",
+          "$0.00 extra (already paid)"
+        ],
+        [
+          "Sewer Base & Stormwater Fee",
+          "Fixed Monthly",
+          "$32.00 / mo",
+          "$32.00",
+          "$0.00 extra (already paid)"
+        ],
+        [
+          "Water Tier 1 (0–10 CCF)",
+          "Volumetric",
+          "$4.20 / CCF",
+          "$25.20 (6 CCF)",
+          "+$16.80 (remaining 4 CCF in Tier 1)"
+        ],
+        [
+          "Water Tier 2 (11–20 CCF)",
+          "Volumetric",
+          "$6.80 / CCF",
+          "$0.00",
+          "+$68.00 (10 CCF in Tier 2)"
+        ],
+        [
+          "Water Tier 3 (21+ CCF)",
+          "Volumetric",
+          "$10.50 / CCF",
+          "$0.00",
+          "+$63.53 (6.05 CCF in Tier 3)"
+        ],
+        [
+          "Volumetric Sewer (if uncredited)",
+          "Volumetric",
+          "$7.10 / CCF",
+          "$42.60",
+          "+$142.36 (saved if sewer credit granted)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the contrast in that sample bill: the baseline 6-CCF household pays $123.80 total ($20.63/CCF average), yet the marginal water-only cost of adding 15,000 gallons (20.05 CCF) is $148.33—or $290.69 if the utility charges uncredited volumetric sewer fees on top. Understanding your tier breakpoints prevents shock when the post-fill bill arrives."
+    },
+    {
+      "type": "h2",
+      "text": "Property-Tax Water District Assessments and Wholesale Pass-Throughs"
+    },
+    {
+      "type": "p",
+      "text": "In California, Texas, Florida, and parts of the Mountain West, independent water districts also levy ad valorem property-tax assessments or bond-repayment surcharges on your annual county tax roll or monthly utility bill. While those district taxes fund aqueducts and treatment plants, they are fixed obligations tied to assessed property value or parcel size—not your garden hose."
+    },
+    {
+      "type": "p",
+      "text": "However, watch out for volumetric wholesale water pass-throughs and drought-surcharge riders. Many Western utilities add a $1.50 to $4.00 per CCF 'Purchased Water Adjustment' or 'Stage 2 Drought Surcharge' to every volumetric unit consumed above Tier 1. Those per-CCF riders do apply to every gallon of your pool fill."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Split-Cycle Strategy Beats Tier-3 Penalty Pricing",
+      "text": "If your utility bills in steep inclining blocks, starting a 15,000-gallon fill two days before your meter-read date puts 10 CCF on Cycle A and 10.05 CCF on Cycle B. That simple calendar split can keep the entire fill out of Tier 3 and save $40 to $95 in marginal water charges."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Marginal Utility Tiers Against Bulk Water Trucks and Wells"
+    },
+    {
+      "type": "p",
+      "text": "Once you isolate your true marginal rate per 1,000 gallons (water tier + volumetric surcharges + uncredited sewer), compare it directly against bulk water hauling. A standard 6,500-gallon water truck load averages $385 ($295 low end to $525 high end), which equals $45.38 to $80.77 per 1,000 gallons—or roughly $33.95 to $60.42 per CCF."
+    },
+    {
+      "type": "p",
+      "text": "In most US cities, municipal tap water remains far cheaper than a tanker truck ($5 to $18 per 1,000 gallons marginal). Bulk delivery only wins financially when extreme drought tiers plus uncredited sewer fees push your marginal tap rate past $45 per 1,000 gallons, or when municipal fill bans force alternative sourcing."
+    },
+    {
+      "type": "h2",
+      "text": "Checklist for Auditing Your Bill Before Turning On the Hose"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Confirm whether your utility bills in CCF (748.052 gallons) or 1,000-gallon blocks.",
+        "Note your exact meter-read date so you can avoid stacking a pool fill on top of peak summer lawn irrigation.",
+        "Attach a RESTMO Brass Water Flow Meter (3/4\" GHT) to your spigot to verify exact pool gallons against the volumetric jump on your next bill.",
+        "Use an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub to prevent costly Tier-3 overflows caused by forgetting a running hose overnight."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact volumetric water tier and sewer rate into the Pool Volume & Fill Cost Calculator or compare tanker quotes in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do fixed monthly water and sewer base fees go up when I fill a swimming pool?",
+      "a": "No. Fixed meter readiness fees, stormwater charges, and property-tax water district assessments remain identical regardless of how many gallons you run through your hose. Only volumetric tiers and per-CCF surcharges increase."
+    },
+    {
+      "q": "How many CCF is a 15,000-gallon pool fill?",
+      "a": "Divide 15,000 gallons by 748.052 gallons per CCF, which equals 20.05 CCF. A 20,000-gallon pool equals 26.74 CCF."
+    },
+    {
+      "q": "Why is volumetric sewer often more expensive than the water itself?",
+      "a": "Wastewater treatment costs more per gallon than drinking-water treatment in many US metros, with volumetric sewer rates commonly running $6 to $14 per 1,000 gallons. Securing a pool-fill sewer credit can cut your marginal fill bill in half."
+    },
+    {
+      "q": "When does a bulk water truck beat municipal tiered water rates?",
+      "a": "With a 6,500-gallon load averaging $385 ($295–$525), bulk water costs roughly $59 per 1,000 gallons. Tap water is usually cheaper unless your utility imposes severe drought-penalty tiers and denies sewer credits."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/sewer-credit-rules-for-partial-cya-drains-vs-full-fills/",
+    "/utility-sewer-credits-and-drought-rules/how-often-utilities-allow-a-pool-fill-sewer-rebate/",
+    "/utility-sewer-credits-and-drought-rules/utility-rebates-for-variable-speed-pool-pumps-and-covers/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

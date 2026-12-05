@@ -1,0 +1,81 @@
+{
+  "slug": "sutro-smart-water-monitor-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "sutro smart pool & spa water chemistry monitor review",
+  "title": "Sutro Smart Pool & Spa Water Chemistry Monitor Review for Pool Startups",
+  "seoTitle": "Sutro Smart Pool Monitor Review: 3x Daily Tests on a New Fill",
+  "metaDescription": "Sutro smart pool monitor reviewed for a 15,000-gal startup: floating LaMotte-reagent hub, 3x daily tests, hub range, and a hose vs. truck calculator link.",
+  "excerpt": "Sutro floats in the pool and tests free chlorine, pH, and alkalinity three times a day using LaMotte reagents, then reports through a hub. This review weighs that cadence against the cost and limits of reagent-based automation on a new fill.",
+  "quickAnswer": "Sutro is a floating reagent hub that tests free chlorine, pH, and alkalinity three times a day through Wi-Fi, using rechargeable power plus a base hub. Three daily tests suit the volatile first week of a 15,000-gallon fill (29.4 hours at 8.5 GPM, about $82.50 at $5.50 per 1,000 gallons), but it does not measure CYA or hardness, so you still need a FAS-DPD kit.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide shot of a small floating buoy-shaped water analyzer bobbing in the middle of a calm backyard pool, a white hub box on a nearby patio table, palm shadows on the water, golden hour light, no text, no logos, no watermarks",
+    "alt": "Floating buoy-style water analyzer in the middle of a backyard pool with a small hub unit on a patio table"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What Sutro measures and how it differs from skimmer monitors" },
+    { "type": "p", "text": "Sutro uses a floating unit that draws water into an onboard chamber and runs reagent-based tests for free chlorine, pH, and total alkalinity three times a day, sending results over Wi-Fi through a hub. Power is rechargeable. Because it floats in open water rather than sitting in a skimmer, it samples the pool body, and placement is not tied to skimmer water level." },
+    { "type": "p", "text": "That design means two trade-offs. First, only three parameters are covered. Cyanuric acid and calcium hardness are not part of the daily reading, so you track them with a kit. Second, reagents are consumed, so you replace cartridges on a schedule." },
+    { "type": "h2", "text": "Three tests a day: when cadence matters" },
+    { "type": "p", "text": "In the first week after a fill, chlorine demand and pH both move quickly. At 85°F water temperature, free chlorine can fall from 5 ppm to 2 ppm in a single sunny day when CYA is zero, because UV destroys unstabilized chlorine fast. A reading at morning, midday, and evening captures that curve in a way a weekly drop test never will." },
+    { "type": "p", "text": "That is also why startup stabilizer matters. Bringing CYA from 0 to 40 ppm in a 15,000-gallon pool takes roughly 5 pounds of stabilizer, since 1 ppm is 0.125 pounds per 15,000 gallons, and 40 × 0.125 = 5.0. Without it, a 3x daily monitor will just show a chlorine line that sinks every afternoon." },
+    { "type": "table", "caption": "Parameters covered: Sutro versus a FAS-DPD kit", "headers": ["Parameter", "Sutro floating hub", "Taylor K-2006C"], "rows": [
+      ["Free chlorine", "3x daily", "On demand, 0.2 or 0.5 ppm resolution"],
+      ["pH", "3x daily", "On demand"],
+      ["Total alkalinity", "3x daily", "On demand"],
+      ["CYA", "Not covered", "Covered"],
+      ["Calcium hardness", "Not covered", "Covered"],
+      ["Combined chlorine", "Not covered", "Covered by FAS-DPD"]
+    ] },
+    { "type": "h2", "text": "Startup timeline with the hub in the loop" },
+    { "type": "p", "text": "Floating devices cannot start until water is deep enough to float them freely and the pump is moving the water. For a 15,000-gallon pool on a private well at an average of 9 GPM with rest cycles, the fill takes 27.8 hours. The recommended duty cycle is a 45-minute run with a 25-minute recovery rest, so with a 70-minute cycle that is roughly 38 percent of time resting and why the average is lower than the pump's nominal rate. Well electricity runs about 1.45 kWh per 1,000 gallons, or $0.25 at $0.17 per kWh, so $3.75 across 15,000 gallons." },
+    { "type": "table", "caption": "Fill options for 15,000 gallons before the monitor goes in", "headers": ["Method", "Rate", "Fill time", "Cost"], "rows": [
+      ["Standard 5/8-inch hose", "8.5 GPM", "29.4 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["High-flow 3/4-inch hose", "14.5 GPM", "17.2 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Private well", "9 GPM average", "27.8 hours", "$3.75 pump electricity"],
+      ["Water truck", "6,500 gal per load, 45 min each", "2.3 loads", "$385 average per load"]
+    ] },
+    { "type": "p", "text": "A truck delivery gets you full faster, but the first tests may be ugly. Truck water is often untreated or lightly treated, and tank interiors may add sediment. Wait until the filter has cleared the water before trusting a monitor that depends on clean sample chambers." },
+    { "type": "callout", "variant": "warning", "title": "Do not use a floating analyzer as the SLAM referee", "text": "Because Sutro does not report combined chlorine or CYA, it cannot confirm the SLAM endpoint. Use a Taylor FAS-DPD kit to measure free and combined chlorine, and hold free chlorine at the CYA-linked level until overnight chlorine loss is under 1 ppm." },
+    { "type": "h2", "text": "Practical strengths and weaknesses" },
+    { "type": "ul", "items": [
+      "Strength: three data points a day show chlorine demand curves, which helps time the evening dose before sunset.",
+      "Strength: LaMotte-style reagent chemistry is closer to the drop-test principle than color-pad strips.",
+      "Weakness: no CYA, so you can be dosing chlorine against a stabilizer level you never see.",
+      "Weakness: it needs the hub and Wi-Fi, so a pool far from the router can have gaps.",
+      "Weakness: reagents and cartridges are an ongoing cost, so compare that to your $68 per month DIY chemical benchmark before deciding."
+    ] },
+    { "type": "h2", "text": "Using it in the first two weeks" },
+    { "type": "steps", "items": [
+      { "name": "Fill, filter, and circulate", "text": "After the 29.4-hour fill on an 8.5 GPM hose, run the pump continuously for at least a turnover (about 8.3 hours at 30 GPM)." },
+      { "name": "Set the hub near the router", "text": "Place the hub within reliable range of your Wi-Fi and the pool. Test signal from the patio first." },
+      { "name": "Add stabilizer manually", "text": "Dissolve the 5 pounds of stabilizer needed for 40 ppm in a bucket and pour through the skimmer, or use a sock in the skimmer basket, then retest CYA in 48 hours." },
+      { "name": "Float the unit and compare data", "text": "Check its first three readings against a FAS-DPD kit sample taken at the same time." },
+      { "name": "Act on trends", "text": "Adjust chlorine, pH, and alkalinity based on direction over days, not a single reading." }
+    ] },
+    { "type": "h2", "text": "Cost logic versus a weekly pro" },
+    { "type": "p", "text": "Weekly professional service runs about $215 per month in the seasonal benchmark, versus $68 per month for DIY chemicals. A monitor does not move you from one to the other, but it can reduce chemical overshoot. If you were over-chlorinating by 1 ppm on a 15,000-gallon pool, that is about 0.125 pounds of available chlorine per day, which is small per day but adds up over a 7-month season. The real savings come from preventing a green pool or a drain-and-refill, which on 15,000 gallons costs $82.50 in water alone." },
+    { "type": "callout", "variant": "benchmark", "title": "Spec snapshot", "text": "Floating reagent hub, 3x daily tests of free chlorine, pH, and alkalinity, rechargeable power plus hub, best use is automated sanitizer tracking." },
+    { "type": "p", "text": "Buy it if you want three data points a day and are willing to manage reagents and stabilizer on your own. Skip it if you want CYA and hardness automated or you prefer a no-consumables approach." },
+    { "type": "cta", "text": "See what a hose fill versus a 6,500-gallon truck load costs for your pool in the Garden Hose vs. Water Truck Calculator before you start monitoring." }
+  ],
+  "faqs": [
+    { "q": "Does Sutro replace a FAS-DPD kit?", "a": "No. It tests free chlorine, pH, and alkalinity three times a day, but not CYA, hardness, or combined chlorine. A Taylor K-2006C drop kit covers those and gives 0.2 or 0.5 ppm free chlorine resolution." },
+    { "q": "How much stabilizer does a fresh 15,000-gallon pool need?", "a": "About 5 pounds raises CYA by 40 ppm in 15,000 gallons, because each ppm is 0.125 pounds at that volume. Add it after the fill, then verify by test before relying on chlorine numbers." },
+    { "q": "What if I fill the pool from a well?", "a": "At about 9 GPM with a 45-minute run and 25-minute rest cycle, 15,000 gallons takes about 27.8 hours and roughly $3.75 of electricity at 1.45 kWh per 1,000 gallons. Screen well water for iron and copper before shocking, because metals will skew readings and stain surfaces." },
+    { "q": "Is a truck fill compatible with an early monitor setup?", "a": "Yes, but wait for filtration to clear sediment first. A 15,000-gallon pool needs about 2.3 truck loads of 6,500 gallons, and each load takes about 45 minutes to unload." }
+  ],
+  "amazonProductIds": ["sutro-smart-water-monitor", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-smart-monitor-review-for-pool-startups/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

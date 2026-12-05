@@ -1,0 +1,75 @@
+{
+  "slug": "taylor-k2006c-vs-taylor-k2006-which-size-to-buy",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k2006c-vs-taylor-k2006-which-size-to-buy/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k2006c vs k2006 size difference",
+  "title": "Taylor K-2006C vs. K-2006: Why 2 oz Bottles Pay Off on Startups",
+  "seoTitle": "Taylor K-2006C vs K-2006: 2 oz vs 0.75 oz Reagents for Pool Startups",
+  "metaDescription": "Taylor K-2006C vs K-2006 size difference: 2 oz vs 0.75 oz reagents, test counts on a 15,000-gal startup, and fill math. Plan with our calculator.",
+  "excerpt": "Both kits use the same FAS-DPD chemistry. The difference is bottle size, and on a fresh-fill startup that difference decides whether you run out of reagent in week three.",
+  "quickAnswer": "The Taylor K-2006C ships 2 oz reagent bottles and the K-2006 ships 0.75 oz bottles with the same FAS-DPD drop titration and 0.2 ppm resolution. That is about 2.7 times the reagent volume, which matters on a 15,000 to 30,000 gallon startup where you will test free chlorine two to three times per day for the first 7 to 10 days.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-by-side flat lay of two Taylor-style plastic pool test kit cases with different sized reagent bottles lined up on a teak poolside table, shiny blue backyard swimming pool and a coiled green garden hose softly blurred behind, warm afternoon sun, 45 degree camera angle, no text, no words, no logos, no watermarks",
+    "alt": "Two pool water test kit cases with large and small reagent bottles side by side on a poolside table near a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Same chemistry, different bottles" },
+    { "type": "p", "text": "The K-2006C and the K-2006 are both complete FAS-DPD drop-titration kits. They measure free chlorine, combined chlorine, pH, total alkalinity, calcium hardness, and cyanuric acid. The method is identical: add DPD to the sample, titrate with FAS drops until the pink disappears, and count drops. The spec difference is reagent size. The K-2006C uses 2 oz bottles and the K-2006 uses 0.75 oz bottles." },
+    { "type": "p", "text": "That is 2.67 times the liquid. For a drop-count test, volume is the whole story, because each titration burns a fixed number of drops. A kit is not worn out when the bottle looks half empty but when the FAS titrant runs dry mid-SLAM at 11 p.m." },
+    { "type": "h2", "text": "How many tests does a startup actually use?" },
+    { "type": "p", "text": "A fresh fill is the highest-testing period in the life of a pool. You are tracking chlorine as it stabilizes, pH while plaster cures or fresh water equilibrates, alkalinity after adjustments, and CYA after the first stabilizer dose. A 15,000-gallon fill at 8.5 GPM takes about 29.4 hours, so you will often test at fill start, at 50%, at completion, and several more times over the next week." },
+    { "type": "table", "caption": "Estimated first 14 days of testing on a 15,000-gallon fresh fill", "headers": ["Parameter", "Tests in 14 days", "Why"], "rows": [
+      ["Free chlorine", "25 to 35", "Daily or twice daily while dialing in dose"],
+      ["pH", "20 to 30", "Frequent adjustment after acid or soda ash"],
+      ["Total alkalinity", "6 to 10", "Adjust once, verify after circulation"],
+      ["Calcium hardness", "3 to 5", "Soft fill water may need calcium"],
+      ["CYA", "3 to 5", "Initial dose and one verification"]
+    ] },
+    { "type": "p", "text": "Chlorine and pH use drops from the most heavily consumed reagents. That is where the smaller bottles run low first. Owners who run the 0.75 oz kit through a 14-day startup commonly need a refill before the first month ends. The 2 oz bottles usually carry through the season with only a CYA or acid-demand refill." },
+    { "type": "callout", "variant": "benchmark", "title": "Fill size sets the testing load", "text": "A 30,000-gallon pool takes about 58.8 hours at 8.5 GPM and runs through chemistry twice as many gallons per test cycle. On a dual-spigot 20.0 GPM setup, the fill drops to about 25 hours but you must test as soon as the water reaches the skimmer, so the testing burst is compressed rather than reduced." },
+    { "type": "h2", "text": "Cost of water versus cost of guessing" },
+    { "type": "p", "text": "A 15,000-gallon fill at $5.50 per 1,000 gallons is $82.50 in water. A single 9,000-gallon partial drain from a bad stabilizer decision is another $49.50. If a pool owner runs out of reagent and treats by guess, one mistaken 5,000-gallon drain at the same rate is $27.50 plus another 9.8 hours of hose time. Bigger reagent bottles reduce the odds of testing less often than needed." },
+    { "type": "table", "caption": "Kit comparison by verified specifications", "headers": ["Spec", "K-2006C", "K-2006", "K-2005"], "rows": [
+      ["Method", "FAS-DPD drop titration", "FAS-DPD drop titration", "DPD color comparator"],
+      ["Reagent bottle", "2 oz", "0.75 oz", "0.75 oz"],
+      ["Chlorine resolution", "0.2 or 0.5 ppm", "0.2 ppm", "Color step"],
+      ["Best startup size", "Over 20,000 gal", "10,000 to 18,000 gal", "Spa and bromine"],
+      ["Salt kit pairing", "Taylor K-1766 titration", "Taylor K-1766 titration", "Taylor K-1766 titration"]
+    ] },
+    { "type": "h2", "text": "Which size to buy" },
+    { "type": "ul", "items": [
+      "Buy the K-2006C if your pool is over 20,000 gallons, you plan to test twice daily during startup, or you expect to SLAM at any point in the first season.",
+      "Buy the K-2006 if your pool is 10,000 to 18,000 gallons, already running steady, and you test once or twice weekly.",
+      "Buy the K-2005 if you prefer a color comparator and run a bromine spa.",
+      "Add the K-1766 salt kit if you are converting to a salt cell after startup."
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Stretch reagent life", "text": "Store kits indoors at 60 to 80°F, close caps immediately, and rinse the sample cell between tests. Heat shortens DPD reagent life more than the number of tests does. A kit left in a 120°F car or shed can give pale or fading endpoints." },
+    { "type": "h2", "text": "A startup testing routine that uses reagent wisely" },
+    { "type": "steps", "items": [
+      { "name": "Test the source water", "text": "Before filling, test hose water for chlorine or chloramine residual, pH, TA, and CH. Utility water with 2 to 4 ppm chloramine will read as chlorine." },
+      { "name": "Treat at 100% fill, not before", "text": "Add stabilizer and start dosing when water covers the skimmer. Earlier tests read only the shallow end and are not representative." },
+      { "name": "Test chlorine every 12 hours", "text": "Use the 0.2 ppm resolution to see actual daily loss. Adjust the next dose, not the current one." },
+      { "name": "Cut back after day 7", "text": "Once FC loss is predictable, drop to every 24 to 48 hours to save reagent." }
+    ] },
+    { "type": "cta", "text": "Estimate your fill volume and hours in the Pool Volume & Fill Cost Calculator, then use the number of fill days to plan how many tests the startup will need." }
+  ],
+  "faqs": [
+    { "q": "Is the K-2006C more accurate than the K-2006?", "a": "No. The titration chemistry and resolution are the same, with 0.2 ppm available on both. The C version simply contains larger 2 oz reagent bottles, so it runs out later." },
+    { "q": "How big a pool justifies the 2 oz bottles?", "a": "Above roughly 20,000 gallons, or any pool where you expect SLAM, daily tests, or salt conversion in year one. A 20,000-gallon fill takes about 39 hours at 8.5 GPM, and the startup week is test-intensive." },
+    { "q": "Do I need the salt kit with either one?", "a": "Only if you have or plan a salt chlorine generator. The Taylor K-1766 is a separate silver nitrate titration kit that reads in 200 ppm steps, so neither K-2006 version measures salt." },
+    { "q": "Does well water affect which kit to buy?", "a": "Well water adds testing needs such as iron and hardness variation, but the K-2006 family covers calcium hardness and CYA. With a 9.0 GPM well average and a 45 minute run, 25 minute rest cycle, fill days stretch, so more reagent is spent between fills." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006-vs-taylor-k2005-fas-dpd-vs-dpd/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-vs-lamotte-colorq-2x-pro-7/",
+    "/pool-water-test-kits-and-digital-testers/phosphate-test-kit-taylor-review-for-pool-startups/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

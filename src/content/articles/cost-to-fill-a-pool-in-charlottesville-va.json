@@ -1,0 +1,178 @@
+{
+  "slug": "cost-to-fill-a-pool-in-charlottesville-va",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-charlottesville-va/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in charlottesville va",
+  "title": "Cost to Fill a Pool in Charlottesville, VA: Water & Sewer Rates",
+  "seoTitle": "Charlottesville, VA Pool Fill Cost: $107.25–$330 Rate Breakdown",
+  "metaDescription": "Charlottesville, VA pool fill cost runs $107.25–$247.50 for 15,000 gal ($7.15 water + $9.35 sewer per 1k gal) and 29.4 hrs at 8.5 GPM. Compare truck vs. hose.",
+  "excerpt": "Filling a swimming pool in Charlottesville, VA costs $107.25 to $330.00 depending on pool capacity and whether Charlottesville Utilities approves a summer pool-fill sewer adjustment. This guide covers CCF billing math, hose GPM fill speeds, bulk water truck breakeven analysis, and Mid-Atlantic evaporation control.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Charlottesville, VA costs $107.25 with a sewer adjustment ($7.15 per 1,000 gallons for water) or $247.50 at the combined water-and-sewer rate of $16.50 per 1,000 gallons. A 20,000-gallon pool totals $143.00 water-only or $330.00 with sewer included, taking 29.4 to 39.2 hours on a 5/8-inch hose at 8.5 GPM.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential backyard in Charlottesville Virginia in early summer, a classic rectangular inground swimming pool with brick coping filling from a garden hose connected to a brass flow meter, mature oak and dogwood trees in the background, warm morning sunlight, wide angle, zero text or logos",
+    "alt": "Brick-coped backyard swimming pool in Charlottesville, VA filling from a metered garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charlottesville Water and Sewer Rates for Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Charlottesville Utilities meters residential water and wastewater in CCF (748.052 US gallons). Converted to a 1,000-gallon benchmark, potable water averages $7.15 per 1,000 gallons, while wastewater/sewer charges run $9.35 per 1,000 gallons—creating a combined rate of $16.50 per 1,000 gallons."
+    },
+    {
+      "type": "p",
+      "text": "Because the combined rate exceeds $16.00 per 1,000 gallons, securing a summer pool-fill sewer adjustment is critical. A 15,000-gallon pool (20.05 CCF) drops from $247.50 down to $107.25 when sewer charges are credited—a $140.25 savings. A 20,000-gallon pool (26.74 CCF) drops from $330.00 to $143.00, saving $187.00."
+    },
+    {
+      "type": "table",
+      "caption": "Charlottesville, VA Pool Fill Cost by Volume and Sewer Adjustment Status",
+      "headers": [
+        "Pool Size (US Gal)",
+        "CCF Equivalent",
+        "Water Only ($7.15/1k gal)",
+        "Combined Water + Sewer ($16.50/1k gal)",
+        "5/8\" Hose Time (8.5 GPM)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Compact / Above-Ground)",
+          "13.37 CCF",
+          "$71.50",
+          "$165.00",
+          "19.6 hours"
+        ],
+        [
+          "15,000 gal (Standard Inground)",
+          "20.05 CCF",
+          "$107.25",
+          "$247.50",
+          "29.4 hours"
+        ],
+        [
+          "20,000 gal (Large Rectangular)",
+          "26.74 CCF",
+          "$143.00",
+          "$330.00",
+          "39.2 hours"
+        ],
+        [
+          "25,000 gal (Deep-End Family Pool)",
+          "33.42 CCF",
+          "$178.75",
+          "$412.50",
+          "49.0 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Charlottesville's Pool-Fill Sewer Adjustment Works"
+    },
+    {
+      "type": "p",
+      "text": "Charlottesville Utilities issues a summer pool-fill sewer adjustment for residential accounts when homeowners notify the utility and verify the volume of water that went into the pool rather than the sanitary sewer. Without that adjustment, wastewater fees account for 56.7% of your total fill bill."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Combined Rate Exceeds $16/1,000 Gal Without Sewer Credit",
+      "text": "Do not start a full drain-and-refill in Charlottesville without documenting your meter. Thread a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) onto your hose bib or use a Flume 2 Smart Home Water Monitor (0.01 gal/min sensitivity) to log exact gallons for Charlottesville Utilities."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Hydraulics and Multi-Day Fill Control"
+    },
+    {
+      "type": "p",
+      "text": "At typical Charlottesville residential pressure (45 PSI), a standard 5/8-inch garden hose delivers 8.5 GPM (510 gallons per hour), taking 29.4 hours for 15,000 gallons and 39.2 hours for 20,000 gallons. Using a 1/2-inch hose or a 100-foot run drops flow to 5.5 GPM (330 GPH), stretching a 15,000-gallon fill to 45.5 hours."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "3/4-Inch Contractor Hose (14.5 GPM): Delivers 870 gallons per hour, cutting a 15,000-gallon fill to 17.2 hours and a 20,000-gallon fill to 23.0 hours.",
+        "Dual-Spigot Fill (20.0 GPM): Running two hoses from separate supply lines finishes 15,000 gallons in 12.5 hours and 20,000 gallons in 16.7 hours.",
+        "Smart Shutoff Protection: An Orbit B-hyve XD Smart Hose Watering Timer (3/4\" GHT with Wi-Fi hub, 1 min to 24 hr cycles) prevents overnight coping overflows.",
+        "Fresh-Fill Chemistry: Test Free Chlorine, Combined Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA with a Taylor K-2006C FAS-DPD kit immediately after filling to prevent algae blooms in Virginia's humid summers."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose vs. Water Truck Delivery in Charlottesville"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water haulers in the Charlottesville and Albemarle County area average $375 per 6,500-gallon tanker load, unloading in about 45 minutes. For a 15,000-gallon pool, two full tanker loads ($750 for 13,000 gallons) plus a 2,000-gallon hose top-off ($14.30 water-only) costs $764.30—or $1,125 for three full truckloads."
+    },
+    {
+      "type": "p",
+      "text": "Municipal tap water costs $107.25 with a sewer credit ($247.50 without), saving $516 to $657 over tanker delivery. Water trucks in Albemarle County are mainly justified for rural estate properties on low-yield wells that cannot sustain a 30-hour continuous draw."
+    },
+    {
+      "type": "h2",
+      "text": "Mid-Atlantic Swim Season Evaporation and Operating Math"
+    },
+    {
+      "type": "p",
+      "text": "Charlottesville's 5.5-month swim season (roughly 24 weeks) averages 1.30 inches of weekly evaporation. On a 16-by-32-foot pool (512 square feet, 319 gallons per inch), weekly water loss equals roughly 415 gallons—totaling about 9,960 gallons across the season."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Estimate seasonal makeup water",
+          "text": "Replacing 9,960 gallons at $7.15 per 1,000 gallons costs $71.21 per season water-only, or $164.34 if sewer charges apply."
+        },
+        {
+          "name": "Cut evaporation 78% with a solar cover",
+          "text": "A solar blanket trims seasonal makeup water to roughly 2,191 gallons ($15.67 water-only), saving $55.54 in water while extending spring and fall swim comfort."
+        },
+        {
+          "name": "Upgrade to a variable-speed pump",
+          "text": "Dropping pump consumption from 420 kWh/month (single-speed) to 135 kWh/month (variable-speed) saves $48.45/month at $0.17/kWh—or $266.48 over a 5.5-month season."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Charlottesville hose fill costs against local bulk water truck quotes in our Garden Hose vs. Water Truck Calculator, or size your pool in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Charlottesville, VA?",
+      "a": "Filling a 15,000-gallon pool (20.05 CCF) in Charlottesville costs $107.25 for water alone at $7.15 per 1,000 gallons. Without a sewer adjustment, the combined water-and-sewer rate ($16.50/1,000 gal) brings the total to $247.50."
+    },
+    {
+      "q": "Does Charlottesville Utilities give a sewer credit for filling a pool?",
+      "a": "Yes. Charlottesville Utilities issues a summer pool-fill sewer adjustment when homeowners provide utility notice and meter documentation, saving $140.25 on a 15,000-gallon fill and $187.00 on a 20,000-gallon fill."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool in Charlottesville?",
+      "a": "At 8.5 GPM on a standard 5/8-inch garden hose, a 20,000-gallon pool takes 39.2 hours. Using a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 23.0 hours, and dual spigots at 20.0 GPM finish in 16.7 hours."
+    },
+    {
+      "q": "Should I use a water delivery truck in Charlottesville, VA?",
+      "a": "Only if you are on a low-recovery private well in Albemarle County. At $375 per 6,500-gallon load, two loads plus a hose top-off for a 15,000-gallon pool cost over $764—more than $516 higher than city water even without a sewer credit."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-ann-arbor-mi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-phoenix-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-george-ut/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

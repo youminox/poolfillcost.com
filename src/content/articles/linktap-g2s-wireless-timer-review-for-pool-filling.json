@@ -1,0 +1,165 @@
+{
+  "slug": "linktap-g2s-wireless-timer-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/linktap-g2s-wireless-timer-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "linktap g2s wireless water timer with built-in flow meter pool review",
+  "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter: Pool Filling Review",
+  "seoTitle": "LinkTap G2S Wireless Flow-Meter Timer Review for Pool Filling",
+  "metaDescription": "LinkTap G2S review: built-in flow meter, exact-gallon auto-shutoff, and offline Zigbee failsafes at 8.5-14.5 GPM. Run our seasonal pool calculator.",
+  "excerpt": "A technical evaluation of the LinkTap G2S Wireless Water Timer with Built-In Flow Meter for US residential pool owners who want exact-gallon auto-shutoff instead of guesswork minute timers. Learn how its Zigbee gateway, volume cutoff, and fault alerts protect against overflows and burst hoses.",
+  "quickAnswer": "The LinkTap G2S Wireless Water Timer with Built-In Flow Meter is one of the most accurate hose-end valves for pool filling because it closes automatically at an exact target gallon count—not just elapsed minutes. Whether your outdoor spigot flows at 5.5 GPM on a long 100-foot hose or 14.5 GPM on a 3/4-inch contractor hose, the G2S measures real-time volume and logs exact CCF (748.052 gallons) equivalents for utility tracking.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a compact dark wireless water timer with an inline flow sensor attached to a residential brass outdoor hose bibb, connected to a coiled blue pool fill hose next to a sunlit patio and shimmering swimming pool edge, crisp natural daylight, zero text or logos or watermarks",
+    "alt": "Wireless water timer with built-in flow sensor connected to a brass spigot and pool fill hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Exact-Gallon Cutoff Beats Time-Only Pool Timers"
+    },
+    {
+      "type": "p",
+      "text": "Standard hose timers rely on a simple clock: you guess your hose runs at 8.5 GPM and program 120 minutes to add 1,020 gallons. In reality, residential water pressure swings whenever a dishwasher starts, a neighbor waters their lawn, or municipal demand peaks at 6:00 PM. A drop from 8.5 GPM to 6.0 GPM leaves your pool 300 gallons short; a pressure surge overnight can push water over the tile line."
+    },
+    {
+      "type": "p",
+      "text": "The LinkTap G2S Wireless Water Timer solves this by integrating a turbine flow meter directly inside its 3/4-inch GHT valve body. You set a volume limit—for example, 800 gallons to raise a 16x32-foot rectangular pool by 2.5 inches—and the valve shuts off the moment 800 gallons pass through, regardless of pressure fluctuations."
+    },
+    {
+      "type": "h2",
+      "text": "LinkTap G2S Hardware, Zigbee Range & Failsafe Architecture"
+    },
+    {
+      "type": "p",
+      "text": "Instead of connecting directly to weak backyard Wi-Fi, the LinkTap G2S communicates with an indoor Ethernet gateway over a proprietary Zigbee sub-GHz-style mesh that penetrates brick and stucco exterior walls far better than 2.4 GHz Wi-Fi. Even if your home internet goes offline mid-fill, the G2S stores its volume and duration failsafes locally on the timer."
+    },
+    {
+      "type": "table",
+      "caption": "LinkTap G2S Technical Capabilities for Pool Filling",
+      "headers": [
+        "Feature / Benchmark",
+        "LinkTap G2S Specification",
+        "Pool Owner Advantage"
+      ],
+      "rows": [
+        [
+          "Connection & Power",
+          "3/4\" GHT + Zigbee Gateway (AA)",
+          "Strong wall penetration to distant pool equipment pads"
+        ],
+        [
+          "Shutoff Modes",
+          "Exact Volume (gal) & Time Cutoff",
+          "Stops at target gallons even if house PSI fluctuates"
+        ],
+        [
+          "Anomaly Detection",
+          "High-flow, zero-flow, & valve-stuck alerts",
+          "Detects popped hose couplings or shut-off failures"
+        ],
+        [
+          "5/8\" Hose Fill (8.5 GPM)",
+          "510 GPH (0.68 CCF/hr)",
+          "1,500-gal top-off completes in ~2 hr 56 min"
+        ],
+        [
+          "3/4\" Hose Fill (14.5 GPM)",
+          "870 GPH (1.16 CCF/hr)",
+          "1,500-gal top-off completes in ~1 hr 43 min"
+        ],
+        [
+          "Well Pump Cycling",
+          "45 min run / 25 min rest compatible",
+          "Tracks cumulative gallons pumped per rest cycle"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Using Flow Data for Water Bills, Sewer Credits & Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "Knowing the exact gallon count entering your pool pays off in three practical ways. First, it lets you reconcile your pool usage directly against municipal CCF (748.052 gallons) or 1,000-gallon billing tiers—especially useful if your city bills steep Tier 3 conservation rates during summer. Second, if you run a 15,000-gallon pool on a private well at $0.25 per 1,000 gallons ($0.17/kWh, 1.45 kWh/1,000 gal), you can log exact cumulative gallons across 45-minute pump cycles."
+    },
+    {
+      "type": "p",
+      "text": "Third, exact fill volume simplifies post-fill water chemistry. Adding 2,000 gallons of municipal tap water dilutes cyanuric acid (CYA) and calcium hardness proportionally. With logged G2S gallon totals, you know exactly how much stabilizer or liquid chlorine to dose after verifying levels with a Taylor FAS-DPD test kit, keeping your $68/month DIY chemical budget predictable."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair the Gateway Inside Near an Ethernet Port",
+          "text": "Connect the LinkTap Gateway to your router and mount the G2S on a 3/4-inch GHT spigot fitted with a vacuum breaker."
+        },
+        {
+          "name": "Set Both a Gallon Cap and a Backup Time Cap",
+          "text": "Program your target volume (e.g., 1,200 gallons) and set a slightly longer backup time limit (e.g., 3 hours) as a secondary overflow failsafe."
+        },
+        {
+          "name": "Enable Flow-Fault Push Notifications",
+          "text": "Turn on zero-flow alerts (catches a closed spigot or kinked hose) and sudden high-flow alerts (catches a blown hose fitting before it floods your yard)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Seasonal Evaporation & Solar Cover Savings",
+      "text": "In warm US climates, an uncovered 16x32-foot pool can lose 600 to 900 gallons per week to evaporation. Using a solar cover cuts evaporation by 78%, dropping weekly G2S top-offs to roughly 130–200 gallons and saving thousands of gallons—and chemical rebalancing—each season."
+    },
+    {
+      "type": "h2",
+      "text": "LinkTap G2S vs. Multi-Zone & Time-Only Competitors"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "LinkTap G2S vs. Orbit B-hyve XD: The G2S wins on exact-gallon shutoff and flow-fault alerts, while the B-hyve XD offers a simpler Wi-Fi hub setup without Ethernet cabling.",
+        "LinkTap G2S vs. LinkTap Q1 4-Zone: Choose the G2S for a single dedicated pool spigot; choose the Q1 if you need four independent flow-monitored outlets for a pool, spa, and garden beds.",
+        "LinkTap G2S vs. Orbit B-hyve 2-Zone: The B-hyve 2-Zone splits one spigot into two timed outlets, whereas the G2S focuses on high-precision single-line volume control."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your annual makeup water, pump electricity, and chemical costs in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How accurate is the LinkTap G2S built-in flow meter for pool filling?",
+      "a": "Inline residential turbine meters typically measure within +/- 5% across standard 5 to 15 GPM garden hose flow rates. That accuracy is far tighter than time-only estimates when household water pressure fluctuates."
+    },
+    {
+      "q": "Does the LinkTap G2S work without Wi-Fi or internet after programming?",
+      "a": "Yes. Schedules and volume cutoffs are stored locally in the G2S valve memory. Even if your router loses internet, the timer will still shut off at the programmed gallon or time limit."
+    },
+    {
+      "q": "Can I use the LinkTap G2S to monitor a 20,000-gallon full pool refill?",
+      "a": "Yes, though you should run multi-hour fills in monitored stages or compare total hose hours (roughly 39 hours at 8.5 GPM or 23 hours at 14.5 GPM) against ordering three 6,500-gallon bulk water truck loads ($295–$525 per load, 45 minutes per unload)."
+    },
+    {
+      "q": "Will the G2S protect my private well pump from running dry?",
+      "a": "While the G2S cannot sense borehole water depth, its scheduled cycling and zero-flow/low-flow alerts notify you if well pressure collapses, and you can program 45-minute run windows with 25-minute rest intervals."
+    }
+  ],
+  "amazonProductIds": [
+    "linktap-g2s-wireless-timer",
+    "orbit-bhyve-xd-smart-timer",
+    "orbit-bhyve-2zone-timer",
+    "linktap-q1-4zone-smart-timer"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-smart-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rachio-smart-hose-timer-kit-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-timer-review-for-pool-filling/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

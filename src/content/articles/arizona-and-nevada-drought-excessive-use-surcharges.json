@@ -1,0 +1,181 @@
+{
+  "slug": "arizona-and-nevada-drought-excessive-use-surcharges",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/arizona-and-nevada-drought-excessive-use-surcharges/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "las vegas phoenix drought surcharge pool fill",
+  "title": "Las Vegas & Phoenix Drought Surcharges on High-Volume Pool Fills",
+  "seoTitle": "Las Vegas & Phoenix Drought Surcharges on Pool Fills",
+  "metaDescription": "Las Vegas & Phoenix drought surcharges: see SNWA Tier 4 & Phoenix summer CCF rates on 15,000-gal fills plus 8.5 GPM timing. Run our Fill Cost Calculator.",
+  "excerpt": "Compare how the Southern Nevada Water Authority (LVVWD) and City of Phoenix penalize high-volume residential pool fills with aggressive Tier 4 and summer excessive-use surcharges. Learn how to time a 15,000-gallon refill across billing cycles and protect your monthly water budget.",
+  "quickAnswer": "In Las Vegas (LVVWD), draining and refilling a 15,000-gallon pool in a single summer billing cycle can push household usage into Tier 4 and trigger the Excessive Use Charge ($9.00 per 1,000 gallons above the threshold), adding $135+ in surcharges on top of base tiered rates. In Phoenix, summer water rates (June–September) jump to $5.44+ per CCF ($7.27 per 1,000 gallons) for high-tier consumption, making split-cycle refills, solar covers (78% evaporation reduction), and metered hose shutoffs essential.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic desert backyard in Phoenix or Las Vegas at golden hour with a kidney-shaped plaster swimming pool, travertine coping, a smart Wi-Fi hose timer and brass flow meter connected to a 3/4-inch hose at the pool edge, saguaros and desert stone wall in background, zero text or watermarks.",
+    "alt": "Desert swimming pool in Phoenix or Las Vegas with a smart hose timer and brass flow meter on the deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Desert Utilities Target Single-Cycle Pool Refills"
+    },
+    {
+      "type": "p",
+      "text": "Colorado River Tier 1 and Tier 2 shortage declarations have reshaped residential water billing across Clark County, Nevada, and Maricopa County, Arizona. Rather than banning residential pool refills outright, the Las Vegas Valley Water District (LVVWD) and the City of Phoenix Water Services Department rely on steep inclining block rates and excessive-use surcharges to discourage 15,000- to 25,000-gallon consumption spikes during peak summer months."
+    },
+    {
+      "type": "p",
+      "text": "A 15,000-gallon pool holds 20.05 CCF (at 748.052 gallons per CCF). When a homeowner already uses 12,000 to 18,000 gallons per month for indoor living and desert drip irrigation, adding 15,000 gallons in one billing period instantly vaults the meter into the highest penalty block. Understanding exact tier thresholds before opening the spigot can save $100 to $250 on a single refill."
+    },
+    {
+      "type": "table",
+      "caption": "Las Vegas (LVVWD) vs. Phoenix Benchmark Costs for a 15,000-Gallon Pool Refill",
+      "headers": [
+        "Utility & Season",
+        "Billing Unit",
+        "Upper-Tier / Surcharge Rate",
+        "Estimated 15,000-Gal Fill Cost",
+        "Key Pool Rule"
+      ],
+      "rows": [
+        [
+          "Las Vegas (LVVWD) — Summer",
+          "Per 1,000 gal",
+          "Tier 4 + $9.00/1k gal Excessive Use",
+          "$185 – $245 (with surcharge)",
+          "Excessive Use Charge kicks in above 28,000 gal/mo (5/8\" meter)"
+        ],
+        [
+          "Las Vegas (LVVWD) — Winter",
+          "Per 1,000 gal",
+          "Tier 3-4 without summer peak load",
+          "$95 – $135 (threshold dependent)",
+          "Drain/refill strongly advised Nov–Feb when outdoor use is low"
+        ],
+        [
+          "Phoenix — Summer (Jun–Sep)",
+          "Per CCF (748 gal)",
+          "$5.44+ per CCF ($7.27/1k gal) + env. fees",
+          "$110 – $145 (water only)",
+          "Summer rates add ~35% vs. winter base tiers"
+        ],
+        [
+          "Phoenix — Winter (Dec–Mar)",
+          "Per CCF (748 gal)",
+          "$3.68 – $4.40 per CCF ($4.92–$5.88/1k)",
+          "$75 – $95 (water only)",
+          "Sewer rate averaging window (Jan–Mar) — avoid winter spikes!"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Las Vegas Excessive Use Charge and the 600-Square-Foot Pool Cap"
+    },
+    {
+      "type": "p",
+      "text": "Southern Nevada enforces two distinct rules that directly affect pool owners. First, new single-family residential pools in unincorporated Clark County and partner cities are capped at 600 square feet of water surface area. Second, LVVWD's Excessive Use Charge applies a $9.00 per 1,000-gallon penalty on every gallon consumed above the seasonal threshold for a standard 5/8-inch residential meter (typically 28,000 gallons per month in summer and 14,000 gallons in winter)."
+    },
+    {
+      "type": "p",
+      "text": "If your normal household and landscape usage is 16,000 gallons in July and you drain and refill a 15,000-gallon pool in that same cycle, your meter reads 31,000 gallons. You cross the 28,000-gallon line by 3,000 gallons—paying standard Tier 1–4 charges plus $27.00 in Excessive Use penalties. For a 24,000-gallon pool, that single-cycle refill pushes total usage to 40,000 gallons, adding $108.00 in Excessive Use surcharges alone."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Phoenix's Winter Sewer-Averaging Window (January–March)",
+      "text": "In Phoenix, residential wastewater charges for the entire following year are calculated from your average monthly water consumption during January, February, and March. Refilling a 15,000-gallon (20.05 CCF) pool in February can artificially inflate your sewer bill for the next 12 months unless you submit a documented pool-fill sewer adjustment or schedule your drain-and-refill in April or October."
+    },
+    {
+      "type": "h2",
+      "text": "Desert Evaporation Losses: 1.5 to 2.5 Inches Per Week"
+    },
+    {
+      "type": "p",
+      "text": "Dry desert air and 105°F+ afternoons in Phoenix and Las Vegas routinely evaporate 2 inches of pool water per week—and up to 3 inches during windy monsoon transitions. On an 18-by-36-foot rectangular pool (648 sq ft), 2 inches of weekly evaporation equals 808 gallons per week (648 x (2/12) x 7.48052), or 3,460 gallons every month."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Uncovered 648 sq ft desert pool: ~3,460 gallons/month lost to evaporation (~4.63 CCF).",
+        "With a solar cover (78% evaporation reduction): monthly loss drops to ~761 gallons, saving 2,699 gallons per month.",
+        "Leaving a 5/8-inch garden hose at 8.5 GPM running to top off 808 gallons takes 95 minutes—easy to forget without an Orbit B-hyve XD Smart Hose Timer."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Smart Refill Strategy to Avoid Tier 4 & Excessive Use Surcharges"
+    },
+    {
+      "type": "p",
+      "text": "Whether you are diluting high calcium hardness (common in Colorado River and Salt River Project water, which often starts at 250–350 ppm hardness out of the tap) or resetting cyanuric acid, you can legally minimize surcharges by splitting the refill and metering every gallon."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Your Meter Read Date First",
+          "text": "Locate the exact billing cycle close date on your LVVWD or City of Phoenix portal so you can straddle a 15,000-gallon refill across two consecutive billing periods (7,500 gallons before close, 7,500 gallons after)."
+        },
+        {
+          "name": "Drain Rapidly Only Into Approved Sanitary Cleanouts",
+          "text": "In Las Vegas and Phoenix, draining pool water into the street or storm drain is prohibited. Use a Little Giant APCP-1700 pump (~29 GPM) and a 1.5-inch x 50-ft lay-flat PVC hose connected to your home's sanitary sewer cleanout."
+        },
+        {
+          "name": "Time the Refill Using Exact Hose GPM",
+          "text": "A 5/8-inch hose at 8.5 GPM takes 29.4 hours for 15,000 gallons, whereas a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 17.2 hours. Attach a RESTMO Brass Water Flow Meter to track cumulative gallons."
+        },
+        {
+          "name": "Install an Auto-Shutoff Timer to Prevent Waste Fines",
+          "text": "Use an Orbit B-hyve XD Smart Hose Timer set to your exact calculated fill duration so water never overflows onto desert pavers and triggers an LVVWD water-waste citation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Are Bulk Water Trucks Worth It in Las Vegas or Phoenix?"
+    },
+    {
+      "type": "p",
+      "text": "A 6,500-gallon potable water truck averages $385 per load ($295 to $525) and unloads in about 45 minutes. For a 15,000-gallon pool, two full loads plus a partial load cost roughly $950 to $1,150—far more than even LVVWD's Tier 4 Excessive Use rate of $185 to $245. Water trucks in Arizona and Nevada only make financial sense when a homeowner needs rapid ballast weight on a newly plastered or fiberglass shell before utility water pressure can deliver 14.5 GPM safely."
+    },
+    {
+      "type": "cta",
+      "text": "Model your Las Vegas or Phoenix pool's exact gallonage, compare 8.5 GPM vs. 14.5 GPM fill times, and estimate tiered water charges in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Las Vegas charge the $9.00/1,000 gal Excessive Use fee if I have a leak or pool repair?",
+      "a": "LVVWD offers a one-time adjustment or variance review for documented plumbing leaks, and certain new-pool plaster fills may qualify for temporary tier relief if pre-registered, but routine drain-and-refills for high calcium or CYA are generally subject to normal Tier 4 and Excessive Use thresholds."
+    },
+    {
+      "q": "What is the best month to drain and refill a pool in Phoenix?",
+      "a": "April or October are ideal in Phoenix. Temperatures are mild enough (75°F–88°F) to prevent plaster from drying or cracking during a 17-to-29-hour refill, you avoid June–September peak summer rates ($5.44+/CCF), and you stay outside the January–March sewer-averaging window."
+    },
+    {
+      "q": "How long does it take to refill a 15,000-gallon desert pool with two hoses?",
+      "a": "Using dual spigots with two hoses combined (~20.0 GPM total flow) cuts a 15,000-gallon refill to 12.5 hours, compared to 29.4 hours on a single 5/8-inch hose at 8.5 GPM. Always confirm your home's pressure-reducing valve (PRV) can sustain dual-hose flow without starving indoor fixtures."
+    },
+    {
+      "q": "Does LVVWD allow saltwater pool draining into the street?",
+      "a": "No. Clark County and Las Vegas municipal codes prohibit discharging chlorinated or saltwater pool water into streets or storm drains. You must route discharge water through a 1.5-inch drain hose into your property's sanitary sewer cleanout at a controlled rate."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/texas-stage-2-watering-restrictions-pool-exemptions/",
+    "/utility-sewer-credits-and-drought-rules/florida-water-management-district-pool-fill-rules/",
+    "/utility-sewer-credits-and-drought-rules/california-stage-2-and-stage-3-drought-pool-fill-rules/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

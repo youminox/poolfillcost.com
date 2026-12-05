@@ -1,0 +1,291 @@
+{
+  "slug": "cost-to-fill-a-pool-in-miami-fl",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-miami-fl/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in miami fl",
+  "title": "Cost to Fill a Pool in Miami, FL: Water & Sewer Rates",
+  "seoTitle": "Miami, FL Pool Fill Cost: WASD CCF Rates & Sewer Credit",
+  "metaDescription": "Miami, FL pool fills run $89.25–$215.25 for 15k gal ($5.95 water, $8.40 sewer/1,000 gal via CCF). See the 60-day WASD credit rule & pool calculator.",
+  "excerpt": "Filling a residential pool in Miami, Florida costs $89.25 to $215.25 for 15,000 gallons depending on whether you claim Miami-Dade WASD's annual pool-fill sewer adjustment within 60 days. Understand CCF (748-gallon) billing, high sewer rates, water-table caution, hose GPM times, and tanker delivery costs.",
+  "quickAnswer": "In Miami, FL, filling a 15,000-gallon pool (20.05 CCF) costs $89.25 for water alone ($5.95 per 1,000 gal, or $4.45 per CCF) versus $215.25 if sewer ($8.40 per 1,000 gal, or $6.28 per CCF) is not credited. A 20,000-gallon pool (26.74 CCF) costs $119.00 water-only or $287.00 combined. Claiming Miami-Dade WASD's 60-day sewer adjustment saves $126.00 to $168.00.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Miami Florida tropical backyard with a turquoise rectangular swimming pool, coral stone deck, royal palms and lush green foliage, and a 3/4-inch garden hose fitted with a brass digital flow meter on a stucco exterior wall spigot filling the pool under bright South Florida sun, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Miami Florida tropical backyard pool with coral stone deck filling via hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Miami-Dade WASD CCF Billing and Pool Fill Rates"
+    },
+    {
+      "type": "p",
+      "text": "Miami-Dade Water and Sewer Department (WASD) meters residential accounts in **CCF (hundred cubic feet)**, where **1 CCF equals 748.052 gallons**. Converting your pool dimensions into both US gallons and CCF units is essential before starting a fill in South Florida."
+    },
+    {
+      "type": "p",
+      "text": "Under Miami rate benchmarks, residential water averages **$5.95 per 1,000 gallons** (**$4.45 per CCF**), while residential wastewater averages **$8.40 per 1,000 gallons** (**$6.28 per CCF**), totaling **$14.35 per 1,000 gallons** (**$10.73 per CCF**) combined. Compute rectangular basins as Length x Width x Average Depth x **7.48052**, kidney shells with **6.73247**, and round spas with **5.87519**. A standard 15x30 ft Miami pool averaging 4.5 feet deep holds **15,148 gallons** (20.25 CCF)."
+    },
+    {
+      "type": "table",
+      "caption": "Miami, FL Pool Fill Cost by Volume & CCF ($5.95 Water / $8.40 Sewer per 1,000 Gal)",
+      "headers": [
+        "Pool Volume",
+        "Billed CCF (748 gal/CCF)",
+        "Water Cost ($4.45/CCF)",
+        "Sewer Portion ($6.28/CCF)",
+        "Combined Water + Sewer"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Compact Courtyard)",
+          "13.37 CCF",
+          "$59.50",
+          "$84.00",
+          "$143.50"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "20.05 CCF",
+          "$89.25",
+          "$126.00",
+          "$215.25"
+        ],
+        [
+          "20,000 gal (Large Tropical Pool)",
+          "26.74 CCF",
+          "$119.00",
+          "$168.00",
+          "$287.00"
+        ],
+        [
+          "25,000 gal (Deep-End Estate)",
+          "33.42 CCF",
+          "$148.75",
+          "$210.00",
+          "$358.75"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Miami-Dade WASD 60-Day Pool-Fill Sewer Adjustment Rule",
+      "text": "**Miami-Dade WASD offers an annual pool-fill sewer adjustment if requested within 60 days** of the fill. Because Miami's sewer rate (**$8.40/1,000 gal**) is **41% higher than its water rate ($5.95/1,000 gal)**, failing to request the credit turns an **$89.25** fill into a **$215.25** bill for 15,000 gallons. Always log your meter reading with a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`) or **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`) and file within 60 days."
+    },
+    {
+      "type": "h2",
+      "text": "High Water Table Warning and South Florida Drain Caution"
+    },
+    {
+      "type": "p",
+      "text": "Before draining a Miami pool for resurfacing or high-CYA dilution, verify local groundwater levels. Across Miami-Dade and Broward corridors, porous oolitic limestone sits only feet above a shallow water table—especially during summer rainy season or king tides. Emptying an inground concrete or fiberglass shell without opening hydrostatic relief valves and running wellpoints can float the entire structure out of the ground."
+    },
+    {
+      "type": "p",
+      "text": "When performing partial water exchanges (drain-and-fill simultaneously via opposite ends, or lowering 12 to 18 inches at a time), track exact replacement gallons carefully so your WASD adjustment documentation matches billed CCF consumption."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Sewer Rate Exceeds Water Rate—Never Skip the Credit",
+      "text": "On a 20,000-gallon Miami fill, uncredited sewer charges add **$168.00** to your bill versus **$119.00** for the water itself. Also guard against skimmer overflows with an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`) so wasted gallons never hit your WASD meter."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Flow Rates, Fill Duration, and Irrigation Well Cost"
+    },
+    {
+      "type": "p",
+      "text": "Fresh diamond-brite and pebble finishes popular across South Florida need rapid continuous fills to cure evenly under humid tropical heat. A 1/2-inch hose at **5.5 GPM** takes **45.5 hours** for 15,000 gallons, while a 3/4-inch high-flow contractor hose (**14.5 GPM**) finishes in **17.2 hours** and dual spigots (**20.0 GPM**) complete the fill in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Miami Fill Time by Hose Flow Rate & Private Well Duty Cycle",
+      "headers": [
+        "Supply Configuration",
+        "Flow Rate (GPM)",
+        "15,000-Gal Duration",
+        "20,000-Gal Duration",
+        "South Florida Notes"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "45.5 hours (1.89 days)",
+          "60.6 hours (2.53 days)",
+          "Too slow for curing fresh Diamond Brite"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hours (1.23 days)",
+          "39.2 hours (1.63 days)",
+          "Standard residential spigot speed"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hours (0.72 days)",
+          "23.0 hours (0.96 days)",
+          "Finishes 20k pool inside one day"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "12.5 hours (0.52 days)",
+          "16.7 hours (0.69 days)",
+          "Fastest tap fill for plaster crews"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg",
+          "27.8 hours ($3.75 power)",
+          "37.0 hours ($5.00 power)",
+          "1.45 kWh/1,000 gal ($0.25/1k at $0.17/kWh)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Although shallow Biscayne Aquifer irrigation wells pump electricity at just **$0.25 per 1,000 gallons** (**$3.75** for 15,000 gallons at **$0.17/kWh** with a **45-minute run / 25-minute recovery rest cycle**), South Florida well water frequently contains heavy dissolved iron and tannins that stain white plaster orange on contact—making municipal WASD tap water strongly preferable for pool fills."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose vs. Bulk Water Tanker Delivery in Miami"
+    },
+    {
+      "type": "p",
+      "text": "South Florida bulk potable water trucks average **$375 per 6,500-gallon tanker load**, unloading in **45 minutes**. Three loads for a 15,000-gallon pool cost **$1,125**, and four loads for a 20,000-gallon pool reach **$1,500**—making municipal WASD hose water (with the 60-day sewer credit) **more than 12x cheaper**."
+    },
+    {
+      "type": "table",
+      "caption": "Miami Garden Hose vs. 6,500-Gallon Water Truck & Hybrid Cost",
+      "headers": [
+        "Fill Method",
+        "15,000-Gal Cost",
+        "20,000-Gal Cost",
+        "Elapsed Time (15k / 20k)",
+        "Practical Use Case"
+      ],
+      "rows": [
+        [
+          "WASD Hose (With 60-Day Sewer Credit)",
+          "$89.25",
+          "$119.00",
+          "29.4 hr / 39.2 hr (8.5 GPM)",
+          "Lowest-cost residential fill"
+        ],
+        [
+          "WASD Hose (Uncredited Water + Sewer)",
+          "$215.25",
+          "$287.00",
+          "17.2 hr / 23.0 hr (14.5 GPM)",
+          "If 60-day credit window is missed"
+        ],
+        [
+          "Hybrid (1 Truck Load + Hose)",
+          "$425.57 (credit) / $496.98 (comb)",
+          "$455.32 (credit) / $568.73 (comb)",
+          "17.4 hr / 27.2 hr (8.5 GPM)",
+          "Rapid ballast against high water table"
+        ],
+        [
+          "Full Bulk Tanker (6,500 gal/load)",
+          "$1,125.00 (3 loads)",
+          "$1,500.00 (4 loads)",
+          "2.3 hr / 3.0 hr unload",
+          "Commercial speed or zero tap access"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Year-Round Evaporation, Hurricane Dilution, and Startup Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "With an **11.5-month Miami swim season**, higher tropical humidity softens weekly evaporation slightly to **1.70 inches per week**, yet the near-year-round calendar compounds total loss. On a 450-square-foot (15x30 ft) pool, that equals **477 gallons weekly**, **2,065 gallons monthly** (**$12.29** water-only or **$29.63** combined), and **23,752 gallons per season**. Using a solar cover trims evaporation by **78%**, saving **18,527 gallons annually** (**$110.24** water-only or **$265.86** combined)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Startup chemical baseline:** Plan roughly **$145** on a fresh 15,000-gallon fill for CYA stabilizer, liquid chlorine, acid, and calcium balance.",
+        "**Monthly maintenance averages:** DIY chlorine runs **$68/month**, amortized salt cells average **$48/month**, and weekly pro service averages **$215/month**.",
+        "**Year-round pump power savings:** Because Miami filtration runs 11.5 months a year, swapping a single-speed pump (**420 kWh/month**, ~$71.40) for a variable-speed pump (**135 kWh/month**, ~$22.95) saves roughly **$557 per year** at $0.17/kWh.",
+        "**Biscayne tap water testing:** Municipal WASD water uses chloramines and starts with elevated alkalinity; measure Free Chlorine, Combined Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Miami Pool Fill & WASD Credit Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check water-table safety before draining",
+          "text": "Consult a licensed South Florida pool contractor on hydrostatic relief valves or partial exchange techniques before emptying any inground shell."
+        },
+        {
+          "name": "Convert your pool volume into CCF and record baseline meter numbers",
+          "text": "Divide gallons by 748.052 to track exact CCF usage and attach a 3/4-inch GHT brass flow meter to document fill gallons separately from household usage."
+        },
+        {
+          "name": "Fill rapidly via 3/4-inch contractor hose with auto-shutoff",
+          "text": "Use a 14.5 GPM hose and smart timer so a 15,000-gallon fill finishes in ~17.2 hours without risking an overflow."
+        },
+        {
+          "name": "File your Miami-Dade WASD pool-fill sewer adjustment within 60 days",
+          "text": "Submit your fill dates, meter readings, and pool documentation to WASD within the 60-day deadline to recover the $8.40/1,000-gallon wastewater charge."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Avoid Using Shallow Florida Well Water on Plaster",
+      "text": "While an irrigation well saves $85+ in metered city water, South Florida groundwater iron can stain new Diamond Brite plaster within hours. Always stick to municipal WASD tap water (plus the 60-day sewer credit) for initial fills and full refills."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact Miami CCF units, 60-day WASD sewer savings, and hose fill times in our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), compare bulk tankers in the [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/), or estimate 11.5-month pump and evaporation costs in the [Seasonal Pool Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Miami, FL?",
+      "a": "At Miami's benchmark rate of $5.95 per 1,000 gallons ($4.45 per CCF) for water and $8.40 per 1,000 gallons ($6.28 per CCF) for sewer, a 15,000-gallon pool (20.05 CCF) costs $89.25 for water alone or $215.25 combined if you miss the wastewater adjustment."
+    },
+    {
+      "q": "How does the Miami-Dade WASD pool-fill sewer credit work?",
+      "a": "Miami-Dade Water and Sewer Department offers an annual pool-fill sewer adjustment if requested within 60 days of filling your pool. Documenting your exact gallons saves $126.00 on a 15,000-gallon fill or $168.00 on a 20,000-gallon fill because WASD's sewer rate is higher than its water rate."
+    },
+    {
+      "q": "How many CCF is 20,000 gallons on a Miami water bill?",
+      "a": "Because 1 CCF equals 748.052 gallons, 20,000 gallons converts to 26.74 CCF. At Miami's benchmark rates, 26.74 CCF runs $119.00 for water alone or $287.00 with uncredited sewer charges."
+    },
+    {
+      "q": "Can I fill my Miami pool using an irrigation well instead of city water?",
+      "a": "While a private well uses only ~$0.25 per 1,000 gallons in pump electricity ($3.75 for 15,000 gallons), South Florida well water frequently contains dissolved iron and sulfur that stain pool finishes and overwhelm startup chemistry. Municipal WASD water with the 60-day sewer credit is far safer."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-orlando-fl/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tampa-fl/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-corpus-christi-tx/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

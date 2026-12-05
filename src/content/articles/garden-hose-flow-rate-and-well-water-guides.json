@@ -1,0 +1,259 @@
+{
+  "slug": "garden-hose-flow-rate-and-well-water-guides",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "garden hose gpm flow rate and well water pool fill",
+  "title": "Garden Hose GPM Flow Rates & Private Well Pool Fill Guides",
+  "seoTitle": "Garden Hose GPM Flow Rates & Private Well Pool Fill Guide (US Data)",
+  "metaDescription": "Compare 5/8\" (8.5 GPM) vs. 3/4\" (14.5 GPM) hose flow rates, dual spigots, and well pump rest cycles ($0.25/1,000 gal) in our pool fill calculator.",
+  "excerpt": "Learn how hose diameter, friction loss, dual house spigots, and private well pump duty cycles govern residential pool fill times across the United States. Use verified GPM benchmarks, bucket-test instructions, and filtration tips to fill your pool faster without damaging plumbing or staining surfaces.",
+  "quickAnswer": "A standard 5/8-inch garden hose at 45 PSI delivers roughly 8.5 GPM (510 gallons per hour), taking 37.5 hours to fill a 19,150-gallon 16x32 ft inground pool, whereas a true 3/4-inch high-flow hose reaches 14.5 GPM (870 GPH) and cuts that fill to 22.0 hours. Private wells average 9.0 GPM effective delivery once you enforce a safe 45-minute run / 25-minute recovery cycle, costing roughly $0.25 per 1,000 gallons in pump electricity ($4.79 for 19,150 gallons) compared with $6.23 to $13.91+ per 1,000 gallons on municipal water and sewer.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "50mm natural backyard photograph of a heavy-duty bright green 3/4-inch garden hose connected via a solid brass water flow meter to a suburban US stucco home exterior wall spigot, clear water running toward an inground swimming pool in crisp morning sunlight, sharp focus on brass fittings, no text, no words, no logos, no watermarks",
+    "alt": "Heavy-duty 3/4-inch garden hose and brass inline flow meter attached to a residential exterior spigot filling a backyard pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Hose Diameter and Static Pressure Dictate Pool Fill Hours"
+    },
+    {
+      "type": "p",
+      "text": "Most US homeowners assume any backyard hose fills a swimming pool at roughly the same pace, then find themselves 36 hours into a 20,000-gallon fill with the waterline still halfway up the shallow end. In residential plumbing, delivery speed comes down to two physical constraints: **internal hose diameter (ID)** and **dynamic pressure at the hose bibb**."
+    },
+    {
+      "type": "p",
+      "text": "Because cross-sectional area scales with the square of radius, stepping up from a light **1/2-inch hose** (0.196 sq in) to a **5/8-inch standard hose** (0.307 sq in) increases flow area by 56%. Stepping up again to a true **3/4-inch contractor hose** (0.442 sq in) expands flow area by 44% over a 5/8-inch hose and 125% over a 1/2-inch hose. Under typical US suburban static pressures of 45 to 60 PSI, friction loss inside narrow tubing dominates once runs exceed 50 feet. A 100-foot 1/2-inch hose often collapses down to **5.5 GPM (330 GPH)**, while a 50-foot **3/4-inch heavy-duty hose** routinely pushes **14.5 GPM (870 GPH)** on an unrestricted 3/4-inch supply line."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "US Residential Flow Rate Baselines",
+      "text": "PoolFillCost.com models five field-verified US residential delivery rates: Light 1/2-inch or 100 ft run at 5.5 GPM (330 GPH), Standard 5/8-inch at 45 PSI at 8.5 GPM (510 GPH), Private Well with mandatory rest cycles at 9.0 GPM effective (540 GPH), High-Flow 3/4-inch contractor hose at 14.5 GPM (870 GPH), and Dual Spigots combined at 20.0 GPM (1,200 GPH)."
+    },
+    {
+      "type": "h2",
+      "text": "Pool Fill Duration Matrix: 5.5 GPM vs. 14.5 GPM vs. Dual Hoses"
+    },
+    {
+      "type": "p",
+      "text": "Before deciding whether to run hoses overnight or schedule a **6,500-gallon bulk water truck** ($295 to $525 per load, averaging $385 and unloading in 45 minutes), convert your pool capacity into exact fill hours. Remember that residential pools calculate from cubic feet multiplied by **7.48052 gallons per cubic foot** (rectangular) or **5.87519** (round diameter squared times average depth). Even an extra 3 GPM shaves half a day off a mid-sized inground fill."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated US Pool Fill Times Across Five Residential Flow Presets",
+      "headers": [
+        "Standard US Pool Size",
+        "Capacity (Gal)",
+        "1/2\" or 100ft (5.5 GPM)",
+        "5/8\" Hose (8.5 GPM)",
+        "Well w/ Rest (9.0 GPM)",
+        "3/4\" Hose (14.5 GPM)",
+        "Dual Spigots (20 GPM)"
+      ],
+      "rows": [
+        [
+          "15 ft x 48 in Round Above-Ground",
+          "4,627 gal",
+          "14.0 hrs",
+          "9.1 hrs",
+          "8.6 hrs",
+          "5.3 hrs",
+          "3.9 hrs"
+        ],
+        [
+          "24 ft x 52 in Round Above-Ground",
+          "13,198 gal",
+          "40.0 hrs",
+          "25.9 hrs",
+          "24.4 hrs",
+          "15.2 hrs",
+          "11.0 hrs"
+        ],
+        [
+          "16 x 32 ft Standard Inground",
+          "19,150 gal",
+          "58.0 hrs",
+          "37.5 hrs",
+          "35.5 hrs",
+          "22.0 hrs",
+          "16.0 hrs"
+        ],
+        [
+          "18 x 36 ft Standard Inground",
+          "25,449 gal",
+          "77.1 hrs",
+          "49.9 hrs",
+          "47.1 hrs",
+          "29.3 hrs",
+          "21.2 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the hidden bottleneck on dual-hose setups: attaching a **Y-splitter** to one exterior wall spigot rarely doubles your GPM because both branches still share the same 1/2-inch or 3/4-inch interior copper or PEX stub-out. Splitting one bibb usually yields only 1 to 2 extra GPM by cutting downstream hose friction. To reach **20.0 GPM combined**, you need two separate exterior hose bibbs fed by independent trunk lines—or one yard hydrant directly off the main service entrance paired with a rear house spigot. Dive deeper into [running two hoses simultaneously](/garden-hose-flow-rate-and-well-water-guides/running-two-garden-hoses-at-once-to-fill-pool/) and [Y-splitter vs. two separate spigots](/garden-hose-flow-rate-and-well-water-guides/using-a-y-splitter-vs-two-separate-house-spigots/) before buying extra fittings."
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Exact Spigot GPM Before Starting"
+    },
+    {
+      "type": "p",
+      "text": "Never guess fill times from municipal water pressure alone. Anti-siphon vacuum breakers, clogged aerator screens, partially closed interior isolation valves, and kinked reel hoses routinely choke a nominal 10 GPM spigot down to 5 GPM. Run a **60-second bucket flow check** with the exact hose and pre-filter attached so your fill forecast reflects true end-of-hose delivery."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stage the Full Hose Run",
+          "text": "Connect the exact garden hose length, inline pre-filter, and brass flow meter you plan to drop into the pool. Do not measure bare at the wall spigot, because friction loss across 50 to 100 feet of tubing alters real flow."
+        },
+        {
+          "name": "Time a 5-Gallon Bucket Fill",
+          "text": "Open the spigot fully to its wide-open stop, wait 5 seconds for line pressure to stabilize, and start a stopwatch the instant the stream enters a calibrated 5-gallon bucket. Stop the timer as water hits the 5-gallon mark."
+        },
+        {
+          "name": "Convert Seconds to GPM",
+          "text": "Divide 300 by your elapsed seconds (300 / seconds = GPM). A 35-second fill equals 8.57 GPM; a 21-second fill equals 14.29 GPM; a 55-second fill equals 5.45 GPM."
+        },
+        {
+          "name": "Audit Dual-Spigot Interference",
+          "text": "If you plan to run two hoses at once, repeat the 5-gallon bucket test at Spigot A while Spigot B is wide open. Shared manifold drops typically trim 15% to 30% off each individual bibb."
+        },
+        {
+          "name": "Multiply Total Gallons for Utility & Sewer Credits",
+          "text": "Attach a digital totalizer on the hose bibb and photograph your house water meter before and after filling. Most US utilities billing in CCF (748.052 gallons) or 1,000-gallon increments require meter documentation to grant a pool-fill sewer credit."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For a step-by-step worksheet with timer conversions, see our dedicated guide on [how to measure garden hose GPM with a 5-gallon bucket](/garden-hose-flow-rate-and-well-water-guides/how-to-measure-garden-hose-gpm-with-5-gallon-bucket/) and check [how 100-foot garden hoses reduce GPM](/garden-hose-flow-rate-and-well-water-guides/does-100-foot-garden-hose-reduce-pool-fill-gpm/)."
+    },
+    {
+      "type": "h2",
+      "text": "Private Well Pool Fills: Pump Duty Cycles, Electricity Cost & Aquifer Safety"
+    },
+    {
+      "type": "p",
+      "text": "Filling a swimming pool from a private residential well looks virtually free on paper because there is no municipal commodity or wastewater bill. At the US benchmark pump energy draw of **1.45 kWh per 1,000 gallons** and the national average electricity rate of **$0.17 per kWh**, pumping well water costs just **$0.25 per 1,000 gallons**. Even a 20,000-gallon inground fill uses roughly **29.0 kWh**, adding only **$5.00** to your electric bill—compared with **$124.60** in water-only municipal charges at the 120-city US average ($6.23/1,000 gal) or **$278.20** combined with sewer ($13.91/1,000 gal)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Run a Domestic Well Pump 24 Hours Straight",
+      "text": "Residential submersible well pumps rely on surrounding borehole water for motor cooling and can draw down static aquifer head faster than recharge rates allow. Running a well continuously for 24 to 48 hours risks overheating windings, pulling silt and sand into impellers, cavitating the pump, or running the casing dry. Follow a strict 45-minute run / 25-minute recovery rest duty cycle—especially during dry summer months."
+    },
+    {
+      "type": "p",
+      "text": "At a **45-minute run / 25-minute rest** schedule, your pump runs 64.3% of each 70-minute block. If your well delivers 14 GPM while active, effective long-run pool fill throughput drops to **9.0 GPM (540 GPH)**. Automating that stop-start cadence with a programmable Wi-Fi hose timer prevents human forgetfulness and protects household indoor water pressure. Review our complete [well pump duty-cycle fill schedule](/garden-hose-flow-rate-and-well-water-guides/) and compare a [hybrid 1-tanker + well fill](/garden-hose-vs-water-truck-calculator/) when aquifer recharge is slow."
+    },
+    {
+      "type": "h2",
+      "text": "Metals, Hard Water, Vinyl Protection & Plumbing Code Safeguards"
+    },
+    {
+      "type": "p",
+      "text": "Even when your well recovers rapidly, raw groundwater across the US often carries dissolved **ferrous iron, copper, manganese, calcium hardness, and hydrogen sulfide**. The moment you shock or chlorinate fresh well water, unchelated metals oxidize out of solution—turning a freshly filled pool emerald green, tea brown, or purple-black overnight and staining plaster, fiberglass steps, and vinyl liners."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Strip Metals Before They Enter the Basin**: Thread an inline **carbon + KDF garden hose pre-filter** (3/4-inch GHT inline, rated up to 40,000 gallons) onto your spigot so dissolved iron, copper, sediment, and odors are captured before hitting the pool floor.",
+        "**Bypass Home Water Softeners**: Never route 15,000 gallons through an indoor ion-exchange softener; you will exhaust salt brine beds and strip calcium hardness needed to keep plaster and heaters from etching.",
+        "**Protect Vinyl Liners & Plaster Surfaces**: Never drop a bare brass hose coupling onto a dry vinyl liner or newly troweled plaster. Wrap the hose end in a clean towel or suspend it in a weighted skimmer/floating cradle so jet velocity cannot score finish.",
+        "**Verify Vacuum Breakers & Water Hammer Arrestors**: Most US plumbing codes require a hose-bibb backflow preventer (ASSE 1011) whenever a submerged hose sits below a pool rim, preventing siphonage into potable house lines. When pairing smart shutoff timers with high-flow 3/4-inch hoses, ensure solenoid closure does not trigger loud water hammer in rigid copper risers."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Flow & Well-Fill Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "Choosing correctly threaded **3/4-inch GHT (Garden Hose Thread)** accessories prevents crushed washers, blown plastic housings under 60+ PSI spigots, and inaccurate sewer-credit logs. Note the rated flow window of any inline turbine meter: standard residential LCD meters read accurately up to roughly 12 GPM, so verify specs if pairing directly with maximum-pressure 3/4-inch contractor hoses."
+    },
+    {
+      "type": "table",
+      "caption": "Verified Hardware Specifications for Fast & Safe Pool Fills",
+      "headers": [
+        "Equipment Role",
+        "Model",
+        "Thread / Connection",
+        "Rated Spec / Range",
+        "Material & Power"
+      ],
+      "rows": [
+        [
+          "High-Flow Supply Hose",
+          "Flexzilla 3/4-Inch x 50-Ft High-Flow Garden Hose",
+          "3/4\" ID x 50 ft (GHT)",
+          "150 PSI Working Pressure (~14.5 GPM)",
+          "Hybrid Polymer + Anodized Fittings"
+        ],
+        [
+          "Metal & Sediment Pre-Filter",
+          "Pleatco PureStart Pool & Spa Hose Pre-Filter",
+          "3/4\" GHT Inline",
+          "Up to 40,000 Gallons",
+          "Activated Carbon + KDF Media"
+        ],
+        [
+          "Gallon & GPM Totalizer",
+          "RESTMO Brass Water Flow Meter",
+          "3/4\" GHT Solid Brass Swivel",
+          "+/- 5% (0.3–12 GPM, to 99,999 gal)",
+          "IPX6 Brass + CR2032 Battery"
+        ],
+        [
+          "Automated Duty-Cycle Timer",
+          "Orbit B-hyve XD Smart Hose Watering Timer",
+          "3/4\" GHT + Wi-Fi Hub",
+          "1 min to 24 hr Programmable Cycles",
+          "2x AA Batteries + Wi-Fi Hub"
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your pool dimensions, bucket-tested GPM, municipal CCF or 1,000-gallon water rate, or private well duty cycle into the Pool Volume & Fill Cost Calculator and Garden Hose vs. Water Truck Calculator to see exact hours and total cost before turning on the spigot."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many GPM does a standard US garden hose put out when filling a pool?",
+      "a": "At typical suburban US water pressure (45 to 60 PSI), a standard 50-foot 5/8-inch garden hose delivers roughly 8.5 GPM (510 gallons per hour). A light 1/2-inch or 100-foot long hose drops near 5.5 GPM (330 GPH), while upgrading to a true 3/4-inch high-flow contractor hose increases output to roughly 14.5 GPM (870 GPH) when fed by an unrestricted 3/4-inch spigot."
+    },
+    {
+      "q": "How much does it cost in electricity to fill a 15,000-gallon pool with a private well?",
+      "a": "Using the US residential benchmark of 1.45 kWh per 1,000 gallons and an average electric rate of $0.17 per kWh, pumping well water costs roughly $0.25 per 1,000 gallons. Filling a 15,000-gallon pool consumes approximately 21.75 kWh, or $3.75 in electricity—provided you follow a 45-minute run / 25-minute rest schedule to avoid overheating the submersible pump."
+    },
+    {
+      "q": "Can I use two hoses with a Y-splitter on one spigot to double my fill speed?",
+      "a": "No. A Y-splitter on a single exterior hose bibb cannot overcome the hydraulic limit of the interior supply pipe feeding that spigot, so splitting one faucet typically adds only 1 to 2 GPM. To hit 18 to 20 GPM combined, run two hoses from separate exterior spigots on independent interior branch lines, and verify with a bucket test while both are open."
+    },
+    {
+      "q": "Do I still need an inline hose pre-filter on municipal city water?",
+      "a": "Yes, especially for fresh plaster startups, fiberglass shells, or older neighborhoods with aging cast-iron mains and copper plumbing. A 3/4-inch GHT carbon and KDF pre-filter strips trace iron, copper, sediment, and chloramines during the fill, lowering initial stain risk and cutting demand on startup sequestrants."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-measure-garden-hose-gpm-with-5-gallon-bucket/",
+    "/garden-hose-flow-rate-and-well-water-guides/5-8-vs-3-4-garden-hose-pool-fill-time-difference/",
+    "/garden-hose-flow-rate-and-well-water-guides/does-100-foot-garden-hose-reduce-pool-fill-gpm/",
+    "/garden-hose-flow-rate-and-well-water-guides/running-two-garden-hoses-at-once-to-fill-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-a-y-splitter-vs-two-separate-house-spigots/"
+  ]
+}

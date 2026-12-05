@@ -1,0 +1,175 @@
+{
+  "slug": "saltwater-pool-evaporation-do-you-lose-salt",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "pillarName": "Pool Evaporation & Refill Costs",
+  "path": "/pool-evaporation-and-refill-cost-guides/saltwater-pool-evaporation-do-you-lose-salt/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "does salt evaporate from saltwater pool",
+  "title": "Does Salt Evaporate? Why Top-Offs Don't Need Extra Salt Bags",
+  "seoTitle": "Does Salt Evaporate From a Saltwater Pool? Salinity Math",
+  "metaDescription": "Salt never evaporates with pool water—100% stays behind. Learn when you actually lose 4–27 lbs of salt per 1,000 gal and calculate refill costs here.",
+  "excerpt": "Pure water vapor leaves your saltwater pool during summer evaporation while 100% of your dissolved sodium chloride stays behind. Learn the exact salinity concentration math, why adding salt after evaporation backfires, and which physical water losses actually require new salt bags.",
+  "quickAnswer": "No—salt does not evaporate from a saltwater swimming pool. When 1,000 gallons of water evaporate off a 15,000-gallon pool at 3,200 ppm, pure H2O turns to vapor while all 400 pounds of dissolved salt remain in the shell, temporarily concentrating salinity to 3,429 ppm until your garden hose top-off returns it to 3,200 ppm. You only lose salt (roughly 26.7 pounds per 1,000 gallons at 3,200 ppm) through physical water removal like filter backwashing, splash-out, storm overflow, or leaks.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential saltwater swimming pool equipment pad showing a salt chlorine generator cell plumbed into white PVC pipe beside a pool pump, with a digital salinity test meter resting on the concrete pad in clear morning sunlight, no text or brand logos",
+    "alt": "Residential saltwater pool equipment pad with salt chlorine generator cell and digital salinity tester"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of Saltwater Evaporation: Why Salinity Actually Rises"
+    },
+    {
+      "type": "p",
+      "text": "At residential pool temperatures (75°F to 88°F), sodium chloride (NaCl) is an ionic solid dissolved into sodium and chloride ions with essentially zero vapor pressure. Only pure water molecules (H2O) break free from the surface as vapor. That means 100% of your pool salt remains in the basin as the water level drops."
+    },
+    {
+      "type": "p",
+      "text": "Consider a 15,000-gallon saltwater pool balanced at 3,200 ppm (roughly 400 pounds of dissolved salt). If hot, windy weather evaporates 1,500 gallons over three weeks, the remaining 13,500 gallons still hold all 400 pounds of salt—raising your concentration to 3,556 ppm. The moment you run your garden hose for 2.9 hours (at 8.5 GPM) to replace those 1,500 gallons with fresh water, the salinity dilutes right back to 3,200 ppm."
+    },
+    {
+      "type": "h2",
+      "text": "When Do You Actually Lose Salt? (Exact Pound-per-Gallon Math)"
+    },
+    {
+      "type": "p",
+      "text": "While evaporation leaves salt untouched, any process that removes liquid water from the pool carries dissolved salt out with it. At a standard target of 3,200 ppm, every 1,000 US gallons of physical water lost removes 26.70 pounds of salt (1,000 gal × 8.345 lb/gal × 0.0032)."
+    },
+    {
+      "type": "table",
+      "caption": "Salt & Water Loss by Maintenance Event (15,000-Gal Pool at 3,200 ppm)",
+      "headers": [
+        "Water Loss Event",
+        "Water Lost (Gal)",
+        "Salt Lost (Pounds)",
+        "40-lb Salt Bags Needed",
+        "5/8\" Hose Refill Time (8.5 GPM)",
+        "Water Cost ($10/1,000 Gal)"
+      ],
+      "rows": [
+        [
+          "Summer Evaporation (30 Days)",
+          "2,100 gal",
+          "0.0 lbs",
+          "0 bags",
+          "4.12 hours",
+          "$21.00"
+        ],
+        [
+          "Single Filter Backwash (2.5 Min)",
+          "150 gal",
+          "4.0 lbs",
+          "0.10 bags",
+          "17.6 minutes",
+          "$1.50"
+        ],
+        [
+          "14 Season Backwashes (No Socks)",
+          "2,100 gal",
+          "56.1 lbs",
+          "1.40 bags",
+          "4.12 hours",
+          "$21.00"
+        ],
+        [
+          "Heavy Rain Overflow / Drain-Down",
+          "1,000 gal",
+          "26.7 lbs",
+          "0.67 bags",
+          "1.96 hours",
+          "$10.00"
+        ],
+        [
+          "Hidden 300 Gal/Day Leak (1 Month)",
+          "9,000 gal",
+          "240.3 lbs",
+          "6.01 bags",
+          "17.65 hours",
+          "$90.00"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Expensive Mistake of Over-Salting After Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "Many new saltwater pool owners see the water drop 2 inches during a July heat wave, assume salt evaporated with it, and dump in a 40-pound bag of pool salt right before topping off with the hose. In a 15,000-gallon pool, one extra 40-pound bag jumps salinity by +320 ppm."
+    },
+    {
+      "type": "p",
+      "text": "Repeat that mistake three times over a dry summer and your pool climbs from 3,200 ppm to 4,160 ppm—triggering the 'High Salt' shutoff alarm on most salt chlorine generators (which typically fault above 3,600 to 4,000 ppm). Worse, the only way to lower excess salt is to drain and replace 20% to 25% of your pool water (3,000 to 3,750 gallons), costing $30 to $50 in water plus fresh cyanuric acid stabilizer."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Test Salinity With Taylor K-1766 Before Adding Any Salt",
+      "text": "Never rely solely on your salt cell's digital display, which can drift by +/- 400 ppm when water temperature swings or calcium scale coats the titanium plates. Always verify actual ppm with a Taylor K-1766 drop test kit—and only after topping the pool back up to its normal skimmer height."
+    },
+    {
+      "type": "h2",
+      "text": "How a Sudden Salinity Drop Signals a Hidden Leak"
+    },
+    {
+      "type": "p",
+      "text": "Because evaporation never removes salt, your salinity reading is actually a built-in leak detector when paired with an automatic pool water leveler. If you have an autofill valve keeping the water level constant and you notice your salt level dropping by 200+ ppm per month without heavy rain or backwashing, liquid pool water is physically escaping through a crack, hydrostatic valve, or plumbing leak—and fresh, salt-free hose water is constantly diluting the pool."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sun2Solar Clear/Blue 12-Mil 16x32 ft Solar Pool Cover: Cuts evaporation by 75%–90% while blocking UV rays so your salt cell runs fewer hours and lasts longer.",
+        "Pool Sentry M-3000 Automatic Pool Water Leveler: Keeps water level steady during hot months, though you should monitor salinity monthly to make sure autofill isn't masking a leak.",
+        "RESTMO Brass Water Flow Meter (3/4\" GHT): Logs exact top-off gallons within +/- 5% so you can separate normal evaporation from physical water loss.",
+        "Flume 2 Smart Home Water Monitor: Tracks whole-house meter flow down to 0.01 GPM to catch continuous autofill dilution before you burn through six bags of salt."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Saltwater Pools Also Benefit From Skimmer Socks"
+    },
+    {
+      "type": "p",
+      "text": "Cutting filter backwashing from 14 cycles per season down to 4 cycles using fine-mesh skimmer socks saves 1,500 gallons of water—and keeps 40 pounds of dissolved salt (an entire bag) plus cyanuric acid inside your pool instead of flushing it down the waste line."
+    },
+    {
+      "type": "cta",
+      "text": "Want to see how salt cell amortization, water top-offs, and pump electricity add up over a full swim season? Check your numbers in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my salt cell say 'Low Salt' if salt doesn't evaporate?",
+      "a": "Two reasons: either physical water loss (backwashing, splash-out, rain overflow, or a leak) diluted the pool, or cold water/calcium scale on the salt cell plates caused the cell's internal conductivity sensor to read artificially low. Always test with a Taylor K-1766 kit before adding salt."
+    },
+    {
+      "q": "How much salt does 1,000 gallons of splash-out or backwash water remove?",
+      "a": "At a standard salinity of 3,200 ppm, every 1,000 gallons of liquid water removed from the pool carries away 26.7 pounds of dissolved salt—roughly two-thirds of a standard 40-pound bag."
+    },
+    {
+      "q": "Does a solar cover harm a saltwater pool or salt cell?",
+      "a": "No, a solar cover is actually ideal for a saltwater pool—just make sure to turn down your salt cell output percentage while covered, because blocking sunlight cuts UV chlorine burn-off by 50%–70% and can otherwise cause free chlorine to climb too high."
+    },
+    {
+      "q": "Can I use a garden hose flow meter to calculate how much salt I need after draining?",
+      "a": "Yes. Threading a 3/4-inch GHT brass flow meter onto your spigot gives you the exact gallons added after a partial drain, allowing you to dose 26.7 pounds of salt per 1,000 gallons added to hit 3,200 ppm."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "restmo-brass-water-flow-meter",
+    "flume-2-smart-water-monitor"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/liquid-chlorine-evaporation-vs-uv-degradation/",
+    "/pool-evaporation-and-refill-cost-guides/windbreak-hedges-and-fences-to-cut-pool-evaporation/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-water-does-a-24ft-round-pool-lose-monthly/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "slug": "why-hard-fill-water-should-avoid-cal-hypo-shock",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/why-hard-fill-water-should-avoid-cal-hypo-shock/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hard calcium water avoid cal hypo shock",
+  "title": "Why High-Calcium Fill Water Should Avoid Cal-Hypo Shock",
+  "seoTitle": "Hard Fill Water & Cal-Hypo Shock: Calcium Scale Math",
+  "metaDescription": "High-calcium fill water (>300 ppm CH) should avoid cal-hypo shock: see LSI scaling math per 15,000 gal, $145 startup budget & run our Maintenance Estimator.",
+  "excerpt": "If your municipal tap water or private well already tests above 250–300 ppm Calcium Hardness, shocking with calcium hypochlorite accelerates scale crust on salt cells, heaters, and tile lines. See the exact Langelier Saturation Index math and why liquid chlorine saves hundreds in descaling costs.",
+  "quickAnswer": "High-calcium fill water (250–450+ ppm CH, common across the US Southwest, Texas, and Midwest well belts) should avoid cal-hypo shock because every 10 ppm of Free Chlorine added via 68% cal-hypo also dumps 7 ppm of permanent Calcium Hardness into the pool—alongside a sharp local pH spike. Over a 20-week swim season on a 15,000-gallon pool (20.05 CCF), weekly cal-hypo shocking adds 140+ ppm CH, pushing the Langelier Saturation Index (LSI) above +0.5 and forcing an early $150–$400 drain-and-refill.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a US residential swimming pool waterline showing clean glass tile coping and clear turquoise water, a FAS-DPD water test kit vial showing calcium hardness titration next to a brass hose flow meter on sunlit concrete decking, sharp focus, zero text or logos",
+    "alt": "Swimming pool waterline tile with FAS-DPD calcium hardness test kit and flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Hidden Calcium Load Inside Every Pound of Cal-Hypo"
+    },
+    {
+      "type": "p",
+      "text": "Calcium hypochlorite (65%–73% available chlorine) is bound to a calcium carrier. Unlike Free Chlorine, which gets consumed by sunlight and organics, calcium never evaporates. Every time you shock a 15,000-gallon pool (20.05 CCF) with 2 lbs of 68% cal-hypo, you permanently leave behind roughly 7.6 ppm of Calcium Hardness. On top of that, cal-hypo has a solution pH near 11.8, creating an immediate localized scaling zone where the granules dissolve."
+    },
+    {
+      "type": "p",
+      "text": "In hard-water US metros—such as Phoenix, Tucson, Las Vegas, San Diego, El Paso, and limestone-aquifer suburbs of Chicago or Indianapolis—municipal tap water often enters the garden hose at 250 to 400 ppm CH right out of the spigot. Starting a fresh fill at 350 ppm CH and using cal-hypo for startup and weekly maintenance guarantees you will cross the 500–600 ppm scaling threshold long before autumn."
+    },
+    {
+      "type": "h2",
+      "text": "Calcium Hardness Accumulation Math Over One Swim Season"
+    },
+    {
+      "type": "table",
+      "caption": "Cumulative Calcium Hardness (CH) Rise in a 15,000-Gallon Hard-Water Fill (320 ppm Tap Baseline)",
+      "headers": [
+        "Timeline / Event",
+        "Cal-Hypo Routine (10 ppm/wk)",
+        "Liquid Chlorine Routine (10% NaOCl)",
+        "LSI Risk at 84°F, pH 7.6, TA 90"
+      ],
+      "rows": [
+        [
+          "Fresh Fill Baseline (20.05 CCF)",
+          "320 ppm CH",
+          "320 ppm CH",
+          "+0.12 (Balanced)"
+        ],
+        [
+          "Week 1 Startup Shock (+10 ppm FC)",
+          "327 ppm CH",
+          "320 ppm CH",
+          "+0.13 (Balanced)"
+        ],
+        [
+          "Week 10 Mid-Summer (+evap concentration)",
+          "435 ppm CH",
+          "355 ppm CH",
+          "+0.28 (Cal-Hypo) vs +0.18 (Liquid)"
+        ],
+        [
+          "Week 20 End of Season",
+          "530+ ppm CH",
+          "390 ppm CH",
+          "+0.39 to +0.55 (Active Scale)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Evaporation Multiplies Hard Fill Water Problems",
+      "text": "In hot, arid climates, an uncovered 15,000-gallon pool can evaporate 1,000 to 1,800 gallons per month. Pure water leaves as vapor while calcium stays behind, and your auto-fill valve replaces that lost volume with more 320 ppm tap water. Adding a solar cover cuts evaporation by roughly 78%, dramatically slowing calcium concentration."
+    },
+    {
+      "type": "h2",
+      "text": "How Scale Destroys Salt Cells, Heaters, and Plaster"
+    },
+    {
+      "type": "p",
+      "text": "Once your Langelier Saturation Index (LSI) climbs above +0.30, calcium carbonate precipitates wherever water temperature rises or pH spikes locally. Inside a saltwater chlorine generator cell, electrolysis creates a high-pH boundary layer right on the titanium plates. If CH is 450+ ppm from cal-hypo use, white calcium flakes bridge the plates within weeks, shutting down chlorine production and shortening a $48/month amortized salt cell's lifespan."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Gas & Heat Pump Exchangers: Water passing through a 104°F+ copper or cupro-nickel heat exchanger precipitates scale first, restricting flow and triggering high-limit shutdowns.",
+        "Waterline Tile Ring: Hard water combined with cal-hypo pH spikes leaves stubborn white carbonate crust along the grout line that requires glass-bead blasting or pumice scrubbing.",
+        "Cloudy 'Snowstorm' Events: Pouring un-dissolved cal-hypo into water above 350 ppm CH and pH 7.6 can turn the entire 15,000-gallon pool opaque within 30 minutes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Better Alternatives for Hard-Water Fresh Fills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Test Source Water CH Before Buying Startup Chemicals",
+          "text": "Use a Taylor K-2006C FAS-DPD kit to run the 25 mL (or 10 mL) Calcium Hardness titration on your tap or well water. Any reading above 225 ppm CH disqualifies cal-hypo as a routine shock."
+        },
+        {
+          "name": "Step 2: Dose Metal & Scale Sequestrant on Day One",
+          "text": "Add a phosphonic-acid-based sequestrant like Jack's Magic The Purple Stuff (especially on saltwater or high-TDS fills) to hold excess calcium ions in solution during startup."
+        },
+        {
+          "name": "Step 3: Shock With 10%–12.5% Liquid Chlorine",
+          "text": "Use 1.5 gallons of 10% liquid chlorine per 15,000 gallons for a 10 ppm FC startup shock. It adds zero calcium and keeps your $145 startup chemical budget focused on CYA stabilizer and pH control."
+        },
+        {
+          "name": "Step 4: Maintain Lower TA (60–80 ppm) and Use a Solar Cover",
+          "text": "Keeping Total Alkalinity at 60–80 ppm offsets high Calcium Hardness in the LSI equation, while a solar cover reduces makeup-water calcium additions by 78%."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What If You Already Have Hard Water and Need to Drain?"
+    },
+    {
+      "type": "p",
+      "text": "If repeated cal-hypo use has pushed your pool past 600 ppm CH, no chemical filter removes dissolved calcium—only reverse osmosis (RO) mobile filtration or a partial drain-and-refill works. Before draining, check your hose flow rate (8.5 GPM on a 5/8-inch hose takes 29.4 hours for 15,000 gallons; 14.5 GPM on a 3/4-inch hose takes 17.2 hours) and compare municipal refill cost against bulk water truck delivery ($295–$525 per 6,500-gallon load) if your city enforces drought tiers."
+    },
+    {
+      "type": "cta",
+      "text": "Estimate how solar covers, pump speeds, and chemical choices affect your annual pool operating budget in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what Calcium Hardness level should I stop using cal-hypo shock?",
+      "a": "Stop using cal-hypo once your pool or fill water reaches 250–300 ppm Calcium Hardness. Above 300 ppm, adding extra calcium drives your Langelier Saturation Index into positive scaling territory, especially in warm 82°F–88°F summer water or inside saltwater chlorine cells."
+    },
+    {
+      "q": "Does a water softener on my house hose bib remove calcium for pool filling?",
+      "a": "Yes, a whole-home ion-exchange water softener strips calcium and magnesium down near 0 ppm, though filling a 15,000-gallon pool through a residential softener exhausts the resin bed rapidly and requires multiple salt regeneration cycles. Many hard-water pool owners blend softened water with raw tap water to hit an ideal 200–250 ppm CH."
+    },
+    {
+      "q": "How accurate is the Taylor K-2006C Calcium Hardness test on hard water?",
+      "a": "Very accurate. Using the 25 mL sample size gives 10 ppm resolution per drop of R-0012 titrant; for very hard water (>400 ppm), switching to the 10 mL sample size (25 ppm per drop) conserves reagent while keeping precision well within startup tolerances."
+    },
+    {
+      "q": "Can I use a 6,500-gallon water truck to get softer fill water?",
+      "a": "Sometimes. Ask the bulk water hauler which municipal hydrant or spring source they load from and what its Calcium Hardness tests at. At an average $385 per 6,500-gallon load (45 minutes unload), hauling soft water can prevent years of scale headaches if your private well tests above 450 ppm CH."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/phosphate-levels-in-fresh-city-water-orthophosphates/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-dissolve-pool-salt-without-staining-pool-floor/",
+    "/fresh-fill-water-chemistry-and-startup/shocking-a-fresh-fill-with-bleach-vs-cal-hypo-vs-dichlor/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

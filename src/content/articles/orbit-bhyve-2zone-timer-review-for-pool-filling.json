@@ -1,0 +1,174 @@
+{
+  "slug": "orbit-bhyve-2zone-timer-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-timer-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "orbit b-hyve 2-zone smart hose timer with wi-fi bridge pool review",
+  "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge: Pool Filling Review",
+  "seoTitle": "Orbit B-hyve 2-Zone Smart Timer Review for Pool Filling",
+  "metaDescription": "Orbit B-hyve 2-Zone timer review: dual 3/4\" GHT valves, 8.5-14.5 GPM pool fill rates, and single-spigot scheduling. Run our pool fill calculator.",
+  "excerpt": "A hands-on hydraulic and scheduling review of the Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge for homeowners who share one outdoor faucet between pool top-offs and yard watering. Discover how independent dual valves prevent cross-scheduling errors and keep overflow risks near zero.",
+  "quickAnswer": "The Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge splits a single 3/4-inch GHT outdoor spigot into two independently controlled outlets—ideal for keeping a pool fill line permanently attached to Zone 1 while running lawn or patio drip irrigation on Zone 2. Running Zone 1 alone preserves full 8.5 to 14.5 GPM hose flow, allowing a 2-hour top-off to add 1,020 to 1,740 gallons without disconnecting your yard hoses.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view of a dual-outlet smart hose timer connected to a white stucco exterior wall faucet, with one black rubber pool fill hose extending toward a turquoise inground swimming pool and a second green hose coiled toward garden shrubs, bright morning sunlight, crisp focus, zero text or logos or watermarks",
+    "alt": "Dual-zone smart hose timer on a stucco wall feeding a pool fill hose and a separate garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Solving the Single-Spigot Backyard Bottleneck"
+    },
+    {
+      "type": "p",
+      "text": "Many US homes only have one hose bibb on the pool-side exterior wall. Without a dual-valve manifold, every weekly evaporation top-off forces you to unscrew the lawn sprinkler or patio drip line, thread on the pool hose, and remember to swap them back afterward. Worse, cheap brass Y-splitters with manual thumb levers still leave you vulnerable to forgetting an open valve overnight."
+    },
+    {
+      "type": "p",
+      "text": "The Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge solves both problems in one compact body. You dedicate Zone 1 to a clean, dedicated pool-fill hose (or an over-the-coping fill spout) and assign Zone 2 to landscape watering, managing both schedules independently from the B-hyve smartphone app."
+    },
+    {
+      "type": "h2",
+      "text": "Dual-Valve Specs & Flow Behavior"
+    },
+    {
+      "type": "p",
+      "text": "Because both outlets draw from the same 3/4-inch GHT residential supply line, sequential scheduling is essential. When Zone 1 operates alone, a standard 5/8-inch hose delivers roughly 8.5 GPM (510 GPH), and a 3/4-inch contractor hose delivers up to 14.5 GPM (870 GPH). If you accidentally trigger Zone 1 and Zone 2 simultaneously, total house spigot flow splits between both outlets, cutting pool fill speed roughly in half and throwing off time-based gallon estimates."
+    },
+    {
+      "type": "table",
+      "caption": "Orbit B-hyve 2-Zone Specs & Single vs. Simultaneous Flow Impact",
+      "headers": [
+        "Parameter",
+        "Orbit B-hyve 2-Zone Spec",
+        "Operational Pool-Fill Note"
+      ],
+      "rows": [
+        [
+          "Inlet / Outlet Thread",
+          "3/4\" GHT Dual Valve",
+          "Fits standard US outdoor hose bibbs and backflow preventers"
+        ],
+        [
+          "Zone Control",
+          "Independent 2-Zone",
+          "Stagger Zone 1 (pool) and Zone 2 (yard) to avoid pressure drops"
+        ],
+        [
+          "Power & Hub",
+          "AA Batteries + Wi-Fi Bridge",
+          "Remote shutoff, rain-delay bypass, and schedule sync"
+        ],
+        [
+          "Zone 1 Alone (5/8\" Hose)",
+          "~8.5 GPM (510 GPH)",
+          "Adds 1 inch to a 15,000-gal pool in ~38 minutes"
+        ],
+        [
+          "Zone 1 Alone (3/4\" Hose)",
+          "~14.5 GPM (870 GPH)",
+          "Adds 1 inch to a 15,000-gal pool in ~22 minutes"
+        ],
+        [
+          "Both Zones Active",
+          "Flow splits (~4.5–7 GPM/zone)",
+          "Avoid simultaneous runs so timed gallon math stays predictable"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Best-Practice Setup for Pool Top-Offs & Well Cycling"
+    },
+    {
+      "type": "p",
+      "text": "To keep your pool water level consistently centered on the skimmer faceplate without risking an overflow, structure Zone 1 around short, predictable top-off windows rather than marathon fills."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install a Backflow Preventer First",
+          "text": "Thread a 3/4-inch GHT vacuum breaker onto your house spigot before attaching the B-hyve 2-Zone inlet. This prevents pool water from siphoning back into household drinking lines if municipal pressure drops."
+        },
+        {
+          "name": "Disable Weather-Based Smart Watering on Zone 1",
+          "text": "Orbit's soil-moisture and rain-skip algorithms are designed for turfgrass, not swimming pools. Set Zone 1 to manual timed programs or fixed weekly top-off schedules so a cloudy forecast does not cancel a needed pool refill."
+        },
+        {
+          "name": "Stagger Zone 1 and Zone 2 Start Times",
+          "text": "Schedule Zone 2 lawn watering for early morning (for example, 5:00 AM) and run Zone 1 pool top-offs mid-morning or evening when household showers and appliances are idle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Private-Well Owners: Use Short Timed Pulses",
+      "text": "On a private well (averaging 9.0 GPM with rest intervals and $0.25 per 1,000 gallons at $0.17/kWh), program Zone 1 for 45-minute active windows separated by 25-minute recovery pauses. Never run Zone 2 irrigation during a Zone 1 pool pulse."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing the 2-Zone Bridge Against Single-Outlet & Flow-Meter Timers"
+    },
+    {
+      "type": "p",
+      "text": "If you have two separate outdoor spigots and want maximum durability on a heavy 3/4-inch fill hose, the single-outlet Orbit B-hyve XD offers a heavier brass swivel and up to 24-hour single-cycle runtimes. Conversely, if you want exact gallon shutoff rather than minute-based estimates, the LinkTap G2S Wireless Water Timer uses an integrated flow meter to close at an exact target volume—even if house pressure fluctuates."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose Orbit B-hyve 2-Zone when one exterior faucet must serve both a dedicated pool fill hose and patio/garden irrigation.",
+        "Choose Orbit B-hyve XD when you have a dedicated pool spigot and want brass-swivel durability for long 12-to-24-hour partial fills.",
+        "Choose LinkTap G2S when municipal pressure swings make time-only shutoffs inaccurate and you need exact-gallon cutoff.",
+        "Choose LinkTap Q1 4-Zone when you need four independent metered outlets for a pool, spa, and multiple landscape zones."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost Math: Evaporation Top-Offs vs. Bulk Water Delivery"
+    },
+    {
+      "type": "p",
+      "text": "For routine evaporation of 1.5 to 3 inches per week (roughly 500 to 1,200 gallons depending on pool footprint), a garden hose controlled by the B-hyve 2-Zone is the lowest-cost option by a wide margin. Adding a solar cover cuts evaporation by 78%, reducing a 1,000-gallon weekly loss to just 220 gallons and keeping Taylor FAS-DPD sanitizer levels steady. Only when you face a full 15,000- to 24,000-gallon drain-and-refill does a 6,500-gallon bulk water truck ($295–$525 per load, unloading in 45 minutes) beat a multi-day hose fill."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your garden hose fill hours against bulk water truck delivery quotes in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can Zone 1 and Zone 2 run at the same time to fill a pool faster with two hoses?",
+      "a": "Running both zones from one spigot does not double your flow—it simply splits the single pipe's capacity (typically 10–14 GPM total) across two hoses. To achieve a true 20.0 GPM dual-spigot fill, you must connect two hoses to two separate exterior house spigots fed by different plumbing branches."
+    },
+    {
+      "q": "Why should I turn off B-hyve smart weather watering on my pool zone?",
+      "a": "Smart irrigation modes calculate plant evapotranspiration and skip runs after light rain. A 0.25-inch rain shower will not replace 2 inches of pool evaporation, and you want predictable, fixed-minute runs on Zone 1."
+    },
+    {
+      "q": "How many gallons does Zone 1 add during a 90-minute weekly top-off?",
+      "a": "At 8.5 GPM (5/8-inch hose), 90 minutes delivers 765 US gallons (1.02 CCF). At 14.5 GPM (3/4-inch hose), 90 minutes delivers 1,305 US gallons (1.74 CCF). Always measure your installed GPM with a 5-gallon bucket first."
+    },
+    {
+      "q": "Does the B-hyve 2-Zone prevent backflow from my pool into house plumbing?",
+      "a": "No hose timer acts as a certified backflow preventer. Always pair your timer with a 3/4-inch GHT hose-bibb vacuum breaker and keep the hose outlet suspended above the pool coping rather than submerged underwater."
+    }
+  ],
+  "amazonProductIds": [
+    "orbit-bhyve-2zone-timer",
+    "orbit-bhyve-xd-smart-timer",
+    "linktap-g2s-wireless-timer",
+    "linktap-q1-4zone-smart-timer"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-g2s-wireless-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-smart-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-smart-timer-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

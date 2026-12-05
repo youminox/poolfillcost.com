@@ -1,0 +1,183 @@
+{
+  "slug": "warm-vs-cold-water-truck-delivery-early-season",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "pillarName": "Water Truck Delivery vs. Garden Hose",
+  "path": "/water-truck-delivery-vs-garden-hose/warm-vs-cold-water-truck-delivery-early-season/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "water truck water temperature vs cold well water",
+  "title": "Delivered Water Temperature vs. 52°F Deep Well Water in May",
+  "seoTitle": "Water Truck Temp vs. 52°F Deep Well Water in May",
+  "metaDescription": "Water truck temp vs. 52°F well water in May: BTU heating math on 15,000 gallons, $385 truck loads, and gas heater savings in our Fill Cost Calculator.",
+  "excerpt": "Filling a 15,000-gallon pool with 52°F deep well water in May locks in a 2.5-million-BTU heating deficit before you even open for Memorial Day. Compare the thermal math of warmer bulk trucked water against cold well or municipal hose fills.",
+  "quickAnswer": "Deep well water in May averages 50°F to 54°F (52°F benchmark), whereas bulk water trucks typically deliver 60°F to 72°F water—or up to 80°F+ where heated tanker fills are offered. On a 15,000-gallon pool, every 10°F temperature advantage saves 1,251,000 BTUs of heating energy, cutting roughly 3.7 hours and $22 to $30 off a 400,000-BTU gas heater run.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic morning backyard photograph of a residential inground swimming pool with subtle warm mist rising off calm blue water in cool May air, a pool thermometer floating near the steps, lush spring trees in the background, 35mm lens, natural golden hour lighting, zero text, zero logos, zero watermarks.",
+    "alt": "Calm residential swimming pool with light morning mist and a floating thermometer in early spring"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why May Ground Water Starts at 52°F"
+    },
+    {
+      "type": "p",
+      "text": "Across most northern, midwestern, and mid-Atlantic states, groundwater drawn from a 150- to 400-foot residential well stays near the mean annual air temperature year-round—typically 50°F to 54°F in May. Municipal water mains buried four to six feet underground are only slightly warmer at 55°F to 62°F in late spring."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, bulk water haulers often fill 6,500-gallon stainless or poly tanks from above-ground storage reservoirs, solar-warmed municipal standpipes, or regional depots where water sits at 62°F to 72°F by midday. Some specialty pool water companies in the Northeast and Midwest even offer heated water truck deliveries at 78°F to 84°F for Memorial Day openings at a $75 to $150 premium over the $385 average load price."
+    },
+    {
+      "type": "h2",
+      "text": "The BTU Math: Every 1°F Costs 125,100 BTUs on 15,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Pool heating physics is unforgiving. One BTU (British Thermal Unit) raises one pound of water by 1°F, and one US gallon weighs 8.34 pounds. For a standard 15,000-gallon pool (125,100 pounds of water), raising the entire pool by just 1°F requires 125,100 BTUs of net energy. Raising 15,000 gallons from 52°F well water to a comfortable 78°F swim temperature requires 3,252,600 BTUs."
+    },
+    {
+      "type": "table",
+      "caption": "Heating Deficit & Gas Heater Catch-Up Cost on a 15,000-Gallon Pool (Target: 78°F)",
+      "headers": [
+        "Water Source (May)",
+        "Starting Temp",
+        "Temp Delta to 78°F",
+        "Net BTUs Needed",
+        "400k BTU Gas Heater Run (84% Eff.)"
+      ],
+      "rows": [
+        [
+          "Deep Private Well (9.0 GPM avg)",
+          "52°F",
+          "26°F",
+          "3,252,600 BTU",
+          "9.7 hours (~$48–$65 natural gas)"
+        ],
+        [
+          "Cold Municipal Main Hose",
+          "58°F",
+          "20°F",
+          "2,502,000 BTU",
+          "7.4 hours (~$37–$50 natural gas)"
+        ],
+        [
+          "Standard Potable Water Truck",
+          "68°F",
+          "10°F",
+          "1,251,000 BTU",
+          "3.7 hours (~$19–$25 natural gas)"
+        ],
+        [
+          "Heated Pool Water Truck",
+          "80°F",
+          "0°F (Ready)",
+          "0 BTU",
+          "0 hours ($0 heater burn)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Heat Pumps Struggle Most in 52°F Water and Cool May Nights",
+      "text": "If you rely on an electric pool heat pump rather than a 400,000-BTU gas heater, warming 15,000 gallons from 52°F to 78°F in 55°F–65°F May air can take 30 to 40+ hours of continuous compressor runtime, whereas starting at 68°F from a water truck cuts heat-up time by nearly 40%."
+    },
+    {
+      "type": "h2",
+      "text": "Fill Speed Also Affects Heat Gain and Loss"
+    },
+    {
+      "type": "p",
+      "text": "A private well operating on a safe 45-minute run / 25-minute recovery rest cycle averages 9.0 GPM (540 gallons per hour), taking 27.8 hours to fill 15,000 gallons. Over that 28-hour stretch, overnight May air temperatures in the 40s or low 50s strip additional heat via surface evaporation before you can even cover the pool."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, two 6,500-gallon water trucks (13,000 gallons) plus a 2,000-gallon hose finish deliver the same volume in under 3 hours. Getting the pool full in a single afternoon lets you install a solar blanket immediately—cutting overnight evaporative heat loss by up to 78%."
+    },
+    {
+      "type": "h2",
+      "text": "Chemistry & Well-Water Risks Beyond Temperature"
+    },
+    {
+      "type": "p",
+      "text": "Cold well water also complicates startup chemistry. Cyanuric acid dissolves slowly below 65°F, and calcium hardness readings can look deceptively low until water warms up (which affects your Langelier Saturation Index). Worse, deep well water often carries dissolved iron or manganese that oxidizes into brown or green stains the moment chlorine hits it."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Ask Dispatch for Source Water Temperature",
+          "text": "Before booking a $295 to $525 tanker load in May, ask whether the truck loads from an underground well, a cold municipal hydrant, or an above-ground storage tank."
+        },
+        {
+          "name": "Filter Any Hose Portion Through Carbon + KDF Media",
+          "text": "If you blend well water with trucked water, attach a Pleatco PureStart 3/4-inch GHT inline pre-filter to trap iron and calcium sediment at the spigot."
+        },
+        {
+          "name": "Sequester Metals Before Chlorinating",
+          "text": "Dose Jack's Magic The Purple Stuff into cold fresh fills before adding liquid chlorine so dissolved metals stay locked in solution."
+        },
+        {
+          "name": "Verify Startup Chemistry With FAS-DPD Titration",
+          "text": "Use a Taylor K-2006C kit once the water circulates and warms past 65°F to dial in Free Chlorine, pH, and Total Alkalinity accurately."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Cold Well Water Still Wins on Total Cost"
+    },
+    {
+      "type": "p",
+      "text": "From a pure dollar standpoint, a private well wins whenever you have 28 to 36 hours to spare and a working gas heater. Well pump electricity averages 1.45 kWh per 1,000 gallons—just $0.25 per 1,000 gallons at $0.17/kWh, or $3.75 for an entire 15,000-gallon fill. Even adding $55 in natural gas to raise 52°F water to 78°F keeps your total fill-and-heat bill under $60, compared to $770+ for two 6,500-gallon water trucks. If you have no pool heater and want swimmable water for a May party, however, paying for warmer trucked water is the only fast path."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Private well electricity cost: $0.25 per 1,000 gal ($3.75 for 15,000 gal) + ~$55 gas heat.",
+        "Standard 6,500-gal water truck ($385 avg): saves 10°F–16°F of initial heat deficit.",
+        "Solar cover impact: reduces evaporative cooling and water loss by 78%.",
+        "Track hose top-offs accurately with a RESTMO brass flow meter (0.3–12 GPM)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallonage, well electricity cost, and bulk truck comparison in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What temperature is water delivered by a pool water truck?",
+      "a": "Standard municipal potable water trucks typically deliver water between 60°F and 72°F from spring through summer, depending on ambient air and whether the depot uses above-ground tanks. Specialty heated water trucks can deliver 78°F to 84°F water for early-season openings."
+    },
+    {
+      "q": "How much does it cost to heat 15,000 gallons of 52°F well water to 78°F?",
+      "a": "Raising 15,000 gallons by 26°F requires 3,252,600 net BTUs. With an 84%-efficient 400,000-BTU natural gas heater, that takes about 9.7 hours and burns roughly 39 therms—costing $48 to $65 depending on local natural gas rates."
+    },
+    {
+      "q": "Does a solar cover actually keep early-season trucked water warm?",
+      "a": "Yes. Roughly 70% to 78% of pool heat loss happens through surface evaporation, especially on cool May nights. Putting a bubble solar cover on immediately after filling retains most of your daytime solar and heater gains."
+    },
+    {
+      "q": "Is it safe to fill a vinyl liner pool with 52°F well water?",
+      "a": "Yes, vinyl liners handle 52°F water safely, though cold water makes the vinyl slightly stiffer during initial stretching. Set the liner on a warm, sunny afternoon so it seats smoothly before introducing cold water."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/calculating-break-even-tier-rate-for-water-trucks/",
+    "/water-truck-delivery-vs-garden-hose/water-truck-delivery-for-intex-and-frame-pools/",
+    "/water-truck-delivery-vs-garden-hose/can-you-swim-right-after-potable-water-truck-fill/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "slug": "pool-evaporation-and-refill-cost-guides",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "pool evaporation water loss and refill cost",
+  "title": "Pool Evaporation Water Loss, Leak Checks & Refill Cost Guides",
+  "seoTitle": "Pool Evaporation Water Loss, Leak Checks & Refill Cost Guide (US)",
+  "metaDescription": "Measure weekly pool evaporation gallons and US refill costs ($9–$27/1,000 gal), run a 24-hour bucket test, and cut water loss 78% with a solar cover.",
+  "excerpt": "Quantify how many gallons and dollars your swimming pool loses every week across US climate zones, from humid coastal patios to arid Sunbelt backyards. Learn the exact 24-hour bucket test to separate normal evaporation from costly plumbing leaks, plus how solar blankets cut refill bills by 78%.",
+  "quickAnswer": "An uncovered 16x32 ft US swimming pool (512 sq ft) loses roughly 319 gallons per inch of vertical water drop—translating to 367 gallons per week in the Midwest (1.15 inches/week) and 718 gallons per week in the arid Sunbelt (2.25 inches/week), or 7,151 to 31,095 gallons per swim season. At US combined water-plus-sewer rates of $9.00 to $26.80 per 1,000 gallons (average $13.91), annual evaporation refills add $100 to over $600 unless you deploy a 12-mil solar blanket that slashes evaporation by 78%.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "35mm architectural editorial lens at patio height overlooking a 16x32 rectangular US residential inground swimming pool with travertine coping, a white five-gallon bucket resting on the top entry step for a bucket test beside a blue thermal bubble solar blanket partially rolled at the far end, bright neutral afternoon sun, no text, no words, no logos, no watermarks",
+    "alt": "Backyard rectangular swimming pool with a five-gallon evaporation bucket test on the entry step and a blue solar cover nearby"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Math Behind Weekly Pool Evaporation Loss"
+    },
+    {
+      "type": "p",
+      "text": "Pool evaporation depends on **water surface area**, **air-to-water temperature difference**, **relative humidity**, and **wind velocity**—never pool depth. A shallow 3.5-foot vinyl play pool and a 9-foot diving pool with identical 16x32 ft footprints lose the exact same gallons per hour under identical weather. Every 1 vertical inch of surface drop removes **0.6234 gallons per square foot** (1/12 ft × 7.48052 gal/ft³)."
+    },
+    {
+      "type": "p",
+      "text": "On a standard **16x32 ft rectangular pool (512 sq ft)**, each inch lost equals **319.2 gallons**. A larger **18x36 ft pool (648 sq ft)** loses **404.0 gallons per inch**, while an **18-foot round above-ground pool (254 sq ft)** loses **158.6 gallons per inch**. Multiply weekly inches lost by 4.33 weeks per month and divide by 1,000 to translate your backyard drop directly into municipal water and wastewater charges—because ongoing top-offs rarely qualify for full-drain sewer credits."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Evaporation Costs More Than Initial Fills per Gallon",
+      "text": "Across 120 US cities, 111 utilities offer some form of one-time annual sewer credit or summer averaging for full drains and refills—but monthly garden-hose top-offs almost always bill at your combined water-plus-sewer rate ($9.00 to $26.80 per 1,000 gallons, averaging $13.91) and can push summer accounts into Tier 3 conservation pricing."
+    },
+    {
+      "type": "h2",
+      "text": "US Evaporation Gallons & Refill Costs by Climate Zone"
+    },
+    {
+      "type": "p",
+      "text": "Regional humidity, wind exposure, and swim-season duration create massive swings in annual top-off budgets. Compare an open, uncovered 16x32 ft inground pool (512 sq ft) across the four primary US climate zones using representative regional combined rates from our 120-city database, alongside the impact of adding a **12-mil solar cover (78% evaporation reduction)**."
+    },
+    {
+      "type": "table",
+      "caption": "Uncovered vs. Solar-Covered Evaporation Loss for a 16x32 ft Pool (512 sq ft)",
+      "headers": [
+        "US Climate Zone (Season Length)",
+        "Typical Drop / Week",
+        "Uncovered Gal / Week",
+        "Uncovered Season Gal",
+        "Solar-Covered Season Gal (-78%)",
+        "Annual Water Saved (Gal)"
+      ],
+      "rows": [
+        [
+          "Arid Sunbelt: AZ, NV, SoCal, W. TX (10 mo)",
+          "2.25 in / wk",
+          "718 gal",
+          "31,095 gal",
+          "6,841 gal",
+          "24,254 gal"
+        ],
+        [
+          "Humid South / Coastal: FL, TX Gulf, GA (9 mo)",
+          "1.65 in / wk",
+          "527 gal",
+          "20,524 gal",
+          "4,515 gal",
+          "16,009 gal"
+        ],
+        [
+          "Mid-Atlantic & Carolinas: NC, VA, TN (6 mo)",
+          "1.35 in / wk",
+          "431 gal",
+          "11,195 gal",
+          "2,463 gal",
+          "8,732 gal"
+        ],
+        [
+          "Midwest & Northeast: IL, OH, NY, MI (4.5 mo)",
+          "1.15 in / wk",
+          "367 gal",
+          "7,151 gal",
+          "1,573 gal",
+          "5,578 gal"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the dollar spread on those gallons: in **Phoenix, AZ** ($10.75/1,000 gal combined), 31,095 gallons of evaporation costs **$334.27 per year** uncovered vs. **$73.54** with a solar blanket—and in **San Diego, CA** ($20.80/1,000 gal combined), a 9.5-month season jumps to **$614.43** uncovered vs. **$135.17** covered. Even in **Atlanta, GA** ($22.75/1,000 gal combined over 7.5 months), a solar cover eliminates roughly **$303** in annual top-off bills before counting saved heat and chlorine. Explore exact numbers in our [weekly evaporation cost by US climate zone](/pool-evaporation-and-refill-cost-guides/weekly-pool-evaporation-cost-by-us-climate-zone/) and daily drop guides for [1/4-inch daily water loss](/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-4-inch-daily-evaporation-drop-cost/) and [1/2-inch daily water loss](/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-2-inch-daily-evaporation-drop-cost/)."
+    },
+    {
+      "type": "h2",
+      "text": "Evaporation vs. Structural or Plumbing Leak: The 24-Hour Bucket Test"
+    },
+    {
+      "type": "p",
+      "text": "Most healthy US residential pools lose **1/8 inch to 1/4 inch per day** (roughly 0.9 to 1.75 inches per week) during peak summer. Once daily water loss crosses **1/2 inch per day** without desert Santa Ana winds or a running gas heater at night, suspect a leak—whether a weeping main-drain hydrostatic valve, split skimmer throat, or underground return pipe. Run the **24-hour bucket test** before paying a leak-detection diver."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Disable Autofill and Water Features",
+          "text": "Turn off any mechanical deck autofill valve, connected garden hose, waterfalls, and spillovers so no makeup water enters and splash-out does not skew results."
+        },
+        {
+          "name": "Anchor a 5-Gallon Bucket on the Second Step",
+          "text": "Place a clean plastic 5-gallon bucket on the first or second pool entry step weighted with two clean masonry bricks so the bucket rim sits several inches above pool level."
+        },
+        {
+          "name": "Match Inner and Outer Waterlines",
+          "text": "Fill the bucket with pool water until the inside water height exactly matches the outside pool surface. Mark both the inside bucket wall and the outer pool tile or bucket exterior with waterproof tape or grease pencil."
+        },
+        {
+          "name": "Test 24 Hours with Pump Running, Then 24 Hours Pump Off",
+          "text": "Compare the vertical drop inside the bucket (pure evaporation) against the pool drop outside the bucket. If the pool drops significantly more than the bucket with the pump ON, you have a pressurized plumbing leak (returns, multiport waste gasket, or heater header). If the pool drops faster with the pump OFF, suspect a shell crack, vinyl seam, light niche conduit, or suction-side leak."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Follow our complete troubleshooting breakdown in [how to do the pool bucket test](/pool-evaporation-and-refill-cost-guides/how-to-do-the-pool-bucket-test-evaporation-vs-leak/) and check [how much water a pool loses to evaporation per day](/pool-evaporation-and-refill-cost-guides/how-much-water-does-a-pool-lose-to-evaporation-per-day/)."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Water Wasters: Backwashing, Heated Nights & Autofill Masking"
+    },
+    {
+      "type": "p",
+      "text": "Even when your shell is completely watertight, operational habits and equipment settings can double monthly water consumption without obvious puddles on the deck."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Warm Pool + Cool Night Air**: Heating water to 84°F when overnight desert or northern air drops to 55°F creates steep vapor pressure gradients—often doubling overnight evaporation unless a thermal cover traps moisture.",
+        "**Sand & DE Filter Backwashing**: Running a 3-minute sand filter backwash at 50 GPM dumps 150 gallons straight to waste every cleaning cycle—adding 600+ gallons per month during heavy pollen season.",
+        "**Wind Tunnel Yards & Waterfalls**: Unfenced decks hit by 15 MPH crosswinds or continuously running raised spas and sheer-descent waterfalls dramatically multiply air-water contact area and evaporative cooling.",
+        "**Automatic Float Leveler Blind Spots**: Convenient deck-mounted autofill valves keep skimmers safe from running dry during 105°F heatwaves or vacations, but can silently feed a 250-gallon-per-day underground leak until a shocking $250 water bill arrives. Pairing an autofill with a **whole-home magnetic water monitor** (0.01 GPM sensitivity) flags abnormal continuous midnight flow immediately."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why 12-Mil Solar Blankets Beat Liquid Evaporation Covers",
+      "text": "Independent US pool studies show physical 12-mil UV-stabilized bubble blankets consistently block 75% to 90% of evaporation (modeled conservatively at 78% in our calculators), whereas monomolecular alcohol-based liquid covers break apart whenever skimmers, wind gusts above 8 MPH, or active swimmers disturb surface film."
+    },
+    {
+      "type": "h2",
+      "text": "Evaporation Control, Autofill & Leak-Detection Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Controlling evaporation and detecting leaks early relies on two complementary tools: a physical **bubble barrier** on the water surface and **accurate flow telemetry** on either your municipal water meter or the fill hose itself. Verify thread compatibility and pool footprint dimensions before trimming a blanket or mounting a deck leveler."
+    },
+    {
+      "type": "table",
+      "caption": "Verified Evaporation & Refill Monitoring Gear Specs",
+      "headers": [
+        "Gear Category",
+        "Model",
+        "Fit / Connection",
+        "Key Technical Spec",
+        "Best Application"
+      ],
+      "rows": [
+        [
+          "Physical Evaporation Barrier",
+          "Sun2Solar Clear/Blue 12-Mil 16x32 ft Solar Cover",
+          "16x32 ft (Trimmable)",
+          "12-Mil Thermal Bubble UV Resin",
+          "Cutting weekly evaporation by ~78%"
+        ],
+        [
+          "Mechanical Skimmer Protection",
+          "Pool Sentry M-3000 Automatic Water Leveler",
+          "3/4\" GHT Float Valve",
+          "Adjustable 2\"–9\" Water Height",
+          "Preventing pump burnouts on hot weeks"
+        ],
+        [
+          "24/7 Leak & Flow Telemetry",
+          "Flume 2 Smart Home Water Monitor",
+          "Magnetic Meter Strap (No Plumbing)",
+          "0.01 gal/min Flow Sensitivity",
+          "Separating evaporation vs. hidden leaks"
+        ],
+        [
+          "Inline Hose Totalizer",
+          "RESTMO Brass Water Flow Meter",
+          "3/4\" GHT Solid Brass",
+          "+/- 5% (0.3–12 GPM, 99,999 gal)",
+          "Logging exact top-off gallons manually"
+        ]
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your exact weekly evaporation gallons, municipal top-off dollars, and annual water savings from a solar cover inside our Seasonal Maintenance Cost Calculator ([open seasonal calculator](/seasonal-pool-maintenance-cost-calculator/)) or full Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much pool evaporation per day is normal vs. a leak?",
+      "a": "Across most of the US, normal daily pool evaporation ranges between 1/8 inch and 1/4 inch per day (roughly 0.9 to 1.75 inches per week), rising slightly toward 1/3 inch on windy 100°F+ Sunbelt afternoons. Consistent drops of 1/2 inch or more per 24 hours—especially when confirmed by a bucket test showing the pool falling faster than the trapped bucket—indicate a structural or plumbing leak."
+    },
+    {
+      "q": "How many gallons of water does 1 inch of evaporation lose in a 16x32 pool?",
+      "a": "A 16x32 ft rectangular pool has 512 square feet of water surface. Multiplying 512 sq ft by 1/12 foot (1 inch) and by 7.48052 gallons per cubic foot equals 319.2 gallons per vertical inch. At an average US combined water-plus-sewer rate of $13.91 per 1,000 gallons, every single inch of lost water costs roughly $4.44 to replace."
+    },
+    {
+      "q": "Do solar pool covers really save 75% to 90% of refill water?",
+      "a": "Yes. By physically sealing the air-water boundary against dry crosswinds and direct radiative cooling, a properly trimmed 12-mil bubble solar cover cuts evaporative water loss by roughly 75% to 90% (modeled at 78% in our benchmarks). On an uncovered 16x32 ft Sunbelt pool losing 31,095 gallons across a 10-month season, keeping a cover on overnight and when idle saves over 24,000 gallons annually."
+    },
+    {
+      "q": "Can I get a municipal sewer credit for regular summer evaporation refills?",
+      "a": "Usually no. Most of the 111 US utilities in our database that grant pool sewer adjustments restrict them to once per calendar year for documented major drains or new pool fills, not weekly garden-hose top-offs. The main exception is installing a separately metered outdoor irrigation or deduct sub-meter permitted by your water district."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/how-much-water-does-a-pool-lose-to-evaporation-per-day/",
+    "/pool-evaporation-and-refill-cost-guides/weekly-pool-evaporation-cost-by-us-climate-zone/",
+    "/pool-evaporation-and-refill-cost-guides/how-to-do-the-pool-bucket-test-evaporation-vs-leak/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-4-inch-daily-evaporation-drop-cost/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-2-inch-daily-evaporation-drop-cost/"
+  ]
+}

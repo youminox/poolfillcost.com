@@ -1,0 +1,80 @@
+{
+  "slug": "flexzilla-3-4-garden-hose-50ft-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-3-4-garden-hose-50ft-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "flexzilla 3/4-inch x 50-ft heavy-duty high-flow garden hose review",
+  "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose Review for Pool Fills",
+  "seoTitle": "Flexzilla 3/4\" x 50 ft Hose Review: 14.5 GPM Pool Fill Hours",
+  "metaDescription": "Flexzilla 3/4-inch x 50-ft hose review: 14.5 GPM vs 8.5 GPM saves 14 hours on a 17,234-gal fill. See the math and run the fill calculator.",
+  "excerpt": "The Flexzilla 3/4\" x 50 ft hose swaps a 5/8\" garden hose for a true 3/4\" inner diameter with a 150 PSI working rating. This review quantifies the hours saved on real pool volumes and the spigot limits that decide whether you get the benefit.",
+  "quickAnswer": "Upgrading from a 5/8\" hose at about 8.5 GPM to a 3/4\" hose at about 14.5 GPM cuts a 17,234-gallon fill from 33.8 hours to 19.8 hours, a 41% reduction. The water bill stays near $86 at $5.00 per 1,000 gallons, so the gain is time, not dollars, and only if your spigot can supply the flow.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide shot of a thick flexible green 3/4-inch garden hose coiled in loose loops on a suburban backyard lawn, one end at a brass spigot on a brick wall and the other end draped over the coping of a clear blue rectangular pool, bright afternoon sun, no text, no logos, no watermarks",
+    "alt": "Thick flexible 50-foot garden hose running from a house spigot over the coping of a backyard swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why a Wider Hose Changes Fill Time" },
+    { "type": "p", "text": "Flow through a hose scales with the square of its inner diameter, all else equal. A 5/8\" ID has a cross-section area proportional to 0.390, a 3/4\" ID to 0.563. That is 44% more area, and friction loss drops sharply because velocity falls. In practice, the pricing presets used on this site show the gap: 8.5 GPM for a standard 5/8\" hose at 45 PSI against 14.5 GPM for a high-flow 3/4\" contractor hose." },
+    { "type": "p", "text": "The Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose is specified at 3/4\" ID x 50 ft with GHT fittings, a 150 PSI working pressure, and a hybrid polymer construction with anodized fittings. The brand's flexibility claim matters in the yard: a hose that coils without kinking keeps its flow, while a kinked 5/8\" hose can drop below 4 GPM." },
+    { "type": "h2", "text": "The Hours-Saved Table" },
+    { "type": "table", "caption": "Hours to fill by pool size at standard vs 3/4\" hose flow", "headers": ["Pool", "Gallons", "5/8\" at 8.5 GPM", "3/4\" at 14.5 GPM", "Hours saved"], "rows": [
+      ["15 ft round, 4 ft avg", "5,288", "10.4 h", "6.1 h", "4.3 h"],
+      ["24 ft round, 4.33 ft avg", "14,650", "28.7 h", "16.8 h", "11.9 h"],
+      ["16 x 32 ft, 4.5 ft avg", "17,234", "33.8 h", "19.8 h", "14.0 h"],
+      ["20 x 40 ft, 5 ft avg", "29,922", "58.7 h", "34.4 h", "24.3 h"]
+    ] },
+    { "type": "p", "text": "The percentage saved is constant: 1 minus 8.5 divided by 14.5 equals 41.4%. A 20 x 40 ft pool still takes nearly a day and a half, so this hose shortens, but does not eliminate, the wait. For comparison, a dual-spigot setup at about 20 GPM drops that 20 x 40 ft fill to 24.9 hours." },
+    { "type": "h2", "text": "Your Spigot Decides the Result" },
+    { "type": "p", "text": "A wider hose cannot create flow the supply does not have. The 14.5 GPM preset assumes a spigot fed by 3/4\" or larger plumbing at roughly 45 PSI. A spigot on 1/2\" copper with a restrictive shut-off or a pressure-reducing valve may top out near 8 to 10 GPM regardless of hose." },
+    { "type": "callout", "variant": "benchmark", "title": "Bucket test before you buy", "text": "Time your existing hose into a 5-gallon bucket with the nozzle off. If it fills in 35 seconds you have about 8.6 GPM, and a 3/4\" hose will likely help. If it fills in 20 seconds you are already near 15 GPM and the hose will add little." },
+    { "type": "p", "text": "To isolate the spigot, run the bucket test straight from the bib with no hose, then with the hose. The difference tells you the hose loss. If bare-spigot flow is under 10 GPM, the hose is not the bottleneck and your money is better spent elsewhere." },
+    { "type": "h2", "text": "Water Cost Stays the Same, Time Does Not" },
+    { "type": "p", "text": "A fill of 17,234 gallons costs about $86 at a sample rate of $5.00 per 1,000 gallons. The same gallons cost the same either way. Where hose speed pays is in avoided risk: a fill of 33.8 hours spans two nights of unattended running, while 19.8 hours can be started at 7 a.m. and shut off the following morning." },
+    { "type": "p", "text": "On a well, 14.5 GPM may exceed what the pump can sustain, so use the 9 GPM average with a 45 minute run and 25 minute rest cycle. The well electricity cost is about $0.25 per 1,000 gallons, around $4.31 for 17,234 gallons." },
+    { "type": "table", "caption": "Fill cost and time for 17,234 gallons by source", "headers": ["Source", "GPM", "Hours", "Approx cost"], "rows": [
+      ["City water, 5/8\" hose", "8.5", "33.8", "$86.17"],
+      ["City water, 3/4\" hose", "14.5", "19.8", "$86.17"],
+      ["Private well", "9.0", "31.9", "$4.31"],
+      ["Water truck, 3 loads at $385 avg", "n/a", "about 2.3 h unloading", "$1,155"]
+    ] },
+    { "type": "h2", "text": "Build and Handling Notes" },
+    { "type": "ul", "items": [
+      "3/4\" ID x 50 ft with GHT couplings, so it threads to standard spigots and 3/4\" GHT filters.",
+      "150 PSI working pressure is far above the 45 to 80 PSI typical at a residential bib.",
+      "Hybrid polymer stays flexible in cooler weather and resists kinks better than vinyl.",
+      "Anodized fittings resist corrosion but should still be drained before freezing.",
+      "A 50 ft run reaches most backyard pools from a side-of-house spigot; longer distances call for the 100 ft model."
+    ] },
+    { "type": "h2", "text": "Pairing It With a Filter" },
+    { "type": "p", "text": "A 3/4\" hose is wasted if the filter between it and the spigot restricts flow. The Boogie Blue Plus is built on a 3/4\" high-flow body, the Pleatco PureStart and CuLator are 3/4\" inline, and the Camco TastePURE two-pack suits short top-offs. Mount the filter at the spigot, not at the pool end, and bucket-test the whole chain." },
+    { "type": "callout", "variant": "warning", "title": "Do not leave a hose running unattended overnight without a plan", "text": "A 14.5 GPM hose moves 870 gallons per hour. Set a timer or a shut-off, and check level markers so a runaway fill does not overflow the skimmer line or add thousands of gallons you pay for." },
+    { "type": "h2", "text": "Using It for a Fill: Steps" },
+    { "type": "steps", "items": [
+      { "name": "Calculate volume", "text": "Multiply length x width x average depth x 7.48 for rectangles, or use 5.87519 on diameter squared x depth for rounds." },
+      { "name": "Check spigot flow", "text": "Bucket-test the bare bib and the hose to confirm at least 12 GPM." },
+      { "name": "Connect and flush", "text": "Run the hose for 30 seconds to clear debris before pointing it into the pool." },
+      { "name": "Secure the end", "text": "Weight the hose end under the water or use a hose holder so it does not whip or lift." },
+      { "name": "Record the meter", "text": "Note meter reading at start so you can compare billed gallons with your estimate." }
+    ] },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare this hose against dual-spigot and bulk-delivery options for your exact pool." }
+  ],
+  "faqs": [
+    { "q": "How much faster is a 3/4 inch hose than a 5/8 inch hose?", "a": "Using 14.5 GPM against 8.5 GPM, a 3/4\" hose is about 41% faster. A 17,234-gallon fill drops from 33.8 hours to 19.8 hours, saving 14 hours." },
+    { "q": "Will it lower my water bill?", "a": "No. The water volume is identical. A 17,234-gallon fill costs about $86 at $5.00 per 1,000 gallons either way. The benefit is time and reduced risk of overnight unattended running." },
+    { "q": "Does hose length matter?", "a": "Yes. Friction loss grows with length. A 50 ft run at 3/4\" is far more efficient than a 100 ft run at 5/8\", which falls to about 5.5 GPM. Use the shortest run that reaches the pool." },
+    { "q": "Can a private well deliver 14.5 GPM?", "a": "Often not. Plan on about 9 GPM average and a 45 minute run with 25 minute rest cycle. At that rate a 17,234-gallon fill takes roughly 31.9 hours of run time at about $4.31 of pump electricity." }
+  ],
+  "amazonProductIds": ["flexzilla-3-4-garden-hose-50ft", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-3-4-garden-hose-100ft-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/continental-rubber-3-4-hose-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/camco-tastepure-2pack-filter-review-for-pool-owners/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "using-muriatic-acid-vs-dry-acid-in-saltwater-pools",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/using-muriatic-acid-vs-dry-acid-in-saltwater-pools/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "muriatic acid vs dry acid sodium bisulfate salt pool",
+  "title": "Muriatic Acid vs. Dry Acid in Saltwater Pools: Why Salt Cells Prefer HCl",
+  "seoTitle": "Muriatic Acid vs. Dry Acid in Saltwater Pools: Cell Plate Sulfates",
+  "metaDescription": "Muriatic acid vs. sodium bisulfate in salt pools: why sulfate buildup damages salt cell plates and raises pH costs on 15,000-gal fills. Run our calculator.",
+  "excerpt": "Saltwater chlorine generators constantly push pool pH upward, requiring weekly acid additions. While dry acid (sodium bisulfate) looks convenient, its sulfate byproduct accumulates in closed-loop pool water and shortens titanium salt cell life.",
+  "quickAnswer": "Always choose 31.45% muriatic acid (hydrochloric acid) over dry acid (sodium bisulfate) in saltwater pools. Muriatic acid breaks down cleanly into hydrogen ions and harmless chloride—matching your 3,100 ppm salt—whereas dry acid adds ~8–10 ppm of sulfates per pound that permanently accumulate, foul titanium salt cell plates, and cost roughly 2x more per unit of pH reduction on a 15,000-gallon pool.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential pool equipment pad next to a saltwater swimming pool, showing a clear salt chlorine generator cell plumbed into white PVC pipework, a Taylor FAS-DPD water test kit on a nearby deck bench, and a gallon jug of liquid acid beside a clean filter housing, natural daylight, zero text or logos.",
+    "alt": "Saltwater pool equipment pad with inline salt cell and Taylor water test kit"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Saltwater Pools Need Weekly Acid Additions in the First Place"
+    },
+    {
+      "type": "p",
+      "text": "Every time your saltwater chlorine generator (SWG) converts dissolved sodium chloride (3,100–3,200 ppm) into hypochlorous acid inside the electrolytic cell, it also generates hydrogen gas bubbles at the cathode. As those fine hydrogen bubbles exit your pool returns and burst at the surface, they create localized aeration that strips carbon dioxide out of the water and steadily drives pH upward."
+    },
+    {
+      "type": "p",
+      "text": "On a 15,000-gallon (20.05 CCF) saltwater pool, that upward pH drift typically requires lowering pH from 7.8 back to 7.4 once a week—consuming 16 to 24 fluid ounces of 31.45% muriatic acid weekly during peak summer. Because saltwater pools are not drained frequently, whatever chemical byproduct your acid leaves behind stays in that 15,000-gallon basin until splash-out or a costly partial drain-and-refill."
+    },
+    {
+      "type": "table",
+      "caption": "Muriatic Acid (31.45% HCl) vs. Dry Acid (Sodium Bisulfate) in a 15,000-Gallon Saltwater Pool",
+      "headers": [
+        "Comparison Metric",
+        "Muriatic Acid (31.45% HCl)",
+        "Dry Acid (Sodium Bisulfate, 93%)"
+      ],
+      "rows": [
+        [
+          "Chemical Byproduct Left in Water",
+          "Chloride ions (Cl-) — native to salt pools",
+          "Sulfate ions (SO4²-) — accumulates permanently"
+        ],
+        [
+          "Dose to Drop 15k Gal from pH 7.8 to 7.4 (TA 80)",
+          "~18 fl oz (0.14 gallons)",
+          "~24 oz by weight (1.5 lb)"
+        ],
+        [
+          "Cost per 0.4 pH Drop (15k Gal)",
+          "~$1.40 – $1.75",
+          "~$3.25 – $4.50"
+        ],
+        [
+          "Impact on Salt Cell Titanium Plates",
+          "Zero scaling; safe for periodic cell cleaning too",
+          "Promotes calcium sulfate scale & coating erosion"
+        ],
+        [
+          "Impact on Concrete / Plaster",
+          "Safe when pre-diluted",
+          "High sulfates (> 300 ppm) can attack cementitious grout"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Salt Cell Manufacturer Warranty Warning",
+      "text": "Major US salt chlorine generator manufacturers (including Pentair, Hayward, and Jandy) explicitly warn against using sodium bisulfate dry acid because sulfate accumulation above 200–300 ppm damages the ruthenium-iridium oxide coating on titanium cell blades."
+    },
+    {
+      "type": "h2",
+      "text": "The Sulfate Accumulation Math: Why Dry Acid Forces Early Drain-and-Refills"
+    },
+    {
+      "type": "p",
+      "text": "Sodium bisulfate (NaHSO4) is roughly 80% sulfate by weight. Every 1.5-pound weekly dose in a 15,000-gallon pool adds approximately 9.6 ppm of sulfates. Over a 26-week US swim season, that adds 250 ppm of sulfates—and if you also used dry acid during a new-plaster startup, you can cross 400+ ppm in a single year."
+    },
+    {
+      "type": "p",
+      "text": "Unlike chlorine, sulfates do not evaporate or break down in UV sunlight. The only way to remove sulfates from a 15,000-gallon pool is draining and refilling with fresh water—costing you another $60–$160 in municipal water, 17.2 hours on a 3/4\" hose at 14.5 GPM (or $770 for two 6,500-gallon water trucks), plus $245+ to re-buy salt, Jack's Magic The Purple Stuff sequestrant, and Puri Tech Cyanuric Acid stabilizer."
+    },
+    {
+      "type": "h2",
+      "text": "How to Safely Dose Muriatic Acid in a Saltwater Pool"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Verify Volume and Test pH/TA With a Taylor K-2006C",
+          "text": "Log your exact fill volume with a RESTMO Brass Water Flow Meter (3/4\" GHT) and use the Taylor K-2006C acid-demand test to calculate the exact ounces of 31.45% muriatic acid needed."
+        },
+        {
+          "name": "Step 2: Keep Total Alkalinity at 60–80 ppm",
+          "text": "Lower TA (60–80 ppm instead of 100–120 ppm) slows CO2 outgassing in saltwater pools, cutting your weekly muriatic acid consumption by up to 35%."
+        },
+        {
+          "name": "Step 3: Pre-Dilute and Pour Upwind of the Deep-End Return",
+          "text": "Stand upwind so fumes blow away from your face, pour acid into a 5-gallon bucket of pool water, and slowly stream it in front of a deep-end return jet with the pump running."
+        },
+        {
+          "name": "Step 4: Maintain 70 ppm CYA and Use a Solar Cover",
+          "text": "Stabilize saltwater pools at ~70 ppm with Puri Tech Cyanuric Acid so your salt cell runs shorter hours (less hydrogen aeration), and use a solar cover to cut evaporation by 78%."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What About Low-Fume 14.5% Muriatic Acid?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "14.5% \"green\" or low-fume muriatic acid is simply standard 31.45% hydrochloric acid diluted to roughly half strength with water—zero sulfates, zero salt cell harm.",
+        "If you dislike strong acid fumes, 14.5% muriatic acid is a much safer choice than dry acid; just double the fluid-ounce dose (e.g., 36 fl oz instead of 18 fl oz for a 15,000-gallon pool).",
+        "Amortized salt cell replacement costs ~$48/month; avoiding sulfates protects that investment so your cell reaches its full 10,000-hour rated lifespan."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare the annual chemical and salt-cell replacement cost of saltwater vs. liquid chlorine pools in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use dry acid just once in my saltwater pool if I ran out of muriatic acid?",
+      "a": "A single 1-pound emergency dose will not ruin your salt cell, as it only adds ~6–8 ppm of sulfates. Just avoid making sodium bisulfate your routine weekly pH-down chemical."
+    },
+    {
+      "q": "How do I know if sulfates are already too high in my saltwater pool?",
+      "a": "Standard homeowner drop kits like the Taylor K-2006C do not test for sulfates; a commercial pool lab or TDS/sulfate strip can check it. If you have used 25+ pounds of dry acid without draining, plan a partial drain-and-refill."
+    },
+    {
+      "q": "Why does keeping Total Alkalinity at 70 ppm reduce muriatic acid use in salt pools?",
+      "a": "Higher TA means more dissolved bicarbonate, which outgasses CO2 faster when aerated by your salt cell's hydrogen bubbles. Running TA at 60–80 ppm keeps pH much steadier between weekly tests."
+    },
+    {
+      "q": "Does muriatic acid damage pool heaters or brass fittings?",
+      "a": "Only if poured directly into a skimmer where concentrated acid hits the copper heat exchanger before mixing. Always pour pre-diluted acid in front of a pool return jet—never into the skimmer."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/baking-soda-vs-soda-ash-for-raising-ta-vs-ph/",
+    "/fresh-fill-water-chemistry-and-startup/startup-water-chemistry-for-350-to-500-gallon-hot-tubs/",
+    "/fresh-fill-water-chemistry-and-startup/fixing-high-ph-bounce-during-first-month-of-new-plaster/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

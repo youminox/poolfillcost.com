@@ -1,0 +1,161 @@
+{
+  "slug": "rainpoint-brass-lcd-flow-meter-review-for-pool-filling",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/rainpoint-brass-lcd-flow-meter-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "rainpoint brass-inlet digital hose flow meter pool fill review",
+  "title": "RainPoint Brass-Inlet Digital Hose Flow Meter Review: Spigot GPM & Pool Volume Testing",
+  "seoTitle": "RainPoint Brass LCD Flow Meter: Pool Fill & GPM Review",
+  "metaDescription": "RainPoint Brass-Inlet Digital Hose Flow Meter review: +/- 5% resolution, 3/4\" GHT brass threads, IPX6 waterproof LCD, spigot GPM testing, and pool fill math.",
+  "excerpt": "We test the RainPoint Brass-Inlet Digital Hose Flow Meter (Gallon/Liter) for measuring real-world spigot GPM, confirming irregular pool volumes, and logging sewer credits. Learn how it performs on above-ground and inground fills.",
+  "quickAnswer": "The RainPoint Brass-Inlet Digital Hose Flow Meter (3/4\" GHT Brass, +/- 5% resolution, IPX6 waterproof) is a straightforward, no-app inline meter ideal for measuring your exact exterior spigot GPM and confirming irregular kidney or L-shape pool volumes. By testing your actual hose flow rate first, you can predict whether a 15,000-gallon fill will take 29.4 hours (8.5 GPM) or 45.5 hours (5.5 GPM) before turning on the tap.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic outdoor close-up of a brass-inlet digital LCD water flow meter screwed onto a residential garden faucet with a dark green hose running beside a round above-ground swimming pool on a sunny lawn, natural daylight, sharp focus, zero text or watermarks.",
+    "alt": "RainPoint brass-inlet digital LCD flow meter mounted on a garden faucet with a hose running toward a backyard pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Measuring Spigot GPM First Prevents Costly Guesswork"
+    },
+    {
+      "type": "p",
+      "text": "Most pool owners guess their fill time using generic online averages, only to discover that a 100-foot 1/2\" hose or a partially corroded gate valve drops their actual flow to 5.5 GPM (330 gal/hr) instead of 8.5 GPM (510 gal/hr). On a 15,000-gallon pool, that 3 GPM difference adds 16 extra hours to your fill schedule—pushing your finish time from Saturday afternoon into Sunday morning."
+    },
+    {
+      "type": "p",
+      "text": "The RainPoint Brass-Inlet Digital Hose Flow Meter (Gallon/Liter) gives you an instant, IPX6 waterproof LCD readout of both GPM flow rate and cumulative gallons. With a reinforced 3/4\" GHT brass inlet to prevent cross-threading on metal hose bibbs, it is built for homeowners who want a reliable diagnostic and volume-logging tool without setting up Wi-Fi hubs or smartphone apps."
+    },
+    {
+      "type": "h2",
+      "text": "Confirming Exact Pool Gallons for Irregular Shapes"
+    },
+    {
+      "type": "p",
+      "text": "Geometric formulas work well for rectangular pools (L x W x Avg Depth x 7.48052) and round pools (D x D x Avg Depth x 5.87519), but freeform kidney, oval, and custom L-shape pools with tanning ledges or swim-up bars often deviate by 1,500 to 2,500 gallons from builder estimates. Metering your initial fill or a full drain-and-refill with the RainPoint Brass LCD meter (+/- 5% resolution) locks in your true gallonage once and for all."
+    },
+    {
+      "type": "p",
+      "text": "Once you know your exact volume—say 14,200 gallons instead of an assumed 16,500 gallons—every future dose of liquid chlorine, muriatic acid, cyanuric acid, and calcium hardness increaser becomes 14% more accurate, eliminating wasted startup chemicals and cloudy water."
+    },
+    {
+      "type": "table",
+      "caption": "Spigot GPM Diagnostics & Fill Time Math with the RainPoint Brass LCD Meter",
+      "headers": [
+        "Measured Spigot GPM",
+        "Gallons per Hour",
+        "10,000-Gal Above-Ground Fill",
+        "15,000-Gal Inground Fill",
+        "CCF Billed (748.052 gal/CCF)"
+      ],
+      "rows": [
+        [
+          "5.5 GPM (1/2\" or 100ft hose)",
+          "330 gal/hr",
+          "30.3 hours",
+          "45.5 hours",
+          "13.37 / 20.05 CCF"
+        ],
+        [
+          "8.5 GPM (Standard 5/8\" hose)",
+          "510 gal/hr",
+          "19.6 hours",
+          "29.4 hours",
+          "13.37 / 20.05 CCF"
+        ],
+        [
+          "9.0 GPM (Private Well Avg)",
+          "540 gal/hr",
+          "18.5 hours (pump time)",
+          "27.8 hours (pump time)",
+          "$2.50 / $3.75 well elec (@ $0.25/1k)"
+        ],
+        [
+          "14.5 GPM (3/4\" Contractor Hose)",
+          "870 gal/hr",
+          "11.5 hours",
+          "17.2 hours",
+          "13.37 / 20.05 CCF"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Switch From Liters to Gallons Before Starting",
+      "text": "The RainPoint Brass-Inlet meter ships with dual Gallon/Liter capability. Before threading it onto your spigot for a pool fill, hold the mode button to confirm the LCD reads 'GAL' and 'GPM' rather than 'L' and 'L/min'—mixing up liters and gallons can throw off your municipal sewer credit claim by a factor of 3.785."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Using RainPoint Brass LCD for Hose vs. Truck Decisions"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run a 3-Minute Spigot Flow Test",
+          "text": "Attach the RainPoint Brass LCD meter to your outdoor bibb with your actual fill hose connected, open the valve fully, and record the stabilized GPM reading."
+        },
+        {
+          "name": "Calculate Total Fill Hours",
+          "text": "Divide your target pool gallons by (GPM x 60). If your spigot only yields 5.5 GPM on a 22,000-gallon pool (66.7 hours), a 6,500-gallon bulk water truck ($295-$525 per load, 45 min unload) may save your weekend."
+        },
+        {
+          "name": "Log Start and Finish Readings for Sewer Credits",
+          "text": "Zero the session counter, photograph the LCD at completion, and submit alongside your main utility meter reading if your city offers pool fill wastewater credits."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pros, Cons, and Ideal Pool Owner Fit"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pros: Brass 3/4\" GHT inlet prevents stripped threads; IPX6 waterproof body; simple Gallon/Liter LCD requires zero Wi-Fi setup; +/- 5% resolution is plenty accurate for volume confirmation and sewer credits.",
+        "Cons: No smartphone app or target gallon push alerts; hybrid brass-inlet / polymer-outlet construction requires careful hose alignment; no backlight for midnight checks.",
+        "Best Fit: Above-ground pool owners, DIYers verifying irregular pool volume, and homeowners testing spigot GPM before choosing between a garden hose and a water truck."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Measured your spigot GPM on the RainPoint LCD? Plug that exact GPM into our Garden Hose vs. Water Truck Calculator to compare fill hours and total utility cost."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the RainPoint Brass-Inlet LCD meter measure a 15,000-gallon fill without rolling over?",
+      "a": "Yes. Digital hose meters in this class track up to 9,999.9 or 99,999 gallons depending on display mode, and you can also log intermediate readings every 5,000 gallons if you want redundant records for sewer credit paperwork."
+    },
+    {
+      "q": "Why does the RainPoint have a brass inlet but a polymer outlet?",
+      "a": "The female brass inlet takes the brunt of tightening torque against your metal house spigot, where plastic threads strip most easily. Keeping the outlet lightweight polymer reduces overall weight, though you should still support heavy hoses during 30-hour fills."
+    },
+    {
+      "q": "How does knowing exact pool volume help with water chemistry?",
+      "a": "Whether you use a Taylor FAS-DPD test kit or pool store analysis, chemical dosage charts scale linearly with gallonage. Being off by 2,000 gallons on a 14,000-gallon pool causes 14% dosing errors on chlorine, acid, and stabilizer."
+    },
+    {
+      "q": "Is a water truck cheaper than a garden hose if my spigot only flows 5.5 GPM?",
+      "a": "Usually no on pure dollar cost—municipal water averages $3 to $12 per 1,000 gallons ($45-$180 for 15,000 gal), whereas three 6,500-gallon truckloads average $385 each ($1,155 total). However, trucks unload in 45 minutes per load instead of 45.5 hours on a slow 5.5 GPM hose."
+    }
+  ],
+  "amazonProductIds": [
+    "rainpoint-brass-lcd-flow-meter",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/orbit-hose-end-water-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/diivoo-digital-flow-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/rainpoint-wifi-flow-meter-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

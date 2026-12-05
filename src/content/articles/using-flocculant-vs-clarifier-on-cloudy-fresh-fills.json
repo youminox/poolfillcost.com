@@ -1,0 +1,170 @@
+{
+  "slug": "using-flocculant-vs-clarifier-on-cloudy-fresh-fills",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/using-flocculant-vs-clarifier-on-cloudy-fresh-fills/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cloudy freshly filled pool flocculant vs clarifier",
+  "title": "Cloudy Water Right After Filling: Calcium Dust vs. Fine Silt",
+  "seoTitle": "Cloudy Freshly Filled Pool: Flocculant vs. Clarifier Guide",
+  "metaDescription": "Cloudy freshly filled pool flocculant vs clarifier guide: diagnose calcium dust vs. fine silt, protect cartridge filters, and avoid $100+ waste refills.",
+  "excerpt": "A brand-new pool fill turning milky white or hazy gray is almost always calcium carbonate precipitation, plaster dust, or fine silt—not an algae outbreak. Learn when to use a polymer clarifier, when flocculant will ruin a cartridge filter, and how to clear cloudy startup water fast.",
+  "quickAnswer": "Never use flocculant on a pool with a cartridge filter or without a multiport Waste setting—floc drops debris to the floor and permanently gums up cartridge pleats. For hazy fresh fills caused by fine silt or plaster dust, use a small dose of polymer clarifier (1 to 2 oz per 10,000 gallons) and run the filter 24/7; if the cloudiness is milky calcium carbonate from high pH, lowering pH to 7.2 with muriatic acid clears it without either chemical.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard swimming pool with slightly hazy milky-blue freshly filled water, a white cartridge filter housing and multiport valve visible near the equipment pad in the background, a drop-count FAS-DPD test kit and brass hose flow meter on the concrete deck in crisp afternoon light, no text or logos",
+    "alt": "Freshly filled residential pool with hazy startup water beside test kit and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Diagnosing Cloudy Fresh-Fill Water Before Adding Chemicals"
+    },
+    {
+      "type": "p",
+      "text": "Pouring clarifier or flocculant into a cloudy new fill without testing pH, Total Alkalinity (TA), and Calcium Hardness (CH) often makes the haze worse. Freshly filled pools turn cloudy for three distinct reasons: high-pH calcium carbonate precipitation (milky white haze), fine airborne dust or well silt (dull gray haze), or unbrushed startup plaster dust."
+    },
+    {
+      "type": "p",
+      "text": "On a 15,000-gallon municipal fill (29.4 hours at 8.5 GPM), tap water sitting in sunlight warms up and outgasses CO₂, pushing pH past 7.8. If TA is 140+ ppm and CH is 250+ ppm, dissolved calcium drops out of solution as microscopic white chalk. Neither clarifier nor flocculant fixes high-pH calcium clouding permanently—lowering pH to 7.2 with muriatic acid redissolves the calcium back into crystal-clear water."
+    },
+    {
+      "type": "h2",
+      "text": "Flocculant vs. Clarifier: How They Work and Filter Rules"
+    },
+    {
+      "type": "p",
+      "text": "Clarifiers and flocculants sound interchangeable on store shelves, but they behave completely differently inside your pool hydraulics. A clarifier (usually a cationic polymer or chitosan) lightly clumps microscopic 1-to-5-micron silt particles together so your sand, cartridge, or DE filter can trap them during normal circulation. A flocculant (aluminum sulfate or heavy polyacrylamide) creates heavy, slimy gel rafts that sink all suspended debris to the pool floor—requiring you to shut off the pump overnight and vacuum directly to Waste."
+    },
+    {
+      "type": "table",
+      "caption": "Flocculant vs. Clarifier Comparison for Freshly Filled Pools",
+      "headers": [
+        "Feature",
+        "Polymer Clarifier",
+        "Pool Flocculant (Alum)",
+        "pH / LSI Adjustment Only"
+      ],
+      "rows": [
+        [
+          "Best Cause",
+          "Fine silt, dead dust, light haze",
+          "Severe mud, heavy plaster dust, iron silt",
+          "Milky calcium carbonate clouding"
+        ],
+        [
+          "Filter Compatibility",
+          "Sand, Cartridge, and DE",
+          "Sand or DE with Waste valve ONLY",
+          "All filter types"
+        ],
+        [
+          "Pump Operation",
+          "Run 24/7 through filter",
+          "Recirculate 2 hrs, then OFF 12–24 hrs",
+          "Run 24/7 through filter"
+        ],
+        [
+          "Water Loss (15k gal)",
+          "0 gal (normal backwash only)",
+          "500–1,500 gal vacuumed to waste",
+          "0 gal"
+        ],
+        [
+          "Chemical Cost",
+          "$12–$22",
+          "$15–$28 + replacement fill water",
+          "$10–$20 (muriatic acid)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Run Flocculant Through a Cartridge or DE Grid Filter",
+      "text": "Flocculant turns into a sticky gel that coats polyester cartridge pleats and DE grids, permanently restricting flow and often forcing a $120 to $350 replacement filter cartridge purchase. If your equipment pad lacks a multiport valve with a 'Waste' or 'Drain' setting, stick to polymer clarifier or extended 24/7 filtration."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Protocol to Clear Cloudy Startup Water"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Test pH, TA, CH, and FC with a Drop-Count Kit",
+          "text": "Use a Taylor K-2006C FAS-DPD test kit to measure baseline numbers. If pH is above 7.6, lower it to 7.2–7.4 with muriatic acid and wait 12 hours of circulation to see if calcium haze clears on its own."
+        },
+        {
+          "name": "2. Verify Water Volume Before Dosing Clarifier",
+          "text": "Check your exact fill gallons from your RESTMO Brass Water Flow Meter (3/4\" GHT) or utility CCF meter (1 CCF = 748.052 gallons). Over-dosing polymer clarifier actually reverses particle charges and makes cloudy water stay milky longer."
+        },
+        {
+          "name": "3. Add Polymer Clarifier at Label Dose Only",
+          "text": "For a 15,000-gallon pool with fine silt or haze, dilute 1.5 to 3 ounces of polymer clarifier in a bucket of water, pour around the perimeter, and run the filter continuously for 24 to 48 hours."
+        },
+        {
+          "name": "4. Use Flocculant Only for Heavy Settling + Waste Vacuuming",
+          "text": "If you have a sand filter with a Waste port and heavy mud or well sediment, set the valve to Recirculate for 2 hours after dosing flocculant, turn the pump completely off for 12–24 hours, and slowly vacuum the settled blanket directly to Waste."
+        },
+        {
+          "name": "5. Top Off Lost Water and Stabilize Chlorine",
+          "text": "If vacuuming to waste dropped your water level by 1,000 gallons (roughly 2 hours on an 8.5 GPM hose), top off, re-check metal protection with Jack's Magic The Purple Stuff if on a well, and add Puri Tech granular CYA in a skimmer sock."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost Math: Avoiding Unnecessary Drain-and-Refills"
+    },
+    {
+      "type": "p",
+      "text": "A cloudy fresh fill rarely justifies draining and starting over. On a 15,000-gallon pool, dumping and refilling wastes $60 to $190 in municipal water (20.05 CCF) or $850 to $1,050 in bulk water truck deliveries (at $385 average per 6,500-gallon load), plus another $145 in startup chemicals. Even running a variable-speed pump at 135 kWh/month ($0.17/kWh) for an extra 48 hours of continuous filtering adds less than $2 in electricity—making pH balancing plus a $15 clarifier the clear financial winner."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "If you have a sand filter, adding 1 cup of food-grade or pool-grade DE powder through the skimmer after backwashing helps trap sub-5-micron cloudiness without chemical clarifiers.",
+        "Always rinse cartridge filters thoroughly 24 hours after dosing clarifier so trapped silt does not raise filter pressure.",
+        "Keep Free Chlorine at 3–4 ppm (stabilized with 30–40 ppm CYA) during filtering so algae cannot take hold while the water clears."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare the cost of vacuum-to-waste top-offs versus full water truck deliveries in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did my freshly filled pool get even cloudier after I added clarifier?",
+      "a": "Over-dosing polymer clarifier causes positively charged polymer molecules to repel each other instead of clumping dirt, creating a stubborn milky haze. Shut off further clarifier additions, keep Free Chlorine at 3–5 ppm, and run your filter 24/7 while rinsing the cartridge or backwashing daily."
+    },
+    {
+      "q": "How much water do I lose when vacuuming flocculant to waste?",
+      "a": "Vacuuming a 15,000-gallon pool slowly to Waste typically takes 20 to 35 minutes at 30 to 45 GPM, removing 600 to 1,500 gallons of water. Replacing 1,000 gallons takes about 2 hours on a 5/8-inch garden hose at 8.5 GPM."
+    },
+    {
+      "q": "Can I use flocculant if I only have a portable vacuum that hooks to a garden hose?",
+      "a": "No. A garden-hose venturi vacuum pushes debris into a porous mesh bag and leaves the water inside the pool, which will immediately re-suspend the fine flocculant blanket into a giant cloud. Flocculant requires a full suction vacuum connected to a Waste discharge hose."
+    },
+    {
+      "q": "Should I add cyanuric acid (CYA) while the pool is still cloudy?",
+      "a": "Wait until you finish any vacuum-to-waste steps so you do not pump freshly dissolved CYA onto your lawn. Once filtration is normal, dissolve granular CYA in a skimmer sock to protect your chlorine from UV sunlight."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/liquid-stabilizer-vs-granular-cya-sock-method/",
+    "/fresh-fill-water-chemistry-and-startup/startup-chemistry-for-above-ground-vinyl-liner-pools/",
+    "/fresh-fill-water-chemistry-and-startup/why-fresh-well-water-turns-brown-orange-from-iron/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

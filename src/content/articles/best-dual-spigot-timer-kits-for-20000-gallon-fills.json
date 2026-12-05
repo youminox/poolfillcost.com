@@ -1,0 +1,75 @@
+{
+  "slug": "best-dual-spigot-timer-kits-for-20000-gallon-fills",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-dual-spigot-timer-kits-for-20000-gallon-fills/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best dual timer setup for 20000 gallon pool",
+  "title": "Best Dual-Spigot Smart Timer Setups for 20,000+ Gallon Pools",
+  "seoTitle": "Dual Timer Setup for a 20,000 Gallon Pool: Two Spigots, 17 Hr",
+  "metaDescription": "Dual timer setup for a 20,000 gallon pool: two spigots at 20 GPM fill in about 16.7 hours versus 39 on one hose. Compare timers, then use the calculator.",
+  "excerpt": "Filling 20,000 gallons from one 5/8\" hose takes about 39 hours, while two spigots can finish in under 17. This guide explains how to run two timers safely and which specs matter.",
+  "quickAnswer": "A 20,000-gallon pool takes 39.2 hours on one 8.5 GPM hose but only 16.7 hours with two spigots at a combined 20 GPM. Put one timer on each spigot, set both to the same volume or time cap, and prefer flow-metering units such as the LinkTap G2S for each line. At an illustrative $5.00 per 1,000 gallons, the water itself costs about $100 either way.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide shot of two black garden hoses from two separate outdoor spigots on a stucco house wall, each fitted with a small smart hose timer, running across a lawn to a large kidney-shaped backyard swimming pool being filled, early morning golden light, slightly elevated camera angle, no text, no words, no logos, no watermarks",
+    "alt": "Two garden hoses with smart timers on separate spigots filling a large backyard swimming pool at sunrise"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The fill-time math for 20,000 gallons" },
+    { "type": "p", "text": "A 20,000-gallon pool is typically a 16 by 36 ft rectangle at 4.5 ft average depth (16 x 36 x 4.5 x 7.48 = 19,388 gallons) or a larger kidney shape. The cost of water is nearly identical whether you fill it slowly or quickly, but the time on the clock is not. At 8.5 GPM, one standard 5/8\" hose delivers 510 gallons per hour, so 20,000 gallons takes 39.2 hours." },
+    { "type": "p", "text": "A 3/4\" contractor hose at 14.5 GPM cuts that to 23.0 hours. Two spigots combined at about 20.0 GPM bring it to 16.7 hours. If you are refilling after a repair or a plaster job, that difference is the gap between finishing overnight and tying up two days. It also matters for chemistry: the sooner the pool is full, the sooner you can start circulation and balance." },
+    { "type": "table", "caption": "Fill time and cost for 20,000 gallons by supply method", "headers": ["Supply method", "GPM", "Hours to fill 20,000 gal", "Water volume (CCF)", "Water cost at $5.00 per 1,000 gal"], "rows": [
+      ["Light 1/2\" or 100 ft run", "5.5", "60.6", "26.7", "$100"],
+      ["Standard 5/8\" hose", "8.5", "39.2", "26.7", "$100"],
+      ["High-flow 3/4\" hose", "14.5", "23.0", "26.7", "$100"],
+      ["Dual spigots combined", "20.0", "16.7", "26.7", "$100"],
+      ["Private well with rest cycles", "9.0", "37.0", "26.7", "about $5 in pump power"],
+      ["Water truck, 3.1 loads of 6,500 gal", "n/a", "about 2.3 hours unloading", "26.7", "$295 to $525 per load; about $910 to $1,620"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Check that the second spigot truly adds flow", "text": "Two hoses only double flow if the supply line can feed both. A 3/4\" service with around 45 PSI often delivers 20 GPM combined, but a 1/2\" branch to the back of the house may deliver far less. Time a 5-gallon bucket on each spigot alone, then both together. If the combined rate is below 15 GPM, you are pressure-limited." },
+    { "type": "h2", "text": "Two ways to build a dual setup" },
+    { "type": "p", "text": "The first option is one timer per spigot. Each timer controls its own hose, and both discharge into the pool. This gives full redundancy: if one valve sticks open or a hose falls off, the other keeps working, and you can cap each independently. The second option is a single dual-zone controller on one spigot, which is useful for pool and yard but not for doubling flow." },
+    { "type": "ul", "items": [
+      "One timer per spigot doubles flow and protects against single-point failure. Use identical caps on both.",
+      "Splitting one spigot with a Y adapter does not add flow and can drop pressure, which slows the fill and heats the hose less evenly.",
+      "A 2-zone timer on one spigot controls two outlets but still shares the same supply, so it suits pool-plus-yard, not speed.",
+      "Keep hoses the same length and diameter so each carries a similar share of the flow, and drape them so neither can slip off the coping."
+    ] },
+    { "type": "h2", "text": "Which timers fit each role" },
+    { "type": "table", "caption": "Spec comparison for dual-spigot fills (verify live listing features before buying)", "headers": ["Timer", "Thread / type", "Cutoff", "Role in a dual setup"], "rows": [
+      ["LinkTap G2S Wireless Timer", "3/4\" GHT + gateway", "Volume and time, built-in flow meter", "One per spigot for tight gallon accuracy; a pair splits 20,000 gal into two 10,000-gal targets"],
+      ["Orbit B-hyve XD Smart Timer", "3/4\" GHT + Wi-Fi hub", "Time cycles, 1 min to 24 hr", "One per spigot when you want simple time caps and one app for both"],
+      ["Orbit B-hyve 2-Zone Timer", "3/4\" GHT dual valve", "Independent 2-zone", "Use on the spigot that also feeds the yard so watering does not compete mid-fill"],
+      ["LinkTap Q1 4-Zone Timer", "3/4\" GHT 4-zone", "Volume per zone, flow monitoring", "Best for a main spigot supplying pool, spa, and beds while the second spigot has a single timer"]
+    ] },
+    { "type": "h2", "text": "Setting caps for a two-timer fill" },
+    { "type": "steps", "items": [
+      { "name": "Measure flow on each spigot", "text": "Time how long a 5-gallon bucket takes. 35 seconds is about 8.6 GPM. Do it with the other spigot open as well." },
+      { "name": "Divide the target", "text": "For a 20,000-gallon fill with equal spigots, set each timer to 10,000 gallons. At 10 GPM each, that is 1,000 minutes, or 16.7 hours." },
+      { "name": "Add a time margin", "text": "Cap each timer at 18 hours rather than 16.7. If the line pressure sags in the evening, the volume target still governs, and the time cap stops a runaway." },
+      { "name": "Stage the run", "text": "Because many timers have a maximum single cycle, schedule two back-to-back cycles of 9 hours if your model or app limits you, and confirm the second begins before the first ends." },
+      { "name": "Verify with the meter", "text": "Read the utility meter at start and finish. 20,000 gallons is 26.7 CCF. Variance above 5 percent suggests leakage or flow-meter drift." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not overfill the skimmer line", "text": "Stop at mid-skimmer height. A pool that is filled to the coping edge needs no more than a rainstorm to overflow. If you are using a pair of timers, make one the primary and leave the second cap about 10 percent lower so only one can ever finish last." },
+    { "type": "h2", "text": "When a dual-spigot kit is not enough" },
+    { "type": "p", "text": "If your home has weak pressure or a 1/2\" supply, two hoses might gain you only 12 GPM. In that case a water truck is worth pricing. A typical load is 6,500 gallons at $295 to $525, which means 20,000 gallons needs about 3.1 loads and costs roughly $910 to $1,620, against about $100 in municipal water. The truck wins only on time and when a utility limits residential use, and it adds a risk of chlorinated or untreated source water. For most houses the dual-timer route is far cheaper, and the main cost is patience." },
+    { "type": "cta", "text": "Open the Garden Hose vs. Water Truck Calculator, enter your pool gallons and measured GPM from both spigots, and compare the hours and dollars before you buy timers." }
+  ],
+  "faqs": [
+    { "q": "How long does it take to fill a 20,000-gallon pool with two spigots?", "a": "At a combined 20 GPM, it takes about 16.7 hours. On a single 5/8\" hose at 8.5 GPM, the same fill takes 39.2 hours. Real flow depends on pressure and hose length, so measure it with a 5-gallon bucket on each spigot first." },
+    { "q": "Does using two spigots raise my water bill?", "a": "No. You pay for gallons, not speed. 20,000 gallons is 26.7 CCF whether it takes 16.7 hours or 39 hours. At an illustrative $5.00 per 1,000 gallons that is about $100, plus sewer charges if your utility does not offer a pool credit." },
+    { "q": "Can a timer handle a 17-hour single run?", "a": "That depends on the model and the app. The Orbit B-hyve XD lists cycles from 1 minute to 24 hours, and the LinkTap timers add a volume cutoff. Always confirm the maximum single run on the current listing, and split into two cycles if needed." },
+    { "q": "Is a private well able to supply two hoses?", "a": "Usually not for a full 20,000-gallon fill. Wells average around 9.0 GPM with rest cycles, and a typical schedule is 45 minutes on and 25 minutes of recovery. Running the pump continuously risks overheating, so use time caps that respect that duty cycle." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-timers-for-automated-50-gallon-daily-evap-top-offs/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-budget-digital-faucet-timers-under-50-on-amazon/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-smart-timers-with-burst-hose-and-fall-off-alerts/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

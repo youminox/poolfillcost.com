@@ -1,0 +1,182 @@
+{
+  "slug": "texas-stage-2-watering-restrictions-pool-exemptions",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/texas-stage-2-watering-restrictions-pool-exemptions/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "texas stage 2 drought rules swimming pool fill",
+  "title": "Texas Stage 2 Watering Rules: Pool Top-Off & Liner Exemptions",
+  "seoTitle": "Texas Stage 2 Watering Rules: Pool Top-Off & Exemptions",
+  "metaDescription": "Texas Stage 2 drought rules: learn pool top-off exemptions, 18,000-gal liner refill permits, and 14.5 GPM hose timing. Run our Hose vs. Truck Calculator.",
+  "excerpt": "Navigate Texas Stage 2 drought contingency plans in Austin, San Antonio (SAWS), Dallas, and Houston for residential swimming pools. Learn when evaporation top-offs are exempt, how to permit an 18,000-gallon liner or gunite refill, and when bulk water trucks make sense.",
+  "quickAnswer": "Under most Texas Stage 2 drought plans (including Austin Water and San Antonio Water System), topping off an existing swimming pool to prevent pump cavitation and skimmer damage is exempt from once-per-week lawn watering limits if you use a hand-held hose, shutoff timer, or auto-fill valve. However, draining and refilling an 18,000-gallon pool (24.06 CCF, taking 20.7 hours at 14.5 GPM) typically requires a structural repair variance or hauling bulk trucked water ($295–$525 per 6,500-gallon load) when Stage 2 or Stage 3 bans discretionary refills.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Texas suburban backyard with a rectangular swimming pool, limestone patio coping, a 3/4-inch high-flow garden hose with a brass water flow meter attached at the pool deck, live oak tree shade, bright warm Texas afternoon sunlight, natural photography, zero text or logos.",
+    "alt": "Texas backyard swimming pool with limestone coping and a brass flow meter on a garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Texas Stage 2 Drought Plans Treat Residential Pools"
+    },
+    {
+      "type": "p",
+      "text": "Texas water utilities operate under Texas Commission on Environmental Quality (TCEQ) Drought Contingency Plan rules, meaning specific pool restrictions vary by city and water authority—most notably San Antonio Water System (SAWS), Austin Water, Dallas Water Utilities, and North Texas Municipal Water District (NTMWD) cities. When Edwards Aquifer levels or Highland Lakes storage trigger Stage 2, turf irrigation drops to once-per-week or once-every-two-weeks schedules, and residential pool owners face strict distinctions between maintenance top-offs and full refills."
+    },
+    {
+      "type": "p",
+      "text": "From a utility-billing standpoint, an 18,000-gallon Texas family pool holds 24.06 CCF (18,000 / 748.052). At typical Texas Stage 2 inclining block rates ($6.50 to $12.50 per 1,000 gallons in upper tiers), refilling 18,000 gallons adds $117 to $225 to a monthly water bill—not counting potential Stage 2 drought surcharges or municipal fines of $200 to $2,000 if performed without an exemption."
+    },
+    {
+      "type": "table",
+      "caption": "Texas Stage 2 Pool Rules Across Major Metro Utilities (18,000-Gallon Benchmark)",
+      "headers": [
+        "Texas Utility / Region",
+        "Evaporation Top-Off Rule",
+        "Full Drain & Refill Policy",
+        "Liner / Plaster Variance",
+        "Hose & Shutoff Requirement"
+      ],
+      "rows": [
+        [
+          "Austin Water (Stage 2)",
+          "Exempt any day to protect pump/filter",
+          "Prohibited except structural/health repair",
+          "Written variance required prior to fill",
+          "Auto-fill valve or attended shutoff timer"
+        ],
+        [
+          "San Antonio (SAWS Stage 2)",
+          "Allowed; 25%+ surface cover often advised",
+          "New/refill restricted without SAWS permit",
+          "Allowed for documented leak/liner repair",
+          "Positive shutoff nozzle; zero gutter runoff"
+        ],
+        [
+          "Dallas / NTMWD (Stage 2)",
+          "Allowed any time for equipment safety",
+          "Discouraged; subject to 2x/wk or 1x/wk audit",
+          "Permitted with contractor work order",
+          "No unattended open-end hoses"
+        ],
+        [
+          "Houston / Gulf Coast",
+          "Allowed under Stage 2 voluntary/mandatory",
+          "Allowed unless Stage 3 emergency declared",
+          "Standard municipal meter rates apply",
+          "Nozzle shutoff required; no street waste"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Equipment-Protection Top-Offs vs. Full Refill Exemptions"
+    },
+    {
+      "type": "p",
+      "text": "Nearly every Texas municipal code recognizes that letting a pool drop below the skimmer throat burns out circulation pump seals and cracks exposed vinyl liners or plaster. As a result, Stage 2 ordinances carve out an exemption for routine top-offs—provided water does not splash or overflow onto concrete decking and into the street."
+    },
+    {
+      "type": "p",
+      "text": "However, if you need to drain 50% (9,000 gallons) to correct 120 ppm cyanuric acid, or drain 100% (18,000 gallons) for a vinyl liner replacement or gunite resurfacing, you cross out of the top-off exemption. In cities like Austin and San Antonio, filling a newly built or newly repaired pool during Stage 2 requires an approved variance application before you open the outdoor hose bibb."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Document Every Gallon With a Flow Meter & Smart Timer",
+      "text": "When Texas utilities audit AMI smart-meter spikes during Stage 2, inspectors look for proof that your fill was controlled and leak-free. Connecting a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) inline with an Orbit B-hyve XD Smart Hose Timer lets you log exact gallons delivered and guarantees automatic shutoff before an overflow reaches the street."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Fill Hours vs. Bulk Water Truck Delivery in Texas"
+    },
+    {
+      "type": "p",
+      "text": "When a Texas utility denies a Stage 2 municipal refill variance for a new vinyl liner or plaster cure, homeowners often turn to bulk potable water haulers who source water from commercial hydrants outside the restricted district. Comparing hose hydraulics against tanker delivery helps you budget accurately."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Standard 5/8-inch garden hose (8.5 GPM): 18,000 gallons takes 35.3 hours of continuous flow.",
+        "High-flow 3/4-inch contractor hose (14.5 GPM): 18,000 gallons takes 20.7 hours.",
+        "Dual spigots / two hoses combined (20.0 GPM): 18,000 gallons takes 15.0 hours.",
+        "Bulk water truck (6,500-gal load, ~45 min unload): 18,000 gallons requires 3 loads (two full + one partial), costing roughly $950 to $1,400 at $295–$525 per load."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Secure a Texas Stage 2 Liner or Structural Refill Permit"
+    },
+    {
+      "type": "p",
+      "text": "If your pool needs a full or partial drain for structural or liner work during Stage 2, follow a documented compliance sequence so your utility does not issue a water-waste citation."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Obtain a Contractor Scope of Work",
+          "text": "Have your Texas pool builder or liner installer provide a dated invoice stating the exact repair, pool volume (e.g., 18,000 gallons), and required refill window."
+        },
+        {
+          "name": "Submit the Utility Variance Request",
+          "text": "File the Stage 2 exemption form with your city water conservation office at least 5 to 10 business days before draining."
+        },
+        {
+          "name": "Route Drain Water to the Sanitary Cleanout",
+          "text": "Dechlorinate the pool and pump water at ~29 GPM using a Little Giant APCP-1700 pump and 1.5-inch x 50-ft reinforced PVC discharge hose into your home's sanitary sewer cleanout."
+        },
+        {
+          "name": "Meter the Refill and Request a Sewer Credit",
+          "text": "Log starting and ending readings on your RESTMO Brass Water Flow Meter and submit them with your utility's sewer-credit form if your city offers pool-fill wastewater adjustments."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Using a Solar Cover to Slash Texas Summer Top-Offs by 78%"
+    },
+    {
+      "type": "p",
+      "text": "Texas summers combine 100°F+ air temperatures with low relative humidity and steady south winds, driving evaporation to 1.5 to 2.25 inches per week. On a 20-by-40-foot rectangular pool (800 sq ft), 2 inches of weekly loss equals 997 gallons per week—nearly 4,300 gallons (5.75 CCF) per month. Installing a solar cover cuts evaporation by 78%, saving roughly 3,354 gallons monthly and keeping your meter safely below Stage 2 surcharge tiers."
+    },
+    {
+      "type": "cta",
+      "text": "Compare 8.5 GPM vs. 14.5 GPM garden hose fill times against 6,500-gallon bulk water truck pricing for your Texas pool in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I fill a brand-new pool during Texas Stage 2 drought restrictions?",
+      "a": "It depends on the city. Some Texas utilities allow newly permitted pools to fill once under a construction permit, while stricter Stage 2 plans (such as SAWS or Austin Water during severe dry spells) require a variance or require builders to import bulk trucked water from outside the restricted zone."
+    },
+    {
+      "q": "Will my Texas water utility fine me for topping off my pool on a non-watering day?",
+      "a": "No, provided your ordinance exempts equipment-protection top-offs and you use a hose with a shutoff nozzle or smart timer with zero runoff into the street. Never leave an unmonitored open hose running overnight."
+    },
+    {
+      "q": "Can I use a private well to refill my pool during Texas Stage 2 restrictions?",
+      "a": "Private domestic wells are generally exempt from municipal retail water-utility Stage 2 schedules, though local groundwater conservation districts may issue drought advisories. Run your well pump in 45-minute run / 25-minute recovery rest cycles (~9.0 GPM average) to avoid burning out the submersible motor."
+    },
+    {
+      "q": "How do I prevent my vinyl liner from shrinking during a Stage 2 partial drain?",
+      "a": "Never drain a vinyl-liner pool completely unless replacing the liner. Keep at least 12 to 18 inches of water in the shallow end, drain rapidly with a 29 GPM utility pump, and start refilling immediately with a 3/4-inch high-flow hose (14.5 GPM) once the repair is complete."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/florida-water-management-district-pool-fill-rules/",
+    "/utility-sewer-credits-and-drought-rules/is-it-legal-to-drain-chlorinated-pool-water-to-the-street/",
+    "/utility-sewer-credits-and-drought-rules/arizona-and-nevada-drought-excessive-use-surcharges/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

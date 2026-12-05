@@ -1,0 +1,96 @@
+{
+  "slug": "how-many-gallons-and-fill-time-20ft-x-48in-round-frame-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20ft-x-48in-round-frame-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 20 ft x 48 in round frame pool",
+  "title": "20 ft x 48 in Round Frame Pool: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "20 ft x 48 in Round Frame Pool: 8,460 Gallons, 16.6 Hr Fill",
+  "metaDescription": "20 ft x 48 in round frame pool holds 8,460 gallons: 16.6 hr at 8.5 GPM, 9.7 hr at 14.5 GPM, about $30-$85 in water. Try the fill cost calculator.",
+  "excerpt": "A 20 ft x 48 in round frame pool holds about 8,460 gallons at a 3.6 ft water line. Here is the geometry, how frame-pool fill lines differ from the printed capacity, hose and truck timelines, and what the fill costs on a typical water bill.",
+  "quickAnswer": "A 20 ft x 48 in round frame pool filled to a 3.6 ft water depth holds about 8,460 US gallons (1,131 ft³). A 5/8-inch hose at 8.5 GPM needs about 16.6 hours, a 3/4-inch hose at 14.5 GPM needs about 9.7 hours, and the water costs roughly $30 to $85 at $3.50 to $10.00 per 1,000 gallons (11.31 CCF). One truck delivers 77 percent of the volume.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side view of a 20 foot round steel-frame vinyl pool with a blue liner and diagonal-braced frame legs on a leveled lawn pad, a 3/4 inch garden hose draped over the side filling it, a small digital timer on the outdoor spigot, bright midday light with soft shadows, medium wide shot from ground level, no text, no logos, no watermarks",
+    "alt": "A 20 foot round frame pool with steel legs on a leveled backyard being filled by a garden hose from a house spigot"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Frame pool geometry: 8,460 gallons at 3.6 ft" },
+    { "type": "p", "text": "A frame pool uses a rigid steel or composite frame to support a vinyl liner wall, and it is usually set on the ground rather than sunk. The nominal wall height is 48 in, but the liner is filled to a manufacturer fill line that sits below the top edge, which gives a working depth of about 3.6 ft (43.2 in). The floor area of a 20 ft circle is 314.2 square feet, so volume is 314.2 x 3.6 = 1,131 ft³, and 1,131 x 7.48052 equals 8,460 gallons." },
+    { "type": "p", "text": "The shortcut formula reproduces it: 5.87519 x 20² x 3.6 = 8,460. Each inch holds 196 gallons, which is 23 percent more than an 18 ft pool. That is why top-offs and evaporation losses climb quickly as diameter increases." },
+    { "type": "table", "caption": "20 ft x 48 in frame pool volume breakdown", "headers": ["Quantity", "Value", "Derivation"], "rows": [
+      ["Diameter / radius", "20 ft / 10 ft", "Liner floor diameter"],
+      ["Working water depth", "3.6 ft (43.2 in)", "Fill line under the 48 in wall"],
+      ["Volume in cubic feet", "1,131 ft³", "3.1416 x 10² x 3.6"],
+      ["Volume in US gallons", "8,460 gal", "1,131 x 7.48052"],
+      ["Utility meter units", "11.31 CCF", "8,460 / 748.052"],
+      ["Gallons per inch of depth", "196 gal", "8,460 / 43.2 in"],
+      ["Water weight", "about 70,600 lb", "8,460 x 8.34 lb/gal"]
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Frame pools do not tolerate overfilling", "text": "A frame pool's liner and frame are designed for a specific fill line. Water above that line stresses the seams and the top bracing, and a sagging liner can fail without warning. Track the level at the fill line, not by a gallon estimate alone." },
+    { "type": "h2", "text": "Hose flow and fill hours for 8,460 gallons" },
+    { "type": "p", "text": "At 8,460 gallons, the first time a standard 5/8-inch hose crosses the 16-hour mark. That means an overnight run, and an overnight run on a frame pool with a vinyl liner is not something to leave unattended. A 3/4-inch ID hose lowers the fill to 9.7 hours, a window you can supervise from sunrise." },
+    { "type": "table", "caption": "Fill hours for 8,460 gallons", "headers": ["Water source", "Flow (GPM)", "Fill hours", "Fill window"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "25.6 hr", "More than a full day"],
+      ["Standard 5/8-inch hose at 45 PSI", "8.5", "16.6 hr", "Start 5 AM, finish about 9:30 PM"],
+      ["Private well with rest cycles (average)", "9.0", "15.7 hr", "Allow 45 min run, 25 min rest"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "9.7 hr", "One daytime fill"],
+      ["Two hoses on two spigots", "20.0", "7.0 hr", "Shortest practical hose option"]
+    ] },
+    { "type": "p", "text": "Spend the first 20 minutes watching the liner. If the wall bows outward or one frame leg leans, shut the water off and re-level before the load builds. A frame pool rests on its legs, so a soft spot beneath a foot pad shows up as a lean at about 12 in of water." },
+    { "type": "h2", "text": "Water bill for a 11.31 CCF fill" },
+    { "type": "p", "text": "Meter-based billing makes the cost easy to check. At $4.50 per CCF a 11.31 CCF fill is $51. For an expensive utility that charges $10.00 per 1,000 gallons, the same volume costs $85. Because 8,460 gallons is a large block of water, check whether it pushes you into a higher usage tier." },
+    { "type": "table", "caption": "Cost of one 8,460-gallon fill", "headers": ["Scenario", "Rate per 1,000 gal", "Fill cost", "Typical utility"], "rows": [
+      ["Low rate, outdoor sewer credit", "$3.50", "$30", "Smaller utility with irrigation meter"],
+      ["Mid-range with partial sewer", "$6.00", "$51", "Typical metro suburb"],
+      ["Water and sewer on every gallon", "$10.00", "$85", "High-cost market"],
+      ["Private well electricity", "$0.25", "$2.12", "12.3 kWh at $0.17 per kWh"]
+    ] },
+    { "type": "p", "text": "Ask your utility whether outdoor use is credited against sewer, and whether you must request the credit before or after the fill. Having before-and-after meter readings or a flow meter total ready speeds the approval." },
+    { "type": "h2", "text": "Truck delivery for a 20 ft frame pool" },
+    { "type": "p", "text": "A 6,500-gallon truck covers 77 percent of the pool, so the pool needs 1.3 loads. After the first load, 1,960 gallons remain, which takes 3.8 hours at 8.5 GPM or 2.3 hours at 14.5 GPM. A second full truck for that remainder would add $295 to $525 for water that costs $12 on a typical bill." },
+    { "type": "p", "text": "Truck plus hose costs $295 to $525 plus the top-off, with a total elapsed time of about 4 to 5 hours. Hose only costs $30 to $85 but takes 9.7 to 16.6 hours. If a day of watching hoses is the real cost, the truck can win. If your calendar is flexible, the hose wins by about $300 to $450." },
+    { "type": "callout", "variant": "tip", "title": "Split the fill if you must stop for the night", "text": "A fill that is stopped and restarted does no harm if the level is below the fill line. Stop at the last whole inch, record the meter, and resume the next morning. Do not leave a running hose unattended after dark on a pool whose liner is still settling." },
+    { "type": "h2", "text": "Dosing 8,460 gallons of fresh water" },
+    { "type": "p", "text": "A frame pool with a vinyl liner needs balanced water more than most, since low pH and low calcium can wrinkle or chalk the liner. For stabilizer, 2.8 lb of cyanuric acid lifts the new fill to about 40 ppm. For a saltwater generator, five 40 lb bags provide about 2,835 ppm, which is on the low end for most cells. Add a sixth bag only if your cell manual calls for 3,200 ppm." },
+    { "type": "p", "text": "Use a drop-count FAS-DPD test for free chlorine so that you can measure to 0.2 or 0.5 ppm. Hold free chlorine near 3 ppm at 40 ppm CYA and adjust as the CYA climbs from tablets." },
+    { "type": "ul", "items": [
+      "CYA: 2.8 lb for about 40 ppm",
+      "Salt: 5 bags of 40 lb for about 2,835 ppm",
+      "pH: 7.4 to 7.6",
+      "Total alkalinity: 70 to 90 ppm",
+      "Calcium hardness: 150 to 250 ppm"
+    ] },
+    { "type": "h2", "text": "A supervised-fill procedure for frame pools" },
+    { "type": "steps", "items": [
+      { "name": "Level the frame", "text": "Set a long level across the base. A 1 in deviation across 20 ft is already noticeable at full depth." },
+      { "name": "Measure real flow", "text": "Put a flow meter on the spigot and compute 8,460 / GPM / 60." },
+      { "name": "Stop at 3 in and 12 in", "text": "Check the wall, frame legs and liner wrinkles at those depths." },
+      { "name": "Program the shutoff", "text": "Set a smart timer for the calculated hours minus 20 minutes and finish the last inch by hand." },
+      { "name": "Balance the water", "text": "Run the pump, add CYA, add salt if needed, and test with FAS-DPD before swimming." }
+    ] },
+    { "type": "cta", "text": "Enter your hose GPM and utility rate in the Pool Volume & Fill Cost Calculator, then use the Seasonal Maintenance Estimator to see how a 20 ft frame pool's chemicals and top-offs add up." }
+  ],
+  "faqs": [
+    { "q": "How many gallons does a 20 ft x 48 in frame pool hold?", "a": "About 8,460 US gallons at a 3.6 ft working depth. Many frame pools print a larger or smaller capacity depending on whether they assume the top-edge fill, so rely on the fill-line depth multiplied by 314.2 ft² x 7.48 gallons per cubic foot." },
+    { "q": "How long will it take to fill with a garden hose?", "a": "16.6 hours at 8.5 GPM on a 5/8-inch hose and 9.7 hours at 14.5 GPM on a 3/4-inch hose. A well that averages 9 GPM with rest cycles needs 15.7 hours of elapsed time." },
+    { "q": "Is a water truck worth it for this size?", "a": "Only if flow is below about 6 GPM or time is tight. One 6,500-gallon load leaves 1,960 gallons, which the hose finishes in 2.3 to 3.8 hours. The truck costs $295 to $525 versus a $30 to $85 hose fill." },
+    { "q": "Should I use a solar cover on a frame pool?", "a": "Yes. A solar cover reduces evaporation by about 78 percent, and at 196 gallons per inch, even a half inch saved per week keeps about 98 gallons in the pool. It also holds heat, which is useful when the fill water starts in the 50s." }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-21ft-x-52in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-21ft-x-54in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-54in-round-resin-pool/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

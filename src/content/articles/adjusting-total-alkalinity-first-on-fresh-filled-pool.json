@@ -1,0 +1,179 @@
+{
+  "slug": "adjusting-total-alkalinity-first-on-fresh-filled-pool",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/adjusting-total-alkalinity-first-on-fresh-filled-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "raise or lower alkalinity first fresh pool fill",
+  "title": "Total Alkalinity First: Preventing Wild pH Bounce on Fresh Fills",
+  "seoTitle": "Adjust Total Alkalinity First on a Fresh Pool Fill (Stop pH Bounce)",
+  "metaDescription": "Learn why you adjust Total Alkalinity first on a fresh pool fill (80-100 ppm, 4.5 lbs baking soda per 15,000 gal) + Hose vs. Water Truck Calculator.",
+  "excerpt": "Trying to dial in pH before Total Alkalinity is locked in range creates endless chemical yo-yoing on freshly filled pools. Here is the carbonate chemistry behind adjusting TA first, exact baking soda and muriatic acid doses by gallonage, and how to lower high tap-water TA without crashing pH.",
+  "quickAnswer": "Always adjust Total Alkalinity (TA) before fine-tuning pH on a freshly filled pool. Target 80–100 ppm TA for traditional chlorine pools or 70–90 ppm for saltwater pools: add 1.5 lbs of baking soda per 10,000 gallons to raise TA by 10 ppm (4.5 lbs for a +20 ppm bump in a 15,000-gallon pool), or use split muriatic acid doses plus aeration to bring high municipal TA down.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a pool technician testing Total Alkalinity with a drop-count titration vial turning from green to bright red beside a residential swimming pool, clear water in background, travertine stone edge, soft morning daylight, zero text or logos",
+    "alt": "Drop-count Total Alkalinity titration vial turning red beside a freshly filled residential pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Chemistry Rule: Total Alkalinity Is Your pH Shock Absorber"
+    },
+    {
+      "type": "p",
+      "text": "Total Alkalinity measures the concentration of dissolved bicarbonates, carbonates, and hydroxides in your fill water—essentially your pool's chemical buffer against sudden pH swings. If your fresh tap water arrives with 35 ppm TA (common in soft-water coastal or mountain municipalities), pH becomes hyper-reactive: a single rainstorm or liquid chlorine addition can send pH bouncing from 7.0 to 8.0 and back down again. Conversely, if municipal well water arrives at 210 ppm TA, dissolved bicarbonates continuously outgas carbon dioxide and pull pH upward toward 8.0+ every 48 hours."
+    },
+    {
+      "type": "p",
+      "text": "Because adding baking soda (sodium bicarbonate) to raise TA only nudges pH slightly upward, whereas adding muriatic acid to lower TA drops both TA and pH simultaneously, balancing TA first lets you set a stable chemical foundation. Once TA sits squarely in the 70–100 ppm zone, your final pH adjustment holds steady for weeks instead of hours."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Baking Soda & Acid Dosing Table by Pool Size"
+    },
+    {
+      "type": "table",
+      "caption": "Total Alkalinity Adjustment Doses Across US Residential Pool Volumes",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "CCF Equivalent",
+        "Baking Soda (+10 ppm TA)",
+        "Baking Soda (+30 ppm TA)",
+        "31.45% Muriatic Acid (-10 ppm TA)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "1.5 lbs (24 oz)",
+          "4.5 lbs (72 oz)",
+          "26 fl oz"
+        ],
+        [
+          "12,500 gal",
+          "16.71 CCF",
+          "1.9 lbs (30 oz)",
+          "5.6 lbs (90 oz)",
+          "32 fl oz"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "2.3 lbs (36 oz)",
+          "6.8 lbs (108 oz)",
+          "38 fl oz"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "3.0 lbs (48 oz)",
+          "9.0 lbs (144 oz)",
+          "51 fl oz"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "3.8 lbs (60 oz)",
+          "11.3 lbs (180 oz)",
+          "64 fl oz"
+        ],
+        [
+          "30,000 gal",
+          "40.11 CCF",
+          "4.5 lbs (72 oz)",
+          "13.5 lbs (216 oz)",
+          "77 fl oz"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Baking Soda vs. Soda Ash: Know the Difference",
+      "text": "Use sodium bicarbonate (baking soda) when Total Alkalinity is low and pH is near normal—it raises TA strongly with minimal pH shift. Only use sodium carbonate (soda ash / pH Increaser) when BOTH TA and pH are dangerously low (<60 ppm TA and <7.0 pH)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Raise Low Total Alkalinity Without Clouding Fresh Water"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm Exact Fill Gallons First",
+          "text": "Use your 3/4-inch GHT brass flow meter reading or geometric volume formula (7.48052 gal/ft³ for rectangular pools) so you don't overshoot 100 ppm."
+        },
+        {
+          "name": "Pre-Dissolve or Broadcast Across the Deep End",
+          "text": "Split large doses (more than 5 lbs) into two additions spaced 4 hours apart. Broadcast baking soda slowly across the deep end with the pump running so it dissolves before reaching the main drain."
+        },
+        {
+          "name": "Wait 4 Hours and Re-Test with Taylor K-2006C",
+          "text": "Run the drop-count alkalinity titration until the green sample turns bright red. Once TA sits between 80 and 100 ppm (or 70–90 ppm for saltwater), move on to final pH dialing."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Lower High Tap-Water Alkalinity Using Acid + Aeration"
+    },
+    {
+      "type": "p",
+      "text": "If your municipal water or 6,500-gallon water truck load ($385 average per load) arrives with 180+ ppm TA, you cannot dump all the muriatic acid at once—doing so would crash pH below 6.5 and corrode heater cores or etch plaster. Instead, use the acid-and-aeration cycle:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dose 31.45% muriatic acid in front of a return jet to drop pH down to 7.0–7.2 (never below 7.0); each 26 fl oz per 10,000 gallons lowers TA by roughly 10 ppm.",
+        "Point return jets upward to break the water surface, run spa spillovers, or turn on deck fountains. Aeration outgasses carbon dioxide, raising pH back to 7.6 without raising TA.",
+        "Repeat the acid-and-aeration cycle every 12 to 24 hours until TA drops into the 70–90 ppm target zone."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "CYA's Hidden Impact on Your Total Alkalinity Reading"
+    },
+    {
+      "type": "p",
+      "text": "Once you dissolve Cyanuric Acid stabilizer (40 ppm for chlorine pools, 70 ppm for saltwater), CYA contributes roughly one-third of its ppm value to a standard Total Alkalinity titration test. That means a pool reading 90 ppm Total Alkalinity at 60 ppm CYA actually has 70 ppm true carbonate alkalinity (90 minus 20). Adjusting TA on Day 1 while CYA is still 0 ppm gives you the cleanest, interference-free measurement of the entire season."
+    },
+    {
+      "type": "cta",
+      "text": "Compare garden hose fill times (5/8\" at 8.5 GPM vs. 3/4\" at 14.5 GPM) against water truck delivery costs in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I adjust pH or Total Alkalinity first after filling a pool?",
+      "a": "Always adjust Total Alkalinity first unless pH is dangerously acidic below 6.8. Raising or lowering TA directly shifts your water's buffering capacity; once TA is between 70 and 100 ppm, your final pH adjustment will actually hold steady."
+    },
+    {
+      "q": "Can I use household baking soda from a warehouse club instead of pool-store Alkalinity Increaser?",
+      "a": "Yes. Both are 100% pure sodium bicarbonate (NaHCO3). Buying bulk 12-lb or 13.5-lb bags of baking soda delivers the exact same chemical purity—1.5 lbs per 10,000 gallons per 10 ppm TA—at a fraction of specialty packaging cost."
+    },
+    {
+      "q": "Why does my saltwater pool need lower Total Alkalinity (70–80 ppm) than a chlorine pool?",
+      "a": "Saltwater chlorine generators create hydrogen gas bubbles and localized high pH inside the cell, which accelerates CO2 outgassing. Running a higher TA (100–120 ppm) on a saltwater pool causes constant upward pH drift and calcium scaling on the titanium cell plates."
+    },
+    {
+      "q": "Does filling from a private well change how I adjust Total Alkalinity?",
+      "a": "Private well water (averaging 9.0 GPM with 45-min run / 25-min rest cycles at $0.25 per 1,000 gallons) is often rich in dissolved carbon dioxide and low in pH, which makes TA readings appear higher or lower than expected until the water aerates in the open pool. Circulate for 4 hours and sequester metals before making your first TA adjustment."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-lower-high-ta-and-ph-in-hard-municipal-fills/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-raise-calcium-hardness-in-soft-fill-water/",
+    "/fresh-fill-water-chemistry-and-startup/testing-tap-water-ph-ta-calcium-before-filling-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

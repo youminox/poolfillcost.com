@@ -1,0 +1,77 @@
+{
+  "slug": "best-anti-siphon-plus-smart-timer-combo-for-pools",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-anti-siphon-plus-smart-timer-combo-for-pools/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best anti siphon backflow plus smart timer pool",
+  "title": "Best Smart Timer + Vacuum Breaker Combos for Pool Fills",
+  "seoTitle": "Anti-Siphon + Smart Timer Combos for Pool Fills: 4 Specs Compared",
+  "metaDescription": "Anti-siphon vacuum breaker plus smart timer combos for pool fills: 3/4\" GHT specs, 510 gal/hr at 8.5 GPM, $75 per 15,000 gal. Run your numbers in our calculator.",
+  "excerpt": "A smart hose timer protects your pool from overfilling, but only a vacuum breaker upstream of it protects your drinking water from pool water. This guide shows how to stack both on one spigot and which timer specs matter for multi-hour fills.",
+  "quickAnswer": "Thread an ASSE 1011-style hose-bibb vacuum breaker onto the spigot first, then a 3/4\" GHT smart timer, then your hose. At 8.5 GPM a standard 5/8\" hose delivers 510 gallons per hour, so a 15,000-gallon fill takes about 29 hours and costs roughly $75 at $5 per 1,000 gallons. Choose a timer that supports volume cutoff or a 24-hour cycle so the valve closes even if the app or Wi-Fi drops.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a brass hose-bibb vacuum breaker threaded onto an outdoor spigot on a stucco wall, with a black smart hose timer attached below it and a green garden hose running toward a backyard swimming pool in soft morning light, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Vacuum breaker and smart hose timer stacked on an outdoor spigot feeding a backyard pool hose"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why a pool fill needs both a backflow device and a timer" },
+    { "type": "p", "text": "A timer and an anti-siphon device solve two different problems. The timer answers a billing question: how many gallons leave the meter before the valve closes. The vacuum breaker answers a safety question: can pool water ever travel backward into the house plumbing. Most smart timers do not contain a code-approved backflow preventer, so the combo is something you build by stacking parts in the correct order." },
+    { "type": "p", "text": "The risk is real when a hose end sits submerged. If municipal pressure drops, say from a main break or heavy fire-hydrant draw, a submerged hose can siphon chlorinated, chemically dosed pool water back toward the spigot. A hose-bibb vacuum breaker opens an air path when pressure falls and breaks that siphon. Many municipalities require one on any hose bibb that can reach a pool, so check your local cross-connection rules." },
+    { "type": "callout", "variant": "compliance", "title": "Order matters: breaker first, timer second", "text": "Screw the vacuum breaker directly onto the faucet, then the timer, then the hose. A breaker placed downstream of a closed timer valve sits under constant pressure when the valve is shut, and many are not rated for continuous pressure. Also keep the hose end above the water line or use a fill spout so an air gap exists. Confirm requirements with your local water utility." },
+    { "type": "h2", "text": "Fill-time math that sets your timer limits" },
+    { "type": "p", "text": "Before buying anything, size the job. Pool volume in gallons equals cubic feet times 7.48. A 16 x 32 foot rectangular pool at a 4.5 foot average depth holds 16 x 32 x 4.5 = 2,304 cubic feet, or about 17,234 gallons. Round numbers are easier to plan with, so the table below uses a 15,000-gallon pool and a municipal rate of $5 per 1,000 gallons, which is about $3.74 per CCF (748 gallons)." },
+    { "type": "table", "caption": "Fill time and cost for a 15,000-gallon pool at $5 per 1,000 gallons", "headers": ["Hose setup", "Flow (GPM)", "Gallons per hour", "Fill hours", "Water cost"], "rows": [
+      ["Light 1/2\" hose or 100 ft run", "5.5", "330", "45.5", "$75"],
+      ["Standard 5/8\" hose at 45 PSI", "8.5", "510", "29.4", "$75"],
+      ["3/4\" contractor hose", "14.5", "870", "17.2", "$75"],
+      ["Dual spigots, two hoses", "20.0", "1,200", "12.5", "$75"]
+    ] },
+    { "type": "p", "text": "Cost does not change with flow rate; only time does. That is why the timer's maximum single-run limit matters. A 29-hour fill on a 5/8\" hose exceeds any single 24-hour cycle, so you either chain two scheduled runs or use a volume cutoff. A timer that shuts off after a set gallon count removes the guesswork, because it does not care whether pressure dipped overnight." },
+    { "type": "h2", "text": "How the four recommended timers compare" },
+    { "type": "p", "text": "All four models in this roundup use a 3/4\" GHT hose thread, which is the standard on US outdoor faucets and the thread a vacuum breaker also uses. Differences come down to cutoff method, connectivity, and zone count. Descriptions below come from manufacturer specifications rather than price or review data, which change often." },
+    { "type": "table", "caption": "Spec comparison for pool-fill use", "headers": ["Model", "Thread", "Cutoff method", "Power", "Best pool use"], "rows": [
+      ["Orbit B-hyve XD with Wi-Fi hub", "3/4\" GHT", "Timed, 1 min to 24 hr cycles", "2x AA + hub", "Scheduled top-offs and timed fills"],
+      ["Orbit B-hyve 2-zone with Wi-Fi bridge", "3/4\" GHT dual valve", "Timed, independent 2 zones", "AA + bridge", "Pool on Zone 1, lawn on Zone 2"],
+      ["LinkTap G2S with built-in flow meter", "3/4\" GHT + gateway", "Volume and time cutoff", "Zigbee gateway + AA", "Exact-gallon fills"],
+      ["LinkTap Q1 4-zone with flow sensor", "3/4\" GHT 4-zone", "Volume cutoff per zone", "Gateway + lithium", "Pool, spa, and yard from one spigot"]
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Pick volume cutoff if your pressure swings", "text": "Home water pressure often varies between 40 and 70 PSI over a day. A timed valve then delivers anywhere from about 7 to 10 GPM from the same hose. A flow-metered timer such as the LinkTap G2S counts actual gallons, so a 5,000-gallon target stays 5,000 gallons." },
+    { "type": "h2", "text": "Choosing between timed and metered models" },
+    { "type": "ul", "items": [
+      "Timed models like the B-hyve XD suit regular top-offs. If you lose about 1 inch per week on a 16 x 32 pool, that is roughly 319 gallons, or 37.5 minutes at 8.5 GPM.",
+      "Metered models like the G2S or Q1 suit full fills and refills after draining, where a gallon target protects your bill and the shell.",
+      "The 2-zone and 4-zone versions help if the same spigot also runs irrigation, because a pool fill on one zone will not collide with sprinklers on another.",
+      "Hub or gateway models need Wi-Fi or a Zigbee link for remote control, but verify whether a schedule or cutoff stays stored on the valve itself during an outage.",
+      "Battery life drops in cold garages and in valves that cycle constantly; swap batteries before a long fill, not during one."
+    ] },
+    { "type": "h2", "text": "Install steps for the stacked setup" },
+    { "type": "steps", "items": [
+      { "name": "Flush the spigot", "text": "Run the faucet for 10 seconds to clear grit that can jam a timer's small valve seat." },
+      { "name": "Fit the vacuum breaker", "text": "Hand-tighten the hose-bibb vacuum breaker onto the faucet. Some designs have a break-off screw head that locks it in place." },
+      { "name": "Attach the smart timer", "text": "Thread the 3/4\" GHT timer onto the breaker outlet with its rubber washer seated, hand-tight only." },
+      { "name": "Connect the hose and set the target", "text": "Run the hose to the pool, keep the end above the waterline, and program either a gallon count or a duration based on your GPM." },
+      { "name": "Verify with a test run", "text": "Open the faucet fully, watch for leaks at both threads, and compare the timer reading against your water meter dial over 10 minutes." }
+    ] },
+    { "type": "h2", "text": "What overfilling actually costs" },
+    { "type": "p", "text": "The money at risk is modest per incident but adds up. Forgetting a hose running overnight at 8.5 GPM wastes 510 gallons per hour; ten extra hours is 5,100 gallons, or about $25.50 at $5 per 1,000. If your sewer charge is tied to water use, an overflowing pool usually drains to the yard rather than the sewer, so you generally will not get the credit you would for a metered irrigation line. Ask your utility about seasonal sewer adjustments. Overflow can also flood skimmer equipment pads or erode deck edges, which costs far more than the water." },
+    { "type": "cta", "text": "Enter your pool dimensions and local rate in the Pool Volume & Fill Cost Calculator to get the exact gallon target to program into your timer." }
+  ],
+  "faqs": [
+    { "q": "Does a smart hose timer replace a vacuum breaker?", "a": "No. A timer controls when water flows, while a vacuum breaker stops back-siphoning when supply pressure drops. Consumer timers are typically not certified backflow assemblies. Install a hose-bibb vacuum breaker on the faucet first, then the timer, and keep the hose end out of the water." },
+    { "q": "How long will a 5/8\" hose take to fill a 15,000-gallon pool?", "a": "At the benchmark 8.5 GPM, the hose delivers 510 gallons per hour, so a 15,000-gallon pool needs about 29.4 hours. Using two hoses from dual spigots at 20 GPM drops that to roughly 12.5 hours. Water cost stays near $75 at $5 per 1,000 gallons either way." },
+    { "q": "Can I use these timers on a private well?", "a": "Yes, but plan around pump duty cycles. A well delivering about 9 GPM on average should run roughly 45 minutes then rest 25 minutes. Program multiple shorter cycles rather than one continuous run, and use a volume cutoff so recovery pauses do not distort your total." },
+    { "q": "Will a smart timer lower my sewer bill?", "a": "Not on its own. Sewer credits depend on a separate irrigation meter or utility-approved seasonal adjustment. The timer's value is preventing waste, such as a 5,100-gallon overnight overrun costing about $25 in water, and giving you logged gallons to support a credit request." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-manual-override-smart-valves-for-easy-poolside-use/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-pool-autofill-accessories-for-plaster-startup-cures/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-timers-with-long-6-to-24-hour-single-run-limits/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

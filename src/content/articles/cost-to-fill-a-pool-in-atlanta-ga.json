@@ -1,0 +1,267 @@
+{
+  "slug": "cost-to-fill-a-pool-in-atlanta-ga",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-atlanta-ga/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in atlanta ga",
+  "title": "Cost to Fill a Pool in Atlanta, GA: Water, Sewer Rates & Truck Math",
+  "seoTitle": "Atlanta, GA Pool Fill Cost: Water, Sewer Credit & Truck Rates",
+  "metaDescription": "Atlanta, GA pool fill cost: 15,000-20,000 gal costs $117.75-$157.00 with sewer credit vs $341-$455 billed. Compare GPM hours, truck rates & calculator.",
+  "excerpt": "Filling a residential pool in Atlanta carries one of the steepest combined municipal water and sewer rates in the Southeast. This guide breaks down exact CCF billing math, Atlanta Watershed sewer adjustment savings, garden hose fill hours, and bulk tanker delivery trade-offs.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Atlanta, GA costs $117.75 for water alone or $341.25 with sewer charges billed ($22.75 per 1,000 gallons), while a 20,000-gallon pool runs $157.00 with a sewer credit versus $455.00 without one. On a standard 5/8-inch garden hose delivering 8.5 GPM, expect 29.4 to 39.2 hours of continuous flow, compared to $770 to $1,155 for 6,500-gallon bulk water truck deliveries.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunlit backyard in an Atlanta Georgia brick Georgian neighborhood with mature loblolly pines, a clean rectangular in-ground plaster swimming pool partially filled by a blue contractor garden hose connected to a brass inline flow meter on a stone coping deck, late morning natural light, wide-angle architectural photography, no text, no words, no logos, no watermarks",
+    "alt": "Rectangular residential swimming pool in Atlanta Georgia filling with a garden hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Atlanta Water & Sewer Rate Breakdown by Pool Volume"
+    },
+    {
+      "type": "p",
+      "text": "Atlanta Department of Watershed Management bills residential accounts in **CCF (748.052 US gallons per 100 cubic feet)**, applying both a potable water charge and a significantly larger wastewater charge to every unit passing through the street meter. At benchmark city rates of **$7.85 per 1,000 gallons ($5.87 per CCF)** for water and **$14.90 per 1,000 gallons ($11.15 per CCF)** for sewer, the combined marginal rate reaches **$22.75 per 1,000 gallons ($17.02 per CCF)**."
+    },
+    {
+      "type": "p",
+      "text": "Because Atlanta's sewer rate is **1.90 times higher** than its fresh-water supply rate, wastewater billing dominates the cost of any drain-and-refill project or new gunite startup. A 15,000-gallon pool requires **20.05 CCF**, while a 20,000-gallon pool consumes **26.74 CCF**—meaning uncredited sewer charges add $223.50 to $298.00 to a single utility cycle."
+    },
+    {
+      "type": "table",
+      "caption": "Atlanta, GA Pool Fill Cost by Volume (Municipal Water vs. Sewer Credit vs. Bulk Truck)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billed Units (CCF)",
+        "Water-Only Cost (With Credit)",
+        "Combined Water + Sewer",
+        "Sewer Credit Savings",
+        "6,500-Gal Truck Equivalent ($385/Load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "$78.50",
+          "$227.50",
+          "$149.00",
+          "2 loads (13,000 gal): $770.00"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "$117.75",
+          "$341.25",
+          "$223.50",
+          "2 loads ($770) + 2,000 gal hose ($15.70-$45.50)"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "$157.00",
+          "$455.00",
+          "$298.00",
+          "3 loads ($1,155) + 500 gal hose ($3.93-$11.38)"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "$196.25",
+          "$568.75",
+          "$372.50",
+          "4 loads (26,000 gal): $1,540.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Atlanta Sewer Charge Warning: $14.90 Per 1,000 Gallons",
+      "text": "Atlanta Watershed carries one of the highest residential sewer rates in the United States. Without an approved pool-fill sewer adjustment, filling a 20,000-gallon backyard pool costs **$455.00+** before accounting for household base fees—whereas securing the sewer credit cuts the bill by **$298.00** down to **$157.00**."
+    },
+    {
+      "type": "h2",
+      "text": "How Atlanta Watershed Pool-Fill Sewer Credits Work"
+    },
+    {
+      "type": "p",
+      "text": "Because water pumped into a backyard swimming pool evaporates rather than entering the sanitary sewer system, Atlanta Watershed allows eligible homeowners to apply for a one-time pool-fill sewer adjustment. Submitting clean, verifiable meter proof is essential—utility billing reviewers reject vague estimates or undocumented spikes."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Atlanta Watershed Sewer Adjustment Rule",
+      "text": "Submit Atlanta Watershed's pool-fill sewer adjustment form promptly after completing the fill, accompanied by time-stamped starting and ending street meter readings (or inline totalizer logs) plus pool dimensions verifying volume in cubic feet multiplied by **7.48052 gal/ft3**."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Photograph Your Street Meter & Reset Inline Flow Meter",
+          "text": "Before opening your hose bibb, photograph the municipal register dial in the curb box and reset a brass inline totalizer such as the **RESTMO Brass Water Flow Meter** to zero gallons."
+        },
+        {
+          "name": "Calculate Target Gallons Before Starting",
+          "text": "Multiply length by width by average depth in feet, then multiply by **7.48052** for rectangular pools (or **5.87519** for round and **6.73247** for kidney designs) so you know your exact shutoff target."
+        },
+        {
+          "name": "Prevent Unattended Skimmer Overflows",
+          "text": "Thread an **Orbit B-hyve XD Smart Hose Watering Timer** onto the 3/4-inch GHT spigot and set timed shutoff blocks so multi-day fills never spill treated water onto patio stonework."
+        },
+        {
+          "name": "Document Ending Readings & Submit Adjustment",
+          "text": "Capture the ending street meter dial photo and Flume or inline totalizer log immediately upon reaching mid-skimmer level, then attach both readings to your Atlanta Watershed sewer adjustment request."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Flow Rates, Fill Hours & Well Pump Rest Cycles"
+    },
+    {
+      "type": "p",
+      "text": "Hose diameter, static street pressure, and friction loss over long backyard runs dictate how many hours your fill takes. In older Atlanta neighborhoods such as Virginia-Highland or Buckhead where outdoor spigots sit 75 to 100 feet from the deep end, a narrow **1/2-inch garden hose** can choke flow down to **5.5 GPM**, turning a 20,000-gallon fill into a **60.6-hour** marathon."
+    },
+    {
+      "type": "table",
+      "caption": "Atlanta Pool Fill Duration by Hose Size, Spigot Count & Private Well Duty Cycle",
+      "headers": [
+        "Water Supply Setup",
+        "Measured Flow (GPM)",
+        "10,000 Gal Time",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "25,000 Gal Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or Long 100ft Run",
+          "5.5 GPM",
+          "30.3 hr",
+          "45.5 hr",
+          "60.6 hr",
+          "75.8 hr"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hr",
+          "29.4 hr",
+          "39.2 hr",
+          "49.0 hr"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest avg)",
+          "9.0 GPM",
+          "18.5 hr",
+          "27.8 hr",
+          "37.0 hr",
+          "46.3 hr"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hr",
+          "17.2 hr",
+          "23.0 hr",
+          "28.7 hr"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hr",
+          "12.5 hr",
+          "16.7 hr",
+          "20.8 hr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Rural outer-metro properties in Fulton, Cherokee, or Forsyth counties operating on a **private submersible well** avoid municipal sewer billing entirely—paying only **$0.25 per 1,000 gallons** in pump electricity (**1.45 kWh per 1,000 gallons** at **$0.17/kWh**, or **$3.68** for 15,000 gallons and **$4.93** for 20,000 gallons). However, never run a residential well continuously for 30 hours; cycle **45 minutes on and 25 minutes off** so the aquifer recovery cone recharges and the pump motor stays cool, yielding roughly **9.0 GPM** effective average throughput."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. 6,500-Gallon Bulk Water Truck Delivery in Atlanta"
+    },
+    {
+      "type": "p",
+      "text": "Commercial water haulers serving the Atlanta metro area typically dispatch **6,500-gallon tankers** averaging **$385 per load** (**$59.23 per 1,000 gallons**, within the broader **$295 to $525** US range) and unload through a large-diameter lay-flat hose in roughly **45 minutes per truck**. Comparing pure dollar cost reveals how strongly the Atlanta sewer credit tilts the math:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**20,000-gal municipal fill with sewer credit:** **$157.00** total over **23.0 hours** on a 3/4-inch hose—less than one-seventh the cost of three tanker loads (**$1,155.00**).",
+        "**20,000-gal municipal fill without sewer credit:** **$455.00** total—still **$700.00 cheaper** than three full tanker loads, though close enough to a single **$385** load that speed-sensitive plaster startups sometimes blend both.",
+        "**Hybrid plaster-startup strategy:** Contractors curing fresh quartz or pebble finishes in summer heat often order **2 truckloads (13,000 gallons in ~90 minutes for $770)** to prevent hydration streaking on the deep-end walls, then finish the remaining **2,000 to 7,000 gallons** via dual garden hoses."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Evaporation Top-Offs, Pump Electricity & Startup Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "Atlanta's **7.5-month swim season** (roughly April through mid-November) averages **1.45 inches of evaporation per week**. On a standard 16-by-32-foot pool (**512 sq ft** of water surface), that equals **463 gallons lost every week**—or **15,029 gallons across a 32.5-week season**, virtually an entire second pool fill. Without a solar cover or sewer deduction, those weekly top-offs cost **$117.98** at water-only rates or **$341.92** at combined rates."
+    },
+    {
+      "type": "p",
+      "text": "Installing a properly trimmed solar bubble cover cuts evaporative water loss by **78%**, preserving **361 gallons per week** (**11,723 gallons per season**) and saving **$92.02** in water-only charges or **$266.69** in combined water-and-sewer bills every year. Meanwhile, upgrading from a legacy single-speed filtration pump (**420 kWh/month**, or **$71.40/month** at $0.17/kWh) to a variable-speed pump (**135 kWh/month**, or **$22.95/month**) saves **$48.45 monthly** alongside **$145** base startup chemicals, **$68/month** DIY chemical upkeep (**$48/month** amortized for salt chlorinator cells), or **$215/month** for pro weekly service."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Flow Meters, Smart Timers & FAS-DPD Testing Gear"
+    },
+    {
+      "type": "p",
+      "text": "Measuring every gallon entering your pool protects against Atlanta's steep sewer bills, prevents skimmer overflows, and establishes exact dosing targets for fresh city water that arrives with zero cyanuric acid stabilizer:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter:** Threads onto standard **3/4-inch GHT** brass spigots with **+/- 5% accuracy (0.3-12 GPM)** and an **IPX6 brass swivel** powered by a CR2032 cell, recording up to 99,999 gallons across Flow, Single, Avg, and Total modes as documentation for utility billing.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer:** Features a **3/4-inch GHT brass swivel**, **1-minute to 24-hour cycles**, and a **Wi-Fi hub** (2x AA batteries) to automate 45-minute well recovery intervals or shut off municipal top-offs before overflow.",
+        "**Flume 2 Smart Home Water Monitor:** Uses a **no-plumbing magnetic meter strap** with **0.01 gal/min sensitivity** and a Wi-Fi bridge to separate normal Atlanta daytime evaporation from hidden underground plumbing leaks.",
+        "**Taylor K-2006C Complete FAS-DPD Test Kit:** Provides **2 oz large reagents** for **FAS-DPD drop titration (0.2 or 0.5 ppm Free Chlorine precision)** alongside pH, Total Alkalinity, Calcium Hardness, and CYA—critical when balancing fresh Chattahoochee-source fill water."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want exact numbers for your own pool dimensions, local Georgia county water tier, and hose GPM? Run your backyard specs through our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), compare fill speed in the [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/), or project ongoing upkeep in our [Seasonal Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 20,000-gallon pool in Atlanta, GA?",
+      "a": "At Atlanta's benchmark rates of $7.85 per 1,000 gallons for water and $14.90 per 1,000 gallons for sewer (billed in 748-gallon CCF units), a 20,000-gallon fill (26.74 CCF) costs $455.00 if sewer is billed. Securing Atlanta Watershed's pool-fill sewer adjustment removes the $298.00 wastewater portion, dropping your fill cost to $157.00."
+    },
+    {
+      "q": "How long does it take to fill a 15,000-gallon pool with a garden hose in Atlanta?",
+      "a": "On a standard 5/8-inch garden hose running at 8.5 GPM, filling 15,000 gallons takes 29.4 hours. Stepping up to a high-flow 3/4-inch contractor hose at 14.5 GPM cuts fill time to 17.2 hours, while running two hoses from separate spigots at 20.0 GPM combined finishes in 12.5 hours."
+    },
+    {
+      "q": "Is a bulk water delivery truck cheaper than filling from an Atlanta hose?",
+      "a": "No. A 6,500-gallon water truck in the Atlanta area averages $385 per load ($59.23 per 1,000 gallons), so filling 20,000 gallons takes three loads ($1,155) plus a 500-gallon hose finish. Even without a sewer credit ($455), municipal hose water is far cheaper, and with the sewer credit ($157) it saves nearly $1,000—making trucks practical mainly for rapid 45-minute-per-load plaster startups."
+    },
+    {
+      "q": "How much water does an Atlanta pool lose to evaporation each week?",
+      "a": "During Atlanta's 7.5-month swim season, open pools lose roughly 1.45 inches per week, which equals about 463 gallons weekly (15,029 gallons per season) on a 16-by-32-foot (512 sq ft) pool. Adding a solar bubble cover reduces evaporation by 78%, saving 361 gallons per week and cutting top-off water bills substantially."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-savannah-ga/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-augusta-ga/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-petersburg-fl/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

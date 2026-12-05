@@ -1,0 +1,57 @@
+{
+  "slug": "gardena-smart-water-control-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/gardena-smart-water-control-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "gardena smart water control set with gateway pool review",
+  "title": "Gardena Smart Water Control Set with Gateway: Pool Filling Review",
+  "seoTitle": "Gardena Smart Water Control Pool Review: 10-Hour Gateway Timer",
+  "metaDescription": "Gardena Smart Water Control pool review: 10-hour runs and a gateway schedule a 15,000-gal fill (29.4 hrs at 8.5 GPM) in 3 runs for about $82. Run our calculator.",
+  "excerpt": "This review evaluates the Gardena Smart Water Control set with gateway for seasonal pool top-offs and staged fills. You will learn how its 10-hour cap, 3x AA power, and frost alert map to fill hours and cost.",
+  "quickAnswer": "The Gardena Smart Water Control set pairs a 3/4\" GHT valve with a gateway, runs 1 minute to 10 hours, uses 3x AA batteries, and includes frost alert. A 15,000-gallon pool at 8.5 GPM needs 29.4 hours, so three 10-hour runs finish it for about $82.50 at $5.50 per 1,000 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic gray-and-green smart water valve on a garden spigot next to a small white gateway plugged into a covered patio outlet, hose running across lawn to a backyard pool, crisp early morning light with dew on grass, no text, no logos, no watermarks",
+    "alt": "Smart water valve on a garden spigot with a nearby gateway on a patio, hose leading to a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the Gardena set brings to pool owners" },
+    { "type": "p", "text": "The Gardena Smart Water Control set includes a battery-powered valve with a 3/4\" GHT connection and a gateway that connects it to your network. Runs span 1 minute to 10 hours. The valve takes three AA cells, and a frost alert warns you when temperatures approach freezing. It is designed for automated seasonal schedules, which makes it a good fit for repeating small top-offs." },
+    { "type": "p", "text": "The gateway is a separate piece of hardware that must stay powered and within range of the valve. That is a trade-off: a more robust wireless link to an outdoor valve than some Wi-Fi-only timers, but one more device to plug in." },
+    { "type": "h2", "text": "How 10-hour runs map onto a fill" },
+    { "type": "p", "text": "At 8.5 GPM, a 10-hour run delivers 5,100 gallons. A 15,000-gallon pool needs 2.94 runs, so three. At 14.5 GPM, one run delivers 8,700 gallons, so two. A light hose at 5.5 GPM delivers 3,300 gallons per run and takes 4.5 runs. Schedule runs on consecutive mornings so you can check the water line between them." },
+    { "type": "table", "caption": "Runs needed for a 15,000-gallon fill with a 10-hour cap", "headers": ["Hose setup", "GPM", "Gallons per 10-hr run", "Runs needed", "Total cost at $5.50/1,000 gal"], "rows": [["Light 1/2\" or 100 ft", "5.5", "3,300", "4.5", "$82.50"], ["Standard 5/8\" hose", "8.5", "5,100", "2.9", "$82.50"], ["3/4\" high-flow hose", "14.5", "8,700", "1.7", "$82.50"], ["Dual spigots", "20.0", "12,000", "1.25", "$82.50"], ["Private well average", "9.0", "5,400", "2.8", "about $3.75 electricity"]] },
+    { "type": "p", "text": "On a metered municipal supply, $82.50 translates to about 20 CCF at $4.11 per CCF. If your sewer is billed on the same usage, request an outdoor-use adjustment or a pool-fill credit, which some utilities grant on application and which may roughly halve the effective cost." },
+    { "type": "h2", "text": "Seasonal schedules and evaporation recovery" },
+    { "type": "p", "text": "The product's strength is repeating schedules. A 450 sq ft pool loses about 280 gallons per inch. If the pool loses 0.2 inch per day, that is 56 gallons, or about 6.6 minutes at 8.5 GPM. A daily 7-minute run at dawn keeps the level steady. Over 180 days the pool takes about 10,100 gallons, costing roughly $55 at $5.50 per 1,000 gallons." },
+    { "type": "p", "text": "A solar cover cuts that loss by about 78 percent. The same daily top-off falls to about 12 gallons, or about 1.5 minutes, and annual cost to about $12. In effect, the cover pays for itself in water alone only if the pool is large, but it also saves heating energy and chemicals." },
+    { "type": "callout", "variant": "benchmark", "title": "The daily 7-minute rule", "text": "On a 450 sq ft pool losing 0.2 inch per day, 56 gallons returns in about 7 minutes at 8.5 GPM. Start with 7 minutes, then add or subtract 1 minute for each 8 gallons of drift you observe." },
+    { "type": "h2", "text": "Setup steps with a gateway" },
+    { "type": "steps", "items": [{ "name": "Place the gateway", "text": "Plug it into a covered outdoor-rated outlet or an interior outlet near a window within wireless range of the spigot." }, { "name": "Install the valve", "text": "Fit the washer, hand-tighten to the hose bib, and fit a hose to the outlet." }, { "name": "Pair and test", "text": "Run a 1-minute test from the app and confirm that water flows and the valve shuts." }, { "name": "Measure GPM", "text": "Use a bucket test: five gallons in 35 seconds is 8.6 GPM." }, { "name": "Create schedules", "text": "Build one daily top-off schedule and a manual long-run for fills. Enable the frost alert in cold regions." }] },
+    { "type": "h2", "text": "Limits to know before you buy" },
+    { "type": "ul", "items": ["It closes by time and not by level, so rain can overfill the pool.", "It does not meter gallons in this configuration; use your bucket-test GPM to estimate.", "A gateway outage can delay app commands, though saved schedules keep running on the valve.", "Three AA cells need seasonal replacement; keep spares on hand.", "Frost alert is a warning, not a protection; disconnect the hose in winter."] },
+    { "type": "h2", "text": "Alternatives" },
+    { "type": "p", "text": "The Orbit B-hyve XD allows 24-hour cycles with a Wi-Fi hub. The Orbit B-hyve 2-Zone shares one spigot between the pool and the yard. The LinkTap G2S stops on exact gallons through its built-in flow meter. If you want gallon-accurate logs, choose the LinkTap; if you prefer a European-engineered, schedule-first approach, Gardena fits." },
+    { "type": "table", "caption": "Specification comparison", "headers": ["Model", "Thread", "Range", "Power", "Best use"], "rows": [["Gardena Smart Water Control", "3/4\" GHT + gateway", "1 min to 10 hr", "3x AA + frost alert", "Automated seasonal schedules"], ["Orbit B-hyve XD", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr", "2x AA + hub", "Timed shutoff"], ["Orbit B-hyve 2-Zone", "3/4\" GHT dual valve", "Independent 2-zone", "AA + bridge", "Pool plus yard"], ["LinkTap G2S", "3/4\" GHT + gateway", "Volume and time cutoff", "Zigbee gateway + AA", "Exact-gallon shutoff"]] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "The Gardena set suits owners who want a set-and-forget daily top-off and an occasional staged fill, and who accept time-based rather than volume-based control. Combine with a visual check of the skimmer line each week." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to project your daily top-off minutes, water cost, and solar-cover savings across the season." }
+  ],
+  "faqs": [
+    { "q": "How many 10-hour runs does a 15,000-gallon pool need?", "a": "At 8.5 GPM each run delivers 5,100 gallons, so three runs. At 14.5 GPM each delivers 8,700 gallons, so two runs." },
+    { "q": "What is the water cost for a seasonal daily top-off?", "a": "A 56-gallon daily top-off for 180 days is about 10,100 gallons, or roughly $55 at $5.50 per 1,000 gallons and about 13.5 CCF." },
+    { "q": "Can it run from a well?", "a": "Yes. Use shorter runs that respect the 45-minute run and 25-minute rest benchmark, and expect about $0.25 per 1,000 gallons in power." },
+    { "q": "Does a solar cover justify the setup?", "a": "A cover cutting evaporation 78 percent reduces a 56-gallon daily top-off to about 12 gallons. The savings in water are modest, but heat retention and lower chemical loss add up." }
+  ],
+  "amazonProductIds": ["gardena-smart-water-control", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rainpoint-2zone-wifi-valve-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/eve-aqua-thread-water-controller-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/fill-o-matic-pool-leveler-review-for-pool-filling/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

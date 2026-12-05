@@ -1,0 +1,80 @@
+{
+  "slug": "best-alkalinity-and-acid-demand-kits-for-hard-water",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-alkalinity-and-acid-demand-kits-for-hard-water/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best pool alkalinity acid demand test kit",
+  "title": "Best Alkalinity & Acid-Demand Kits for Hard Sunbelt Tap Water",
+  "seoTitle": "Hard Water Alkalinity & Acid Demand Kits: 300 ppm TA Tap Fills",
+  "metaDescription": "Hard-water alkalinity and acid demand kits: dose muriatic acid for a 15,000-gal fill with 300 ppm TA, see hose hours and costs, then run the fill calculator.",
+  "excerpt": "Hard Sunbelt tap water can arrive with 250 to 400 ppm alkalinity and 200 to 400 ppm calcium, so the first week after a fill is mostly an acid-and-aeration problem. You will learn how to size acid doses by the gallon and which Taylor kits give readable endpoints.",
+  "quickAnswer": "Lowering total alkalinity by 10 ppm in 15,000 gallons takes about 39 fluid ounces of 31.45 percent muriatic acid, so cutting a 300 ppm fill down by 100 ppm takes roughly 3 gallons across several doses. The Taylor K-2006C FAS-DPD kit and its acid demand and base demand tests are the right tool because they count drops to a sharp endpoint.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic macro scene of a hand adding drops from a small reagent dropper into a clear vial of pool water turning from pink to colorless, a desert-style backyard pool with limestone coping blurred behind, bright midday Arizona light, no text, no logos, no watermarks",
+    "alt": "Hand adding reagent drops to a pool water vial with a desert backyard pool blurred behind it"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Hard Tap Water Starts Your Pool Out of Balance" },
+    { "type": "p", "text": "Utilities in Phoenix, Las Vegas, and parts of Texas and Southern California often deliver water with calcium hardness above 200 ppm and alkalinity over 250 ppm, driven by Colorado River and groundwater sources. Fill a pool with it and the pH will climb because high alkalinity buffers carbon dioxide loss. The result is a pool that scales and demands acid within days." },
+    { "type": "p", "text": "Because every 10 ppm of alkalinity change costs real acid, the accuracy of your alkalinity test matters. A kit that resolves 10 ppm per drop gives you a cleaner dose than one that resolves 20 ppm per drop." },
+    { "type": "callout", "variant": "benchmark", "title": "Acid dose benchmark", "text": "Roughly 26 fluid ounces of 31.45 percent muriatic acid lowers total alkalinity by 10 ppm in 10,000 gallons. For 15,000 gallons scale linearly to about 39 fluid ounces per 10 ppm. A 100 ppm reduction therefore totals about 390 fluid ounces, roughly 3 gallons, in theory, though aeration and the pH rise discussed below cut the real number." },
+    { "type": "h2", "text": "Kit Comparison for Alkalinity and Acid Demand" },
+    { "type": "table", "caption": "Listed Taylor kits for hard-water balance work", "headers": ["Kit", "Method", "Relevant spec", "Fit for hard-water fills"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD titration with 2 oz bottles", "Includes alkalinity, calcium hardness, CYA, FC, CC, pH", "Best fit: large reagents last through repeated post-fill tests"],
+      ["Taylor K-2006", "FAS-DPD titration with 0.75 oz bottles", "Same tests, smaller volume", "Good for pools under 15,000 gal"],
+      ["Taylor K-2005", "DPD color comparator", "9 parameters", "Adequate for pH and TA checks, coarser for chlorine"],
+      ["Taylor K-1766", "Silver nitrate titration", "Plus or minus 200 ppm salt", "Salt only, but helps when a chlorinator follows the fill"]
+    ] },
+    { "type": "p", "text": "The K-2006C line is the only listed kit that groups acid demand and base demand testing with the standard series, which means you can estimate acid by counting drops of titrant against a measured sample instead of guessing from a pH number alone." },
+    { "type": "h2", "text": "A Practical Acid-Demand Routine" },
+    { "type": "steps", "items": [
+      { "name": "Fill first, then test", "text": "Let the fill reach skimmer level before testing. Early readings from a half-full pool mislead because circulation is incomplete." },
+      { "name": "Measure total alkalinity", "text": "Count drops of titrant until the color change and multiply by the kit factor. Record the value in ppm." },
+      { "name": "Pick a target", "text": "For plaster pools, 80 to 100 ppm TA is a common aim. For salt-chlorine pools, 70 to 90 ppm helps limit pH drift." },
+      { "name": "Pour acid in pieces", "text": "Dilute acid in a bucket of pool water, pour near a return with the pump running and the pH-lowering target at about one third of the full dose." },
+      { "name": "Aerate to raise pH back", "text": "Point returns upward or run a waterfall, since carbon dioxide outgassing lifts pH without raising alkalinity much." },
+      { "name": "Retest after 6 hours", "text": "Wait for full turnover, then repeat the alkalinity test before the next dose." }
+    ] },
+    { "type": "h2", "text": "What a Hard-Water Fill Costs in Water and Acid" },
+    { "type": "p", "text": "A 15,000-gallon fill is 20.05 CCF. At $4.10 per CCF that is $82, or $5.50 per 1,000 gallons. The fill time on one 5/8 inch hose at 8.5 GPM is 29.4 hours. If you move to a 3/4 inch hose at 14.5 GPM the time drops to 17.2 hours, and two spigots at 20 GPM take 12.5 hours." },
+    { "type": "table", "caption": "15,000-gallon hard-water fill, hours and cost", "headers": ["Source", "Flow", "Hours", "Water cost", "Notes"], "rows": [
+      ["5/8 inch hose", "8.5 GPM", "29.4", "$82.50", "Standard at 45 PSI"],
+      ["3/4 inch hose", "14.5 GPM", "17.2", "$82.50", "Contractor hose"],
+      ["Dual spigots", "20 GPM", "12.5", "$82.50", "May drop home pressure"],
+      ["Private well", "9 GPM average", "27.8", "About $3.75", "Run 45 min, rest 25 min"],
+      ["Water truck", "6,500 gal per load", "About 2.3 loads", "About $889 at $385", "Load unloads in 45 min"]
+    ] },
+    { "type": "p", "text": "Acid adds to the bill, but modestly. A gallon of muriatic acid is a few dollars, and the total correction for a hard-water fill tends to stay inside two or three gallons. The larger cost is the retest labor, which is why a readable endpoint matters." },
+    { "type": "h2", "text": "Calcium and Scaling Cross-Checks" },
+    { "type": "ul", "items": [
+      "Test calcium hardness with the same kit family and record it next to TA.",
+      "Calcium above 400 ppm in plaster pools raises scale risk, especially near heater elements.",
+      "Do not try to lower calcium with acid, because acid reduces alkalinity and not hardness.",
+      "Partial drain and refill with soft water is the only direct way to lower calcium, and a 25 percent swap of 15,000 gallons is 3,750 gallons or about $21 of water.",
+      "Cool water holds more calcium before scaling, so retest after a heat wave."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Acid safety", "text": "Never add water to concentrated acid, and never pour near the skimmer where it can reach the pump and heater. Keep the pump running and keep swimmers out for at least 30 minutes after a dose." },
+    { "type": "h2", "text": "Which Kit to Buy" },
+    { "type": "p", "text": "Choose the Taylor K-2006C if your tap water is hard and your pool exceeds 15,000 gallons, because you will run dozens of alkalinity tests in the first month and the 2 oz bottles reduce refill cost per test. Choose the K-2006 for a 10,000-gallon plunge-style pool. Choose the K-2005 if you share the kit with a spa and accept color-comparator resolution." },
+    { "type": "p", "text": "Add the K-1766 if you also plan to dose about 400 lb of salt into a 15,000-gallon pool to reach 3,200 ppm, since the titration confirms the final reading in steps of 200 ppm." },
+    { "type": "cta", "text": "Cost your hard-water fill first in the Pool Volume & Fill Cost Calculator, then plan chemicals for the season in the Seasonal Maintenance Estimator." }
+  ],
+  "faqs": [
+    { "q": "How much muriatic acid lowers alkalinity by 10 ppm in a 15,000-gallon pool?", "a": "About 39 fluid ounces of 31.45 percent muriatic acid, scaled from roughly 26 ounces per 10,000 gallons. Add it in thirds, retest after full turnover, and expect aeration to reduce the final dose." },
+    { "q": "Can I lower calcium hardness with acid?", "a": "No. Acid lowers pH and alkalinity, not calcium. The direct fix is replacing water. Draining 3,750 gallons of a 15,000-gallon pool replaces 25 percent and costs about $21 at $5.50 per 1,000 gallons." },
+    { "q": "Why choose the 2 oz K-2006C over the 0.75 oz K-2006?", "a": "Both use FAS-DPD titration with identical tests. The 2 oz bottles last longer, which matters because hard-water fills require repeated alkalinity retests during the first month." },
+    { "q": "How long does a hard-water fill take on a garden hose?", "a": "About 29.4 hours for 15,000 gallons at 8.5 GPM on a 5/8 inch hose, or 17.2 hours at 14.5 GPM on a 3/4 inch hose. A well pump at an average 9 GPM takes about 27.8 hours with its rest cycles." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-skimmer-installed-pool-monitors-vs-drop-testing/",
+    "/pool-water-test-kits-and-digital-testers/best-water-testing-kits-for-stock-tank-and-plunge-pools/",
+    "/pool-water-test-kits-and-digital-testers/best-commercial-grade-photometers-for-estate-pools/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "best-well-water-iron-and-metal-hose-filters",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/best-well-water-iron-and-metal-hose-filters/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best well water hose filter iron removal pool",
+  "title": "Best Hose Filters for Removing Well-Water Iron & Copper",
+  "seoTitle": "Best Well Water Hose Filters for Iron Removal Before a Pool Fill",
+  "metaDescription": "Best well water hose filter for iron removal: ppm-based cartridge math for a 15,000-gallon pool at 9 GPM well flow. Run the truck vs hose calculator.",
+  "excerpt": "Learn how to size an iron and metal hose filter from your well's ppm, pump duty cycle, and pool volume. The guide compares four 3/4\" GHT options and the real cost of choosing a truck instead.",
+  "quickAnswer": "Iron removal for a 15,000-gallon pool fill comes down to ppm. Under 1 ppm, a 40,000 to 45,000-gallon carbon plus KDF hose filter usually covers a full fill; above 2 ppm, plan on two metal-binding resin cartridges. Your well will deliver about 9 GPM with rest cycles, so budget roughly 27.8 hours and about $3.75 in pumping electricity.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic rural backyard with a wellhead pressure tank visible beside a farmhouse wall, a garden hose with an inline filter cartridge leading to an above-ground pool, rust-orange staining on a concrete pad, overcast soft light, eye-level camera angle, no text, no logos, no watermarks",
+    "alt": "Garden hose with inline iron filter running from a private well spigot to a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Start with a test, not a product" },
+    { "type": "p", "text": "Iron in well water comes in two forms. Clear-water ferrous iron is dissolved and looks clean when drawn. Ferric iron is already oxidized and shows as orange particles. Resin and KDF media do the best job on dissolved iron in the low-to-moderate range. Particulate iron clogs media, so a sediment pre-screen makes sense on rusty wells." },
+    { "type": "p", "text": "Get ppm for iron, copper, and manganese plus pH. Iron above 0.3 ppm will begin to stain after chlorine. Copper above 0.2 ppm can tint blond hair and stain plaster blue-green. Treat any number above those as a trigger for filtering and sequestering." },
+    { "type": "h2", "text": "How much metal enters a pool in one fill" },
+    { "type": "p", "text": "A 15,000-gallon pool holds about 56,800 liters. Mass of iron in grams equals ppm times 56.8. At 0.5 ppm that is 28 grams, at 1 ppm it is 57 grams, and at 3 ppm it is 170 grams. Spread over a pool surface, even modest mass becomes visible when it plates out. This is why one cartridge rarely rescues a 3 ppm well." },
+    { "type": "table", "caption": "Derated cartridge planning for a 15,000-gallon fill (assumptions)", "headers": ["Well iron", "Assumed usable fraction of rating", "CuLator (20,000 rated)", "Boogie Blue Plus (45,000 rated)", "Pleatco PureStart (40,000 rated)"], "rows": [["0.5 ppm", "80%", "16,000 gal, 1 cartridge", "36,000 gal, 1 cartridge", "32,000 gal, 1 cartridge"], ["1 ppm", "60%", "12,000 gal, 2 cartridges", "27,000 gal, 1 cartridge", "24,000 gal, 1 cartridge"], ["2 ppm", "40%", "8,000 gal, 2 cartridges", "18,000 gal, 1 cartridge", "16,000 gal, 1 cartridge"], ["3 ppm", "25%", "5,000 gal, 3 cartridges", "11,250 gal, 2 cartridges", "10,000 gal, 2 cartridges"]] },
+    { "type": "callout", "variant": "tip", "title": "Treat the fractions as assumptions", "text": "The usable fractions above are planning assumptions, not manufacturer data. Verify with a test of the filtered stream every 3,000 gallons and replace the cartridge when iron exceeds 0.3 ppm." },
+    { "type": "h2", "text": "Well pump limits shape the whole fill" },
+    { "type": "p", "text": "The benchmark private well delivers 9.0 GPM averaged across a 45 minute run and 25 minute recovery rest. That equals 15,000 divided by 9, about 1,667 minutes or 27.8 hours. Electricity at 1.45 kWh per 1,000 gallons and $0.17 per kWh costs about $0.25 per 1,000 gallons, so $3.75 for the entire fill. Running a well continuously to speed things up risks pulling sediment and air and burns pump life." },
+    { "type": "p", "text": "Filter restriction matters. A cartridge that drops a 3/4\" hose from 14.5 GPM to 9 GPM looks harmless on a municipal tap but is a non-issue on a well already limited to 9 GPM. This is why well owners can use heavier filtering with less penalty than city-water owners." },
+    { "type": "h2", "text": "Product fit for well water" },
+    { "type": "ul", "items": ["CuLator (3/4\" GHT inline, metal-binding resin, up to 20,000 gallons): most targeted for dissolved iron, copper, and manganese.", "Pleatco PureStart (3/4\" GHT inline, carbon plus KDF, up to 40,000 gallons): broad coverage listed for iron, copper, calcium sediment, and odors.", "Boogie Blue Plus (3/4\" GHT high-flow, KDF-55 plus carbon, 45,000 gallons): higher capacity and flow; better when metals are a trace issue.", "Camco TastePURE 2-pack (3/4\" GHT, GAC plus KDF): suitable for spa or stock-tank top-offs, not for heavily loaded full fills."] },
+    { "type": "table", "caption": "Truck versus filtered well for a 15,000-gallon fill", "headers": ["Option", "Gallons delivered", "Fill time", "Cost"], "rows": [["Filtered private well", "15,000", "27.8 hr at 9 GPM", "About $3.75 pumping plus cartridges"], ["Water truck, 3 loads low end", "19,500", "About 2.3 hr unloading", "$885"], ["Water truck, 3 loads average", "19,500", "About 2.3 hr unloading", "$1,155"], ["Water truck, 3 loads high end", "19,500", "About 2.3 hr unloading", "$1,575"]] },
+    { "type": "h2", "text": "Install sequence" },
+    { "type": "steps", "items": [{ "name": "Pre-screen sediment", "text": "If the water is rusty, place a sediment screen or let the hose run to clear for a minute before attaching media." }, { "name": "Connect the filter at the spigot", "text": "Use fresh washers, hand-tight on 3/4\" GHT, with the flow arrow pointing downstream." }, { "name": "Run the first 5 gallons to waste", "text": "This clears media fines." }, { "name": "Start on the 45 minute run cycle", "text": "Pause for 25 minutes of recovery, and watch for sputtering or cloudy water." }, { "name": "Test every 3,000 gallons", "text": "Sample the filtered stream. Replace the cartridge when iron exceeds 0.3 ppm." }, { "name": "Sequester and test the pool", "text": "Add a sequestrant before chlorine and retest after 24 hours of circulation." }] },
+    { "type": "callout", "variant": "warning", "title": "Do not skip the sequestrant", "text": "Even the best hose filter leaves residual metals. Chlorine, shock, or a pH swing can drop them out as stains. Keep pH at 7.2 to 7.6 and sequester first." },
+    { "type": "h2", "text": "Stain recovery if iron gets through" },
+    { "type": "p", "text": "Fresh rust-colored haze often clears with a sequestrant dose, steady circulation, and filter cleaning. Plated stains need ascorbic acid on plaster or vinyl-safe stain remover. Budget cleaning the filter after the fill because metals load the cartridge or sand." },
+    { "type": "cta", "text": "Compare filtered well water against a 6,500-gallon truck in the Garden Hose vs. Water Truck Calculator by entering your pool size and well GPM." }
+  ],
+  "faqs": [
+    { "q": "What ppm of iron stains a pool?", "a": "Staining risk begins near 0.3 ppm, mostly after chlorine oxidizes dissolved iron. A 15,000-gallon pool at 1 ppm receives about 57 grams of iron in one fill." },
+    { "q": "How long does a 15,000-gallon well fill take?", "a": "At the 9.0 GPM average with a 45 minute run and 25 minute rest, it takes about 27.8 hours. Pumping electricity is about $3.75 at $0.25 per 1,000 gallons." },
+    { "q": "Is a water truck cheaper than filters?", "a": "No. Three 6,500-gallon loads cost $885 to $1,575 depending on the carrier, and filter cartridges for the same fill typically cost a small fraction of that." },
+    { "q": "Should I test with strips or a Taylor kit?", "a": "Use a metals test for iron and copper before and after the fill. For chlorine after treatment, a Taylor FAS-DPD test is more dependable than strips, especially when shock or high chlorine is involved." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-3-4-inch-high-flow-garden-hoses-for-fast-fills/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-submersible-pumps-for-draining-a-swimming-pool/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-garden-hose-pre-filters-for-filling-a-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

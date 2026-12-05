@@ -1,0 +1,151 @@
+{
+  "slug": "well-pump-duty-cycle-schedule-for-filling-a-pool",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/well-pump-duty-cycle-schedule-for-filling-a-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "well pump cycle time filling pool rest schedule",
+  "title": "Safe Well Pump Duty Cycle & Rest Schedule for Multi-Day Pool Fills",
+  "seoTitle": "Well Pump Duty Cycle Schedule for Filling a Pool (Run/Rest)",
+  "metaDescription": "Use a safe 45-min run / 25-min rest well pump schedule to fill a 10k-25k gal pool without overheating. See GPM tiers, smart timer setup, and timelines.",
+  "excerpt": "Follow a proven well pump run-and-rest duty cycle schedule tailored to your aquifer's GPM recovery rate. Calculate exact gallons delivered per cycle, total days required for 10,000- to 25,000-gallon pools, and how to automate shutoffs with a smart hose timer.",
+  "quickAnswer": "For a healthy residential well (8+ GPM recovery), the standard safe pool-fill schedule is 45 minutes ON followed by 25 minutes OFF for aquifer recovery—yielding roughly 9.0 GPM effective average flow across the day. Low-yield wells (3–5 GPM recovery) should drop to 20 minutes ON / 40 minutes OFF, stretching a 15,000-gallon fill across 4 to 5 days.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a smart Wi-Fi hose watering timer with brass swivel fitting mounted on a residential outdoor faucet beside a well pressure gauge, garden hose running toward a swimming pool in the background, clear daylight, zero text or logos",
+    "alt": "Smart hose timer mounted on an outdoor faucet to automate well pump duty cycles during a pool fill"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Well Pumps Need Structured Run and Rest Cycles"
+    },
+    {
+      "type": "p",
+      "text": "A submersible well pump is designed for intermittent domestic demand—filling a 40- to 80-gallon pressure tank in 2 to 4 minutes, then resting while the household uses water. When you open a garden hose into a swimming pool, you bypass that natural rest period. Even if your well never runs dry, continuous multi-hour pumping heats the submersible motor, stresses the pressure-switch contacts if flow is throttled, and pulls fine silt through the well screen."
+    },
+    {
+      "type": "p",
+      "text": "A structured duty cycle solves both problems at once: during the ON window, the pump runs steadily without short-cycling; during the OFF window, the static water column in the well casing rebounds to its normal depth and the motor sheds heat into cool surrounding groundwater."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Standard Benchmark: 45 Min Run / 25 Min Recovery Rest",
+      "text": "For residential wells with 8+ GPM sustained yield, 45 minutes ON / 25 minutes OFF gives 9–10 cycles per 11.5-hour day, delivering ~4,500 to 6,000 gallons per day while keeping well drawdown and motor temperature safely in check."
+    },
+    {
+      "type": "h2",
+      "text": "Duty Cycle Schedules by Well Recovery Rate (GPM)"
+    },
+    {
+      "type": "p",
+      "text": "Your exact schedule depends on your well's sustained recovery rate (found on your well driller's log) rather than the horsepower of the pump. Use the table below to pick the right run/rest ratio and estimate how many days a 15,000-gallon or 20,000-gallon fill will take."
+    },
+    {
+      "type": "table",
+      "caption": "Well Pump Duty Cycle Schedules & Multi-Day Pool Fill Timelines",
+      "headers": [
+        "Well Yield Tier",
+        "Run / Rest Cycle",
+        "Hose Flow During Run",
+        "Gallons per Cycle",
+        "Daily Output (12-Hr Day)",
+        "15,000 Gal Fill",
+        "20,000 Gal Fill"
+      ],
+      "rows": [
+        ["Low-Yield Well (3–5 GPM)", "20 min ON / 40 min OFF", "6.0 GPM (drawdown)", "120 gal", "1,440 gal/day", "10.4 days", "13.9 days"],
+        ["Moderate Well (6–8 GPM)", "30 min ON / 30 min OFF", "8.5 GPM", "255 gal", "3,060 gal/day", "4.9 days", "6.5 days"],
+        ["Standard Well (8–12 GPM)", "45 min ON / 25 min OFF", "11.5–14.0 GPM", "540–630 gal", "5,400–6,300 gal/day", "2.4–2.8 days", "3.2–3.7 days"],
+        ["High-Yield Artesian (15+ GPM)", "60 min ON / 20 min OFF", "14.5 GPM (3/4\" hose)", "870 gal", "7,830 gal/day", "1.9 days", "2.6 days"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Prevent Pressure-Switch Short-Cycling During the ON Window"
+    },
+    {
+      "type": "p",
+      "text": "Many homeowners set a 45-minute run cycle, only to hear their well pressure switch clicking ON and OFF every 90 seconds inside the basement. That happens when the pump produces more GPM than the garden hose can discharge—for example, a 15 GPM pump feeding a 5/8-inch hose capped at 8.5 GPM. Every time the pressure tank hits 60 PSI, the pump stops, then restarts 30 seconds later at 40 PSI. Over 10 hours, that adds 400+ hard electrical starts."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Upgrade to a 50-ft 3/4-inch ID Flexzilla hose: Opening the discharge path from 8.5 GPM to 14.5 GPM often matches the pump curve closely enough that the pump stays running smoothly at 48–55 PSI for the entire 45-minute window.",
+        "Avoid restrictive spray nozzles or narrow quick-connects: Keep the hose end completely open (aside from a high-flow Pleatco PureStart pre-filter if treating iron).",
+        "Check your pressure tank air pre-charge: A waterlogged bladder tank holds only 2–3 gallons of drawdown instead of 10–20 gallons, multiplying start-stop cycles."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Automating Your Duty Cycle With a Smart Hose Timer"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Mount a RESTMO Brass Water Flow Meter at the spigot",
+          "text": "Thread the brass flow meter directly onto the outdoor sillcock so you can verify live GPM during your first 45-minute run and track cumulative gallons toward your pool's target volume."
+        },
+        {
+          "name": "2. Attach an Orbit B-hyve XD Smart Hose Timer downstream",
+          "text": "Connect the Orbit B-hyve XD timer with its Wi-Fi hub so you can program repeating 45-minute watering intervals separated by 25-minute pauses from your phone."
+        },
+        {
+          "name": "3. Block out household peak hours",
+          "text": "Schedule your pool-fill cycles between 9:00 AM and 4:00 PM (and optionally 10:00 PM to 5:00 AM if your well has 8+ GPM recovery), leaving 6:00–9:00 AM and 5:00–9:00 PM free for showers, laundry, and cooking."
+        },
+        {
+          "name": "4. Monitor the first two cycles in person",
+          "text": "Check the hose stream at minute 40 of your first two cycles for air sputtering, cloudy silt, or warm water—any of which means you should shorten the ON window by 15 minutes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Multi-Day Duty Cycles Signal It Is Time for a Water Truck"
+    },
+    {
+      "type": "p",
+      "text": "If your well falls in the 3–5 GPM low-yield tier, filling a 20,000-gallon pool at 1,440 gallons per day takes nearly two weeks—far too long for an open vinyl liner or fresh plaster shell, and risky for summer drought reserves. Ordering two or three 6,500-gallon water truckloads ($295 to $525 per load, $385 average, 45 minutes per unload) fills the pool in one afternoon without taxing your aquifer."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallons and compare multi-day well duty cycles against bulk delivery in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I run my well pump overnight on a 45-minute ON / 25-minute OFF timer?",
+      "a": "Yes, provided you have already tested 3 to 4 daytime cycles without air sputtering, sediment, or thermal breaker trips—and provided you set a total runtime cap on your smart timer so the pool cannot overflow before morning."
+    },
+    {
+      "q": "What if my well pump is a constant-pressure (VFD) system?",
+      "a": "Constant-pressure variable-frequency-drive (VFD) well pumps automatically ramp motor speed up or down to match hose GPM, eliminating short-cycling. However, you should still observe 25-minute recovery rests every 45–60 minutes if your well's aquifer recharge rate is below the hose flow."
+    },
+    {
+      "q": "Why does my well water turn slightly cloudy after 30 minutes of filling?",
+      "a": "Cloudiness or fine sand late in a run means the water level in the well casing has dropped near the well screen, pulling silt from the formation. Immediately shorten your ON cycle from 45 minutes to 20–25 minutes and extend the OFF recovery window."
+    },
+    {
+      "q": "How many gallons per day is safe to pull from a residential well for a pool?",
+      "a": "Most 8–12 GPM residential wells comfortably support 4,000 to 6,000 gallons per day (roughly 8 to 10 cycles of 45 min ON / 25 min OFF) during normal spring and fall groundwater conditions, though you should reduce daily draw by half during late-summer droughts."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-much-electricity-does-a-well-pump-use-filling-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/preventing-brown-iron-stains-when-filling-from-well/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-a-pool-from-a-private-well-safely/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

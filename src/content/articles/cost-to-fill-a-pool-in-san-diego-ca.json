@@ -1,0 +1,187 @@
+{
+  "slug": "cost-to-fill-a-pool-in-san-diego-ca",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-diego-ca/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in san diego ca",
+  "title": "Cost to Fill a Pool in San Diego, CA: CCF Tiers & 3-Year Credit",
+  "seoTitle": "San Diego, CA Pool Fill Cost: CCF Rates, Sewer Credit & Truck Math",
+  "metaDescription": "San Diego, CA pool fills cost $182.25 with sewer credit or $312.00 full rate for 15,000 gal ($20.80/1k). Compare 14.5 GPM hose vs tanker in calculator.",
+  "excerpt": "San Diego carries some of the steepest municipal water rates in the US at $20.80 per 1,000 gallons combined, pushing a 15,000-gallon fill to $312.00—or $182.25 if you claim the city's 3-year Pool Fill Sewer Credit. Learn the exact CCF math, permit proof rules, hose times, and solar cover ROI.",
+  "quickAnswer": "Filling a 15,000-gallon (20.05 CCF) pool in San Diego, CA costs $182.25 using the city's once-every-3-years Pool Fill Sewer Credit ($12.15 water/1k) or $312.00 at combined rates ($20.80/1k). A 20,000-gallon pool runs $243.00 with credit ($416.00 combined), takes 23.0 hours via a 3/4-inch hose (14.5 GPM), and costs $1,960 by water truck.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic midday view of a San Diego coastal canyon residential swimming pool bordered by sandstone coping and drought-tolerant agave plants, showing an inline brass digital water flow meter connected to a high-flow garden hose filling turquoise water with sharp sun caustics, zero text or watermarks.",
+    "alt": "San Diego canyon backyard pool filling through an inline brass digital water flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "San Diego CCF Water Rates & the 3-Year Sewer Credit"
+    },
+    {
+      "type": "p",
+      "text": "San Diego Public Utilities bills residential usage in **CCF** (`748.052 gallons` per 100 cubic feet), and imported Colorado River and desalinated supply costs make it the highest-priced city in our West/Southwest benchmark group. Water averages **$12.15 per 1,000 gallons** (`$9.09/CCF`) while wastewater adds **$8.65 per 1,000 gallons** (`$6.47/CCF`), creating a combined benchmark of **$20.80 per 1,000 gallons** (`$15.56/CCF`)."
+    },
+    {
+      "type": "p",
+      "text": "Because wastewater accounts for over 41% of that combined rate, qualifying for San Diego's **Pool Fill Sewer Credit** (`sewerPoolCreditAvailable: true`) makes a dramatic difference. With an approved building permit or plumbing/refill receipt, San Diego Public Utilities allows a Pool Fill Sewer Credit **once every 3 years**. On a **15,000-gallon (20.05 CCF)** fill, that credit cuts the bill from **$312.00** down to **$182.25** (saving **$129.75**). On a **20,000-gallon (26.74 CCF)** pool, it drops the total from **$416.00** to **$243.00** (saving **$173.00**)."
+    },
+    {
+      "type": "table",
+      "caption": "San Diego Pool Fill Cost Breakdown: 3-Year Sewer Credit vs. Full Combined vs. Tanker",
+      "headers": [
+        "Pool Volume",
+        "CCF Units",
+        "With Sewer Credit ($12.15/1k)",
+        "Full Combined ($20.80/1k)",
+        "Water Truck (Avg $490/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$121.50", "$208.00", "$980.00 (2 loads)", "$532.52"],
+        ["15,000 gal", "20.05 CCF", "$182.25", "$312.00", "$1,470.00 (3 loads)", "$593.27"],
+        ["20,000 gal", "26.74 CCF", "$243.00", "$416.00", "$1,960.00 (4 loads)", "$654.02"],
+        ["25,000 gal", "33.42 CCF", "$303.75", "$520.00", "$1,960.00 (4 loads)", "$714.77"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "San Diego Tier 3/4 Water Thresholds Exceed $14/1,000 Gal",
+      "text": "Even after securing the 3-year sewer adjustment, San Diego Tier 3 and Tier 4 residential water blocks exceed $14.00 per 1,000 gallons ($10.47+/CCF). Avoid scheduling a full 20,000-gallon drain-and-refill during peak summer irrigation months unless you split the fill across two billing periods."
+    },
+    {
+      "type": "h2",
+      "text": "Verify Pool Volume Before Filing a Sewer Credit Request"
+    },
+    {
+      "type": "p",
+      "text": "Utility reviewers match your requested credit against documented pool dimensions. Measure length, width, and average water depth (`(Shallow ft + Deep ft) / 2`) to the mid-skimmer waterline, then apply the exact volume formula:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-shape, or spa:** `Length x Width x Avg Depth x 7.48052` (a 15x30 ft pool at 4.45 ft average depth equals 15,000 gal or 20.05 CCF).",
+        "**Kidney or freeform canyon pool:** `Length x Width x Avg Depth x 6.73247`.",
+        "**Oval shell:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round pool:** `Diameter^2 x Avg Depth x 5.87519`."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Fill Times and Dual-Spigot Strategy"
+    },
+    {
+      "type": "p",
+      "text": "San Diego homes with 50 to 65 PSI static pressure typically deliver **8.5 GPM** (510 gph) through a standard **5/8-inch garden hose**, meaning a 15,000-gallon fill takes **29.4 hours** and a 20,000-gallon fill takes **39.2 hours**. Upgrading to a **3/4-inch high-flow contractor hose (14.5 GPM)** trims 15,000 gallons to **17.2 hours**, while running two spigots simultaneously (**20.0 GPM**) completes 15,000 gallons in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "San Diego Garden Hose & Private Well Fill Duration",
+      "headers": [
+        "Water Supply / Hose Setup",
+        "Flow Rate (GPM)",
+        "10,000 gal",
+        "15,000 gal",
+        "20,000 gal"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "30.3 hrs", "45.5 hrs", "60.6 hrs"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "19.6 hrs", "29.4 hrs", "39.2 hrs"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "11.5 hrs", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots (Two Hoses Combined)", "20.0 GPM", "8.3 hrs", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "18.5 hrs", "27.8 hrs", "37.0 hrs"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "East County properties in Ramona, Alpine, or Jamul drawing from **private wells** average roughly **$0.25 per 1,000 gallons** in pump power (`1.45 kWh/1,000 gal` at `$0.17/kWh`), or **$3.75** for 15,000 gallons—provided the pump runs on a **45-minute run / 25-minute recovery rest** duty cycle."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Fill vs. San Diego Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Bulk water trucks in San Diego County average **$490 per 6,500-gallon load** with **45-minute** unload times per tanker. Three loads for a 15,000-gallon pool cost **$1,470.00**, and four loads for 20,000 gallons cost **$1,960.00**. Even at full combined rates without a sewer credit (`$312.00` / `$416.00`), municipal hose filling saves **$1,158 to $1,544**."
+    },
+    {
+      "type": "p",
+      "text": "Homeowners rebuilding plaster in La Jolla, Rancho Santa Fe, or coastal canyons sometimes choose a **hybrid fill** (`$593.27` for 15,000 gal): paying **$490** for one 6,500-gallon truck to submerge the deep end rapidly, then finishing the remaining 8,500 gallons by garden hose."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "High-Rate Evaporation Savings: $290+/Year With a Solar Cover",
+      "text": "Although San Diego's coastal marine layer holds evaporation to 1.55 inches/week, its 9.5-month swim season still costs a 450 sq ft uncovered pool 435 gal/week (17,886 gal/season)—worth $372.02 combined or $217.31 water-only. A solar cover cuts evaporation by 78%, saving 13,951 gallons and up to $290.18 every year."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Document Your San Diego Pool Fill & Startup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Save Permits and Contractor Receipts",
+          "text": "Keep your plaster, liner, or pool construction permit and invoices on file; San Diego Public Utilities requires proof to approve the once-every-3-years Pool Fill Sewer Credit."
+        },
+        {
+          "name": "Meter Spigot Output for Credit Proof",
+          "text": "Attach a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) to log exact fill gallons and confirm whether your hose hits 8.5 GPM or 14.5 GPM."
+        },
+        {
+          "name": "Automate Shutoffs on Multi-Hour Fills",
+          "text": "Run your hose through an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) so unattended overnight filling halts cleanly at mid-skimmer."
+        },
+        {
+          "name": "Track Street-Meter Gallons 24/7",
+          "text": "Clamp a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) to your municipal meter to export timestamped fill graphs and catch costly autofill leaks early."
+        },
+        {
+          "name": "Balance Hard Coastal Tap Water",
+          "text": "Test Free Chlorine, pH, Alkalinity, Calcium Hardness, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) before adding ~$145 in startup chemicals."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact San Diego pool size, 3-year sewer credit eligibility, and hose GPM through our calculators to see your lowest-cost fill plan."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does the San Diego Pool Fill Sewer Credit work?",
+      "a": "San Diego Public Utilities offers a Pool Fill Sewer Credit once every 3 years when you provide supporting permit or contractor receipt documentation. Removing the $8.65 per 1,000 gallon sewer charge cuts a 15,000-gallon fill from $312.00 down to $182.25, saving $129.75."
+    },
+    {
+      "q": "How many CCF is a 15,000- or 20,000-gallon pool in San Diego?",
+      "a": "Since 1 CCF equals 748.052 gallons, a 15,000-gallon pool consumes 20.05 CCF and a 20,000-gallon pool consumes 26.74 CCF. At San Diego's combined rate ($15.56/CCF equivalent), 20.05 CCF costs $312.00 without a sewer credit or $182.25 with water-only charges."
+    },
+    {
+      "q": "Why should San Diego pool owners avoid Tier 3 and Tier 4 water rates during fills?",
+      "a": "San Diego Tier 3 and Tier 4 residential water blocks exceed $14.00 per 1,000 gallons for water alone. Splitting a large pool fill across two billing cycles or pausing yard irrigation during fill week helps keep total CCF below upper conservation tiers."
+    },
+    {
+      "q": "How much can a solar cover save in San Diego's 9.5-month swim season?",
+      "a": "An uncovered 450 sq ft San Diego pool loses roughly 1.55 inches per week, or 17,886 gallons across a 9.5-month season ($372.02 at combined rates). A solar cover cuts evaporation by 78%, saving 13,951 gallons and $290.18 per year."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-jose-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-sacramento-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-los-angeles-ca/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

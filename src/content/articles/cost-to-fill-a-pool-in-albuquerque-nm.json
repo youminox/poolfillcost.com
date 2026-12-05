@@ -1,0 +1,84 @@
+{
+  "slug": "cost-to-fill-a-pool-in-albuquerque-nm",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-albuquerque-nm/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in albuquerque nm",
+  "title": "Cost to Fill a Pool in Albuquerque, NM: Water & Sewer Rates",
+  "seoTitle": "Albuquerque Pool Fill Cost: $155 vs $84 for 15,000 Gallons",
+  "metaDescription": "Albuquerque pool fill cost: $155.25 for 15,000 gal with sewer, $84 with a pool variance, 29 hrs at 8.5 GPM. Run your own numbers in our calculator.",
+  "excerpt": "You will see exactly how Albuquerque's $5.60 water and $4.75 sewer rates per 1,000 gallons turn into a fill bill for 15,000- and 20,000-gallon pools. You will also learn how the ABCWUA sewer variance, hose flow rates, and desert evaporation change the total.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Albuquerque costs about $155.25 at the benchmark $5.60 water plus $4.75 sewer per 1,000 gallons (20.05 CCF), or $84.00 if sewer is waived through a pool variance. A 20,000-gallon pool costs $207.00, or $112.00 with credit. A standard 5/8-inch hose at 8.5 GPM needs 29.4 hours for 15,000 gallons, while a water tanker costs roughly $1,215 for three 6,500-gallon loads.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard in the high desert near Albuquerque, a green garden hose with a brass flow meter on the spigot filling a rectangular plaster pool, adobe-style wall and distant Sandia Mountains, low-angle morning sun, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Garden hose with a brass flow meter filling a backyard pool in front of an adobe wall in Albuquerque"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The Albuquerque fill math in one table" },
+    { "type": "p", "text": "Albuquerque water is billed in CCF, one hundred cubic feet, which equals 748.052 gallons. The benchmark used here is $5.60 per 1,000 gallons for water and $4.75 per 1,000 gallons for sewer, a combined $10.35. A 15,000-gallon pool is 20.05 CCF on your bill; a 20,000-gallon pool is 26.74 CCF. The difference between the two right-hand columns below is entirely the sewer line item, which is why the credit question matters more than the water rate itself." },
+    { "type": "table", "caption": "Albuquerque pool fill cost at $5.60 water + $4.75 sewer per 1,000 gallons", "headers": ["Pool volume", "CCF billed", "Water only", "Sewer portion", "Total with sewer", "Total with credit"], "rows": [
+      ["15,000 gal", "20.05", "$84.00", "$71.25", "$155.25", "$84.00"],
+      ["20,000 gal", "26.74", "$112.00", "$95.00", "$207.00", "$112.00"],
+      ["25,000 gal (large kidney or L-shape)", "33.42", "$140.00", "$118.75", "$258.75", "$140.00"]
+    ] },
+    { "type": "p", "text": "To estimate your own volume, a rectangular pool holds length × width × average depth × 7.48 gallons per cubic foot. A 14 × 32 ft pool at a 4.5 ft average depth holds 15,078 gallons, so the 15,000-gallon row is a realistic mid-size Albuquerque backyard pool, not a rounded fantasy number." },
+    { "type": "h2", "text": "How the ABCWUA sewer variance works" },
+    { "type": "p", "text": "The Albuquerque Bernalillo County Water Utility Authority sets residential sewer charges from winter water use, so most households are not billed sewer on every gallon that runs through the meter in July. That averaging is what makes a pool variance possible: if the utility knows the water is going into a pool and not down a drain, the sewer line should not spike. The benchmark credit case in the table assumes you have that protection in writing." },
+    { "type": "callout", "variant": "compliance", "title": "Get the variance in writing before you open the valve", "text": "Winter averaging is not the same as a pool-specific adjustment. Call ABCWUA customer service, state the volume you plan to add, and ask whether your account is already capped at its winter average. Keep the confirmation number, then record the meter read before and after the fill. If the sewer portion lands on your bill anyway, you have the numbers to dispute the $71.25 (15,000 gal) or $95.00 (20,000 gal) charge." },
+    { "type": "ul", "items": [
+      "Photograph the household meter dial or register at the start and end of the fill, with the date visible.",
+      "Log gallons from an inline hose meter as a second record; a 3/4-inch GHT brass meter rated to 12 GPM is sufficient for a single 5/8-inch hose.",
+      "Fill during one billing cycle if you can, so the spike is easy to isolate from normal household use.",
+      "Never discharge pool water to the street; draining and refilling creates a second sewer-eligible event."
+    ] },
+    { "type": "h2", "text": "Hose fill times at Albuquerque pressures" },
+    { "type": "p", "text": "Fill time is gallons divided by GPM, then divided by 60. Albuquerque homes on typical 45 PSI service see about 8.5 GPM from a 5/8-inch hose. A long 100-foot run or a thin 1/2-inch hose drops that to roughly 5.5 GPM, and the same pool then takes almost two full days. Two spigots running together reach about 20 GPM and finish a 15,000-gallon pool in 12.5 hours." },
+    { "type": "table", "caption": "Fill hours by hose setup (volume ÷ GPM ÷ 60)", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal"], "rows": [
+      ["1/2-inch or 100 ft run", "5.5", "45.5 hrs", "60.6 hrs"],
+      ["Standard 5/8-inch", "8.5", "29.4 hrs", "39.2 hrs"],
+      ["Private well, rest cycles averaged", "9.0", "27.8 hrs", "37.0 hrs"],
+      ["3/4-inch contractor hose", "14.5", "17.2 hrs", "23.0 hrs"],
+      ["Two spigots combined", "20.0", "12.5 hrs", "16.7 hrs"]
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Mind the meter's flow ceiling", "text": "An inline brass meter with a 0.3-12 GPM accuracy band will read outside its rated range on a 3/4-inch contractor hose at 14.5 GPM. If you want a verified record for the utility, throttle the spigot below 12 GPM or use the municipal meter for the official number." },
+    { "type": "h2", "text": "Garden hose versus water tanker in Albuquerque" },
+    { "type": "p", "text": "The average tanker load in Albuquerque is $405 for 6,500 gallons, with about 45 minutes of unloading per truck. Pro-rated, that is $62.31 per 1,000 gallons, against $10.35 from the tap with sewer or $5.60 with credit. The hose is the cheapest option by roughly a factor of six to eleven; tankers only make sense when the pool is far from a usable hose bib, water is restricted, or a new plaster pool needs a one-day fill." },
+    { "type": "table", "caption": "Municipal tap versus tanker truck for the same water", "headers": ["Method", "15,000 gal", "20,000 gal", "Time on site"], "rows": [
+      ["Tap, sewer credit applied", "$84.00", "$112.00", "29-39 hrs at 8.5 GPM"],
+      ["Tap, sewer billed", "$155.25", "$207.00", "29-39 hrs at 8.5 GPM"],
+      ["Tanker, pro-rated at $405/load", "$934.62", "$1,246.15", "About 2 hrs unloading"],
+      ["Tanker, full loads (3 or 4)", "$1,215", "$1,620", "2.25-3 hrs unloading"]
+    ] },
+    { "type": "h2", "text": "Desert evaporation is the hidden second fill" },
+    { "type": "p", "text": "Albuquerque loses about 2.2 inches of water per week to sun and wind. On a 14 × 32 ft pool (448 sq ft), each inch is roughly 279 gallons, so you lose about 614 gallons a week. Across a 6.5-month swim season of 28 weeks that is about 17,300 gallons, more than one complete 15,000-gallon fill, costing roughly $96.85 at the water-only rate or $178.99 if sewer applies to every top-off." },
+    { "type": "p", "text": "A solar cover that cuts evaporation by 78% saves about 13,500 gallons over the season, worth $75.54 in water alone. Wind blocks, a lowered water level during gusty spring weeks, and a timer that prevents overfilling all help. A Wi-Fi hose timer with a 1-minute to 24-hour cycle range prevents the classic mistake of leaving a hose running overnight, which at 8.5 GPM wastes about 5,100 gallons." },
+    { "type": "callout", "variant": "tip", "title": "Separate a leak from evaporation", "text": "Evaporation of 2.2 inches a week is normal here. A drop of more than a half-inch per day with the cover on points to a leak. A meter clamped to the municipal line with 0.01 gal/min sensitivity can show overnight draw that no irrigation timer explains." },
+    { "type": "h2", "text": "A clean first fill, step by step" },
+    { "type": "steps", "items": [
+      { "name": "Record the starting reads", "text": "Write down the household meter register and zero the inline hose meter. Note the date and the winter-average status you confirmed with ABCWUA." },
+      { "name": "Set the hose and timer", "text": "Use a single 5/8-inch hose at about 8.5 GPM, or two hoses if you want a 12.5-hour fill. Set an auto-shutoff timer 90 minutes past the calculated finish time as a safety stop." },
+      { "name": "Fill to mid-skimmer, not higher", "text": "Stop at the middle of the skimmer opening. Desert wind and heat will pull the level down; you can top off by a few inches later." },
+      { "name": "Test the source water", "text": "Use a FAS-DPD drop-count kit to measure total alkalinity, calcium hardness, and cyanuric acid before adding chemicals. Source water chemistry varies, so test instead of guessing." },
+      { "name": "Balance, then shock only if needed", "text": "Adjust alkalinity and pH first, bring free chlorine to the level your CYA requires, and retest after 24 hours of circulation." }
+    ] },
+    { "type": "cta", "text": "Plug your pool's dimensions and the $5.60 water and $4.75 sewer rates into the Pool Volume & Fill Cost Calculator, then compare your hose against a tanker in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How many CCF does it take to fill a 15,000-gallon pool in Albuquerque?", "a": "One CCF is 748.052 gallons, so 15,000 gallons is 20.05 CCF. At $5.60 water plus $4.75 sewer per 1,000 gallons, that line item is about $155.25; with sewer waived it is $84.00. A 20,000-gallon pool is 26.74 CCF, or $207.00 with sewer and $112.00 without." },
+    { "q": "Will I be charged sewer on pool water in Albuquerque?", "a": "Sewer is based on winter averaging, which usually shields summer use, and the utility also offers a pool variance. Confirm your specific account status before the fill, because the sewer portion is $71.25 on 15,000 gallons and $95.00 on 20,000 gallons if it does apply." },
+    { "q": "Is a water truck ever cheaper than a garden hose in Albuquerque?", "a": "Not on cost. A 6,500-gallon load averages $405, or $62.31 per 1,000 gallons, while the tap costs $10.35 per 1,000 gallons with sewer. Trucks save time, finishing in about two hours instead of 29, but a 15,000-gallon fill costs roughly $1,215 for three loads versus $155 at the tap." },
+    { "q": "How much water will a solar cover save in Albuquerque?", "a": "On a 448 sq ft pool, evaporation runs about 614 gallons per week at 2.2 inches. A cover that cuts evaporation 78% keeps about 13,500 gallons in the pool over a 28-week season, saving roughly $75.54 at the $5.60 water rate and more if top-offs are billed with sewer." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-salt-lake-city-ut/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-boise-id/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-aurora-co/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

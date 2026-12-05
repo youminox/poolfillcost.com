@@ -1,0 +1,80 @@
+{
+  "slug": "waterguru-sense2-vs-sutro-smart-pool-monitor",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/waterguru-sense2-vs-sutro-smart-pool-monitor/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "waterguru sense 2 vs sutro smart monitor",
+  "title": "WaterGuru SENSE 2 vs. Sutro: Skimmer vs. Floating Smart Lab",
+  "seoTitle": "WaterGuru SENSE 2 vs Sutro Smart Monitor: Skimmer vs Floating Lab",
+  "metaDescription": "WaterGuru SENSE 2 vs Sutro compared on a 15,000-gal pool: test coverage, upkeep, and fill-water checks. Run your fill math in our calculator.",
+  "excerpt": "You will see how a skimmer-mounted optical monitor and a floating reagent monitor differ in what they measure, how often, and how they behave on a freshly filled 15,000-gallon pool. You also get a cost-of-error framework tied to real fill gallons.",
+  "quickAnswer": "WaterGuru SENSE 2 sits in the skimmer basket area and reports free chlorine, pH, CYA, alkalinity, and hardness from a Wi-Fi optical cassette, while Sutro floats in the pool and reports free chlorine, pH, and alkalinity three times a day using LaMotte-style reagents. On a 15,000-gallon pool that took roughly 29 hours to fill at 8.5 GPM, neither replaces a Taylor FAS-DPD kit for the first-week startup and SLAM decisions.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard in-ground swimming pool at golden hour, a white skimmer lid open showing a small cartridge monitor inside the skimmer well while a separate floating round monitor drifts on the calm turquoise water, shot from a low three-quarter angle with soft natural light, no text, no words, no logos, no watermarks",
+    "alt": "Skimmer-mounted pool monitor beside a floating smart water monitor in a clear backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two monitors, two different measurement philosophies" },
+    { "type": "p", "text": "The WaterGuru SENSE Series 2 is a skimmer cartridge lab. You drop it into the skimmer, it connects over Wi-Fi, and it runs an automated daily test of free chlorine, pH, cyanuric acid, total alkalinity, and hardness using an optical cassette. The Sutro Smart Pool & Spa Monitor is a floating reagent hub. It rides on the surface, draws water into a chamber, mixes LaMotte-type reagents, and reports free chlorine, pH, and alkalinity three times per day. One is a once-a-day broad panel; the other is a thrice-daily narrow panel." },
+    { "type": "p", "text": "That difference matters more than any app screenshot. Chlorine in an outdoor pool without stabilizer can drop by more than half in a couple of hours of July sun, so three readings per day catch a trend that a single morning reading can miss. On the other hand, cyanuric acid and hardness drift slowly, so a daily reading of those is plenty. Match the monitor to the parameter that actually moves fast in your pool." },
+    { "type": "h2", "text": "Spec-by-spec comparison" },
+    { "type": "table", "caption": "WaterGuru SENSE 2 vs. Sutro: verified listing specs and practical differences", "headers": ["Feature", "WaterGuru SENSE 2", "Sutro Smart Monitor"], "rows": [
+      ["Mounting", "Skimmer cartridge lab", "Floating reagent hub on the surface"],
+      ["Parameters", "Free chlorine, pH, CYA, TA, hardness", "Free chlorine, pH, alkalinity"],
+      ["Test cadence", "Automated daily", "3 tests per day"],
+      ["Method", "Optical cassette", "Reagent-based chemistry"],
+      ["Power", "Wi-Fi + C batteries", "Rechargeable + hub"],
+      ["Best use", "Hands-off daily monitoring", "Automated sanitizer tracking"],
+      ["Works with pump off", "Needs skimmer flow to sample", "Samples where it floats"]
+    ] },
+    { "type": "p", "text": "The skimmer location creates a dependency: if your pump runs 8 hours a day, the monitor only sees fresh pool water during circulation. At a typical 40 GPM flow through the skimmer line, a 15,000-gallon pool turns over in about 375 minutes, or 6.25 hours, so a sample taken at the end of a run represents well-mixed water. A floating unit does not care about the pump schedule, but it can park in a corner of an uncirculated pool and read local water." },
+    { "type": "h2", "text": "What happens on a fresh fill" },
+    { "type": "p", "text": "Take a 15,000-gallon pool filled from a standard 5/8-inch hose at 8.5 GPM. That is 15,000 / 8.5 = 1,765 minutes, or about 29.4 hours. At 20 CCF of billed water (15,000 / 748 = 20.05 CCF) and a $5.00 per 1,000 gallon blended rate, the fill is about $75 before any sewer charge. The monitor you buy should help you protect that $75 of water and the chemistry you add on top of it, not add confusion in the first week." },
+    { "type": "p", "text": "In the first 72 hours, fill water is the wildcard: municipal water can arrive at 0 ppm CYA, 80 to 150 ppm alkalinity, and a pH that moves after aeration. Well water can carry iron or copper. Reagent and optical cassettes are calibrated for typical pool ranges, so a strong metal load or a very high CYA can push readings outside the sweet spot. For that period, a drop-count kit such as the Taylor K-2006 or K-2006C gives you a reference you can interpret yourself." },
+    { "type": "callout", "variant": "tip", "title": "Use the monitor as the trend line, the kit as the judge", "text": "Run a Taylor FAS-DPD test once a week on the same day the monitor reports. If the two free chlorine numbers stay within about 1 ppm of each other at 3 to 5 ppm FC, trust the monitor for daily trends. If they diverge by 2 ppm or more, trust the kit and recalibrate or replace the cassette or reagents." },
+    { "type": "h2", "text": "Cost of being wrong in dollars and gallons" },
+    { "type": "p", "text": "Measurement error translates into chemical waste. On a 15,000-gallon pool, 1 ppm of free chlorine is about 1.2 fluid ounces of 10 percent liquid chlorine per 1,000 gallons raised, so a 2 ppm over-read that causes you to skip a dose can mean an algae bloom and a partial drain. A 20 percent partial drain of 15,000 gallons is 3,000 gallons, roughly $15 at $5 per 1,000 gallons, plus 6 hours of refill at 8.5 GPM, plus fresh stabilizer and balancing chemicals. The hardware matters less than catching the first drift early." },
+    { "type": "table", "caption": "Refill math if a missed reading forces a partial drain on a 15,000-gallon pool", "headers": ["Drain share", "Gallons", "Water at $5 / 1,000 gal", "Hose refill at 8.5 GPM", "Truck loads (6,500 gal)"], "rows": [
+      ["10%", "1,500", "$7.50", "2.9 hours", "Not needed"],
+      ["20%", "3,000", "$15.00", "5.9 hours", "Not needed"],
+      ["33%", "5,000", "$25.00", "9.8 hours", "1 load at about $385"],
+      ["50%", "7,500", "$37.50", "14.7 hours", "2 loads at about $770"]
+    ] },
+    { "type": "h2", "text": "Who should buy which" },
+    { "type": "ul", "items": [
+      "Choose WaterGuru SENSE 2 if you want CYA, alkalinity, and hardness tracked without lifting a finger and your pump runs a consistent daily schedule.",
+      "Choose Sutro if sanitizer swings are your main headache, such as a sunny pool with low stabilizer or a heavy bather load, and you want three data points a day.",
+      "Keep a Taylor K-2006C if you run a salt cell, shock after storms, or handle a new plaster fill where you need 0.2 ppm resolution.",
+      "Keep the compact K-2006 if your pool is under 15,000 gallons and you test weekly; its 0.75 oz reagents are enough for a season of small-pool testing."
+    ] },
+    { "type": "h2", "text": "Maintenance load you are actually buying" },
+    { "type": "p", "text": "Both devices are consumable-driven. Cassettes or reagent refills arrive on a schedule, the unit needs periodic cleaning, and batteries or charging need attention. Treat the monitor as a subscription-like commitment even if you pay per refill. Compare that to the DIY chemical benchmark of about $68 per month and a pro weekly service near $215 per month: a monitor is a middle path that reduces testing labor, not a reduction in chemical consumption." },
+    { "type": "steps", "items": [
+      { "name": "Baseline with a drop kit", "text": "Before trusting any monitor, run a Taylor K-2006 or K-2006C test on free chlorine, pH, TA, and CYA and write the numbers down." },
+      { "name": "Place the unit correctly", "text": "Put the skimmer unit in the skimmer with pump flow running, or float the Sutro away from return jets so it is not sampling a plume." },
+      { "name": "Compare for seven days", "text": "Log the monitor reading and a manual reading on the same day for one week and note the offset." },
+      { "name": "Set a correction rule", "text": "If the offset is stable, for example the monitor reads 0.5 ppm high, apply that offset in your dosing. If it wanders, schedule more manual checks." },
+      { "name": "Re-verify after storms and fills", "text": "After heavy rain, a refill above 3,000 gallons, or shocking, retest manually before the next chemical addition." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not dose from a single out-of-range reading", "text": "If any smart monitor shows a sudden jump, confirm with a manual FAS-DPD test before adding chemicals. A cassette error or a sensor sitting in a dead spot can mimic a chemistry problem and lead to an expensive overdose." },
+    { "type": "cta", "text": "Plan the water side of your chemistry first: run your pool volume, fill hours, and cost in the Pool Volume & Fill Cost Calculator, then size monitoring around it." }
+  ],
+  "faqs": [
+    { "q": "Can a smart monitor replace a Taylor FAS-DPD kit?", "a": "Not for fresh fills, SLAM cycles, or salt pools. A drop-titration kit like the K-2006C resolves free chlorine at 0.2 or 0.5 ppm steps and lets you diagnose combined chlorine. A monitor is best used as a trend tracker between weekly manual tests." },
+    { "q": "How long does a 15,000-gallon fill take before I install a monitor?", "a": "At 8.5 GPM from a 5/8-inch hose it takes about 29.4 hours; with dual spigots at 20 GPM it takes 12.5 hours. Install the monitor once the water covers the skimmer opening and the pump has run at least one full turnover." },
+    { "q": "Does the monitor change my water bill?", "a": "Not directly. Its value is avoiding partial drains and refills: draining 3,000 gallons costs about $15 in water at $5 per 1,000 gallons, and a 33 percent drain on a 15,000-gallon pool needs about 9.8 hours of hose refill." },
+    { "q": "Is a floating or skimmer monitor better on well-water fills?", "a": "Neither tests for iron or copper. If you fill from a well, screen the raw water with metal strips or a photometer first, then use the monitor for chlorine, pH, and alkalinity once the water is clean." }
+  ],
+  "amazonProductIds": ["waterguru-sense2-smart-monitor", "sutro-smart-water-monitor", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-vs-taylor-k2006c-accuracy/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-trutest-digital-vs-aquachek-select-strips/",
+    "/pool-water-test-kits-and-digital-testers/apera-ph20-vs-taylor-phenol-red-ph-test/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

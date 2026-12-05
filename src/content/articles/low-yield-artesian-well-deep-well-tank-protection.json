@@ -1,0 +1,178 @@
+{
+  "slug": "low-yield-artesian-well-deep-well-tank-protection",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/low-yield-artesian-well-deep-well-tank-protection/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "low yield well cistern pool fill strategy",
+  "title": "Filling a Pool From a Low-Yield Well (<5 GPM Recovery Rate)",
+  "seoTitle": "Low-Yield Well Pool Fill Strategy: Cistern & Tank Protection",
+  "metaDescription": "Protect a <5 GPM low-yield well during 15,000-gal pool fills. Compare 45/25 rest cycles, $0.25/1,000 gal well power, and cistern staging in our calculator.",
+  "excerpt": "A low-yield or artesian well recovering under 5 GPM cannot sustain a continuous multi-hour pool fill without risking pump dry-run burnout or casing collapse. Staging water through an atmospheric cistern or enforcing strict pressure-tank duty cycles keeps your pump submerged and your electricity cost near $0.25 per 1,000 gallons.",
+  "quickAnswer": "To fill a 15,000-gallon pool from a low-yield well (<5 GPM recovery), never run a garden hose continuously; instead, pump into a 500-to-1,500-gallon atmospheric holding cistern or enforce a 45-minute run / 25-minute recovery rest schedule. While well electricity averages just 1.45 kWh ($0.25 per 1,000 gallons at $0.17/kWh), a continuous draw above well recovery drains the static column, trips thermal overloads, or forces a $385 water truck top-off.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a suburban US backyard with a 1,000-gallon dark polyethylene water storage cistern beside a wellhead housing, a bright lime-green 3/4-inch heavy-duty garden hose with a brass flow meter connected toward an inground swimming pool in the background, late afternoon natural sunlight, zero text or watermarks",
+    "alt": "Backyard rainwater and well holding cistern connected by a high-flow garden hose and brass flow meter toward a residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Low-Yield Wells Fail During Continuous Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Every residential drilled well has two distinct hydraulic numbers: the instantaneous pump output (often 8 to 15 GPM) and the aquifer recovery rate (the gallons per minute seeping back into the borehole from surrounding fractured rock or sand). On a high-yield well, recovery matches or exceeds pump output. On a low-yield artesian or bedrock well recovering at 1.5 to 4.5 GPM, the borehole itself acts as a vertical storage cylinder holding roughly 1.47 gallons per linear foot in a standard 6-inch casing."
+    },
+    {
+      "type": "p",
+      "text": "If your well has 120 feet of standing water above the submersible intake, you have approximately 176 gallons of reserve bore storage. Running a standard 5/8-inch garden hose at 8.5 GPM against a 3 GPM aquifer recovery rate creates a net deficit of 5.5 GPM. Within 32 minutes, the drawdown reaches the pump intake. Once the pump ingests air-entrained water, water-cooled motor bearings overheat, sediment from the bottom of the casing gets pulled into the impellers, and household plumbing loses pressure."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Bypass a Low-Pressure Cutoff Switch",
+      "text": "Many homeowners mistake a tripping 20/40 or 30/50 PSI pressure switch for a nuisance fault during pool fills. That cutoff is saving a $1,800+ submersible pump pull-and-replace job. If household faucets sputter or the pressure gauge drops below cut-in pressure, stop the fill immediately and let the static water column recover for at least 30 minutes."
+    },
+    {
+      "type": "h2",
+      "text": "The Math: Borehole Storage vs. Hose Flow Rate"
+    },
+    {
+      "type": "p",
+      "text": "Matching your fill hardware to your aquifer recovery rate prevents cavitation and short-cycling. Standard private well pool-fill averages sit near 9.0 GPM when duty and rest cycles are balanced, but a true low-yield well requires throttling downstream flow or buffering through a surface cistern. The table below models a 15,000-gallon rectangular inground pool (using the 7.48052 gal/ft³ multiplier) across three well recovery profiles."
+    },
+    {
+      "type": "table",
+      "caption": "15,000-Gallon Pool Fill Schedules by Well Recovery Rate (at $0.17/kWh, 1.45 kWh/1,000 gal)",
+      "headers": [
+        "Well Recovery Profile",
+        "Safe Net Fill Rate",
+        "Recommended Duty / Rest Cycle",
+        "Total Elapsed Fill Time",
+        "Well Electricity Cost"
+      ],
+      "rows": [
+        [
+          "Marginal Bedrock Well (2.0 GPM)",
+          "4.0 GPM (throttled)",
+          "30 min run / 45 min rest",
+          "156.3 hours (~6.5 days)",
+          "$3.75"
+        ],
+        [
+          "Low-Yield Artesian Well (4.0 GPM)",
+          "6.5 GPM (5/8\" throttled)",
+          "45 min run / 25 min rest",
+          "59.8 hours (~2.5 days)",
+          "$3.75"
+        ],
+        [
+          "Standard Private Well (9.0 GPM avg)",
+          "9.0 GPM (effective avg)",
+          "45 min run / 25 min rest",
+          "43.2 hours (~1.8 days)",
+          "$3.75"
+        ],
+        [
+          "Well + 1,000-Gal Cistern Buffer",
+          "14.5 GPM (booster to pool)",
+          "Float-controlled well refill",
+          "38–65 hours (staged)",
+          "$4.40 (incl. booster)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Your Pressure Tank and Bladder From Short-Cycling"
+    },
+    {
+      "type": "p",
+      "text": "A residential pressure tank (typically 20 to 44 gallons total volume with only 6 to 14 gallons of actual drawdown between cut-in and cut-out) is engineered to prevent rapid pump starts during brief indoor uses like flushing a toilet. During a pool fill, if your hose outflow is slightly lower than your well pump's GPM, the pump fills the tank to 60 PSI, shuts off, and restarts 20 seconds later. Over a 15,000-gallon fill, that can trigger 1,200+ motor starts, scorching the starter capacitor and rupturing the butyl bladder."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Match hose demand to pump output: If your pump delivers 10 GPM at 40 PSI, an open 3/4-inch high-flow hose (up to 14.5 GPM capacity) keeps the pump running continuously without hitting the 60 PSI shutoff—provided your well bore has enough water to sustain the run window.",
+        "Use a Cycle Stop Valve (CSV) or smart timer: A mechanical CSV holds constant pressure at 50 PSI while modulating flow down to 1 GPM, eliminating tank cycling even when throttling a hose to match a 3 GPM well.",
+        "Monitor drawdown with an inline meter: Threading a RESTMO Brass Water Flow Meter (3/4\" GHT brass swivel, +/- 5% accuracy across 0.3–12 GPM) at the spigot lets you verify exact gallons delivered per 45-minute cycle before shutting down.",
+        "Automate rest windows: An Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub (3/4\" GHT, 1 min to 24 hr programmable cycles) automates 45-minute fill windows and 25-minute recovery pauses so you never forget to close the valve."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Using an Atmospheric Cistern Buffer for Zero-Stress Fills"
+    },
+    {
+      "type": "p",
+      "text": "For wells recovering below 3 GPM, an atmospheric storage cistern is the gold standard. Instead of pulling 15,000 gallons directly through your household pressure tank, you trickle well water at 2 GPM into a 500-to-1,500-gallon poly cistern equipped with a mechanical float valve and a low-water pump-protection switch. A dedicated surface booster pump then transfers that buffered water into the pool through a Flexzilla 3/4-inch x 50-ft heavy-duty high-flow garden hose (150 PSI working pressure) at 14.5 GPM in short, clean batches."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure static recovery first",
+          "text": "Fill a 5-gallon bucket from the tank tee drain with the pump running, then time how long it takes the well to recover after a 30-minute draw."
+        },
+        {
+          "name": "Install inline metal and sediment filtration",
+          "text": "Low-yield wells stir up iron and manganese when drawn down. Thread a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (3/4\" GHT inline, carbon + KDF media rated up to 40,000 gallons) onto the fill line to strip dissolved iron and copper before water hits the plaster or vinyl."
+        },
+        {
+          "name": "Stage the fill across 2 to 3 days",
+          "text": "Program your Orbit B-hyve XD timer to run overnight and mid-day off-peak windows while keeping household showers and laundry separated from pool-fill intervals."
+        },
+        {
+          "name": "Price a hybrid water truck delivery",
+          "text": "If your pool exceeds 18,000 gallons and your well recovers under 2 GPM, ordering one 6,500-gallon bulk water truck load ($295–$525, averaging $385 and unloading in 45 minutes) to cover the deep end and finishing the shallow end via well saves days of pump wear."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a Bulk Water Truck Beats a Low-Yield Well"
+    },
+    {
+      "type": "p",
+      "text": "Pure electricity for a well pump costs roughly $0.25 per 1,000 gallons (1.45 kWh at $0.17/kWh), which makes a 15,000-gallon fill look like a $3.75 bargain on paper. However, that math ignores aquifer depletion, iron staining treatment ($45–$90 in sequestrants), and premature pump replacement. For pools over 15,000 gallons on sub-3 GPM wells, hauling two 6,500-gallon truck loads ($770 average) delivers 13,000 gallons of municipal-grade water in 90 minutes, leaving just 2,000 gallons for your well to top off safely."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your low-yield well fill hours and electricity cost against bulk delivery rates using our Garden Hose vs. Water Truck Calculator and Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 3 GPM low-yield well fill a 15,000-gallon swimming pool?",
+      "a": "Yes, but not in one continuous run. At a 3 GPM recovery rate, you must either use an atmospheric cistern buffer or run a 45-minute fill / 25-minute recovery cycle using a smart hose timer, stretching the total fill across roughly 2.5 to 4 days."
+    },
+    {
+      "q": "How much electricity does a well pump use to fill a pool?",
+      "a": "A typical residential submersible well pump consumes about 1.45 kWh per 1,000 gallons pumped. At the US average electricity rate of $0.17/kWh, electricity costs roughly $0.25 per 1,000 gallons, or $3.75 for a 15,000-gallon fill."
+    },
+    {
+      "q": "Why does my well water turn brown when I draw it down for a pool fill?",
+      "a": "Drawing the water column down near the borehole floor disturbs settled iron oxide, manganese, and fine silt. Running a KDF/carbon inline pre-filter rated for 40,000 gallons on your 3/4\" GHT hose traps sediment and reduces dissolved metals before they stain your pool."
+    },
+    {
+      "q": "Is it cheaper to use a low-yield well or order a 6,500-gallon water truck?",
+      "a": "Well electricity is far cheaper ($3.75 vs. $385 average per 6,500-gallon truck load), but a single truck load unloads in 45 minutes with zero well-pump thermal stress. Many low-yield well owners buy one 6,500-gallon load for the deep end and finish the rest slowly from the well."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/submersible-well-pump-vs-shallow-jet-pump-pool-fills/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-pool-from-rainwater-harvesting-cistern/",
+    "/garden-hose-flow-rate-and-well-water-guides/testing-well-water-for-hydrogen-sulfide-rotten-egg-odor/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

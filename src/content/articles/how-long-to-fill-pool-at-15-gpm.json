@@ -1,0 +1,161 @@
+{
+  "slug": "how-long-to-fill-pool-at-15-gpm",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-15-gpm/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how long to fill pool at 15 gpm",
+  "title": "How Long to Fill a Pool at 15 GPM: Complete Fill Time Chart & Hydraulic Guide",
+  "seoTitle": "15 GPM Pool Fill Time Chart: Hours by Pool Size & Hose Setup",
+  "metaDescription": "15 GPM fills 900 gallons per hour—a 15,000-gal pool takes 16.7 hours. See exact fill times, 3/4\" hose specs, and run your numbers in our calculator.",
+  "excerpt": "At a steady 15 gallons per minute (900 gallons per hour), a standard 15,000-gallon backyard pool takes 16 hours and 40 minutes to fill. Reaching a true 15 GPM requires a 3/4-inch high-flow hose, adequate street pressure, and minimal elevation loss.",
+  "quickAnswer": "Filling a swimming pool at 15 GPM delivers 900 gallons per hour, meaning a 10,000-gallon pool takes 11 hours 7 minutes, a 15,000-gallon pool takes 16 hours 40 minutes, and a 20,000-gallon pool takes 22 hours 13 minutes. Because a standard 5/8-inch garden hose caps out around 8.5 GPM at 45 PSI, hitting ~14.5 to 15 GPM from a single spigot requires upgrading to a true 3/4-inch internal-diameter contractor hose.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a residential US backyard inground swimming pool being filled with a bright lime-green heavy-duty 3/4-inch contractor garden hose resting over the travertine coping, brass water flow meter attached at the hose bibb in the background, late afternoon sunlight reflecting off clear water, zero text or logos",
+    "alt": "Heavy-duty 3/4-inch garden hose filling a residential US inground swimming pool over stone coping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "15 GPM Pool Fill Time Chart by Pool Volume"
+    },
+    {
+      "type": "p",
+      "text": "When you know your spigot's actual flow rate in gallons per minute (GPM), calculating fill duration is straightforward hydraulic math: multiply GPM by 60 to get gallons per hour (GPH), then divide your pool's total gallonage by that hourly rate. At 15 GPM, your hose delivers exactly 900 gallons every hour—nearly double the 510 GPH output of a typical 5/8-inch residential hose running at 8.5 GPM."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Fill Duration at 15 GPM (900 Gal/Hr) vs. Standard 8.5 GPM Hose",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Time at 15.0 GPM (900 GPH)",
+        "Time at 14.5 GPM (3/4\" Hose Avg)",
+        "Time at 8.5 GPM (5/8\" Hose)",
+        "Hours Saved at 15 GPM"
+      ],
+      "rows": [
+        ["5,000 gal (Small / Plunge)", "5 hr 33 min", "5 hr 45 min", "9 hr 48 min", "4 hr 15 min"],
+        ["10,000 gal (12x24 / 21' Round)", "11 hr 7 min", "11 hr 30 min", "19 hr 36 min", "8 hr 29 min"],
+        ["15,000 gal (15x30 / 24' Round)", "16 hr 40 min", "17 hr 14 min", "29 hr 25 min", "12 hr 45 min"],
+        ["20,000 gal (16x32 / 18x36)", "22 hr 13 min", "22 hr 59 min", "39 hr 13 min", "17 hr 0 min"],
+        ["25,000 gal (18x36 Deep)", "27 hr 47 min", "28 hr 44 min", "49 hr 1 min", "21 hr 14 min"],
+        ["30,000 gal (20x40 Inground)", "33 hr 20 min", "34 hr 29 min", "58 hr 49 min", "25 hr 29 min"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Those time savings matter for more than convenience. Cutting a 15,000-gallon fill from nearly 30 hours down to under 17 hours lets you complete the entire fill during waking hours across two days—or finish a 10,000-gallon top-off before nightfall—eliminating the risk of an unattended overnight overflow."
+    },
+    {
+      "type": "h2",
+      "text": "Why Most Backyard Spigots Fall Short of 15 GPM"
+    },
+    {
+      "type": "p",
+      "text": "Even if your municipal water main enters your house at 60 PSI, friction loss inside residential plumbing and garden hoses quickly throttles flow. A standard 1/2-inch copper branch line feeding an exterior hose bibb typically tops out between 9 and 12 GPM under real-world backpressure. Connecting a 5/8-inch vinyl hose adds enough wall friction to drop output to 8.5 GPM or less, while a 100-foot 1/2-inch hose drops flow to roughly 5.5 GPM."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Hose internal diameter (ID): Upgrading from 5/8-inch to a true 3/4-inch ID contractor hose increases cross-sectional area by 44%, cutting friction loss dramatically and pushing single-spigot flow up to ~14.5 GPM on strong municipal lines.",
+        "Hose length: Keep runs at 50 feet whenever possible. Doubling a 50-foot run to 100 feet doubles friction head loss and trims 2 to 3 GPM off your peak rate.",
+        "Spigot valve type: Older multi-turn compression bibbs have narrow internal seats that restrict flow compared to full-port 3/4-inch quarter-turn ball valves.",
+        "Inline attachments: Adding a carbon/KDF hose pre-filter or a spring-loaded backflow preventer introduces 4 to 8 PSI of pressure drop, pulling a 15 GPM line down toward 11 to 12 GPM."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Hydraulics Benchmark: 15 GPM vs. Bulk Water Truck",
+      "text": "A 6,500-gallon bulk water delivery truck unloads in roughly 45 minutes (~144 GPM) for an average of $385 ($295 to $525). At 15 GPM, your hose needs 7 hours and 13 minutes to match that single truckload—making a 3/4-inch hose the clear winner when municipal water costs $4 to $8 per 1,000 gallons and you have a weekend to supervise."
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Actual GPM Before Starting the Fill"
+    },
+    {
+      "type": "p",
+      "text": "Never guess your flow rate from municipal pressure ratings alone. Pressure (PSI) is static force; flow rate (GPM) is dynamic volume after pipe diameter, elbows, and hose length take their toll. Measuring your true GPM takes less than two minutes."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Connect your exact fill rig",
+          "text": "Attach the 3/4-inch hose, any inline sediment or metal pre-filter you plan to use, and your smart timer at the spigot so you test under real operating backpressure."
+        },
+        {
+          "name": "Run the 5-gallon bucket timing test",
+          "text": "Open the spigot fully and time how many seconds it takes to fill a calibrated 5-gallon bucket to the mark. Divide 300 by your elapsed seconds (300 / 20 seconds = 15.0 GPM)."
+        },
+        {
+          "name": "Verify with a brass inline flow meter",
+          "text": "Thread a 3/4-inch GHT brass digital flow meter onto the bibb to read live GPM and track cumulative gallons—critical documentation if your city water utility offers a one-time pool-fill sewer credit."
+        },
+        {
+          "name": "Set a timed shutoff buffer",
+          "text": "Divide 85% of your target fill gallons by your measured GPH, and program a smart hose timer to shut off at that mark so you manually top off the final 2 inches to mid-skimmer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Water Utility Billing & Sewer Credit Considerations at 15 GPM"
+    },
+    {
+      "type": "p",
+      "text": "US municipal utilities bill water either per 1,000 gallons or per CCF (100 cubic feet, equal to 748.052 gallons). A 15,000-gallon fill equals exactly 20.05 CCF. Because many cities base sewer charges on metered water consumption, a single 15,000-gallon fill can trigger $90 to $180 in combined water and sewer charges unless you notify your utility for a pool-fill sewer abatement or read a separate irrigation meter."
+    },
+    {
+      "type": "p",
+      "text": "If your home runs on a private well, do not attempt to pull 15 GPM continuously unless your well pump curve and aquifer recovery rate support it. Most residential submersible well pumps should follow a 45-minute run / 25-minute recovery rest cycle, which lowers your effective average fill rate to roughly 9.0 GPM and protects your pump motor and pressure tank bladder from overheating."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware That Sustains High-Flow 15 GPM Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "To keep flow near 15 GPM without risking burst couplings or unmonitored overflows, pair a true 3/4-inch hybrid polymer hose like the Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose (150 PSI working pressure, anodized aluminum 3/4-inch GHT fittings) with a RESTMO Brass Water Flow Meter for live gallon tracking. If you want automated shutoff protection during multi-hour fills, add an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub, and thread on a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000-gallon carbon + KDF media) whenever filling from well water or high-mineral city lines."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to calculate your exact fill hours and municipal water bill? Plug your pool dimensions and local $/CCF or $/1,000-gallon rate into the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a single residential garden hose really reach 15 GPM?",
+      "a": "Yes, but only under favorable conditions. A 50-foot, 3/4-inch internal-diameter contractor hose fed by a full-port 3/4-inch spigot at 55 to 65 PSI typically delivers 14 to 15.5 GPM. Standard 5/8-inch hoses max out around 8.5 GPM at 45 PSI."
+    },
+    {
+      "q": "How many CCF is a 15,000-gallon pool fill?",
+      "a": "Since 1 CCF equals 748.052 US gallons, a 15,000-gallon pool requires 20.05 CCF of water. At a combined municipal water-and-sewer rate of $9.00 per CCF, that fill costs roughly $180.45 unless your utility grants a sewer credit."
+    },
+    {
+      "q": "Should I run a 15 GPM hose continuously on a private well?",
+      "a": "No, unless your well driller confirmed an aquifer yield above 15 GPM. Continuous high-draw pumping can pull the water level down to the pump intake, causing dry-run damage. Stick to 45 minutes on and 25 minutes off, or throttle back to match your well's recovery rate."
+    },
+    {
+      "q": "How much does a hose pre-filter slow down a 15 GPM fill?",
+      "a": "A single inline carbon and KDF pre-filter typically adds 4 to 8 PSI of backpressure, reducing a 14.5 to 15 GPM flow down to roughly 10.5 to 12 GPM. If you need both iron filtration and high speed, split the line with a brass Y-adapter through two pre-filters in parallel."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-20-gpm/",
+    "/garden-hose-flow-rate-and-well-water-guides/overnight-pool-filling-safety-preventing-flooding/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-long-to-fill-pool-at-12-gpm/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

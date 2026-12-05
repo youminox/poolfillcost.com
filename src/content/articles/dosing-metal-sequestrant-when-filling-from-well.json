@@ -1,0 +1,169 @@
+{
+  "slug": "dosing-metal-sequestrant-when-filling-from-well",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/dosing-metal-sequestrant-when-filling-from-well/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "when to add metal sequestrant well water pool",
+  "title": "Exact Timing for Metal Sequestering Agents on Well-Water Fills",
+  "seoTitle": "When to Add Metal Sequestrant on Well-Water Pool Fills",
+  "metaDescription": "When to add metal sequestrant well water pool fills: exact timing before shock, 9 GPM well pump rest cycles, and 15,000-gal dosing. Run our calculator.",
+  "excerpt": "Adding chlorine shock to untreated well water oxidizes invisible dissolved iron, manganese, and copper into green, brown, or black stains within minutes. Here is the exact timing window, dosage math, and well-pump recovery schedule to lock metals in solution before chlorination.",
+  "quickAnswer": "Add a phosphonic-acid metal sequestrant—such as Jack's Magic The Purple Stuff (1 quart per 10,000 gallons)—when the pool is roughly half full and again at full volume, circulating for 12 to 24 hours BEFORE adding any chlorine or shock. On a 15,000-gallon well fill averaging 9.0 GPM with 45-minute run / 25-minute recovery cycles, the fill takes about 27.8 hours of pumping (roughly 43 hours total clock time) and uses only $3.75 in electricity (1.45 kWh/1,000 gal at $0.17/kWh).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard swimming pool being filled from a private well spigot, a heavy-duty garden hose with a brass inline water flow meter pouring clear water into the shallow end while a quart bottle of metal sequestrant and a drop-count test kit rest on the stone coping in natural morning daylight, no text or logos",
+    "alt": "Private well hose with brass flow meter filling a residential pool with metal sequestrant bottle and test kit on coping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Timing Matters More Than Brand on Well-Water Fills"
+    },
+    {
+      "type": "p",
+      "text": "Private well water across rural Pennsylvania, Michigan, Texas, and Florida routinely looks crystal clear as it exits the hose, even when it carries 0.5 to 3.0 ppm of dissolved ferrous iron or manganese. In anaerobic groundwater, those metals remain colorless and dissolved. The moment you raise pH above 7.5 or introduce a strong oxidizer like liquid chlorine or calcium hypochlorite shock, dissolved iron oxidizes into insoluble ferric hydroxide—turning the pool rusty orange, cloudy tea-brown, or emerald green."
+    },
+    {
+      "type": "p",
+      "text": "A metal sequestrant (chelating agent) works by wrapping dissolved metal ions in a molecular cage so chlorine cannot oxidize them. However, sequestrants work best as a preventative shield, not an instant eraser. If you shock first and add sequestrant second, you are trying to dissolve precipitated rust particles rather than locking free ions."
+    },
+    {
+      "type": "h2",
+      "text": "Well-Water Fill Time, Electricity Cost, and Sequestrant Schedule"
+    },
+    {
+      "type": "p",
+      "text": "Unlike municipal hydrants, a residential submersible well pump cannot run continuously for 30 hours without risking thermal overload or drawing down the well bore. Following the standard well duty cycle of 45 minutes running / 25 minutes recovery rest yields an effective average flow rate of about 9.0 GPM. At 1.45 kWh per 1,000 gallons and $0.17/kWh, well electricity costs just $0.25 per 1,000 gallons—making a 15,000-gallon fill cost roughly $3.75 in power. Because the fill spans 35 to 45 hours of real-world clock time, splitting your sequestrant dose prevents sunlight and rising pH from outpacing protection."
+    },
+    {
+      "type": "table",
+      "caption": "Well-Water Fill Hydraulics & Sequestrant Dosing by Pool Volume (9.0 GPM Avg with Rest Cycles)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Well Pump Power Cost ($0.25/1k gal)",
+        "Active Pump Hours (9.0 GPM)",
+        "Total Clock Time (45m/25m Cycle)",
+        "Initial Sequestrant Dose (1 qt / 10k gal)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "$2.50",
+          "18.5 hrs",
+          "~28.8 hrs",
+          "32 fl oz (1 quart)"
+        ],
+        [
+          "15,000 gal",
+          "$3.75",
+          "27.8 hrs",
+          "~43.2 hrs",
+          "48 fl oz (1.5 quarts)"
+        ],
+        [
+          "20,000 gal",
+          "$5.00",
+          "37.0 hrs",
+          "~57.6 hrs",
+          "64 fl oz (2 quarts)"
+        ],
+        [
+          "25,000 gal",
+          "$6.25",
+          "46.3 hrs",
+          "~72.0 hrs",
+          "80 fl oz (2.5 quarts)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Hose-End Sediment Prefilters vs. Liquid Sequestrant",
+      "text": "Attach a granular activated carbon/sediment hose prefilter and a brass flow meter like the RESTMO Brass Water Flow Meter (3/4\" GHT) to your spigot. A hose prefilter traps particulate rust and sand, while liquid phosphonic acid sequestrant like Jack's Magic The Purple Stuff binds the dissolved iron ions that pass straight through mechanical filters."
+    },
+    {
+      "type": "h2",
+      "text": "The Exact 5-Step Well-Fill Sequestrant Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Bypass Your Home Water Softener",
+          "text": "Never fill a 15,000-gallon pool through an indoor ion-exchange water softener. It will exhaust the resin bed every few hundred gallons and dump brine regeneration waste. Pull water from an unsoftened outdoor well spigot."
+        },
+        {
+          "name": "2. Dose Half of the Sequestrant at 50% Fill",
+          "text": "When water covers the shallow end and reaches halfway up the walls, pour half your calculated sequestrant dose directly into the incoming hose stream so it disperses as the pool finishes filling."
+        },
+        {
+          "name": "3. Balance pH to 7.2–7.4 Before Chlorinating",
+          "text": "Once full, start the pool pump and test pH, TA, and CH using a drop-count kit such as the Taylor K-2006C. Lower pH to 7.2–7.4 with muriatic acid; iron oxidizes much faster above pH 7.6."
+        },
+        {
+          "name": "4. Add Remaining Sequestrant and Circulate 12–24 Hours",
+          "text": "Add the second half of your sequestrant dose in front of a return jet and let the pump circulate for a full 12 to 24 hours with zero chlorine in the water."
+        },
+        {
+          "name": "5. Introduce Gentle Liquid Chlorine and Stabilizer",
+          "text": "Do not blast a fresh well fill with 15 ppm shock. Raise Free Chlorine slowly to 3–4 ppm using liquid sodium hypochlorite while adding granular CYA (such as Puri Tech 7 lb stabilizer) in a skimmer sock."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Well Fill + Sequestrant vs. Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Even if your well tests at 1.5 ppm iron and requires 2 quarts of startup sequestrant plus monthly maintenance doses ($15 to $25/month), filling 15,000 gallons from your well costs roughly $3.75 in electricity plus $35 to $55 in startup metal control. Ordering two and a half 6,500-gallon bulk water trucks at $385 average per load ($295–$525 range) totals $900 to $1,100. Well filling wins on cost by more than $800—provided you respect pump rest cycles and dose sequestrant before chlorine."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Phosphonic acid (HEDP) sequestrants resist chlorine breakdown far longer than cheap EDTA or citric acid formulas.",
+        "Sequestrants do not remove iron from the pool; they hold it in solution. You must add a small weekly maintenance dose—especially after topping off evaporation with well water.",
+        "Covering the pool with a solar blanket cuts evaporation by 78%, which dramatically reduces how much fresh, iron-bearing well water you have to add each week."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your private well fill time and electricity cost against bulk water truck delivery in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I add metal sequestrant and chlorine shock at the same time?",
+      "a": "No. Adding chlorine shock at the same time as sequestrant causes the chlorine to oxidize dissolved iron and copper faster than the sequestrant can bind them. Always circulate the sequestrant for 12 to 24 hours with pH at 7.2–7.4 before adding chlorine."
+    },
+    {
+      "q": "How do I know if my well water has enough iron to need sequestrant?",
+      "a": "Fill a clear 5-gallon white bucket from the outdoor well spigot and add half a teaspoon of household bleach. If the water turns yellow, green, or rusty brown within 15 minutes, your well contains dissolved iron or manganese and requires full sequestrant treatment before chlorinating the pool."
+    },
+    {
+      "q": "Will a metal sequestrant affect my FAS-DPD chlorine or pH test?",
+      "a": "Phosphonic acid sequestrants at normal startup doses (1 quart per 10,000 gallons) do not interfere with Taylor K-2006C FAS-DPD Free Chlorine or pH drop tests. Wait at least 4 hours of circulation before testing Total Alkalinity."
+    },
+    {
+      "q": "How long should I rest my well pump while filling a 20,000-gallon pool?",
+      "a": "A safe benchmark is 45 minutes running followed by 25 minutes off to let the aquifer recover and the submersible motor cool. At 9.0 GPM average, a 20,000-gallon fill takes 37 hours of active pumping, or roughly 57 to 58 hours of total clock time."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/why-fresh-well-water-turns-green-right-after-shock/",
+    "/fresh-fill-water-chemistry-and-startup/why-fresh-well-water-turns-brown-orange-from-iron/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-raise-calcium-hardness-in-soft-fill-water/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

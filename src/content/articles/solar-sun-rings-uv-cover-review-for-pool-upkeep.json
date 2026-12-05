@@ -1,0 +1,74 @@
+{
+  "slug": "solar-sun-rings-uv-cover-review-for-pool-upkeep",
+  "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+  "path": "/solar-covers-startup-chemicals-and-maintenance-gear/solar-sun-rings-uv-cover-review-for-pool-upkeep/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "solar sun rings 5-ft uv-resistant pool heating & evaporation discs review",
+  "title": "Solar Sun Rings 5-Ft UV-Resistant Pool Heating & Evaporation Discs Review: Coverage Math for Kidney and Freeform Pools",
+  "seoTitle": "Solar Sun Rings 5-Ft Discs Review: Coverage and Evaporation",
+  "metaDescription": "Solar Sun Rings 5-ft discs reviewed: 19.6 sq ft each, about 58% evaporation cut at 75% coverage on an 11,876-gallon kidney pool. Run the calculator.",
+  "excerpt": "This review applies disc geometry to the Solar Sun Rings 5-ft floating discs: how many you need, how much surface they actually cover and what they save in evaporation. It compares them with a full solar blanket for kidney and freeform pools.",
+  "quickAnswer": "Each Solar Sun Ring is 5 ft across and covers about 19.6 square feet, so a 14x28 ft kidney pool with about 353 square feet of surface needs about 18 discs for full coverage, though circles can only tile 78 to 91 percent of a surface. At about 75 percent coverage and the 78 percent solid-cover benchmark, expect roughly a 58 percent evaporation cut, or about 32 gallons a day saved on an 11,876-gallon pool.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic high-angle photograph of several blue circular floating solar discs scattered across the surface of a curved kidney-shaped backyard pool with stone decking, bright midday sun, gentle ripples, a garden hose coiled on the patio, no text, no words, no logos, no watermarks",
+    "alt": "Round blue solar discs floating on the surface of a kidney-shaped backyard swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What Solar Sun Rings are and how they differ from a blanket" },
+    { "type": "p", "text": "Solar Sun Rings are individual 5-ft floating discs made of UV vinyl with magnets so they can cluster. They sit on the water, absorb sunlight and shade the surface, cutting evaporation and adding a little heat. Because each disc is independent, you can cover a kidney, freeform or lagoon pool without trimming a rectangular blanket." },
+    { "type": "p", "text": "The tradeoff is geometry. Circles do not tile a surface. A square grid of discs covers pi/4, or 78.5 percent, of the area. A hexagonal packing covers about 90.7 percent. Real-world pools with curves and wind drift land between 60 and 85 percent. That uncovered gap still evaporates." },
+    { "type": "h2", "text": "Coverage math for a kidney pool" },
+    { "type": "p", "text": "Take a 14x28 ft kidney pool at 4.5 ft average depth. Using the kidney multiplier of 6.73247, the volume is 14 x 28 x 4.5 x 6.73247, or about 11,876 gallons. The same multiplier relative to a rectangle (7.48052) implies a surface area of about 0.9 times 392 square feet, or roughly 353 square feet." },
+    { "type": "p", "text": "Each 5-ft disc has an area of pi times 2.5 squared, or 19.63 square feet. Full coverage would take 353 divided by 19.63, about 18 discs, if circles could tile perfectly. They cannot, so plan on 14 discs for about 75 percent coverage, and 16 for a denser layout that overlaps the curves." },
+    { "type": "table", "caption": "Disc counts and evaporation savings by pool", "headers": ["Pool", "Surface area (sq ft)", "Discs for ~75% coverage", "Evaporation at 1/4 in/day", "Estimated saving"], "rows": [
+      ["14x28 kidney, 11,876 gal", "353", "14", "55 gal/day", "32 gal/day (58%)"],
+      ["16x32 rectangle, 17,233 gal", "512", "20", "80 gal/day", "47 gal/day (58%)"],
+      ["24 ft round, 13,536 gal", "452", "17", "70 gal/day", "41 gal/day (58%)"]
+    ] },
+    { "type": "p", "text": "The 58 percent estimate multiplies the 78 percent solid-cover benchmark by 75 percent coverage. It is an estimate, not a measurement. Wind pushes discs toward one end, magnets help but do not eliminate drift, and some edge evaporation continues around each disc." },
+    { "type": "h2", "text": "Dollar value of the water savings" },
+    { "type": "p", "text": "On the kidney pool, 32 gallons a day over a 150-day swim season is 4,800 gallons. At 5.00 dollars per 1,000 gallons, that is 24 dollars a season, or about 6.42 CCF at 748 gallons per CCF. If your utility charges sewer on metered water and does not credit pool refills, the true cost can be higher, perhaps 8 to 12 dollars per 1,000 gallons combined." },
+    { "type": "p", "text": "Heat savings matter more than water savings in heated pools. Each gallon evaporated removes about 8,700 BTU. Saving 32 gallons a day means about 280,000 BTU kept in the water, or about 2.8 therms. At 1.50 dollars per therm and an 82 percent efficient gas heater, that is about 5.12 dollars a day on days the heater runs. Over 60 heated days the savings approach 300 dollars." },
+    { "type": "callout", "variant": "benchmark", "title": "Discs versus full blanket", "text": "At the benchmark 78 percent reduction, a full 16x32 ft solar cover saves about 62 gallons a day. Twenty discs save about 47 gallons a day, so discs give up about a quarter of the savings in exchange for easy handling and shape flexibility." },
+    { "type": "h2", "text": "Installation and handling" },
+    { "type": "steps", "items": [
+      { "name": "Measure surface area", "text": "Length times width, then multiply by 0.9 for a kidney shape. Divide by 19.63 to get the theoretical disc count." },
+      { "name": "Start at the wind side", "text": "Cluster discs against the downwind wall so the breeze packs them rather than scattering them." },
+      { "name": "Use magnets to link", "text": "Group discs in clusters of three to five so they resist drifting into skimmers or returns." },
+      { "name": "Lift before heavy rain or shock", "text": "Remove discs before superchlorinating, since high chlorine can shorten the life of vinyl over the season." },
+      { "name": "Store flat and dry", "text": "Stack discs in a shaded spot in winter. Folding creases the vinyl and weakens the UV surface." }
+    ] },
+    { "type": "p", "text": "A full 12-mil blanket needs a reel or two people to pull on and off. Discs can be tossed in by one person in minutes. That convenience is worth something if the alternative is a blanket that stays on the deck because it is a hassle." },
+    { "type": "h2", "text": "Limitations to expect" },
+    { "type": "ul", "items": [
+      "Gaps between circles still lose water. Plan for 25 to 40 percent of the surface uncovered.",
+      "Discs can block skimmer weirs. Keep them away from the skimmer mouth or the pump may starve.",
+      "Wind redistributes discs. Heavy wind days may require re-clustering.",
+      "They do not replace stabilizer. Chlorine still needs CYA at 30 to 50 ppm for the hours the discs are off or the sun reaches through gaps.",
+      "Chemical exposure shortens life. Keep free chlorine under the recommended ceiling for your CYA level."
+    ] },
+    { "type": "h2", "text": "The fill-cost view" },
+    { "type": "p", "text": "Evaporation is just one reason your fill water costs rise. A kidney pool of 11,876 gallons costs about 59.38 dollars to fill at 5.00 dollars per 1,000 gallons. On a 5/8 inch hose at 8.5 GPM it takes about 23.3 hours. With a 14.5 GPM 3/4 inch hose it takes 13.7 hours, and with dual spigots at 20 GPM about 9.9 hours." },
+    { "type": "p", "text": "A private well at about 9 GPM with a 45 minute run and 25 minute rest cycle would take about 22 hours of pumping, plus rests, and about 2.97 dollars of electricity at 1.45 kWh per 1,000 gallons. A truck would deliver 1.83 loads. At 385 dollars per load that is about 770 dollars for two loads. If you are covering the cost of covers against annual top-offs, remember that each 1,000 gallons of evaporation avoided is about 5.00 dollars on municipal water but about 59 dollars if you buy it by the truck." },
+    { "type": "p", "text": "For full coverage, compare against the recommended 12-mil 16x32 ft Sun2Solar blanket, the 24 ft round version, or the 16-mil 18x36 ft cover built for windy areas. For kidney pools with a compact footprint, discs often get used more consistently, and consistent use beats a better cover left in a shed." },
+    { "type": "cta", "text": "Open the Seasonal Maintenance Estimator to compare your evaporation loss, heater fuel and refill cost with and without discs." }
+  ],
+  "faqs": [
+    { "q": "How many 5-ft discs do I need for a 14x28 ft kidney pool?", "a": "Each disc covers about 19.6 square feet and the pool has about 353 square feet of surface. Perfect coverage would take about 18, but circles cannot tile fully. Plan for 14 to 16 discs for 75 to 85 percent practical coverage." },
+    { "q": "Do solar discs save as much water as a full solar blanket?", "a": "No. A full cover at the 78 percent benchmark saves about 62 gallons a day on a 16x32 ft pool. Twenty discs at about 75 percent coverage save about 47 gallons a day. Discs trade some savings for easy handling." },
+    { "q": "Will discs heat my pool?", "a": "They add some passive solar heat and reduce evaporative cooling, which is the biggest heat loss in most pools. Each gallon evaporated removes about 8,700 BTU, so cutting evaporation is the main reason the water stays warmer overnight." },
+    { "q": "Can I leave discs on while the pool filter runs?", "a": "Yes, but keep them clear of the skimmer weir and return outlets. If a disc blocks the skimmer, the pump can starve for water and run dry, which can damage the pump seal. Check position after windy days." }
+  ],
+  "amazonProductIds": ["solar-sun-rings-uv-cover", "sun2solar-12mil-rect-16x32", "sun2solar-12mil-round-24ft", "sun2solar-16mil-heavy-cover"],
+  "related": [
+    "/solar-covers-startup-chemicals-and-maintenance-gear/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/heatsavr-liquid-solar-blanket-review-for-pool-upkeep/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/in-the-swim-calcium-increaser-review-for-pool-upkeep/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/betta-se-plus-solar-skimmer-review-for-pool-upkeep/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "apartment-and-hoa-shared-pool-commercial-water-tier-rates",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/apartment-and-hoa-shared-pool-commercial-water-tier-rates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hoa community pool commercial water rate fill cost",
+  "title": "HOA & Community Pools: Commercial Water Tiers & Fill Costs",
+  "seoTitle": "HOA Community Pool Commercial Water Rate & Fill Cost Breakdown",
+  "metaDescription": "Calculate HOA community pool commercial water rate fill costs for 40,000 to 100,000-gal pools. Covers commercial meter fees, CCF math, and bulk trucks.",
+  "excerpt": "Apartment complexes and HOA community pools rarely pay residential water rates; instead, they sit on commercial or multi-family meters with steep fixed base charges and demand-peaking tiers. Understanding how a 50,000-gallon drain-and-refill interacts with commercial CCF rates and sewer surcharges helps property managers avoid four-figure utility shocks.",
+  "quickAnswer": "Commercial water rates for HOA and community pools typically run $4.50 to $11.00 per 1,000 gallons ($3.37 to $8.23 per CCF), plus commercial wastewater charges that can double the total bill. Filling a 50,000-gallon HOA pool through a commercial meter costs $225 to $550 for freshwater alone—and $650 to $1,150+ if sewer fees are not credited via a dedicated pool submeter.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Wide-angle architectural photograph of a clean suburban HOA community swimming pool with lap lanes, stainless steel deck ladders, concrete perimeter coping, and a mechanical equipment room door in the background under clear morning sunlight, realistic commercial property photo, no text or logos.",
+    "alt": "Suburban HOA community swimming pool with lap lanes and concrete deck in morning sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Commercial & Multi-Family Water Tariffs Differ from Residential"
+    },
+    {
+      "type": "p",
+      "text": "Single-family homes usually face inclining-block residential tiers designed to penalize discretionary summer lawn and pool use. Commercial and HOA accounts operate under a completely different tariff structure. Many US utilities charge commercial accounts a flat volumetric rate per CCF (748.052 gallons) or 1,000 gallons, paired with a much larger monthly meter readiness-to-serve fee scaled to meter diameter (1.5-inch, 2-inch, or 3-inch)."
+    },
+    {
+      "type": "p",
+      "text": "However, a growing number of Sunbelt utilities—especially in California, Arizona, Nevada, and Texas—apply seasonal peaking multipliers or commercial water budgets. If an HOA refills a 60,000-gallon pool in May without pre-notifying the utility or using a dedicated irrigation/pool meter, the excess usage above the property's historical monthly allocation can trigger drought penalty tiers of $12 to $18 per 1,000 gallons."
+    },
+    {
+      "type": "h2",
+      "text": "Commercial Pool Fill Cost Benchmarks: 35,000 to 100,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Commercial health-code rules frequently require partial or full draining for cyanuric acid (CYA) over 100 ppm, high total dissolved solids (TDS), or fecal/algae remediation. The table below models total fill costs across three common HOA pool sizes under typical US commercial rate structures."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Commercial Meter Fill Costs for HOA & Apartment Pools",
+      "headers": [
+        "Community Pool Size",
+        "CCF Volume (748.052 gal)",
+        "Water Only ($5.50/kgal)",
+        "Water + Commercial Sewer ($13.50/kgal)",
+        "Bulk Truck Equivalent (6,500-gal loads)"
+      ],
+      "rows": [
+        [
+          "35,000 gal (Small Condo)",
+          "46.79 CCF",
+          "$192.50",
+          "$472.50",
+          "5.4 loads (~$2,079 avg)"
+        ],
+        [
+          "50,000 gal (Standard HOA)",
+          "66.84 CCF",
+          "$275.00",
+          "$675.00",
+          "7.7 loads (~$2,965 avg)"
+        ],
+        [
+          "75,000 gal (25-Yard Lap Pool)",
+          "100.26 CCF",
+          "$412.50",
+          "$1,012.50",
+          "11.5 loads (~$4,428 avg)"
+        ],
+        [
+          "100,000 gal (Resort/Clubhouse)",
+          "133.68 CCF",
+          "$550.00",
+          "$1,350.00",
+          "15.4 loads (~$5,929 avg)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Commercial Accounts Often Face Stricter Sewer Credit Rules",
+      "text": "Unlike residential homeowners who can call once a year for a courtesy pool-fill sewer credit, many US municipalities prohibit ad-hoc sewer adjustments on commercial accounts. Unless the HOA pool is plumbed behind a dedicated commercial irrigation or deduct meter, the property pays 100% volumetric sewer charges on every refill."
+    },
+    {
+      "type": "h2",
+      "text": "Hydraulics: Why Commercial Fills Still Take 24 to 60 Hours"
+    },
+    {
+      "type": "p",
+      "text": "Even with a 1.5-inch commercial water service, most HOA pool decks rely on standard 3/4-inch hose bibbs or a 1-inch autofill line. Running two 3/4-inch contractor hoses from dual spigots at 20.0 GPM combined (1,200 GPH) requires 41.7 hours to fill a 50,000-gallon pool—or nearly two full days. If maintenance staff only use a single 5/8-inch hose at 8.5 GPM (510 GPH), the same 50,000-gallon fill drags on for 98 hours (over four days), delaying health-department reopening."
+    },
+    {
+      "type": "p",
+      "text": "When performing a 30% to 50% CYA dilution rather than a full drain, pairing a 1/3 HP submersible utility pump (1,745 GPH / ~29 GPM) with a 1.5-inch reinforced PVC backwash hose drains 15,000 gallons in roughly 8.6 hours. Never discharge chlorinated pool water into a storm drain without dechlorinating and checking local municipal NPDES discharge rules."
+    },
+    {
+      "type": "h2",
+      "text": "Four Cost-Control Steps for HOA Boards & Property Managers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Audit your commercial meter setup: Confirm whether the pool autofill sits on the domestic building meter (paying sewer) or the landscape irrigation meter (sewer-exempt).",
+        "Log every refill with a 3/4-inch GHT brass water flow meter (+/- 5% accuracy) and timestamped photos so your management company can challenge unexpected sewer or peaking surcharges.",
+        "Use an app-controlled smart hose timer on unattended overnight fills to prevent deck flooding that wastes thousands of gallons and damages pump-room equipment.",
+        "Switch from stabilized trichlor pucks to liquid chlorine or salt chlorination if CYA buildup forces annual 50% drain-and-refills; eliminating one 25,000-gallon dilution per year saves $300+ in water, sewer, and startup chemicals."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Bulk Water Trucks Make Sense for Commercial Pools"
+    },
+    {
+      "type": "p",
+      "text": "Because a 6,500-gallon bulk water truck averages $385 per load ($295 to $525), trucking 50,000 gallons costs nearly $3,000—far more than commercial municipal water unless drought rationing bans pool fills outright. Where trucks shine for HOAs is speed and compliance: unloading 6,500 gallons in 45 minutes lets a property manager top off a pool before Memorial Day weekend or bypass municipal hydrant/meter restrictions without risking fines."
+    },
+    {
+      "type": "cta",
+      "text": "Planning a community pool drain-and-refill? Enter your exact pool dimensions, hose GPM, and commercial utility rates in our Pool Volume & Fill Cost Calculator to budget accurately."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do HOA pools qualify for the same residential sewer credits as homeowners?",
+      "a": "Often no. Many municipalities restrict one-time pool-fill sewer credits to single-family residential accounts. Commercial and multi-family HOA properties typically must install a permitted irrigation or deduct submeter to avoid wastewater charges on pool water."
+    },
+    {
+      "q": "How long does it take to fill a 50,000-gallon HOA pool with garden hoses?",
+      "a": "A single 5/8-inch hose at 8.5 GPM takes 98.0 hours (just over 4 days). Running dual spigots with 3/4-inch hoses at 20.0 GPM combined cuts the fill time to 41.7 hours."
+    },
+    {
+      "q": "Why is an HOA's monthly water bill high even when the pool isn't being refilled?",
+      "a": "Commercial accounts pay a steep fixed monthly base fee based on meter diameter (1.5-inch to 3-inch meters can cost $75 to $300/month before a single gallon flows), plus daily evaporation top-offs of 300 to 600 gallons on large uncovered pools."
+    },
+    {
+      "q": "Is it cheaper to haul 6,500-gallon water trucks for an HOA pool?",
+      "a": "Usually not. At $385 average per 6,500-gallon load ($59.23 per 1,000 gallons), trucked water costs 5 to 10 times more than commercial municipal rates—unless drought bans prohibit metered pool fills."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+    "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+    "/utility-sewer-credits-and-drought-rules/seasonal-deduct-meter-installation-cost-and-permit-steps/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

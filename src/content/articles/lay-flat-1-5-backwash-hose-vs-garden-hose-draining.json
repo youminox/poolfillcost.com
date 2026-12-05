@@ -1,0 +1,56 @@
+{
+  "slug": "lay-flat-1-5-backwash-hose-vs-garden-hose-draining",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/lay-flat-1-5-backwash-hose-vs-garden-hose-draining/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "1.5 inch discharge hose vs garden hose drain speed",
+  "title": "1.5\" Lay-Flat Discharge Hose vs. Garden Hose Draining Speed",
+  "seoTitle": "1.5-Inch Lay-Flat Hose vs Garden Hose: Pool Drain Speed Test",
+  "metaDescription": "1.5-inch lay-flat vs 5/8-inch garden hose for a 40 GPM drain pump: velocity, flow loss, and hours to drain 15,000 gal. Use our fill calculator.",
+  "excerpt": "A powerful drain pump is only as fast as its discharge hose. You will see the velocity and flow numbers that show why a 1.5-inch lay-flat hose can nearly double drain speed over a garden hose.",
+  "quickAnswer": "A 1.5-inch lay-flat discharge hose lets a 40 GPM pump run near 70 percent of rated flow, draining 15,000 gallons in about 8.9 hours. Through a 5/8-inch garden hose, the same pump falls to roughly 12 to 15 GPM, stretching the job to 17 to 21 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene with a flat blue discharge hose stretched across a green lawn from a swimming pool to a driveway curb, a small coiled green garden hose lying beside it for comparison, submersible pump cord visible at the pool edge, early evening light, no text, no logos, no watermarks",
+    "alt": "Flat blue discharge hose stretched across a lawn from a backyard pool, with a small garden hose coiled beside it for scale"
+  },
+  "blocks": [
+    { "type": "h2", "text": "A pump can only push what the hose will carry" },
+    { "type": "p", "text": "The Superior 91330 is rated at 2,400 GPH, about 40 GPM, with a 1-1/4-inch NPT outlet and a 3/4-inch GHT adapter. That adapter is a trap. It lets you thread a garden hose onto a pump built for much larger flow. The resulting restriction changes the pump's operating point on its curve, and flow can fall to a third of the rating." },
+    { "type": "p", "text": "A heavy-duty 1.5-inch by 50-foot lay-flat pool backwash and drain hose, made of reinforced PVC with a 90 PSI burst rating and supplied with clamps, matches the outlet size much more closely. It also doubles as a filter backwash hose, so it earns its place in the pool shed twice." },
+    { "type": "callout", "variant": "benchmark", "title": "Velocity is the diagnostic", "text": "At 40 GPM, water in a 1.5-inch hose moves at about 7.3 feet per second, which is comfortable. In a 5/8-inch hose, the same flow would require about 41 feet per second, which is impossible, so the hose simply limits the pump." },
+    { "type": "h2", "text": "The numbers by hose size" },
+    { "type": "p", "text": "Velocity in feet per second equals GPM times 0.4085 divided by the diameter in inches squared. For a 28 GPM real-world pump flow, a 1.5-inch hose runs at 5.1 ft/s, a 1-inch hose at 11.4 ft/s, a 3/4-inch hose at 20.3 ft/s, and a 5/8-inch hose at 29.3 ft/s. Above about 10 ft/s, friction losses climb quickly over a 50-foot run, so garden hoses cut flow dramatically." },
+    { "type": "table", "caption": "Estimated delivered flow from a 40 GPM-rated pump, 50-ft hose, 8 ft lift", "headers": ["Discharge hose", "Delivered GPM (estimate)", "Hours to drain 15,000 gal"], "rows": [["1.5-inch lay-flat", "28", "8.9"], ["1-inch", "22", "11.4"], ["3/4-inch garden (heavy duty)", "15", "16.7"], ["5/8-inch garden", "12", "20.8"]] },
+    { "type": "p", "text": "These are planning estimates, not lab data. The relationship is robust, though: choosing the right hose can cut 8 to 12 hours off a 15,000-gallon drain, a bigger time saver than moving up one pump size." },
+    { "type": "h2", "text": "What this means for cost" },
+    { "type": "p", "text": "At about 0.65 kW, electricity for 8.9 hours is 5.8 kWh, or $0.98 at $0.17 per kWh. A garden hose draws the same power, but at 20.8 hours the cost becomes 13.5 kWh, or about $2.30. A difference of $1.32 is not the story. The story is the extra 12 hours of supervising a pump while the pool is partly drained." },
+    { "type": "p", "text": "Draining also pairs with a refill. 15,000 gallons is 20.05 CCF at 748 gallons per CCF, about $75 at $5.00 per 1,000 gallons. Refilling through a 5/8-inch hose at 8.5 GPM takes 29.4 hours. Through a 3/4-inch contractor hose at 14.5 GPM it takes 17.2 hours. Using the right hose both ways can compress a drain-and-refill from about 50 hours to about 26 hours." },
+    { "type": "table", "caption": "Total drain-and-refill time for 15,000 gallons", "headers": ["Drain hose", "Refill hose", "Drain hours", "Refill hours", "Total"], "rows": [["5/8-inch garden", "5/8-inch garden", "20.8", "29.4", "50.2"], ["1.5-inch lay-flat", "5/8-inch garden", "8.9", "29.4", "38.3"], ["1.5-inch lay-flat", "3/4-inch contractor", "8.9", "17.2", "26.1"], ["1.5-inch lay-flat", "Dual spigots at 20 GPM", "8.9", "12.5", "21.4"]] },
+    { "type": "h2", "text": "Lay-flat hose practicalities" },
+    { "type": "ul", "items": ["A lay-flat hose is flat when empty and round when pumping, so it stores in a small space and does not kink.", "The 90 PSI burst rating is fine for a submersible pump that develops 15 to 25 PSI at shutoff, but not for pressurized supply. Never connect it to a spigot.", "Use the supplied clamps on a barbed adapter, and do not rely on a hand-tightened garden thread at the pump.", "Keep the end of the hose where the water can drain freely, and away from the foundation by at least 20 feet.", "Elevated discharge points reduce flow, so lay the hose on the ground and avoid sharp bends over the coping."] },
+    { "type": "callout", "variant": "compliance", "title": "Where the water may legally go", "text": "Pool water is chlorinated or salted. Many municipalities require discharge to the sanitary sewer, not a storm drain, and some limit discharge rates in gallons per minute. A 1.5-inch hose makes it easy to exceed a 20 GPM limit, so check with your public works or water utility, and dechlorinate to zero free chlorine, verified with a Taylor FAS-DPD kit." },
+    { "type": "h2", "text": "Backwash duty and pre-filtering the refill" },
+    { "type": "p", "text": "The same 1.5-inch hose handles a sand or DE filter backwash. A typical 1.5-inch backwash flows 30 to 50 GPM for 2 to 3 minutes, using 60 to 150 gallons, which is a good reason to keep that hose out of the lawn and over a proper drain." },
+    { "type": "p", "text": "After you drain, protect the new water with a 3/4-inch GHT pre-filter. The Pleatco PureStart (carbon plus KDF, rated up to 40,000 gallons) and the CuLator (metal-binding resin, rated up to 20,000 gallons) both fit a 15,000-gallon refill, and both reduce iron and copper that can stain fresh plaster." },
+    { "type": "steps", "items": [{ "name": "Match the hose to the pump", "text": "Pick a discharge hose whose ID is at least as large as the pump outlet, here 1.25 inch, and ideally 1.5 inch." }, { "name": "Clamp every connection", "text": "Use a barbed adapter and a stainless clamp rather than the 3/4-inch GHT thread." }, { "name": "Lay the hose straight", "text": "Run it downhill and avoid loops over the coping." }, { "name": "Verify flow", "text": "Time a 5-gallon bucket at the discharge end. 5 gallons in 10.7 seconds is 28 GPM." }] },
+    { "type": "cta", "text": "Run your pool through the Pool Volume & Fill Cost Calculator to see exactly how many gallons your hose has to move on drain day, then plan the refill with the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How much faster is a 1.5-inch hose than a garden hose for draining?", "a": "In our estimate, roughly 28 GPM versus 12 to 15 GPM from a pump rated for 40 GPM, so about double the speed. A 15,000-gallon drain takes about 8.9 hours versus 17 to 21 hours." },
+    { "q": "Can I use a lay-flat hose to refill my pool?", "a": "No. Lay-flat discharge hoses are not drinking-water rated and are not built for spigot pressure of 45 to 80 PSI. Use a 3/4-inch drinking-water-safe hose for the refill, ideally with a pre-filter." },
+    { "q": "Does a bigger discharge hose use more electricity?", "a": "No, it uses less in total. The pump draws about the same wattage, but it finishes the job in fewer hours, so total kWh falls. For 15,000 gallons the saving is about 7.7 kWh, or about $1.32 at $0.17 per kWh." },
+    { "q": "Do I pay sewer fees to drain the pool?", "a": "Usually you pay only on the refill that passes through your meter. If you drain to the sewer cleanout, some utilities treat it as normal flow; others restrict the rate. Ask about a pool-fill sewer credit, since 15,000 gallons is 20.05 CCF." }
+  ],
+  "amazonProductIds": ["backwash-discharge-hose-1-5in-50ft", "superior-pump-91330-heavy", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/wayne-wapc250-vs-superior-pump-91330/",
+    "/hose-pre-filters-hoses-and-draining-pumps/culator-prefilter-vs-boogie-blue-for-iron-wells/",
+    "/hose-pre-filters-hoses-and-draining-pumps/continental-rubber-hose-vs-zero-g-pro-3-4/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

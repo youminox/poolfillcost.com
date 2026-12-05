@@ -1,0 +1,169 @@
+{
+  "slug": "how-to-fill-pool-from-rainwater-harvesting-cistern",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-pool-from-rainwater-harvesting-cistern/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fill swimming pool from rainwater cistern cost",
+  "title": "Filling or Topping Off a Pool From a Rainwater Harvesting Cistern",
+  "seoTitle": "Fill Pool From Rainwater Cistern: Cost, GPM & Chemistry",
+  "metaDescription": "Calculate rainwater cistern pool fill costs, booster pump GPM, and pH/alkalinity balancing. Compare $0.20/1,000 gal pumping vs. $385 water trucks.",
+  "excerpt": "Using a rainwater harvesting cistern for summer pool top-offs or partial fills bypasses tiered municipal water rates and sewer charges entirely. However, rainwater has near-zero calcium hardness and low pH, requiring inline sediment filtration and targeted alkalinity and calcium adjustments.",
+  "quickAnswer": "Topping off or filling a pool from a rainwater harvesting cistern costs roughly $0.20 to $0.30 per 1,000 gallons in booster-pump electricity (at $0.17/kWh), saving $8 to $18 per 1,000 gallons in tiered municipal water and sewer fees. A 1/2 HP cistern booster pump pushes 12 to 14.5 GPM through a 3/4-inch hose, but you must filter roof tannins and raise total alkalinity, pH, and calcium hardness before swimming.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard featuring a 2,500-gallon dark green rainwater harvesting cistern next to a metal downspout diverter, a small surface booster pump feeding a 3/4-inch lime-green garden hose with an inline pre-filter and brass flow meter into a clear blue swimming pool, sunny afternoon, no text or watermarks",
+    "alt": "Residential rainwater harvesting cistern with booster pump, inline hose pre-filter, and 3/4-inch hose topping off a swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Much Pool Water Can a Rainwater Cistern Actually Supply?"
+    },
+    {
+      "type": "p",
+      "text": "Roof-catchment math in the US follows a simple rule: 1 inch of rain falling on 1,000 square feet of roof area yields approximately 623 US gallons (after ~10% first-flush and gutter splash loss, roughly 550 usable gallons). A typical 2,200-square-foot home roof captures about 1,210 gallons per inch of rainfall. While a single 2,500-gallon cistern will not fill a 15,000-gallon inground pool from empty, it is a powerhouse for offsetting summer evaporation."
+    },
+    {
+      "type": "p",
+      "text": "An uncovered 16' x 32' pool (512 sq ft) in a warm US climate loses 1.5 to 2.5 inches per week to evaporation—roughly 480 to 800 gallons weekly, or 6,000 to 10,000 gallons over a 12-week summer. Pairing a cistern with a solar cover (which cuts evaporation by 78% per seasonal benchmarks) means even a 1,500-gallon cistern can handle an entire season of makeup water without touching city water."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gravity Flow vs. Booster Pump Reality",
+      "text": "Gravity alone from an elevated cistern tank generates only 0.433 PSI per vertical foot of water height. A tank sitting 4 feet off the ground produces just 1.73 PSI—barely 2 to 3 GPM through a 50-foot hose. Use a 1/2 HP or 3/4 HP surface booster pump (35–45 PSI) to achieve 12–14.5 GPM through a 3/4-inch hose."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Breakdown: Rainwater Cistern vs. City Water & Water Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Assuming you already own the cistern system, your marginal cost to transfer 5,000 gallons into a pool is limited to booster-pump electricity (roughly 1.2 kWh per 1,000 gallons, or $0.20 at $0.17/kWh) plus filter cartridges and extra balancing chemicals. Compare that against high-tier municipal water (where combined water + sewer charges often hit $10–$16 per CCF / 748 gallons) or a 6,500-gallon bulk water truck averaging $385 ($59.23 per 1,000 gallons)."
+    },
+    {
+      "type": "table",
+      "caption": "Cost & Flow Comparison for 5,000 Gallons of Pool Makeup or Partial Fill",
+      "headers": [
+        "Water Source",
+        "Typical Flow Rate",
+        "Time for 5,000 Gal",
+        "Water / Power Cost",
+        "Extra Chemical Prep Needed"
+      ],
+      "rows": [
+        [
+          "Rainwater Cistern + 1/2 HP Booster (3/4\" Hose)",
+          "14.5 GPM",
+          "5.75 hours",
+          "$1.02 electricity",
+          "$18–$28 (baking soda + calcium + shock)"
+        ],
+        [
+          "Rainwater Cistern (Gravity Only, 4 ft Head)",
+          "2.5 GPM",
+          "33.3 hours",
+          "$0.00",
+          "$18–$28 (baking soda + calcium + shock)"
+        ],
+        [
+          "Municipal Spigot (Tier-2 City Water + Sewer)",
+          "8.5 GPM (5/8\" hose)",
+          "9.8 hours",
+          "$55–$95 utility bill",
+          "$8–$12 (standard dechlor/balance)"
+        ],
+        [
+          "Bulk Water Truck (1x 6,500-Gal Load)",
+          "144 GPM",
+          "45 minutes (full load)",
+          "$295–$525 ($385 avg)",
+          "$8–$12 (pre-chlorinated municipal)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Filtration Requirements: Roof Runoff Is Not Tap Water"
+    },
+    {
+      "type": "p",
+      "text": "Rainwater collected from asphalt shingles, metal roofs, or tile carries atmospheric dust, pollen, bird droppings, leaf tannins, and trace roof-material leachate. Pumping raw cistern water straight into a pool feeds algae immediately and spikes chlorine demand. Always pull from a floating intake screen (12 inches below the cistern surface and well above bottom sludge) and pass the water through staged filtration."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "First-flush diverter at the gutter: Divert the first 10–20 gallons of every storm away from the cistern so roof grit and bird waste never enter storage.",
+        "Inline hose pre-filtration: Thread a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (3/4\" GHT inline, carbon + KDF media rated up to 40,000 gallons) onto your fill line to strip dissolved organic odors, tannins, and trace metals.",
+        "Track exact transfer volume: Mount a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) at the pump discharge so you know precisely when to shut down before draining the cistern below its pump-protection float."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Balancing Rainwater Chemistry in Your Pool"
+    },
+    {
+      "type": "p",
+      "text": "Because rainwater is naturally soft and slightly acidic (typically pH 5.6 to 6.5, Total Alkalinity under 15 ppm, and Calcium Hardness near 0 ppm), adding large volumes lowers pool pH and dilutes calcium. In concrete, gunite, or plaster pools, aggressive soft water leaches calcium directly out of the plaster surface, causing etching."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Route with a high-flow 3/4-inch hose",
+          "text": "Connect a Flexzilla 3/4-inch x 50-ft heavy-duty high-flow garden hose (150 PSI working pressure) to your booster pump outlet and secure it to a pool step or weighted bucket so it does not whip."
+        },
+        {
+          "name": "Automate cistern shutoff",
+          "text": "Pair the fill line with an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub (3/4\" GHT, 1 min to 24 hr cycles) set to match your cistern's usable gallon capacity divided by GPM."
+        },
+        {
+          "name": "Test with a Taylor FAS-DPD kit",
+          "text": "After circulating the pool for 4 hours, test Free Chlorine, pH, Total Alkalinity, and Calcium Hardness."
+        },
+        {
+          "name": "Raise Alkalinity, pH, and Calcium",
+          "text": "Add sodium bicarbonate (baking soda) to restore Total Alkalinity to 80–120 ppm, soda ash if pH remains below 7.2, and calcium chloride to keep plaster pools at 200–400 ppm (150–250 ppm for vinyl)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact makeup-water savings and compare cistern pumping against municipal rates in our Garden Hose vs. Water Truck Calculator and Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to fill a swimming pool with rainwater from a cistern?",
+      "a": "Yes, provided the cistern has a first-flush diverter, you filter the water through an inline carbon/sediment pre-filter during transfer, and you shock and balance the pool afterward. Never pump stagnant, foul-smelling cistern water without heavy chlorination and filtration."
+    },
+    {
+      "q": "Why does rainwater lower my pool's pH and calcium hardness?",
+      "a": "Natural rainwater absorbs atmospheric CO2, giving it a pH around 5.6–6.5 with virtually zero dissolved calcium or alkalinity. Adding 1,000+ gallons dilutes your pool's buffering capacity, requiring baking soda and calcium chloride adjustments."
+    },
+    {
+      "q": "Can I fill a pool by gravity from a rainwater tank without a pump?",
+      "a": "Only very slowly. Unless your cistern sits on a hillside 30+ feet above the pool, gravity produces only 1 to 3 PSI (about 2–3 GPM). A 1/2 HP booster pump lifts delivery to 12–14.5 GPM through a 3/4-inch hose."
+    },
+    {
+      "q": "How much money does a rainwater cistern save on summer pool top-offs?",
+      "a": "In cities charging $10–$16 per CCF (748 gallons) for combined water and sewer, offsetting 6,000 gallons of summer evaporation saves $80 to $128 per season, while booster electricity costs only ~$1.20."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/pvc-temporary-fill-line-from-main-irrigation-manifold/",
+    "/garden-hose-flow-rate-and-well-water-guides/checking-irrigation-backflow-preventer-for-autofill-lines/",
+    "/garden-hose-flow-rate-and-well-water-guides/submersible-well-pump-vs-shallow-jet-pump-pool-fills/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

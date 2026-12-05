@@ -1,0 +1,52 @@
+{
+  "slug": "cost-to-fill-a-pool-in-scottsboro-al",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsboro-al/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in scottsboro al",
+  "title": "Cost to Fill a Pool in Scottsboro, AL: Water & Sewer Rates",
+  "seoTitle": "Scottsboro AL Pool Fill Cost: $155 for 15,000 Gal at $10.35/1,000",
+  "metaDescription": "Scottsboro, AL pool fill cost: $155.25 for 15,000 gal, $207 for 20,000 gal at $10.35/1,000 gal. Compare sewer credit, hose GPM and tanker costs, then calculate.",
+  "excerpt": "Scottsboro has some of the lowest combined utility rates in this series, so the tap beats a tanker by a wide margin. This guide shows the exact 15,000 and 20,000-gallon math, the annual sewer adjustment, hose hours, and where well-water homes fit.",
+  "quickAnswer": "A 15,000-gallon pool in Scottsboro costs $155.25 to fill at the combined $10.35 per 1,000 gallons (water $4.70 plus sewer $5.65), and a 20,000-gallon pool costs $207.00. With the annual pool-fill sewer adjustment, those fall to $70.50 and $94.00. A standard 8.5 GPM hose takes about 29.4 hours for 15,000 gallons, and a 6,500-gallon tanker load averages $330.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic late-afternoon view of a freeform backyard pool beside a brick ranch house in north Alabama, tall oaks and pines in the background, a coiled green garden hose and a brass inline flow meter resting on the stone coping, soft golden light, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Backyard pool beside a brick ranch house in north Alabama with a garden hose and brass flow meter on the coping"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Scottsboro fill math at $10.35 per 1,000 gallons" },
+    { "type": "p", "text": "Scottsboro bills by the 1,000 gallons, so the arithmetic is direct. Water is $4.70 per 1,000 gallons and sewer is $5.65, for a combined $10.35. A 15,000-gallon pool is 15 units: 15 × $10.35 = $155.25. A 20,000-gallon pool is 20 units: 20 × $10.35 = $207.00. Compared with the high-rate cities in this series, the whole fill is cheaper than a single month of many metropolitan water bills." },
+    { "type": "p", "text": "Volume still deserves a careful estimate. Multiply length × width × average depth in feet by 7.48. A 16 × 32 ft pool averaging 3.9 ft deep holds about 14,938 gallons, and an 18 × 36 ft pool at 4.1 ft holds about 19,875 gallons. Use the shallow and deep end depths, average them, and then subtract roughly 6 inches from the pool height to reflect the operating waterline." },
+    { "type": "table", "caption": "Scottsboro pool fill cost by volume (water $4.70 + sewer $5.65 per 1,000 gal)", "headers": ["Pool volume", "Water only", "Water + sewer", "Sewer portion"], "rows": [["10,000 gal", "$47.00", "$103.50", "$56.50"], ["15,000 gal", "$70.50", "$155.25", "$84.75"], ["20,000 gal", "$94.00", "$207.00", "$113.00"], ["25,000 gal", "$117.50", "$258.75", "$141.25"]] },
+    { "type": "h2", "text": "The annual pool-fill sewer adjustment" },
+    { "type": "p", "text": "The Scottsboro Water Board grants one annual pool-fill sewer adjustment. That wording matters: it is one adjustment per year, so you want to use it on the largest single volume, usually the spring fill after a winter drain or a liner replacement. The savings are $84.75 on a 15,000-gallon fill and $113.00 on a 20,000-gallon fill. If you spend the adjustment on a 3,000-gallon top-off in July, you will have nothing left when you need it." },
+    { "type": "p", "text": "Ask the office how the adjustment is applied, whether it needs the volume stated in advance, and whether you must keep the fill on a single billing cycle. Bring a written gallon log so the reviewer can match it against the meter." },
+    { "type": "callout", "variant": "benchmark", "title": "Low rates change the tanker math", "text": "Scottsboro's tap water costs about $10.35 per 1,000 gallons combined. A 6,500-gallon tanker load at $330 works out to about $50.77 per 1,000 gallons, nearly five times as much. The truck only wins when the property lacks a municipal connection." },
+    { "type": "h2", "text": "Hose fill hours and what limits your GPM" },
+    { "type": "p", "text": "At 8.5 GPM from a standard 5/8-inch hose, 15,000 gallons needs 1,765 minutes, or 29.4 hours. That is a long weekend with a timer. Hose length matters: a 100 ft run of 1/2-inch hose falls to about 5.5 GPM and stretches the same fill to 45.5 hours. Many north Alabama homes sit on hills, and elevation above the street meter drops pressure further, so measure flow with a bucket before you trust the 8.5 GPM preset." },
+    { "type": "table", "caption": "Fill hours for Scottsboro pool sizes by hose setup", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal"], "rows": [["Light 1/2-inch or 100 ft run", "5.5", "45.5 hr", "60.6 hr"], ["Standard 5/8-inch hose", "8.5", "29.4 hr", "39.2 hr"], ["Private well with rest cycles", "9.0", "27.8 hr", "37.0 hr"], ["High-flow 3/4-inch hose", "14.5", "17.2 hr", "23.0 hr"], ["Dual spigots, two hoses", "20.0", "12.5 hr", "16.7 hr"]] },
+    { "type": "h2", "text": "Well-water homes and the tanker decision" },
+    { "type": "p", "text": "The rate sheet warns that well-water homes often prefer a tanker, and the reasoning is operational rather than financial. A private well delivering about 9 GPM with rest cycles needs roughly 27.8 hours for 15,000 gallons, and the pump will run for most of that time. Electricity is a small cost at about $0.25 per 1,000 gallons, or $3.75 for the fill, but pump wear and the risk of pulling a shallow well down are the real concerns." },
+    { "type": "p", "text": "The recommended cycle is 45 minutes of running followed by 25 minutes of rest. On that schedule, a 15,000-gallon fill stretches over about 45 clock hours. Delivered water at $330 per load is still expensive: two loads plus 2,000 gallons from the hose cost about $680.70 for a 15,000-gallon pool, and three loads plus a 500-gallon top-off cost about $995.18 for 20,000 gallons. Choose the tanker for a well that cannot sustain the duty, not because it is cheaper." },
+    { "type": "h2", "text": "Evaporation across a seven-month swim season" },
+    { "type": "p", "text": "The Scottsboro benchmark is about 1.4 inches of evaporation per week over a seven-month season. On a 512-square-foot pool that is roughly 447 gallons weekly, worth $4.63 at the combined rate. Across about 30 weeks the season loses near 13,590 gallons and $140.70 in charges." },
+    { "type": "ul", "items": ["A solar cover reducing evaporation by about 78 percent saves roughly 10,600 gallons and \u0024110 per season on this pool.", "Summer thunderstorms in the Tennessee Valley can add inches of rain, so check the skimmer level before you add any top-off water.", "A smart hose timer limits a top-off to a set number of minutes instead of an open-ended soak.", "Use a Wi-Fi meter monitor to confirm that a falling waterline is evaporation and not a plumbing leak."] },
+    { "type": "h2", "text": "Step-by-step: fill once, use the adjustment well" },
+    { "type": "steps", "items": [{ "name": "Compute volume", "text": "Calculate gallons from length, width, and average depth using 7.48 gallons per cubic foot." }, { "name": "Contact the Water Board", "text": "Confirm how the annual sewer adjustment is applied and which billing cycle it should cover." }, { "name": "Log the meter", "text": "Photograph the register before the fill and record the time." }, { "name": "Meter and time the hose", "text": "Attach an inline brass meter and a smart timer so the fill stops at your target gallons." }, { "name": "Close out the log", "text": "Photograph the final readings, calculate gallons used, and submit them with your adjustment request." }] },
+    { "type": "h2", "text": "Chemistry after the fill" },
+    { "type": "p", "text": "Test the fresh water before dosing. A FAS-DPD drop kit gives a free chlorine baseline in 0.2 or 0.5 ppm increments and measures combined chlorine, which makes it useful when you start a pool in spring and later need to confirm a SLAM. Build cyanuric acid first for a sunny Alabama summer, then adjust alkalinity and calcium hardness." },
+    { "type": "cta", "text": "Run Scottsboro's $4.70 water and $5.65 sewer rates against your exact pool size in the Seasonal Maintenance Estimator, then compare a well, hose, or tanker plan in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How much does it cost to fill a 15,000-gallon pool in Scottsboro?", "a": "With water at $4.70 and sewer at $5.65 per 1,000 gallons, the fill costs 15 × $10.35 = $155.25. If the annual pool-fill sewer adjustment removes sewer charges, you pay 15 × $4.70 = $70.50." },
+    { "q": "Is it cheaper to use a tanker truck if I have a well?", "a": "Not on price alone. A well costs about $0.25 per 1,000 gallons in pump electricity, or $3.75 for 15,000 gallons. The tanker averages $330 per 6,500-gallon load. Tankers help when the well cannot run a 27-hour fill without overheating or running dry." },
+    { "q": "How many times can I use the Scottsboro sewer adjustment?", "a": "The Scottsboro Water Board grants one annual pool-fill sewer adjustment. Use it for your largest volume of the year, usually the spring fill, and confirm the process with the office before you start." },
+    { "q": "What flow rate should I plan on for a 20,000-gallon fill?", "a": "A standard 5/8-inch hose gives about 8.5 GPM, so 20,000 gallons takes 39.2 hours. A 3/4-inch contractor hose at 14.5 GPM takes 23.0 hours. Always check actual flow with a bucket test, because hills and long runs reduce GPM." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": ["/pool-fill-cost-by-city/", "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-boca-raton-fl/", "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-the-woodlands-tx/", "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-honolulu-hi/", "/seasonal-pool-maintenance-cost-calculator/"]
+}

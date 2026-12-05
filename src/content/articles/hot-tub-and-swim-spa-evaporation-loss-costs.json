@@ -1,0 +1,152 @@
+{
+  "slug": "hot-tub-and-swim-spa-evaporation-loss-costs",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/hot-tub-and-swim-spa-evaporation-loss-costs/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hot tub swim spa evaporation water loss",
+  "title": "Hot Tub & Swim Spa Evaporation: Why 102°F Water Drops Fast",
+  "seoTitle": "Hot Tub & Swim Spa Evaporation: 102°F Water Loss & Refill Math",
+  "metaDescription": "Hot tub and swim spa water at 102°F evaporates 3–5x faster than cool pools, costing extra gallons and kWh. Model refills in our Hose vs Truck Calculator.",
+  "excerpt": "Discover why 102°F hot tubs and 92°F swim spas lose water 3x to 5x faster per square foot than backyard pools—especially in crisp winter air. Includes vapor pressure math, electricity heat-loss costs, and quarterly drain-and-refill budgets.",
+  "quickAnswer": "Heating spa water to 102°F triples its surface vapor pressure compared to an 80°F pool. A 15x8 ft swim spa (120 sq ft) left uncovered for just 2 hours daily in 50°F air evaporates 15 to 25 gallons/day—450 to 750 gallons/month—while every evaporated gallon strips 8,600+ BTUs (2.5 kWh) of electric heater energy.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard patio at dusk with steam rising gently off a 102-degree acrylic hot tub and adjacent swim spa, warm recessed deck lighting, insulated bi-fold spa cover folded back on a lifter, crisp cool evening atmosphere, no text, no logos, no watermarks.",
+    "alt": "Steaming 102-degree US residential hot tub on a backyard patio at dusk with folded insulated cover"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Vapor Pressure Physics Behind 102°F Spa Water Loss"
+    },
+    {
+      "type": "p",
+      "text": "Evaporation rate is governed by the difference between the saturation vapor pressure of the water surface and the actual vapor pressure of the surrounding air. At 78°F, water exerts a vapor pressure of 0.48 PSI; raise that same water to 102°F in a hot tub and vapor pressure jumps to 1.01 PSI—more than double."
+    },
+    {
+      "type": "p",
+      "text": "When you open your spa cover on a crisp 45°F evening and turn on air-injected therapy jets, you violently mix dry ambient air with 102°F water droplets. That is why a 400-gallon hot tub can drop 1 to 2 inches over a single weekend of heavy use, even with zero plumbing leaks."
+    },
+    {
+      "type": "h2",
+      "text": "Water & Heating Energy Lost Per Gallon of Spa Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "In a hot tub or swim spa, water cost is only half the penalty. Because the latent heat of vaporization is roughly 1,040 BTUs per pound (8,670 BTUs per gallon), every single gallon that evaporates steals 2.54 kWh of heat from your 240V electric heater—costing $0.43 per evaporated gallon at the US average $0.17/kWh electricity rate."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Evaporation Water & Electric Heat-Loss Cost (Covered vs. Daily Uncovered Use)",
+      "headers": [
+        "Vessel Type & Water Temp",
+        "Surface Area (Gal/Inch)",
+        "Closed Cover Loss (Gal/Mo)",
+        "2 Hrs/Day Open + Jets (Gal/Mo)",
+        "Combined Water + Heat Cost ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "7x7 ft Hot Tub (400 gal, 102°F)",
+          "49 sq ft (30.5 gal/in)",
+          "35 gal/mo",
+          "180 gal/mo (5.9 in)",
+          "$79.20 / mo"
+        ],
+        [
+          "8x8 ft Hot Tub (475 gal, 102°F)",
+          "64 sq ft (39.9 gal/in)",
+          "45 gal/mo",
+          "240 gal/mo (6.0 in)",
+          "$105.60 / mo"
+        ],
+        [
+          "14x8 ft Swim Spa (1,500 gal, 90°F)",
+          "112 sq ft (69.8 gal/in)",
+          "80 gal/mo",
+          "420 gal/mo (6.0 in)",
+          "$184.80 / mo"
+        ],
+        [
+          "18x8 ft Swim Spa (2,200 gal, 90°F)",
+          "144 sq ft (89.8 gal/in)",
+          "105 gal/mo",
+          "540 gal/mo (6.0 in)",
+          "$237.60 / mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Swim Spa Covers Wear Out and Accelerate Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "Unlike a 400-gallon hot tub with a single two-piece foam cover, a 14-to-18-foot swim spa uses heavy multi-panel bi-fold covers or rolling thermal blankets. Over 3 to 4 years, hot chlorine or bromine vapors degrade the underside vapor barrier, allowing the foam core to absorb water weight and warp along the center seam."
+    },
+    {
+      "type": "p",
+      "text": "Even a 1/2-inch gap along a warped swim spa cover hinge acts like a chimney, venting warm steam 24 hours a day. Checking your cover seal with your hand on a cold morning—feeling for escaping warm air—is the fastest way to catch a failing vapor barrier."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Add a Floating Thermal Bubble Blanket Under Your Hard Cover",
+      "text": "Floating a trimmed 12-mil thermal bubble blanket directly on the water surface beneath your rigid insulated spa cover cuts standby evaporation by another 60% and doubles the lifespan of your expensive hard cover's underside vinyl."
+    },
+    {
+      "type": "h2",
+      "text": "Quarterly Drain-and-Refill Water Math vs. Daily Top-Offs"
+    },
+    {
+      "type": "p",
+      "text": "Because hot tubs have a tiny water-to-bather ratio, Total Dissolved Solids (TDS) climb fast from sweat, lotions, and sanitizer byproducts, forcing a full drain and refill every 3 to 4 months. At $11.00 per 1,000 gallons combined water and sewer, refilling a 450-gallon hot tub costs just $4.95 in water (taking 53 minutes on an 8.5 GPM hose), while refilling a 2,000-gallon swim spa costs $22.00 (taking 3.9 hours)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a Hose Meter for Chemical Dosing: Threading a 3/4-inch GHT flow meter onto your fill hose confirms exact spa gallonage so you never overdose bromine, dichlor, or calcium hardness.",
+        "Turn Off Air Jets When Unused: Venturi air valves draw cold outdoor air through 102°F water, doubling evaporation and dropping water temp 2°F to 3°F per hour.",
+        "Check Pump Shaft Seals: If your hot tub loses more than 1 inch per week with the cover latched tight and zero use, inspect the equipment bay for a weeping circulation pump seal."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Planning a seasonal swim spa drain-and-refill? Compare garden hose fill hours against bulk water delivery in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much water does a hot tub normally lose to evaporation per week?",
+      "a": "With a tight-fitting insulated cover and 3 to 4 thirty-minute soaks per week, a typical 7x7 ft hot tub loses 0.5 to 1.25 inches per week (15 to 40 gallons). Heavy winter use with air jets running can push loss to 2 inches per week."
+    },
+    {
+      "q": "Why does my hot tub lose more water in the winter?",
+      "a": "Cold winter air holds very little moisture, creating a massive vapor-pressure gradient against 102°F spa water whenever the cover is open. That steep temperature gap drives rapid steaming and evaporation."
+    },
+    {
+      "q": "Can I use a pool autofill on a swim spa?",
+      "a": "Yes, a deck-mounted float leveler or smart hose timer can top off an outdoor swim spa during summer, though it must be disconnected and drained indoors before freezing temperatures arrive."
+    },
+    {
+      "q": "How long does it take to fill a 1,800-gallon swim spa with a garden hose?",
+      "a": "On a standard 5/8-inch garden hose delivering 8.5 GPM (510 gallons/hour), filling an 1,800-gallon swim spa takes roughly 3 hours and 32 minutes. Using a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 2 hours and 4 minutes."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "restmo-brass-water-flow-meter",
+    "flume-2-smart-water-monitor",
+    "pool-sentry-m3000-leveler"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/closing-water-level-math-lowering-below-skimmer-for-winter/",
+    "/pool-evaporation-and-refill-cost-guides/reclaiming-rainwater-from-pool-deck-or-cover-safely/",
+    "/pool-evaporation-and-refill-cost-guides/evaporation-vs-splash-out-in-above-ground-frame-pools/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

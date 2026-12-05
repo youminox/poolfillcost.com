@@ -1,0 +1,295 @@
+{
+  "slug": "cost-to-fill-a-pool-in-fort-worth-tx",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fort-worth-tx/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in fort worth tx",
+  "title": "Cost to Fill a Pool in Fort Worth, TX: Water & Sewer Rates",
+  "seoTitle": "Fort Worth, TX Pool Fill Cost: Water, Sewer & Truck Rates",
+  "metaDescription": "Fort Worth, TX pool fill costs run $91.50–$194.25 for 15k gal ($6.10 water, $6.85 sewer/1,000 gal). See Tier 3 rules, hose GPM & calculator math.",
+  "excerpt": "Filling a residential swimming pool in Fort Worth, Texas costs $91.50 to $194.25 for 15,000 gallons depending on whether wastewater charges apply. Learn how Fort Worth Water's winter quarter averaging, Tier 3 conservation pricing, hose flow rates, and bulk water trucks shape your final utility bill.",
+  "quickAnswer": "In Fort Worth, TX, filling a standard 15,000-gallon inground pool from a garden hose costs $91.50 for metered water alone ($6.10 per 1,000 gal) or $194.25 when paired with wastewater charges ($6.85 per 1,000 gal). A 20,000-gallon pool runs $122.00 water-only or $259.00 combined. At a typical 8.5 GPM 5/8-inch hose flow, a 15,000-gallon fill takes 29.4 hours, compared with three 6,500-gallon tanker loads averaging $1,065.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunlit Fort Worth Texas suburban backyard with a rectangular concrete swimming pool being filled by a heavy-duty garden hose connected to a solid brass flow meter on an exterior brick wall spigot, warm late afternoon Texas light, limestone coping, live oak shade, crisp editorial photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Rectangular concrete swimming pool in Fort Worth Texas filling via garden hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Fort Worth Water and Sewer Rates for Swimming Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Fort Worth Water bills residential customers per **1,000 gallons** rather than in CCF blocks, which keeps backyard pool math straightforward. Under current municipal utility benchmarks, base residential water averages **$6.10 per 1,000 gallons** and residential wastewater averages **$6.85 per 1,000 gallons**, creating a combined rate of **$12.95 per 1,000 gallons** when sewer charges apply to every metered gallon."
+    },
+    {
+      "type": "p",
+      "text": "Before turning on the spigot, measure your basin accurately. Multiply length by width by average depth and **7.48052 gallons per cubic foot** for a rectangular gunite or fiberglass shell, or use **5.87519** for a round pool and **6.73247** for a kidney layout. A classic 15x30 ft Fort Worth backyard pool with a 4.5-foot average depth holds **15,148 gallons** (roughly 20.25 CCF), whereas a deeper 16x32 ft family pool approaches **20,000 gallons**."
+    },
+    {
+      "type": "table",
+      "caption": "Fort Worth, TX Pool Fill Cost by Basin Volume ($6.10 Water / $6.85 Sewer per 1,000 Gal)",
+      "headers": [
+        "Pool Volume",
+        "CCF Equivalent (748 gal)",
+        "Water Only (Sewer Excluded)",
+        "Sewer Portion ($6.85/1k)",
+        "Combined Water + Sewer"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Compact Inground)",
+          "13.37 CCF",
+          "$61.00",
+          "$68.50",
+          "$129.50"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "20.05 CCF",
+          "$91.50",
+          "$102.75",
+          "$194.25"
+        ],
+        [
+          "20,000 gal (Large Family Pool)",
+          "26.74 CCF",
+          "$122.00",
+          "$137.00",
+          "$259.00"
+        ],
+        [
+          "25,000 gal (Deep-End Resort)",
+          "33.42 CCF",
+          "$152.50",
+          "$171.25",
+          "$323.75"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Fort Worth Winter Quarter Averaging (WQA) Rule",
+      "text": "**Fort Worth Water** calculates residential sewer charges using **winter quarter averaging (WQA)** rather than billing wastewater dynamically on peak summer hose use. If you fill a new pool or perform a full plaster drain-and-refill in spring or summer, your wastewater cap stays anchored to your winter indoor average. Filling during December through February, however, directly inflates your WQA baseline for the next twelve months—always avoid winter drain-and-refills unless structural repairs force your hand."
+    },
+    {
+      "type": "h2",
+      "text": "How Tier 3 Conservation Pricing Affects Large Fort Worth Fills"
+    },
+    {
+      "type": "p",
+      "text": "Even when winter quarter averaging protects you from the $6.85 per 1,000-gallon sewer surcharge, **Tier 3 conservation rates apply above 12,000 gallons** of monthly consumption in Fort Worth. A single 20,000-gallon refill combined with normal indoor household use and lawn irrigation easily pushes a Tarrant County household past 25,000 gallons in one billing cycle, magnifying marginal water costs on the upper half of the fill."
+    },
+    {
+      "type": "p",
+      "text": "Splitting a full refill across two consecutive meter-read cycles keeps more gallons inside lower-cost blocks. If you just completed a plaster acid wash and cannot pause mid-fill without risking a permanent waterline ring, complete the continuous fill in one session and pause automatic sprinkler zones for two weeks afterward. Tracking exact fill gallons with a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`) or a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`) confirms your meter-read cutoff in real time."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Prevent Costly Overflows During Multi-Day Fills",
+      "text": "Leaving a garden hose running unattended overnight is the fastest way to blow past Fort Worth Tier 3 thresholds and wash fresh startup chemicals over the coping. Pair an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`) with your fill plan so the valve closes automatically before reaching the middle of the skimmer throat."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Flow Rates, Fill Duration, and Private Well Math"
+    },
+    {
+      "type": "p",
+      "text": "How long your Fort Worth pool sits dry depends on hose diameter, static pressure, and run length. Most North Texas homes run 45 to 60 PSI at the hose bibb, delivering roughly **8.5 GPM** through a standard 5/8-inch hose, **14.5 GPM** through a 3/4-inch contractor hose, or **5.5 GPM** through a long 100-foot 1/2-inch line. Running two hoses from separate exterior spigots raises combined output near **20.0 GPM**."
+    },
+    {
+      "type": "table",
+      "caption": "Fort Worth Fill Duration by Hose Size & Private Well Cycle (15,000 vs. 20,000 Gal)",
+      "headers": [
+        "Supply Configuration",
+        "Effective Flow Rate",
+        "15,000-Gal Fill Time",
+        "20,000-Gal Fill Time",
+        "Notes for Homeowners"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "45.5 hours (1.89 days)",
+          "60.6 hours (2.53 days)",
+          "High friction loss; slowest plaster coverage"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hours (1.23 days)",
+          "39.2 hours (1.63 days)",
+          "Typical residential single-bibb benchmark"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hours (0.72 days)",
+          "23.0 hours (0.96 days)",
+          "Finishes 15k–20k pools inside one 24-hour window"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "12.5 hours (0.52 days)",
+          "16.7 hours (0.69 days)",
+          "Ideal for fresh gunite plaster startups"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg",
+          "27.8 hours ($3.75 power)",
+          "37.0 hours ($5.00 power)",
+          "1.45 kWh/1,000 gal ($0.25/1k at $0.17/kWh)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Homeowners on unincorporated Tarrant County or Parker County acreage using a private well only pay about **$0.25 per 1,000 gallons** in pump electricity (**$3.75** for 15,000 gallons or **$5.00** for 20,000 gallons at **$0.17/kWh**), provided they enforce a **45-minute run and 25-minute recovery rest cycle** to protect the submersible motor and aquifer drawdown. Well water in North Texas also frequently carries dissolved calcium and iron, making immediate drop testing essential."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. Bulk Water Truck Delivery in Fort Worth"
+    },
+    {
+      "type": "p",
+      "text": "Potable bulk water haulers in the Dallas–Fort Worth metroplex typically deliver **6,500 gallons per tanker load** at an average regional quote of **$355 per load**, unloading in roughly **45 minutes** per truck. Because three full loads are required for a 15,000-gallon pool (**$1,065**) and four loads for a 20,000-gallon pool (**$1,420**), municipal tap water beats trucking on cost by more than 5x."
+    },
+    {
+      "type": "table",
+      "caption": "Fort Worth Garden Hose vs. 6,500-Gallon Water Truck & Hybrid Comparison",
+      "headers": [
+        "Fill Strategy",
+        "15,000-Gal Total Cost",
+        "20,000-Gal Total Cost",
+        "Elapsed Fill Time (15k / 20k)",
+        "Best Use Case"
+      ],
+      "rows": [
+        [
+          "Municipal Hose (With Sewer Credit / WQA)",
+          "$91.50",
+          "$122.00",
+          "29.4 hr / 39.2 hr (8.5 GPM)",
+          "Lowest-cost spring/summer fill"
+        ],
+        [
+          "Municipal Hose (Full Water + Sewer)",
+          "$194.25",
+          "$259.00",
+          "17.2 hr / 23.0 hr (14.5 GPM)",
+          "Conservative budget estimate"
+        ],
+        [
+          "Hybrid (1 Truck Load + Hose Remainder)",
+          "$406.85 (credit) / $465.07 (comb)",
+          "$437.35 (credit) / $529.83 (comb)",
+          "17.4 hr / 27.2 hr (at 8.5 GPM)",
+          "Vinyl liner seating + deep-end ballast"
+        ],
+        [
+          "Full Bulk Water Tanker (6,500 gal/load)",
+          "$1,065.00 (3 loads)",
+          "$1,420.00 (4 loads)",
+          "2.3 hr / 3.0 hr unload",
+          "Zero-water-main access or urgent events"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A **hybrid fill**—ordering one 6,500-gallon load ($355) to anchor a fresh vinyl liner or stabilize a high water-table fiberglass shell, then topping off the remaining 8,500 to 13,500 gallons by garden hose—cuts truck expenses dramatically while still eliminating floating-liner risk."
+    },
+    {
+      "type": "h2",
+      "text": "North Texas Evaporation, Solar Covers, and Startup Water Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "Across an **8.5-month Fort Worth swim season**, dry summer winds and 95°F+ afternoons drive roughly **1.85 inches of weekly evaporation**. On a 450-square-foot (15x30 ft) pool, that equals **519 gallons lost per week**, **2,247 gallons per month** (**$13.71** water-only or **$29.10** combined), and **19,102 gallons over the full season**. Adding a fitted solar cover cuts evaporation by **78%**, preserving **14,899 gallons per year** (**$90.88** water-only or **$192.94** combined) while keeping pool heaters from working overtime."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Startup chemical baseline:** Budget roughly **$145** to balance a fresh 15,000-gallon fill with cyanuric acid stabilizer, liquid chlorine, muriatic acid, and calcium hardness increaser.",
+        "**Monthly operating costs:** DIY liquid chlorine averages **$68/month**, salt cell amortization runs **$48/month**, and weekly pro service averages **$215/month**.",
+        "**Pump electricity savings:** Switching from a single-speed pump (**420 kWh/month**, or ~$71.40/mo) to a variable-speed pump (**135 kWh/month**, or ~$22.95/mo at $0.17/kWh) saves nearly **$50/month**.",
+        "**Precision fresh-fill testing:** Fort Worth tap water (sourced primarily from Tarrant Regional Water District reservoirs) typically arrives moderately hard with chloramines; verify Free Chlorine, Combined Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Checklist to Fill Your Fort Worth Pool for Less"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check the calendar against Winter Quarter Averaging",
+          "text": "Schedule full drains and refills between March and November so extra gallons stay outside Fort Worth Water's December–February wastewater averaging window."
+        },
+        {
+          "name": "Attach a brass inline flow meter and smart shutoff timer",
+          "text": "Thread a 3/4-inch GHT meter and Wi-Fi shutoff valve onto your spigot, set a target timer based on 8.5 GPM or 14.5 GPM flow, and log your main meter before opening the valve."
+        },
+        {
+          "name": "Split large 20,000-gallon refills across billing cycles when possible",
+          "text": "Keep monthly household usage below Tier 3 conservation thresholds above 12,000 gallons by pausing landscape irrigation and splitting non-plaster refills across meter-read dates."
+        },
+        {
+          "name": "Balance water chemistry immediately after pump prime",
+          "text": "Once water reaches mid-skimmer, circulate for 4 hours, test all six parameters via FAS-DPD drop titration, and dose stabilizer and sanitizer before Fort Worth UV burns off chlorine."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Watch Out for Hidden Leak vs. Evaporation Confusion",
+      "text": "If your Fort Worth pool loses noticeably more than 1.85 inches per week (~0.26 inches per day) in calm weather, perform a 24-hour bucket test and monitor overnight flow spikes with a **Flume 2 Smart Home Water Monitor** (`0.01 gal/min sensitivity`) before assuming high water bills are simple evaporation."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to model your exact Fort Worth dimensions, 3/4-inch hose GPM, and Tier 3 billing window? Launch our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), compare tap versus tanker delivery in the [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/), or estimate ongoing upkeep with the [Seasonal Pool Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Fort Worth, TX?",
+      "a": "At Fort Worth's benchmark rate of $6.10 per 1,000 gallons for water and $6.85 per 1,000 gallons for sewer, filling a 15,000-gallon pool costs $91.50 for metered water alone or $194.25 if sewer charges apply. Because Fort Worth Water calculates residential wastewater via winter quarter averaging, spring and summer fills generally avoid the $102.75 sewer surcharge."
+    },
+    {
+      "q": "Does Fort Worth Water offer a pool-fill sewer credit?",
+      "a": "Fort Worth Water uses winter quarter averaging (WQA) to set residential wastewater caps for the year rather than charging sewer dynamically on peak summer irrigation or pool fills. As long as you fill your pool outside the winter averaging months, your sewer charge stays capped at your winter indoor baseline. Always check your current billing statement or call Fort Worth Water customer service before a winter refill."
+    },
+    {
+      "q": "How long does a garden hose take to fill a 20,000-gallon pool in Fort Worth?",
+      "a": "At a standard 8.5 GPM flow from a 5/8-inch garden hose at 45 PSI, a 20,000-gallon pool takes 39.2 hours (1.63 days). Upgrading to a 3/4-inch high-flow contractor hose at 14.5 GPM cuts fill time to 23.0 hours, and running two spigots simultaneously at 20.0 GPM drops the job to 16.7 hours."
+    },
+    {
+      "q": "Is a water delivery truck worth it in Fort Worth?",
+      "a": "Rarely for cost alone. A 6,500-gallon bulk water truck load averages $355 in DFW, meaning three loads for a 15,000-gallon pool cost roughly $1,065 and four loads for a 20,000-gallon pool reach $1,420—more than five to ten times the cost of municipal hose water. Trucks make sense mainly when you need immediate ballast for a new vinyl liner or lack city water pressure."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-el-paso-tx/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-plano-tx/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-antonio-tx/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

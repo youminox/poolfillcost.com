@@ -1,0 +1,168 @@
+{
+  "slug": "cost-to-maintain-a-20000-gallon-pool-per-season",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/cost-to-maintain-a-20000-gallon-pool-per-season/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to maintain 20000 gallon pool",
+  "title": "Monthly & Seasonal Cost to Maintain a 20,000-Gallon Pool",
+  "seoTitle": "Cost to Maintain a 20,000-Gallon Pool: Monthly & Season Budget",
+  "metaDescription": "Cost to maintain 20000 gallon pool: $150–$245/mo DIY ($1,180–$1,650 per season) for chemicals, pump kWh, and 21,400-gal refills. Try our Calculator.",
+  "excerpt": "Calculate the true monthly and seasonal operating cost for a 20,000-gallon US residential pool. See how 648 sq ft of surface area drives evaporation, chemical dosing, pump wattage, and full-refill water bills.",
+  "quickAnswer": "Maintaining a 20,000-gallon pool (typical 18x36 ft inground) costs $150 to $245 per month DIY—or $1,180 to $1,650 across a 6-month US swim season including spring startup ($190), monthly chemicals ($88/mo), variable-speed pump power ($26/mo at $0.17/kWh), and ~21,400 gallons of evaporation/backwash water ($235). Running an older single-speed pump adds $330+/season, while weekly pro service totals $2,350–$2,650.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard 18x36 foot rectangular 20,000-gallon inground swimming pool with diving-depth deep end, stone coping, and a submersible utility drain pump and brass hose flow meter resting on the patio deck, natural late-afternoon sunlight, 28mm wide-angle lens, zero text, zero logos, zero watermarks.",
+    "alt": "Large 20,000-gallon residential swimming pool with stone coping and maintenance gear on the deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 20,000 Gallons Crosses Into Higher Utility & Chemical Tiers"
+    },
+    {
+      "type": "p",
+      "text": "An 18x36-foot inground pool with a 3.5-to-8-foot diving hopper holds roughly 20,000 gallons (18 x 36 x 4.12 avg x 7.48052 = 19,972 gallons) and exposes 648 square feet of water surface to sun and wind. At that scale, every 1 inch of water depth equals 404 gallons. Losing 1/4 inch per day to summer evaporation consumes 101 gallons daily—18,200 gallons over a 150-day season—plus another 3,200 gallons from filter backwashing and cannonball splash-out."
+    },
+    {
+      "type": "p",
+      "text": "Adding 21,400 gallons (28.6 CCF at 748.052 gal/CCF) of makeup water to a summer household bill frequently pushes municipal water meters into Tier 3 or Tier 4 pricing. At the same time, sanitizer and acid demand scale 33% higher than a 15,000-gallon pool and double a 10,000-gallon pool."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly & 6-Month Seasonal Budget for a 20,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a 20,000-gallon pool over a 6-month (180-day) US swim season at benchmark utility rates ($0.17/kWh electricity, $11.00 per 1,000 gallons combined municipal water+sewer)."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly & 6-Month Seasonal Cost to Maintain a 20,000-Gallon Pool (USD)",
+      "headers": [
+        "Expense Category",
+        "DIY + Variable-Speed Pump",
+        "DIY + Single-Speed Pump",
+        "Weekly Pro Service + VS Pump"
+      ],
+      "rows": [
+        [
+          "Spring Startup Chemicals (20k Gal)",
+          "$190 (one-time)",
+          "$190 (one-time)",
+          "$265 (incl. opening visit)"
+        ],
+        [
+          "Monthly Chemicals (Liquid Chlorine/Acid or Salt)",
+          "$88 / mo ($528/season)",
+          "$88 / mo ($528/season)",
+          "$235 / mo ($1,410/season)"
+        ],
+        [
+          "Circulation Pump Electricity (@ $0.17/kWh)",
+          "$26 / mo (153 kWh, $156/season)",
+          "$82 / mo (482 kWh, $492/season)",
+          "$26 / mo ($156/season)"
+        ],
+        [
+          "Evaporation & Backwash Water (~21,400 gal)",
+          "$39 / mo ($235/season)",
+          "$39 / mo ($235/season)",
+          "$39 / mo ($235/season)"
+        ],
+        [
+          "Fall Winterizing & Closing Supplies",
+          "$95 (DIY kit)",
+          "$95 (DIY kit)",
+          "$375 (Pro blowout & close)"
+        ],
+        [
+          "Total 6-Month Seasonal Cost",
+          "$1,204 / season ($201/mo avg)",
+          "$1,540 / season ($257/mo avg)",
+          "$2,441 / season ($407/mo avg)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Heating a 20,000-Gallon Pool Adds $110–$410/Month",
+      "text": "The budget above covers unheated operation. Because 20,000 gallons weighs 166,800 pounds, raising the water by 1°F requires 166,800 BTU. Maintaining 82°F with an electric heat pump (COP 5.5) adds $110–$145/month with a solar cover (or $240+/month uncovered), while a 250,000 BTU natural gas heater adds $190–$410/month depending on cover use."
+    },
+    {
+      "type": "h2",
+      "text": "Full Fill & Dilution Math: Hose GPM vs. 6,500-Gal Water Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Draining and refilling a 20,000-gallon pool (26.74 CCF) is a major hydraulic event. On a single standard 5/8\" garden hose (8.5 GPM), filling 20,000 gallons takes 39.2 hours nonstop—nearly two full days. Upgrading to a 3/4\" high-flow contractor hose (14.5 GPM) cuts fill time to 23.0 hours, while running dual spigots (20.0 GPM) finishes in 16.7 hours."
+    },
+    {
+      "type": "p",
+      "text": "For private well owners, a 45-minute run / 25-minute recovery rest cycle (9.0 GPM average) requires 37.0 hours and 29 kWh of pump electricity ($4.93 at $0.17/kWh). When rapid filling is required—such as after a gunite replaster—three 6,500-gallon bulk water trucks ($385 average per load = ~$1,155 for 19,500 gal) unload in roughly 2.25 hours total, leaving just 500 gallons to top off with a garden hose."
+    },
+    {
+      "type": "h2",
+      "text": "Four Cost-Control Steps for 20,000-Gallon Pool Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Block 78% of Surface Evaporation",
+          "text": "Use a solar blanket such as the Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover (or 18x36 ft trimmable equivalent) to save 14,000+ gallons per season—worth $155+ in avoided water bills and $100+ in retained heat."
+        },
+        {
+          "name": "Eliminate Guesswork With FAS-DPD Titration",
+          "text": "At 20,000 gallons, a single miscalculated shock or acid dose wastes $30–$50. Test weekly with a Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz bottles, 0.2 or 0.5 ppm FC resolution) for pinpoint dosing."
+        },
+        {
+          "name": "Document Refills for Municipal Sewer Credits",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) onto your fill hose to record exact gallons for annual pool-fill wastewater credit forms."
+        },
+        {
+          "name": "Speed Up CYA Dilution Drains",
+          "text": "If stabilized chlorine pushes CYA past 80 ppm, drop a Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump (1,745 GPH or ~29 GPM, 1\" NPT + 3/4\" adapter) into the pool to drain 8,000 gallons (40%) in 4.6 hours before refilling."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to compare municipal tap water vs. bulk water truck delivery for your 20,000-gallon pool? Run your numbers in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost per month to maintain a 20,000-gallon pool?",
+      "a": "Across a 6-month US swim season, DIY maintenance on a 20,000-gallon pool averages $201 per month ($1,204/season) with a variable-speed pump—covering $88/month for chemicals, $26/month for pump electricity at $0.17/kWh, $39/month for makeup water, plus amortized startup and winterizing costs."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool with a garden hose?",
+      "a": "A single 5/8\" hose at 8.5 GPM takes 39.2 hours. Using a 3/4\" contractor hose at 14.5 GPM cuts fill time to 23.0 hours, while running two spigots simultaneously (20.0 GPM) fills 20,000 gallons in 16.7 hours."
+    },
+    {
+      "q": "How much does a water truck cost to fill a 20,000-gallon pool?",
+      "a": "Because standard US bulk water trucks haul ~6,500 gallons per load at an average of $385 per load ($295–$525 range), filling a 20,000-gallon pool requires 3 loads (19,500 gallons) costing roughly $1,155 total, plus 500 gallons from your garden hose."
+    },
+    {
+      "q": "How much water evaporates from a 20,000-gallon pool each week?",
+      "a": "An uncovered 18x36-foot (648 sq ft) pool loses roughly 1/4 inch per day, or 101 gallons per day (707 gallons per week). Covering the pool with a 12-mil solar blanket cuts weekly evaporation by 78%, down to ~155 gallons per week."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-25000-gallon-pool-per-season/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-30000-gallon-pool-per-season/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-15000-gallon-pool-per-season/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

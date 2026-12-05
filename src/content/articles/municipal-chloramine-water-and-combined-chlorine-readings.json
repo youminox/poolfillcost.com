@@ -1,0 +1,177 @@
+{
+  "slug": "municipal-chloramine-water-and-combined-chlorine-readings",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/municipal-chloramine-water-and-combined-chlorine-readings/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "city water chloramines combined chlorine startup",
+  "title": "Why Fresh City Water Reads 1.5 ppm Combined Chlorine Immediately",
+  "seoTitle": "City Water Chloramines on Pool Startup: 1.5 ppm CC Explained",
+  "metaDescription": "City water chloramines cause 1.5 ppm combined chlorine on fresh pool startup. Learn the 10x breakpoint math & fill cost tips with our calculator.",
+  "excerpt": "Testing a brand-new pool fill often reveals 1.5 to 3.0 ppm Combined Chlorine (CC) before a single swimmer enters the water. That reading comes from municipal monochloramine disinfection, and treating it properly prevents wasted shock and eye-burning chloramine odors.",
+  "quickAnswer": "Over 20% of US municipal water utilities disinfect tap water with monochloramine (chlorine bonded to ammonia) instead of free chlorine, producing an immediate 1.0 to 3.0 ppm Combined Chlorine (CC) reading on a fresh fill. To clear 1.5 ppm chloramines in a 15,000-gallon pool without guessing, you need roughly 1.5 to 2.0 gallons of 10% liquid chlorine to reach breakpoint chlorination, plus 30–50 ppm CYA to protect the resulting free chlorine from sunlight.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a Taylor FAS-DPD water testing vial showing faint pink reagent water next to a residential backyard swimming pool and garden hose filling the deep end, bright afternoon natural light, clean concrete deck, zero text or logos",
+    "alt": "FAS-DPD water test vial beside a residential pool filling from a garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Brand-New Municipal Fill Water Tests Positive for Combined Chlorine"
+    },
+    {
+      "type": "p",
+      "text": "When pool owners run their first FAS-DPD drop test right after filling a 15,000-gallon pool from a city spigot, seeing 0.0 ppm Free Chlorine (FC) alongside 1.5 to 2.5 ppm Combined Chlorine (CC) feels like a mistake. In a normal swimming pool, CC above 0.5 ppm signals bather waste, sweat, or algae consumption. On a fresh fill, however, it simply means your local water utility uses monochloramine as its secondary disinfectant."
+    },
+    {
+      "type": "p",
+      "text": "Municipalities switch from free chlorine to chloramines because chloramines remain stable in miles of distribution pipes and form fewer regulated disinfection byproducts (trihalomethanes). Under EPA limits, utilities can carry up to 4.0 ppm total chloramine residual at your outdoor hose bib. Once that water hits your backyard pool, standard DPD or FAS-DPD kits register the monochloramine directly as Combined Chlorine."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Your Water Utility's Annual CCR Before Shocking",
+      "text": "Every US municipal water provider publishes an annual Consumer Confidence Report (CCR) listing whether they use free chlorine or chloramines—and whether they run an annual 2-to-4-week 'free chlorine burn' each spring. Knowing your utility's disinfectant prevents wasted shock during startup and top-offs."
+    },
+    {
+      "type": "h2",
+      "text": "Breakpoint Chlorination Math for Monochloramine Fills"
+    },
+    {
+      "type": "p",
+      "text": "Removing monochloramine requires oxidizing the ammonia molecule attached to the chlorine atom—a process called breakpoint chlorination. In classic pool chemistry, breaking apart 1.0 ppm of monochloramine demands roughly 7.6 to 10 ppm of added Free Chlorine. Trying to under-dose with just 3 ppm of liquid chlorine only creates temporary dichloramine and trichloramine, which smell sharply like an indoor motel pool and sting swimmers' eyes."
+    },
+    {
+      "type": "table",
+      "caption": "Breakpoint Liquid Chlorine (10%) Needed to Clear Municipal Chloramines",
+      "headers": [
+        "Initial Tap CC Reading",
+        "Breakpoint FC Target",
+        "10,000 Gal Pool (10% Bleach)",
+        "15,000 Gal Pool (10% Bleach)",
+        "20,000 Gal Pool (10% Bleach)"
+      ],
+      "rows": [
+        [
+          "0.5 ppm CC",
+          "5.0 ppm FC",
+          "0.50 gal (64 oz)",
+          "0.75 gal (96 oz)",
+          "1.00 gal (128 oz)"
+        ],
+        [
+          "1.0 ppm CC",
+          "10.0 ppm FC",
+          "1.00 gal (128 oz)",
+          "1.50 gal (192 oz)",
+          "2.00 gal (256 oz)"
+        ],
+        [
+          "1.5 ppm CC",
+          "15.0 ppm FC",
+          "1.50 gal (192 oz)",
+          "2.25 gal (288 oz)",
+          "3.00 gal (384 oz)"
+        ],
+        [
+          "2.0 ppm CC",
+          "20.0 ppm FC",
+          "2.00 gal (256 oz)",
+          "3.00 gal (384 oz)",
+          "4.00 gal (512 oz)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Startup Protocol for Chloraminated Tap Water"
+    },
+    {
+      "type": "p",
+      "text": "Do not confuse breakpoint chlorination with an endless SLAM cycle. When your source water is clean municipal tap water, the ammonia is finite. Once you oxidize the initial fill load, CC drops to 0.0–0.2 ppm—and only returns in tiny fractions when you top off evaporation."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Verify Exact Fill Volume and Initial CC",
+          "text": "Track fill gallons with a 3/4-inch GHT brass flow meter (8.5 GPM on a 5/8-inch hose or 14.5 GPM on a 3/4-inch contractor hose) and test tap water CC with a Taylor K-2006C FAS-DPD kit."
+        },
+        {
+          "name": "2. Balance pH to 7.2–7.5 Before Breakpoint",
+          "text": "Breakpoint reactions run fastest and cleanest between pH 7.2 and 7.5. Adjust Total Alkalinity to 80–90 ppm and pH before pouring large amounts of liquid chlorine."
+        },
+        {
+          "name": "3. Add 30 ppm Cyanuric Acid First (Unless Sunless)",
+          "text": "If you are dosing during midday sun, dissolve 30 ppm CYA in a skimmer sock first—otherwise UV rays will destroy half your breakpoint chlorine within two hours before it finishes oxidizing the ammonia."
+        },
+        {
+          "name": "4. Dose Liquid Chlorine at Dusk to Breakpoint",
+          "text": "Pour the calculated 10% liquid sodium hypochlorite slowly in front of a return jet with the pump running. Wait 4 to 8 hours overnight and re-test FC and CC; CC should read 0.2 ppm or less."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Solar Covers and Fill Method Change Chloramine Demand"
+    },
+    {
+      "type": "p",
+      "text": "During peak summer, an uncovered 15,000-gallon pool can lose 1.5 to 2.5 inches of water per week to evaporation—roughly 500 to 800 gallons weekly. Every time an autofill valve tops off that loss with 2.0 ppm chloraminated city water, it injects fresh ammonia into your pool, quietly consuming 15% to 25% of your daily free chlorine output. Installing a solar cover reduces evaporation by roughly 78%, slashing both municipal water bills and chloramine top-off demand."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Private well water contains zero municipal chloramines (though it may carry dissolved iron or manganese), costing ~$0.25/1,000 gal in pump electricity on a 45-min run / 25-min rest cycle.",
+        "Bulk water trucks (6,500 gal per load at $295–$525, averaging $385) typically haul from municipal hydrants; ask the hauler whether their source hydrant uses free chlorine or chloramines.",
+        "Never use dichlor or trichlor shock to hit breakpoint on a fresh fill unless you want to spike CYA by 10 to 15 ppm in a single afternoon."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Budgeting Startup Chemicals When Tap Water Contains Chloramines"
+    },
+    {
+      "type": "p",
+      "text": "A standard 15,000-gallon startup chemical budget averages $145, but clearing 1.5 to 2.0 ppm chloramines adds roughly 2.25 to 3.0 gallons of 10% liquid chlorine ($15–$22). Factoring this in upfront keeps you from blaming a faulty test kit or buying unnecessary non-chlorine oxidizers (MPS), which actually cause false high Combined Chlorine readings on DPD tests for days."
+    },
+    {
+      "type": "cta",
+      "text": "Compare garden hose municipal fill times and costs against bulk water truck delivery in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I just let sunlight burn off municipal chloramines instead of shocking?",
+      "a": "No. Unlike unstabilized free chlorine, monochloramine breaks down very slowly under UV sunlight. Without breakpoint chlorination, 1.5 ppm of CC can linger for days, slowly turning into irritating dichloramine as swimmers enter the pool."
+    },
+    {
+      "q": "Why did my Combined Chlorine jump after adding non-chlorine shock (MPS)?",
+      "a": "Potassium monopersulfate (MPS) reacts with the DPD #3 reagent in standard test kits, producing a false-positive Combined Chlorine reading for 24 to 72 hours. Always use liquid chlorine for breakpoint oxidation on a fresh fill."
+    },
+    {
+      "q": "Are chloramines safe for saltwater chlorine generators during startup?",
+      "a": "Yes, chloramines will not harm titanium salt cell plates, though they consume chlorine output until oxidized. Reach breakpoint with liquid chlorine first so your new salt cell starts with 0.0–0.2 ppm CC."
+    },
+    {
+      "q": "How do I know if my city uses chloramines before filling my pool?",
+      "a": "Test a glass of cold tap water with your Taylor K-2006C kit: if Free Chlorine is near 0.0 ppm but adding R-0003 reagent turns the sample pink (reading 1.0–3.0 ppm CC), your utility uses chloramines."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-neutralize-excess-chlorine-before-draining-pool/",
+    "/fresh-fill-water-chemistry-and-startup/testing-salt-ppm-with-drop-kit-vs-salt-cell-display/",
+    "/fresh-fill-water-chemistry-and-startup/lsi-langelier-saturation-index-on-fresh-fill-water/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

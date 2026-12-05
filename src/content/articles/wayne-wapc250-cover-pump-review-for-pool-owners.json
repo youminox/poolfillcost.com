@@ -1,0 +1,78 @@
+{
+  "slug": "wayne-wapc250-cover-pump-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/wayne-wapc250-cover-pump-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "wayne wapc250 automatic pool cover pump review",
+  "title": "WAYNE WAPC250 Automatic Pool Cover Pump Review: What 3,000 GPH Really Moves",
+  "seoTitle": "WAYNE WAPC250 Cover Pump Review: 3,000 GPH Rain and Drain Math",
+  "metaDescription": "WAYNE WAPC250 review: 3,000 GPH (~50 GPM) clears a 1-inch cover storm in minutes and drains 6,000 gal in 2 hours. Run your numbers in our calculator.",
+  "excerpt": "This review turns the WAPC250's 3,000 GPH rating into cover-clearing times and partial-drain hours, then prices the refill that follows. You will see how iSwitch behavior and hose size change what you actually get.",
+  "quickAnswer": "The WAYNE WAPC250 is a 1/4 HP, 3,000 GPH (about 50 GPM) cover pump, so 6,000 gallons leaves a pool in 2.0 hours at the nameplate rate and roughly 3.3 hours through a long discharge hose at 30 GPM. Refilling that 6,000 gallons on a 5/8-inch hose at 8.5 GPM takes about 11.8 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a compact black and yellow submersible cover pump sitting in a shallow puddle of rainwater on a winter pool cover, a flat discharge hose snaking toward a gravel drainage bed, cold gray dawn light with fine mist, shot from a low three-quarter angle, no text, no logos, no watermarks",
+    "alt": "Submersible cover pump resting in rainwater on a winter pool cover with a flat discharge hose leading away"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why a 3,000 GPH cover pump is different" },
+    { "type": "p", "text": "Most cover pumps sold for pool closing sit near 1,200 GPH. The WAYNE WAPC250 is rated at 3,000 GPH, which converts to 50 GPM, with a 1/4 HP sealed motor and a 1-1/4-inch outlet plus a 3/4-inch adapter. That makes it roughly 70% faster than a 1,745 GPH unit on paper, and about 1.7 times faster than the typical 30 GPM class of budget utility pumps." },
+    { "type": "p", "text": "The practical benefit is not drain speed alone. A fast pump finishes a storm cleanup before the cover sags into the water, which protects the cover fabric and keeps leaves and debris from sinking into the pool." },
+    { "type": "h2", "text": "Cover-clearing math" },
+    { "type": "p", "text": "A rectangular 16 x 32 foot pool cover that collects 1 inch of rain holds 16 x 32 x (1/12) ft = 42.7 cubic feet, or 319 gallons. A heavy 3-inch storm is 957 gallons. The pump clears the 1-inch case in 6.4 minutes at 50 GPM and the 3-inch case in 19 minutes. Because the cover rarely sits in a perfect bowl, the real time is longer, but even at a 50% derate you are inside 40 minutes." },
+    { "type": "table", "caption": "WAPC250 clearing time at nameplate and derated flow", "headers": ["Water to remove", "Gallons", "At 50 GPM", "At 30 GPM"], "rows": [
+      ["1 inch of rain on a 16 x 32 ft cover", "319", "6.4 min", "10.6 min"],
+      ["3 inches of rain", "957", "19 min", "32 min"],
+      ["30% drain, 20,000 gal pool", "6,000", "2.0 hours", "3.3 hours"],
+      ["50% drain, 20,000 gal pool", "10,000", "3.3 hours", "5.6 hours"],
+      ["Full drain, 20,000 gal pool", "20,000", "6.7 hours", "11.1 hours"]
+    ] },
+    { "type": "h2", "text": "iSwitch behavior and its limits" },
+    { "type": "p", "text": "WAYNE markets the pump with iSwitch technology, a sensor that starts and stops the motor without a mechanical float arm. The advantage is that there is less to snag on a wrinkled cover. The disadvantage is the same as any automatic pump: it stops while an inch or so of water remains above the intake, so it will not leave a pool dry, and it can cycle on and off in light drizzle. Cycling matters because short starts are harder on a small motor than steady running." },
+    { "type": "callout", "variant": "tip", "title": "Use a bypass for deliberate drains", "text": "If your pump has a manual mode or a way to defeat the auto sensor, use it only while you watch the waterline. For a 6,000-gallon partial drain, you finish in about two hours, which is short enough to stand and watch." },
+    { "type": "h2", "text": "Discharge hose sizing" },
+    { "type": "p", "text": "The 1-1/4-inch outlet is the reason this pump holds its flow. If you push it through a 3/4-inch garden hose adapter you are throttling a 50 GPM pump down to roughly the capacity of a garden hose, which is usually 15 to 20 GPM over 50 feet. For full speed, use a 1-1/2-inch lay-flat line. Friction loss in 50 feet of 1.5-inch hose at 40 GPM is only around 7 feet of head, which a 1/4 HP motor can overcome on level ground." },
+    { "type": "h2", "text": "Operating cost and the real bill" },
+    { "type": "p", "text": "A 1/4 HP pump draws roughly 0.4 kW. Two hours is 0.8 kWh, or $0.14 at $0.17 per kWh, so running the pump is effectively free. The refill is where your money goes. A 6,000-gallon refill at an illustrative $5.50 per 1,000 gallons costs $33. Because many utilities bill by the CCF of 748 gallons, 6,000 gallons is 8.02 CCF; at $4.11 per CCF that is also about $33." },
+    { "type": "table", "caption": "Refill of 6,000 gallons after a partial drain", "headers": ["Method", "Flow", "Hours", "Cost basis"], "rows": [
+      ["5/8-inch hose", "8.5 GPM", "11.8", "$33 municipal"],
+      ["3/4-inch contractor hose", "14.5 GPM", "6.9", "$33 municipal"],
+      ["Two hoses", "20.0 GPM", "5.0", "$33 municipal"],
+      ["6,500-gallon water truck", "unload in 45 min", "under 1", "$295 low, $385 average, $525 high"]
+    ] },
+    { "type": "h2", "text": "Treating the refill water" },
+    { "type": "p", "text": "Fresh water brings its own chemistry. If your municipal supply uses chloramine, expect combined chlorine to show up in a FAS-DPD test within a day. If you are on a well, iron and copper can stain. All three companion filters here use a 3/4-inch GHT thread: the carbon plus KDF unit rated for 40,000 gallons, the metal-binding resin rated for 20,000 gallons, and the dual KDF-55 and catalytic carbon unit rated for 45,000 gallons." },
+    { "type": "steps", "items": [
+      { "name": "Set the pump in the lowest point", "text": "On a cover, place it at the center sag. In the pool, rest it on a paver, not directly on plaster." },
+      { "name": "Attach a full-size discharge hose", "text": "Use a 1-1/4 or 1-1/2 inch line and keep the outlet below the pump level when possible." },
+      { "name": "Check discharge rules", "text": "Do not send chlorinated water to a storm drain unless your city allows it." },
+      { "name": "Stop at your mark", "text": "Mark the tile before you start and cut power manually." },
+      { "name": "Refill with a filter in line", "text": "Place the inline filter on the spigot side so the hose end is clear." }
+    ] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "ul", "items": [
+      "Best for storm-prone areas where a cover can collect more than 2 inches in a day.",
+      "Fast enough to finish a 30% drain during the afternoon, which means one refill overnight.",
+      "Overkill for a tiny above-ground pool where a 1,200 GPH unit is sufficient.",
+      "Pair with a 1.5-inch lay-flat hose if you drain to a street or swale beyond 25 feet."
+    ] },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare the hours and dollars of refilling your drained gallons by hose or by truck." }
+  ],
+  "faqs": [
+    { "q": "How fast can the WAPC250 lower a pool by one inch?", "a": "A 16 x 32 foot pool holds about 319 gallons per inch. At 50 GPM that is about 6.4 minutes. With a long discharge hose and 30 GPM working flow it is about 10.6 minutes." },
+    { "q": "Does the pump work with a standard garden hose?", "a": "Yes, through the 3/4-inch adapter, but you will lose most of the speed advantage. A 5/8-inch hose delivers only 8.5 GPM at 45 PSI on the supply side, and a pump discharging through one is typically limited to 15 to 20 GPM." },
+    { "q": "How much does it cost to refill after draining 6,000 gallons?", "a": "About $33 at an illustrative $5.50 per 1,000 gallons, or 8.02 CCF at $4.11 per CCF. A 6,500-gallon water truck at the $385 average load price costs about $355 prorated." },
+    { "q": "Will it run dry safely?", "a": "Automatic cover pumps are designed to shut off at a minimum water level, but running one dry or cycling it constantly shortens motor life. Use manual control for deliberate drains and stay present." }
+  ],
+  "amazonProductIds": ["wayne-wapc250-cover-pump", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91250-utility-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91330-heavy-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-pump-review-for-pool-owners/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

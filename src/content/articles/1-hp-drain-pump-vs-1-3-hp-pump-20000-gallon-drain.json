@@ -1,0 +1,59 @@
+{
+  "slug": "1-hp-drain-pump-vs-1-3-hp-pump-20000-gallon-drain",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/1-hp-drain-pump-vs-1-3-hp-pump-20000-gallon-drain/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "1 hp vs 1/3 hp submersible pump pool drain time",
+  "title": "1 HP (3,700 GPH) vs. 1/3 HP Pump: Hours to Drain 20,000 Gallons",
+  "seoTitle": "1 HP vs 1/3 HP Pool Drain Pump: Hours to Drain 20,000 Gallons",
+  "metaDescription": "1 HP (61 GPM) vs 1/3 HP (40 GPM) submersible pump: hours to drain 20,000 gallons, kWh cost, and refill math. Run your pool in our calculator.",
+  "excerpt": "A 1 HP, 3,700 GPH pump and a 1/3 HP, 2,400 GPH pump differ by more than horsepower when you drain 20,000 gallons. You will see the hours, power cost, and hose requirements that decide which one belongs in your garage.",
+  "quickAnswer": "At rated flow, the 1 HP SumpMarine (3,700 GPH, about 61.7 GPM) drains 20,000 gallons in 5.4 hours, and the 1/3 HP Superior 91330 (2,400 GPH, about 40 GPM) takes 8.3 hours. With realistic lift and hose loss at 70 percent of rated flow, expect about 7.7 hours versus 11.9 hours.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide shot of a large 20,000-gallon backyard inground pool with a stone patio, a heavy-duty submersible pump on a rope in the water and a thick white discharge hose snaking across the lawn to a driveway, golden morning light, no text, no logos, no watermarks",
+    "alt": "Large backyard pool being drained by a heavy-duty submersible pump with a thick discharge hose crossing the lawn"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The 20,000-gallon baseline" },
+    { "type": "p", "text": "A 20,000-gallon pool is typical of a 16x36 rectangular inground at about 4.6 feet average depth (16 x 36 x 4.6 x 7.48 = 19,820 gallons). Draining it completely, for plaster repair or a liner replacement, is an all-day project. The pump size decides whether you finish by mid-afternoon or are still running the next morning." },
+    { "type": "p", "text": "The two pumps compared here are the 1 HP SumpMarine, rated 3,700 GPH (about 61.7 GPM) with a 1-1/2-inch discharge plus GHT adapter, and the 1/3 HP Superior 91330, rated 2,400 GPH (about 40 GPM) with a 1-1/4-inch NPT outlet and a 3/4-inch GHT adapter." },
+    { "type": "callout", "variant": "benchmark", "title": "The ratio that matters", "text": "3,700 / 2,400 = 1.54. The 1 HP pump moves 54 percent more water at rated flow, but it draws about three times the electrical power. Flow rises with horsepower much more slowly than the electric bill." },
+    { "type": "h2", "text": "Drain-time table" },
+    { "type": "p", "text": "Rated flow is a zero-lift number. With 8 feet of lift and 50 feet of hose, 70 percent is a defensible estimate for the 1/3 HP unit. A 1 HP pump has more head, so 75 percent is fair if you use a 1-1/2-inch hose. Using 70 percent for both makes the comparison conservative." },
+    { "type": "table", "caption": "Hours to drain 20,000 gallons", "headers": ["Pump", "Rated GPM", "Hours at rated", "Real GPM", "Hours at real"], "rows": [["1 HP SumpMarine, 3,700 GPH", "61.7", "5.4", "43.2", "7.7"], ["1/3 HP Superior 91330, 2,400 GPH", "40.0", "8.3", "28.0", "11.9"], ["Difference", "+21.7", "-2.9", "+15.2", "-4.2"]] },
+    { "type": "p", "text": "The 1 HP pump saves about 4.2 hours on the real-world drain. That is a significant number if you are working in daylight, and it can be the difference between a one-day and a two-day drain." },
+    { "type": "h2", "text": "What the power really costs" },
+    { "type": "p", "text": "A 1 HP submersible typically draws about 1.2 to 1.5 kW running, depending on voltage and load. At 1.3 kW for 7.7 hours, it consumes 10.0 kWh, or about $1.70 at $0.17 per kWh. The 1/3 HP unit at 0.65 kW for 11.9 hours consumes 7.7 kWh, or about $1.31. So the larger pump costs about $0.39 more to run, while finishing 4.2 hours sooner." },
+    { "type": "p", "text": "Wiring matters too. A 1 HP pump on a 120-volt circuit pulls about 12 to 14 amps, which can trip a shared 15-amp circuit when something else is plugged in. Use a dedicated GFCI-protected 20-amp circuit and a heavy-gauge extension cord, 12 AWG or better for runs over 50 feet." },
+    { "type": "h2", "text": "The hose decides whether the pump performs" },
+    { "type": "p", "text": "At 43 GPM, a 3/4-inch garden hose is too small. Water velocity in a 3/4-inch ID hose at 43 GPM is about 31 feet per second, and friction loss over 50 feet is enormous. A 1-1/2-inch ID hose at the same flow runs about 8 feet per second, which is comfortable. If you pair the 1 HP pump with a garden hose, you can lose half the advantage." },
+    { "type": "table", "caption": "Discharge hose velocity at 43 GPM (approximate)", "headers": ["Hose ID", "Velocity (ft/s)", "Verdict"], "rows": [["3/4 inch", "31", "Too restrictive, expect big flow loss"], ["1 inch", "17.6", "Marginal for 50 feet"], ["1-1/4 inch", "11.2", "Acceptable on short runs"], ["1-1/2 inch", "7.8", "Recommended"]] },
+    { "type": "h2", "text": "Refill economics after a 20,000-gallon drain" },
+    { "type": "p", "text": "20,000 gallons is 26.74 CCF at 748 gallons per CCF. At $5.00 per 1,000 gallons, the refill is $100; at $9.00 with sewer, $180. A 5/8-inch hose at 8.5 GPM takes 39.2 hours. A 3/4-inch hose at 14.5 GPM takes 23.0 hours, and two spigots at 20 GPM take 16.7 hours. A water truck needs just over three 6,500-gallon loads, so figure four deliveries at $385 for about $1,540, or three at $1,155 if you top off by hose." },
+    { "type": "p", "text": "The point is that a pump saving four hours adds up to a small share of the overall project timeline. If you refill by hose, the pump difference gets lost in the 23 to 39 hours of refill time. If you hire a water truck, the pump choice matters more because the entire project fits inside a weekend." },
+    { "type": "callout", "variant": "warning", "title": "Empty-pool safety", "text": "Do not drain a 20,000-gallon pool below the shallow end without confirming groundwater conditions. Hydrostatic pressure on an empty shell can pop a fiberglass or vinyl pool out of the ground. Also confirm where 20,000 gallons will go, because that volume can flood a neighbor's yard or exceed what a storm drain permits." },
+    { "type": "h2", "text": "Which pump to buy" },
+    { "type": "ul", "items": ["Buy the 1 HP SumpMarine if you drain pools of 20,000 gallons or more more than once, or want to finish in a single day.", "Buy the 1/3 HP Superior 91330 for a one-off drain, partial water changes, or if your circuit is limited to 15 amps.", "Neither pump replaces a wet-dry vacuum for the last inch; both leave water around the intake.", "A 1 HP pump is also worth owning if you have a flood-prone basement."] },
+    { "type": "p", "text": "If you plan to refill a drained pool from a well, filter the water. The Pleatco PureStart 3/4-inch GHT filter (carbon plus KDF, rated up to 40,000 gallons) fits a 20,000-gallon refill in its rating with margin, while the CuLator metal-binding resin filter, rated up to 20,000 gallons, would be right at its limit, so plan to swap the cartridge or use the Pleatco." },
+    { "type": "steps", "items": [{ "name": "Compute volume", "text": "Multiply length x width x average depth x 7.48 for rectangular pools." }, { "name": "Check your circuit", "text": "Confirm a dedicated GFCI circuit of at least 15 amps for the 1/3 HP pump and 20 amps for the 1 HP pump." }, { "name": "Pick the hose", "text": "Use a 1-1/2-inch lay-flat or corrugated discharge hose for the 1 HP pump." }, { "name": "Time the refill", "text": "Divide gallons by hose GPM and by 60 to schedule the refill and decide if a truck is faster." }] },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to enter your pool dimensions and compare the cost and hours of a hose refill versus a truck delivery after your drain." }
+  ],
+  "faqs": [
+    { "q": "How long does a 1 HP pump take to drain 20,000 gallons?", "a": "At rated flow of about 61.7 GPM, 5.4 hours. With realistic lift and hose losses at about 43 GPM, around 7.7 hours. Use a 1-1/2-inch discharge hose to avoid losing much of that flow." },
+    { "q": "Is the 1/3 HP pump enough for a 20,000-gallon pool?", "a": "Yes, it will finish, but expect about 11.9 hours at 28 GPM real flow. For a one-time drain it is a reasonable, lower-cost choice as long as you can supervise it through the day." },
+    { "q": "How much does it cost to refill 20,000 gallons?", "a": "At $5.00 per 1,000 gallons it is about $100, and at $9.00 including sewer it is about $180. 20,000 gallons is 26.74 CCF. A 6,500-gallon truck at $385 per load costs about $1,155 for three loads." },
+    { "q": "Can I run a 1 HP pump on a regular household outlet?", "a": "Many 1 HP submersibles are 115-volt and pull 12 to 14 amps, which is acceptable on a dedicated 15-amp or 20-amp GFCI circuit but can trip a shared circuit. Check the nameplate amps and use a 12 AWG extension cord for long runs." }
+  ],
+  "amazonProductIds": ["sumpmarine-1hp-pool-drain-pump", "superior-pump-91330-heavy", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/camco-tastepure-vs-clear2o-inline-hose-filter/",
+    "/hose-pre-filters-hoses-and-draining-pumps/continental-rubber-hose-vs-zero-g-pro-3-4/",
+    "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-vs-aquastrong-cover-pump/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

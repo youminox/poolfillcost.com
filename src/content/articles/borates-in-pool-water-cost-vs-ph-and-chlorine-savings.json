@@ -1,0 +1,191 @@
+{
+  "slug": "borates-in-pool-water-cost-vs-ph-and-chlorine-savings",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/borates-in-pool-water-cost-vs-ph-and-chlorine-savings/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "adding borates to pool cost vs ph acid savings",
+  "title": "Adding 50 ppm Borates: Upfront Cost vs. Season-Long pH Stability",
+  "seoTitle": "50 ppm Borates in Pool Water: Cost vs. pH & Chlorine Savings",
+  "metaDescription": "50 ppm borates cost $48–$110 for a 15,000-gal pool (11.2 oz/gal math) and cut muriatic acid use by 30%–50%. Compare payback in our Maintenance Estimator.",
+  "excerpt": "Dosing a 15,000-gallon pool to 50 ppm borates costs $48 to $110 upfront depending on whether you use boric acid or borax plus muriatic acid. Learn the exact chemical math, splash-out replacement costs, and when pH-buffering payback actually beats standard acid dosing.",
+  "quickAnswer": "Reaching 50 ppm borates in a 15,000-gallon US residential pool requires 31.5 lbs of granular boric acid (roughly $85–$110) or 45 lbs of 20 Mule Team Borax paired with 2.9 gallons of 31.45% muriatic acid ($48–$72). In high-aeration pools with waterfalls, spillovers, or saltwater chlorine generators, borates typically trim seasonal muriatic acid consumption by 30% to 50%, saving $28 to $55 per 5-month swim season and reducing chlorine demand by 10% to 15%.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a US residential backyard inground swimming pool deck in bright morning sunlight with a Taylor drop-count water test kit comparator block, a clean glass beaker, and crystal clear turquoise pool water rippling gently behind it, shallow depth of field, zero text or logos",
+    "alt": "Taylor water test kit comparator block on a sunlit backyard pool deck beside clear turquoise pool water"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Borate pH Buffering Works in Residential Pool Water"
+    },
+    {
+      "type": "p",
+      "text": "Most pool owners rely exclusively on carbonate alkalinity (Total Alkalinity, or TA, typically 60 to 90 ppm) to resist pH swings. The problem is that carbonate alkalinity only buffers well against pH drops—it actually accelerates pH rise whenever water is aerated by saltwater chlorine generator (SWCG) hydrogen bubbles, deck jets, or raised spa spillovers, because carbon dioxide outgasses faster at higher TA. Borates (orthoboric acid and borate ions) act as a secondary pH buffer that specifically resists upward pH drift between 7.5 and 8.2 without adding carbonate alkalinity."
+    },
+    {
+      "type": "p",
+      "text": "At a target concentration of 50 ppm, borates also act as a mild algaestat by disrupting algae cell wall metabolism, which takes pressure off your free chlorine residual during peak July and August UV loads. For a typical 15,000-gallon US inground pool (roughly 16x32 ft with a 4-foot average depth, calculated at 7.48052 gallons per cubic foot), maintaining 50 ppm borates does not eliminate muriatic acid altogether, but it stretches acid dosing intervals from every 3 days to every 10 to 14 days."
+    },
+    {
+      "type": "h2",
+      "text": "Upfront Chemical Cost Math: Boric Acid vs. Borax + Muriatic Acid"
+    },
+    {
+      "type": "p",
+      "text": "Pool owners have two main chemical routes to reach 50 ppm borates: granular boric acid (a one-step, nearly pH-neutral product) or grocery-store sodium tetraborate decahydrate (20 Mule Team Borax) neutralized with 31.45% muriatic acid. While boric acid costs more per pound, it requires zero acid balancing and dissolves cleanly without spiking pH to 9.0+."
+    },
+    {
+      "type": "table",
+      "caption": "50 ppm Borate Startup Cost by Pool Volume (Boric Acid vs. Borax + Acid)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Boric Acid Needed (lbs)",
+        "Boric Acid Cost ($2.90/lb)",
+        "Borax Needed (lbs)",
+        "31.45% Muriatic Acid (gal)",
+        "Borax + Acid Total Cost"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "21.0 lbs",
+          "$61",
+          "30.0 lbs",
+          "1.95 gal",
+          "$40"
+        ],
+        [
+          "15,000 gal",
+          "31.5 lbs",
+          "$91",
+          "45.0 lbs",
+          "2.90 gal",
+          "$60"
+        ],
+        [
+          "20,000 gal",
+          "42.0 lbs",
+          "$122",
+          "60.0 lbs",
+          "3.90 gal",
+          "$80"
+        ],
+        [
+          "25,000 gal",
+          "52.5 lbs",
+          "$152",
+          "75.0 lbs",
+          "4.85 gal",
+          "$100"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the spread: on a 15,000-gallon pool, the Borax-plus-acid route saves roughly $31 upfront, but it requires adding 11 standard 4-lb boxes of Borax alongside nearly 3 gallons of fuming 31.45% muriatic acid in alternating batches to prevent calcium clouding. Granular boric acid at 2.1 lbs per 1,000 gallons dissolves in one session with the pump running and shifts pH down by less than 0.2 units."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Pet & Dilution Compliance Check",
+      "text": "Keep borate levels strictly at or below 50 ppm if dogs regularly drink from the pool, and never drain high-borate water onto sensitive ornamental plants or vegetable gardens. Because borates do not evaporate, only splash-out, backwashing, and rain dilution lower your concentration."
+    },
+    {
+      "type": "h2",
+      "text": "Season-Long Acid, Chlorine, and Water Dilution Savings"
+    },
+    {
+      "type": "p",
+      "text": "Does a $60 to $91 borate startup actually pay for itself in a single 5-month US swim season? The math depends heavily on your sanitizer system and aeration rate. A standard liquid-chlorine or cal-hypo pool with calm water and low TA (60–70 ppm) might only burn 4 gallons of muriatic acid per season ($36 at $9/gal). Cutting that by 35% saves just $12.60 in acid—meaning borates take two to three seasons to break even on chemical spend alone."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a 15,000-gallon saltwater pool with a raised spa spillover often consumes 10 to 14 gallons of muriatic acid per season ($90 to $126) because SWCG cells continuously generate hydroxide ions and outgas CO2. In that scenario, a 40% acid reduction saves $36 to $50 per season, while a 12% drop in daily chlorine demand extends salt cell life and trims runtime. Even better, stable pH keeps your Langelier Saturation Index (LSI) balanced, preventing calcium scaling on the salt cell plates that otherwise forces acid-washing."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "High-payback pools: Saltwater chlorine generator pools, pools with waterfalls/bubblers, and Sunbelt year-round pools (AZ, FL, TX, CA) where acid demand exceeds 10 gallons per year.",
+        "Low-payback pools: Trichlor-tab pools (where tabs are already acidic at pH 2.8) or shaded northern pools with 3-month seasons and frequent rain overflow.",
+        "Splash-out & backwash loss: Every 1,000 gallons of municipal refill water added to a 15,000-gallon pool dilutes borates by 6.7%, costing $4 to $6 in make-up boric acid.",
+        "Evaporation vs. dilution: Pure evaporation leaves borates behind in the basin; only physical water loss (backwash, splash-out, or partial drain for CYA control) removes them."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Borates From Evaporation and Splash-Out Dilution"
+    },
+    {
+      "type": "p",
+      "text": "Because municipal water in many US metros runs $5 to $11 per 1,000 gallons (or $3.75 to $8.25 per CCF at 748.052 gallons per CCF), losing water to backwashing or uncontrolled overflow wastes both your utility budget and your borate buffer. Using a 12-mil thermal solar cover like the Sun2Solar 16x32 ft Rectangular Solar Pool Cover cuts daily evaporation by roughly 78%, keeping water temperature higher and minimizing make-up fills. When you do need to track exact refill volume—especially if your utility offers a pool-fill sewer credit—threading a RESTMO Brass Water Flow Meter onto a 3/4\" GHT spigot logs every gallon accurately."
+    },
+    {
+      "type": "p",
+      "text": "Before dosing borates, verify your baseline Total Alkalinity, pH, Calcium Hardness, and Cyanuric Acid with a drop-count kit such as the Taylor K-2006C FAS-DPD Pool Water Test Kit. Dropping TA to 60–70 ppm before adding borates is essential: if you add borates while TA is at 120 ppm, your pH will still climb rapidly and lock at a higher ceiling, making it harder to pull back down with acid."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 50 ppm Borate Startup Without Clouding"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dial in Total Alkalinity first",
+          "text": "Use your Taylor K-2006C kit to bring TA down to 60–70 ppm and pH to 7.2–7.4 before introducing any borate product."
+        },
+        {
+          "name": "Calculate exact basin gallons",
+          "text": "Multiply length x width x average depth x 7.48052 for rectangular pools (or 5.87519 for round pools) so you do not overshoot 50 ppm."
+        },
+        {
+          "name": "Broadcast boric acid slowly",
+          "text": "With the pump running on high and main drains open, broadcast 2.1 lbs of granular boric acid per 1,000 gallons across the deep end and brush until dissolved."
+        },
+        {
+          "name": "Verify pH after 24 hours",
+          "text": "Retest pH and free chlorine after one full turnover; if you used Borax instead of boric acid, split the neutralizing muriatic acid into 3 spaced additions."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to see how 50 ppm borates change your annual chemical and refill spend? Run your exact pool gallons, local utility rate, and sanitizer type in our Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do borates evaporate out of a swimming pool in hot weather?",
+      "a": "No. Borates are dissolved mineral ions that stay behind when pure water evaporates into the air, just like calcium hardness, salt, and cyanuric acid. You only lose borates when water physically leaves the pool via backwashing, heavy splash-out, leaks, or winterizing drain-downs."
+    },
+    {
+      "q": "How many gallons of water does it take to dilute borates from 50 ppm to 35 ppm?",
+      "a": "Lowering borates by 30% (from 50 ppm down to 35 ppm) requires draining and refilling 30% of the pool volume. In a 15,000-gallon pool, that is 4,500 gallons—roughly 6.0 CCF (at 748.052 gallons per CCF) and about 5.2 hours of fill time through a standard 3/4\" high-flow hose at 14.5 GPM."
+    },
+    {
+      "q": "Can I add borates to a pool with a high Cyanuric Acid (CYA) level?",
+      "a": "You can, but it is a waste of money if your CYA is already above 80 ppm and you plan to do a partial drain-and-refill soon. Always complete any high-CYA dilution using a submersible pump and fresh fill water first, then dose borates into the balanced water."
+    },
+    {
+      "q": "Should I use boric acid or 20 Mule Team Borax to reach 50 ppm?",
+      "a": "Boric acid costs about $25 to $35 more on a 15,000-gallon pool ($91 vs. $60), but it is far safer and faster because it barely moves pH. Borax spikes pH sharply and requires handling nearly 3 gallons of 31.45% muriatic acid at the same time to avoid calcium carbonate clouding."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "sun2solar-12mil-rect-16x32",
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/enzyme-and-phosphate-remover-budgets-needed-or-optional/",
+    "/seasonal-pool-maintenance-costs/converting-from-baquacil-biguanide-to-chlorine-cost/",
+    "/seasonal-pool-maintenance-costs/hidden-cost-of-free-pool-store-water-testing-upsells/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

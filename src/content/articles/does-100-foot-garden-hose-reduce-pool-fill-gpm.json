@@ -1,0 +1,156 @@
+{
+  "slug": "does-100-foot-garden-hose-reduce-pool-fill-gpm",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/does-100-foot-garden-hose-reduce-pool-fill-gpm/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "100 foot hose pressure drop gpm pool fill",
+  "title": "Does a 100-Foot Garden Hose Slow Down Your Pool Fill? (Friction Loss Math)",
+  "seoTitle": "100-Foot Garden Hose GPM Loss: Pool Fill Time & Pressure Math",
+  "metaDescription": "See how a 100-ft garden hose cuts flow to ~5.5 GPM and adds 15+ hours to a 15,000-gal pool fill. Compare 50-ft vs 100-ft runs and calculate fill time.",
+  "excerpt": "Understand exactly how much a 100-foot garden hose reduces your pool fill GPM through pipe friction loss. Compare 50-foot and 100-foot hose lengths across 5/8-inch and 3/4-inch diameters so you can cut hours off your next refill.",
+  "quickAnswer": "Yes—doubling a standard 5/8-inch garden hose from 50 feet to 100 feet doubles internal wall friction, typically dropping flow from 8.5 GPM (510 GPH) down to roughly 5.5–6.2 GPM (330–372 GPH) at 45 PSI. On a 15,000-gallon pool, that friction loss stretches a 29.4-hour fill to 40.3–45.5 hours, adding 11 to 16 extra hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view of a long 100-foot garden hose stretched across a green suburban lawn toward an inground swimming pool with clear turquoise water, late afternoon golden sunlight, long shadows on the grass, crisp focus, zero text or logos",
+    "alt": "100-foot garden hose stretched across a backyard lawn toward an inground swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Hose Length Cuts GPM: Friction Loss Explained"
+    },
+    {
+      "type": "p",
+      "text": "Water moving through a flexible garden hose rubs against the interior rubber or polymer wall, converting pressure (PSI) into heat and turbulence. According to the Hazen-Williams hydraulic formula, friction loss scales linearly with hose length: a 100-foot hose creates twice the pressure drop of a 50-foot hose at the same flow rate, and a 150-foot run creates three times the drop."
+    },
+    {
+      "type": "p",
+      "text": "Because your house spigot only has a fixed starting pressure—typically 45 to 60 PSI on a municipal PRV or 40 to 60 PSI on a well tank—the system automatically settles at a lower GPM where total friction loss matches available pressure. In a 5/8-inch hose at 10 GPM, friction loss runs roughly 14 to 16 PSI per 100 feet; add a couple of tight coils, a brass coupling between two 50-foot hoses, and an inline filter, and you lose nearly half your starting pressure before water ever reaches the pool."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Uncoil Every Foot of Extra Hose",
+      "text": "Leaving 30 feet of a 100-foot hose coiled beside the spigot does not reduce friction—water still travels all 100 feet, and tight loops add bend losses. If your pool is 40 feet from the faucet, use a single 50-foot hose instead of a 100-foot hose."
+    },
+    {
+      "type": "h2",
+      "text": "50-Foot vs. 100-Foot Pool Fill Time Comparison"
+    },
+    {
+      "type": "p",
+      "text": "The table below shows how hose length and diameter interact at a typical 45–50 PSI residential spigot. Notice that stepping up to a 3/4-inch ID hose at 100 feet (such as two 50-foot Flexzilla 3/4-inch hoses coupled together) recovers most of the lost speed."
+    },
+    {
+      "type": "table",
+      "caption": "Impact of Hose Length & Diameter on Pool Fill Hours (45–50 PSI Spigot)",
+      "headers": [
+        "Hose Setup",
+        "Typical Flow (GPM)",
+        "Hourly Output (GPH)",
+        "10,000 Gal Fill",
+        "15,000 Gal Fill",
+        "20,000 Gal Fill"
+      ],
+      "rows": [
+        ["50 ft x 5/8\" Standard Hose", "8.5 GPM", "510 GPH", "19.6 hrs", "29.4 hrs", "39.2 hrs"],
+        ["100 ft x 5/8\" Hose (or 1/2\" x 50 ft)", "5.5 GPM", "330 GPH", "30.3 hrs", "45.5 hrs", "60.6 hrs"],
+        ["150 ft x 5/8\" Hose", "4.3 GPM", "258 GPH", "38.8 hrs", "58.1 hrs", "77.5 hrs"],
+        ["50 ft x 3/4\" Contractor Hose", "14.5 GPM", "870 GPH", "11.5 hrs", "17.2 hrs", "23.0 hrs"],
+        ["100 ft x 3/4\" Contractor Hose", "11.5 GPM", "690 GPH", "14.5 hrs", "21.7 hrs", "29.0 hrs"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Pressure Killers on Long 100-Foot Runs"
+    },
+    {
+      "type": "p",
+      "text": "Length is rarely acting alone. When homeowners string hoses across a backyard to reach a deep end, several small restrictions stack up and push real-world flow even lower than 5.5 GPM:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Coupling two hoses with narrow quick-connects: Many brass or plastic quick-connect fittings have a 3/8-inch internal bore, acting like a pinhole orifice in the middle of a 100-foot run.",
+        "Uphill elevation gain: Every 2.31 feet of vertical rise from a lower-level basement spigot up to an elevated pool deck costs 1.0 PSI of static head pressure.",
+        "Partial kinks in hot sun: Soft PVC 5/8-inch hoses soften in 90°F sunlight and flatten slightly around deck corners, adding significant localized drag.",
+        "Inline pre-filters and flow meters: Adding a Pleatco PureStart pre-filter and a RESTMO brass water flow meter trims roughly 0.5 to 1.0 GPM, though both are worth keeping for iron removal and sewer-credit documentation."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Ways to Recover Lost GPM Without Moving Your Spigot"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Switch to the shortest 3/4-inch ID hose that reaches",
+          "text": "Measure the straight-line path from your nearest spigot to the pool coping. If 50 feet reaches, a single 50-ft 3/4-inch Flexzilla hose eliminates 50 feet of unnecessary friction and jumps flow back toward 14.5 GPM."
+        },
+        {
+          "name": "2. Use a closer spigot—even if it is in the front or garage",
+          "text": "A 50-foot hose from a garage or side-yard sillcock often outperforms a 100-foot hose from the back patio, and garage spigots frequently tie in closer to the 3/4-inch main water line."
+        },
+        {
+          "name": "3. Remove quick-connects and spray nozzles",
+          "text": "Thread the hose directly onto the spigot (or directly onto your RESTMO flow meter and Orbit B-hyve XD timer) and drop the bare open coupling into the pool."
+        },
+        {
+          "name": "4. Split the run from two spigots instead of one 100-ft line",
+          "text": "If your pool sits far from the house, running one 50-ft hose from the east spigot and a second hose from the west spigot can push combined flow toward 18 to 20 GPM."
+        },
+        {
+          "name": "5. Verify with a 5-gallon bucket test at the pool end",
+          "text": "Always run your 5-gallon bucket test at the pool end of the 100-foot hose—not at the spigot—so you measure true delivered GPM after all friction losses."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a 100-Foot Hose Means You Should Call a Water Truck"
+    },
+    {
+      "type": "p",
+      "text": "At 5.5 GPM (330 GPH), filling a 20,000-gallon pool takes 60.6 continuous hours—more than two and a half days straight. Beyond the inconvenience, an ultra-slow fill leaves fresh plaster exposed to uneven drying or forces pool owners to leave hoses running unattended for multiple nights. Ordering two 6,500-gallon bulk water truckloads ($295 to $525 per load, $385 average, 45 minutes per unload) puts 13,000 gallons in the pool in 90 minutes, leaving just 7,000 gallons (21.2 hours) for your 100-foot hose."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your measured GPM and pool size into the Seasonal Pool Maintenance Cost Calculator or compare 100-foot hose fill hours against bulk water delivery in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much GPM do I lose going from a 50-foot to a 100-foot 5/8-inch hose?",
+      "a": "At a typical 45–50 PSI residential spigot, going from 50 feet to 100 feet of 5/8-inch hose usually drops flow from around 8.5 GPM to 5.5–6.2 GPM—roughly a 27% to 35% speed loss."
+    },
+    {
+      "q": "Is one 100-foot hose better than two 50-foot hoses screwed together?",
+      "a": "A single continuous 100-foot hose has slightly less friction than two 50-foot hoses joined by a middle coupling, because the middle brass coupler narrows the internal bore slightly. However, the difference is usually less than 0.3 GPM unless you use a restrictive quick-connect."
+    },
+    {
+      "q": "Does a 100-foot 3/4-inch hose still beat a 50-foot 5/8-inch hose?",
+      "a": "Yes. A 100-foot 3/4-inch ID hose typically delivers 11.0 to 12.0 GPM on a strong municipal spigot, still beating a 50-foot 5/8-inch hose (8.5 GPM) by 30% to 40%."
+    },
+    {
+      "q": "Will a longer 100-foot hose increase my water bill?",
+      "a": "No. Water utilities bill by total gallons or CCF (748.052 gallons) passing through your meter, not by fill time. A slower hose simply takes more hours to deliver the exact same billed volume."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/running-two-garden-hoses-at-once-to-fill-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-a-y-splitter-vs-two-separate-house-spigots/",
+    "/garden-hose-flow-rate-and-well-water-guides/5-8-vs-3-4-garden-hose-pool-fill-time-difference/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

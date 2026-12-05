@@ -1,0 +1,146 @@
+{
+  "slug": "how-many-gallons-lost-when-a-pool-hose-overflows",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-many-gallons-lost-when-a-pool-hose-overflows/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool hose left on overnight gallons wasted",
+  "title": "Forgot the Pool Hose Overnight? How Many Gallons Were Wasted & Recovery Steps",
+  "seoTitle": "Pool Hose Left On Overnight: Gallons Wasted, Bill Impact & Fix",
+  "metaDescription": "A pool hose left on overnight wastes 510 to 1,200 gallons per hour—up to 9,600 gallons total. Calculate your lost water bill and yard recovery steps.",
+  "excerpt": "Leaving a garden hose running in a full pool overnight wastes 510 to 1,200 gallons every hour after the water crests the coping. Here is how to calculate your exact gallon loss, estimate the utility bill spike, and protect your deck and pump equipment.",
+  "quickAnswer": "A pool hose left overflowing for 8 hours wastes roughly 4,080 gallons on a standard 5/8-inch hose (8.5 GPM), 6,960 gallons on a 3/4-inch high-flow hose (14.5 GPM), or 9,600 gallons on dual spigots (20 GPM). At average US municipal water-and-sewer rates of $6 to $12 per 1,000 gallons, that mistake adds $24 to $115 to your utility bill—plus potential yard erosion.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic morning view of a US residential swimming pool overflowing slightly over concrete coping onto wet lawn grass with a garden hose still lying in the water, bright early morning sunbeams, visible water puddle near patio edge, realistic home maintenance scene, zero text or logos",
+    "alt": "Residential US swimming pool overflowing onto wet grass after a garden hose was left running overnight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Gallons Wasted Per Hour When a Pool Hose Overflows"
+    },
+    {
+      "type": "p",
+      "text": "Once your pool reaches the top of the coping, 100% of incoming hose water spills into your yard. To estimate how many gallons you actually lost, subtract the hours it took to reach the rim from the total hours the hose stayed on, then multiply the remaining overflow hours by your hose's hourly rate."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Gallons Wasted & Utility Bill Impact by Overflow Duration",
+      "headers": [
+        "Hose Type & Flow Rate",
+        "Gallons Lost (2 Hrs Over)",
+        "Gallons Lost (5 Hrs Over)",
+        "Gallons Lost (8 Hrs Over)",
+        "8-Hr Cost ($9 / 1,000 Gal)"
+      ],
+      "rows": [
+        ["Light 1/2\" or 100 ft Hose (5.5 GPM)", "660 gal", "1,650 gal", "2,640 gal", "$23.76"],
+        ["Standard 5/8\" Hose (8.5 GPM)", "1,020 gal", "2,550 gal", "4,080 gal", "$36.72"],
+        ["3/4\" Contractor Hose (14.5 GPM)", "1,740 gal", "4,350 gal", "6,960 gal", "$62.64"],
+        ["Dual Spigots (20.0 GPM)", "2,400 gal", "6,000 gal", "9,600 gal", "$86.40"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Keep in mind that nighttime municipal water pressure often rises by 10 to 20 PSI between midnight and 5:00 AM when neighborhood irrigation and household demand pause. If your 5/8-inch hose normally runs at 8.5 GPM during the day, it may have flowed closer to 9.5 or 10 GPM overnight."
+    },
+    {
+      "type": "h2",
+      "text": "How Much Will Your Water & Sewer Bill Spike?"
+    },
+    {
+      "type": "p",
+      "text": "Most US utilities bill in CCF (100 cubic feet = 748.052 gallons) or per 1,000 gallons. Losing 4,080 gallons equals 5.45 CCF, while losing 6,960 gallons equals 9.30 CCF. If your city has inclining-block water rates (where higher monthly usage jumps into Tier 3 or Tier 4 pricing) and bills sewer based on winter or current water consumption, an overnight overflow can easily add $40 to $115 to that single billing cycle."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check for a One-Time Leak or Pool-Fill Adjustment",
+      "text": "Many US water utilities offer a one-time annual sewer abatement or leak adjustment if you show that the extra water never entered the sanitary sewer system. Call your utility billing office within 30 days—having a photo of your meter reading or flow meter total helps."
+    },
+    {
+      "type": "h2",
+      "text": "Immediate 5-Step Recovery Checklist After an Overnight Overflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Shut off the spigot and inspect the equipment pad",
+          "text": "Turn off the hose bibb first, then check your pool pump motor, heater, and salt chlorine generator pad. If standing water reached the bottom of the pump motor housing, cut power at the breaker and let it dry completely before restarting."
+        },
+        {
+          "name": "Lower the pool back to mid-skimmer level",
+          "text": "Skimmers cannot skim surface debris when completely submerged. Use your multiport valve on Waste (or a submersible utility pump) to drop the water 2 to 3 inches to the center of the skimmer faceplate."
+        },
+        {
+          "name": "Route drain water away from your foundation and deck",
+          "text": "Your yard is already saturated. Discharge excess pool water to the street storm drain (if permitted locally) or a low downhill swale, never onto the patio edge."
+        },
+        {
+          "name": "Check for deck washout or liner float",
+          "text": "Walk the perimeter of your coping for undermined pavers or soft, spongy turf. If you have a vinyl liner pool and notice wrinkles on the floor, groundwater may have pushed up behind the liner—do not drain below mid-skimmer."
+        },
+        {
+          "name": "Rebalance diluted sanitizer and alkalinity",
+          "text": "Overflowing thousands of gallons flushes out chlorine, stabilizer (CYA), and salt. Test with a Taylor FAS-DPD kit and restore free chlorine before afternoon sun hits the water."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Pool Water Chemistry Crashes After an Overflow"
+    },
+    {
+      "type": "p",
+      "text": "Unlike evaporation—which leaves minerals, salt, and cyanuric acid behind—an overflow physically displaces balanced pool water out over the deck and replaces it with raw tap or well water. A 6,960-gallon overflow in a 15,000-gallon pool replaces roughly 46% of your pool's volume. Expect your cyanuric acid, calcium hardness, salt (in saltwater pools), and free chlorine to drop proportionally, requiring a partial re-startup dose of chemicals."
+    },
+    {
+      "type": "h2",
+      "text": "Preventing the Next Overnight Overflow for Good"
+    },
+    {
+      "type": "p",
+      "text": "Never rely on memory or a kitchen timer when topping off a pool. Thread an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub onto your exterior spigot so every fill has a hard automatic shutoff countdown. Pair it with a RESTMO Brass Water Flow Meter (3/4-inch GHT) to log exact gallons added, a Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose so fills finish faster during daylight hours, and a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter to block metals when topping off from well water."
+    },
+    {
+      "type": "cta",
+      "text": "Need to calculate the exact gallonage lost or the cost of your next planned top-off? Run your pool dimensions in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons does a garden hose waste in 10 hours if left on overnight?",
+      "a": "At 8.5 GPM (standard 5/8-inch hose), 10 hours wastes 5,100 gallons. At 14.5 GPM (3/4-inch contractor hose), 10 hours wastes 8,700 gallons."
+    },
+    {
+      "q": "Will a single overnight pool overflow ruin my septic system?",
+      "a": "Only if the pool sits directly uphill of your septic drain field. Dumping 4,000 to 9,000 gallons into a saturated leach field can temporarily overload it and cause sluggish household drains until the soil dries."
+    },
+    {
+      "q": "Do I need to re-shock my pool after an overnight hose overflow?",
+      "a": "Not always a full shock, but you must test free chlorine, pH, and cyanuric acid immediately. Replacing 30% to 50% of your pool water with fresh tap water dilutes sanitizer and stabilizer, leaving the pool vulnerable to algae."
+    },
+    {
+      "q": "Can I get a credit on my water bill if I forgot the hose overnight?",
+      "a": "Most municipal water utilities do not forgive the water supply charge for an unattended hose, though many will waive the corresponding sewer fee if you explain it was a pool overflow that did not enter the sanitary sewer."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/does-pre-filter-slow-down-garden-hose-flow-rate/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-often-to-flush-or-replace-hose-pre-filters/",
+    "/garden-hose-flow-rate-and-well-water-guides/overnight-pool-filling-safety-preventing-flooding/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

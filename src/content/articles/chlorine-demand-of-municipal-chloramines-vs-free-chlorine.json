@@ -1,0 +1,182 @@
+{
+  "slug": "chlorine-demand-of-municipal-chloramines-vs-free-chlorine",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/chlorine-demand-of-municipal-chloramines-vs-free-chlorine/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "city water chloramines vs pool startup chlorine",
+  "title": "City Chloramines in Fill Water: Extra Startup Shock Math",
+  "seoTitle": "City Chloramines vs. Free Chlorine: Pool Startup Shock Math",
+  "metaDescription": "Municipal chloramines at 2.5 ppm add extra breakpoint shock demand on a 15,000-gal fill. Calculate startup chlorine ounces and water costs with our tool.",
+  "excerpt": "Roughly one in five US municipal water utilities disinfects with monochloramine instead of free chlorine, introducing bound ammonia straight into a freshly filled pool. Overcoming that hidden ammonia load requires breakpoint chlorination math so your startup shock doesn't stall.",
+  "quickAnswer": "If your city water uses chloramines (typically 1.5 to 3.0 ppm total chlorine) instead of free chlorine, your fresh fill arrives with bound ammonia that triggers immediate chlorine demand. Breaking 2.5 ppm of monochloramine requires roughly 10 times that concentration in free chlorine (about 25 ppm total oxidant, or ~3.1 gallons of 10% liquid chlorine on a 15,000-gallon pool) before free chlorine can hold steady—making pre-filtration or accurate FAS-DPD testing essential on startup.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard poolside scene on a bright morning showing a Taylor-style FAS-DPD drop-count water test kit vial with clear water beside a 3/4-inch garden hose and inline carbon pre-filter resting on travertine pool coping, natural sunlight, zero text or logos",
+    "alt": "Pool water test kit beside a garden hose and inline carbon pre-filter on travertine coping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why US Cities Use Chloramines—And Why Pools Hate Them"
+    },
+    {
+      "type": "p",
+      "text": "More than 20% of US municipal water utilities—including major systems in Denver, Phoenix, Dallas, Austin, San Francisco, Philadelphia, and Washington, D.C.—disinfect tap water with monochloramine (NH2Cl), formed by mixing chlorine with ammonia. Utilities favor chloramines because they persist longer in sprawling pipe networks and produce fewer regulated trihalomethanes (THMs) than free chlorine."
+    },
+    {
+      "type": "p",
+      "text": "Inside a swimming pool, however, municipal chloramines behave like a double-edged sword. Standard DPD test strips or basic OTO yellow-drop kits measure \"Total Chlorine\" and fool new pool owners into thinking their fresh fill already has 2.5 ppm of sanitizer. In reality, that reading is Combined Chlorine (CC). Once sunlight and pool chemistry break the chlorine-ammonia bond, free ammonia is left behind—acting as a potent chlorine sponge and causing eye irritation and classic \"pool smell.\""
+    },
+    {
+      "type": "h2",
+      "text": "Breakpoint Chlorination Math for a 15,000-Gallon Fill"
+    },
+    {
+      "type": "p",
+      "text": "To oxidize combined chloramines completely into harmless nitrogen gas, you must push free chlorine past the breakpoint threshold: roughly 10 times the combined chlorine (or ammonia-nitrogen) concentration. Suppose your municipal Consumer Confidence Report (CCR) lists 2.5 ppm chloramines in your tap water:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Baseline Target Without Chloramines (Free-Chlorine City Water): Tap water arrives with ~1.0 ppm free chlorine and near-zero combined chlorine. Raising a 15,000-gallon pool to 3.0 ppm FC plus 30 ppm cyanuric acid (CYA) takes only ~39 fl oz of 10% liquid chlorine.",
+        "Chloramine City Water at 2.5 ppm CC: Reaching breakpoint requires ~25 ppm total free chlorine demand. On 15,000 gallons, 1 gallon (128 fl oz) of 10% sodium hypochlorite adds ~8.5 ppm FC—meaning you need roughly 2.9 to 3.1 gallons of 10% liquid chlorine just to burn off the fill water's ammonia before establishing a 3.0 ppm residual.",
+        "Startup Budget Impact: At $5.50 to $6.50 per gallon for fresh 10% liquid pool chlorine, heavy chloramine tap water adds roughly $15 to $20 to initial startup chemical costs (on top of the $145 baseline 15k-gallon startup kit) unless you strip chloramines at the hose."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "15,000-Gallon Pool Startup Chlorine Demand: Free-Chlorine vs. Chloramine Tap Water",
+      "headers": [
+        "Municipal Disinfectant Type",
+        "Typical Tap Residual",
+        "Combined Chlorine (CC)",
+        "10% Liquid Chlorine Needed (15k Gal)",
+        "Extra Startup Chemical Cost"
+      ],
+      "rows": [
+        [
+          "Private Well (Unchlorinated)",
+          "0.0 ppm",
+          "0.0 ppm",
+          "~56 fl oz (to reach 3.5 ppm FC)",
+          "$0 (Baseline)"
+        ],
+        [
+          "City Free Chlorine",
+          "1.0 ppm FC",
+          "0.0–0.2 ppm",
+          "~39 fl oz (top up to 3.5 ppm FC)",
+          "-$1 (Saves slightly)"
+        ],
+        [
+          "City Chloramines (Moderate)",
+          "1.5 ppm TC",
+          "1.5 ppm",
+          "~1.8 gal (15 ppm breakpoint + 3 ppm FC)",
+          "+$10–$12"
+        ],
+        [
+          "City Chloramines (Heavy)",
+          "2.5–3.0 ppm TC",
+          "2.5–3.0 ppm",
+          "~3.1–3.6 gal (25–30 ppm breakpoint)",
+          "+$17–$23"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Do Not Add Cyanuric Acid (CYA) Until Breakpoint Is Finished",
+      "text": "Stabilizer (CYA) slows down chlorine's oxidation speed. When filling with chloraminated city water, perform your initial breakpoint shock before adding CYA—and run the pump continuously with the cover off so nitrogen gas and oxidation byproducts off-gas cleanly."
+    },
+    {
+      "type": "h2",
+      "text": "Testing Tap Water Properly: Why FAS-DPD Beats Test Strips"
+    },
+    {
+      "type": "p",
+      "text": "Before dumping gallons of shock into a newly filled pool, verify whether your tap water actually contains chloramines. Test strips and OTO kits cannot separate Free Chlorine (FC) from Combined Chlorine (CC). Use a Taylor FAS-DPD drop-count test kit:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush and Sample the Tap",
+          "text": "Run your outdoor spigot for 30 seconds, then collect a 25 mL sample from the hose."
+        },
+        {
+          "name": "Measure Free Chlorine (FC)",
+          "text": "Add DPD powder and titrate with R-0871 until the pink sample turns completely colorless. Multiply drops by 0.2 ppm (or 0.5 ppm for a 10 mL sample)."
+        },
+        {
+          "name": "Measure Combined Chlorine (CC)",
+          "text": "Add 5 drops of R-0003 to the same vial. If it turns bright pink again, your utility uses chloramines. Titrate back to colorless with R-0871 to read exact CC in ppm."
+        },
+        {
+          "name": "Check Your Utility CCR Online",
+          "text": "Confirm your city's annual Water Quality Report; utilities that switch temporarily from chloramines to free chlorine during spring \"chlorine burns\" will note those dates."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Can an Inline Hose Pre-Filter Remove Chloramines?"
+    },
+    {
+      "type": "p",
+      "text": "Standard granular activated carbon (GAC) filters remove free chlorine rapidly, but monochloramine reacts more slowly with standard carbon. High-capacity inline hose pre-filters combining catalytic/activated carbon with KDF redox media reduce chloramines significantly at moderate flow rates (5 to 8 GPM), though at 14.5 GPM through a 3/4-inch hose, some residual chloramine will still pass through."
+    },
+    {
+      "type": "p",
+      "text": "Even partial removal at the hose cuts your breakpoint chlorine dose by 30% to 50%, while also stripping dissolved iron, copper, and sediment. For full-pool fills on high-chloramine municipal supplies, combining a 3/4-inch GHT inline pre-filter with a brass flow meter lets you log exact fill gallons for sewer credits while minimizing startup shock demand."
+    },
+    {
+      "type": "h2",
+      "text": "Why Chloramine Ammonia Triggers Nitrates If Ignored"
+    },
+    {
+      "type": "p",
+      "text": "If a pool owner under-doses startup chlorine on a chloraminated fill, nitrifying bacteria in dust or plaster pores can convert leftover ammonia into nitrites and nitrates—creating a stubborn chlorine demand that mimics algae. Knocking out combined chlorine on day one with accurate breakpoint math prevents weeks of cloudy water and wasted shock."
+    },
+    {
+      "type": "cta",
+      "text": "Calculating your total fill water and startup chemical budget? Enter your pool size and local utility rate into our Pool Volume & Fill Cost Calculator to plan exact gallons, CCF billing, and startup sanitizer costs."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I know if my city water has chloramines or free chlorine?",
+      "a": "Check your municipal water utility's annual Consumer Confidence Report (CCR) online for \"chloramines\" or \"monochloramine,\" or test tap water with a FAS-DPD kit. If Free Chlorine reads near 0 ppm while Combined Chlorine (after adding R-0003) reads 1.5 to 3.0 ppm, your city uses chloramines."
+    },
+    {
+      "q": "Will regular pool shock work on chloraminated fill water?",
+      "a": "Yes. Unstabilized liquid chlorine (10%–12.5% sodium hypochlorite) or calcium hypochlorite (if your calcium hardness is low) works best for breakpoint chlorination. Avoid trichlor or dichlor shock for heavy breakpoint doses because they add unwanted cyanuric acid (CYA)."
+    },
+    {
+      "q": "Why does my pool smell like strong chlorine right after filling with city water?",
+      "a": "That sharp odor is not excess free chlorine—it is chloramines (combined chlorine) off-gassing at the water surface. Raising free chlorine to the 10x breakpoint level oxidizes those chloramines and actually eliminates the smell."
+    },
+    {
+      "q": "Does boiling or letting fill water sit in the sun remove chloramines?",
+      "a": "Unlike free chlorine, which dissipates quickly in UV sunlight, chloramines are stable and can linger for days in an unstabilized pool. Active breakpoint chlorination or catalytic carbon filtration is required to clear them promptly."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/high-alkalinity-well-water-acid-demand-guide/",
+    "/garden-hose-flow-rate-and-well-water-guides/low-calcium-soft-well-water-plaster-etching/",
+    "/garden-hose-flow-rate-and-well-water-guides/lead-free-drinking-water-safe-hoses-for-kids-pools/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

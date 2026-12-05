@@ -1,0 +1,166 @@
+{
+  "slug": "backflow-preventer-codes-when-filling-a-swimming-pool",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/backflow-preventer-codes-when-filling-a-swimming-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "garden hose vacuum breaker pool fill code",
+  "title": "Why Plumbing Codes Require a Vacuum Breaker When Filling a Pool",
+  "seoTitle": "Pool Fill Backflow & Vacuum Breaker Plumbing Codes (US)",
+  "metaDescription": "US plumbing codes (IPC & UPC) require an ASSE 1011 vacuum breaker or air gap when filling a pool. Learn PSI loss, GPM impact, and safe hose rigging.",
+  "excerpt": "Submerging a garden hose in a chlorinated pool without backflow protection violates US plumbing codes and risks siphoning pool chemicals into your kitchen tap. Learn what ASSE 1011 vacuum breakers do, how much GPM they cost, and how to stack a flow meter safely.",
+  "quickAnswer": "US building codes (IPC Section 608 and UPC Section 603) require a Hose Bibb Vacuum Breaker (ASSE 1011) or a 1-to-2-inch physical air gap whenever filling a swimming pool with a garden hose. If municipal main pressure drops during a water-main break or fire-hydrant flush, an unprotected submerged hose can siphon chlorinated pool water straight into your home's potable pipes. A brass ASSE 1011 vacuum breaker costs only ~0.5 to 1.0 GPM in friction loss on a 3/4\" GHT setup.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a brass residential outdoor hose bibb equipped with a screwed-on brass vacuum breaker backflow preventer and a 3/4-inch high-flow garden hose on a stucco exterior wall, crisp natural daylight, shallow depth of field, zero text or watermarks.",
+    "alt": "Brass hose bibb vacuum breaker installed on a residential outdoor spigot"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Backsiphonage Pulls Pool Water Into Drinking Pipes"
+    },
+    {
+      "type": "p",
+      "text": "Your home's potable water system relies on positive municipal pressure—typically 45 to 75 PSI—to keep water flowing one way out of the spigot. However, if a nearby fire hydrant opens, a water main ruptures down the street, or a well pump loses prime while your garden hose end sits submerged 3 feet deep in a 15,000-gallon pool, pressure inside the house supply line can drop below atmospheric pressure."
+    },
+    {
+      "type": "p",
+      "text": "That vacuum effect (backsiphonage) turns your 50-foot garden hose into a siphon tube, sucking chlorinated water, cyanuric acid, algaecides, and dissolved organic debris backward through the exterior sillcock into your indoor kitchen and bathroom plumbing. Because swimming pools are classified by US plumbing codes as high-hazard cross-connections, both the International Plumbing Code (IPC) and Uniform Plumbing Code (UPC) strictly prohibit submerged hoses without approved backflow prevention."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "IPC Section 608.15.4.2 & UPC Section 603.5.7",
+      "text": "Both major US model plumbing codes mandate that exterior hose bibbs be protected by an integral or attached Hose Connection Vacuum Breaker conforming to ASSE 1011 (or ASSE 1019 for frost-free sillcocks). Permanently piped pool auto-fill lines require an even higher-grade Pressure Vacuum Breaker (PVB, ASSE 1020) or Reduced Pressure Zone (RPZ, ASSE 1013) assembly."
+    },
+    {
+      "type": "h2",
+      "text": "Vacuum Breaker Types and Their Effect on Pool Fill GPM"
+    },
+    {
+      "type": "p",
+      "text": "Many pool owners hesitate to install a vacuum breaker because they worry it will choke flow during a 15,000-to-25,000-gallon fill. In practice, modern brass ASSE 1011 units only add 2 to 4 PSI of pressure drop—reducing a 3/4\" high-flow hose by roughly 0.5 to 1.0 GPM, which adds less than 90 minutes to a full-day fill."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Fill Backflow Devices: Code Standard, Flow Loss, and Proper Order",
+      "headers": [
+        "Backflow Device",
+        "ASSE Standard",
+        "Typical GPM Loss (3/4\" Hose)",
+        "Suitable For Continuous Timer Pressure?",
+        "Best Pool Application"
+      ],
+      "rows": [
+        [
+          "Standard Hose Bibb Vacuum Breaker (HBVB)",
+          "ASSE 1011",
+          "0.5–1.0 GPM",
+          "No (max 12 hrs continuous pressure)",
+          "Manual hose fills; install directly on spigot"
+        ],
+        [
+          "Frost-Free Anti-Siphon Sillcock",
+          "ASSE 1019",
+          "0.3–0.8 GPM",
+          "No (shut off at handle after fill)",
+          "Built-in spigot protection in freeze-zone homes"
+        ],
+        [
+          "Pressure Vacuum Breaker (PVB)",
+          "ASSE 1020",
+          "0.5–1.5 GPM",
+          "Yes (rated for constant pressure)",
+          "Hard-plumbed pool auto-fill lines (12\" above pool)"
+        ],
+        [
+          "Physical Air Gap (2x Pipe Diameter)",
+          "IPC 608.15.1",
+          "0.0 GPM",
+          "Yes (zero mechanical valve)",
+          "Suspending hose 2–4\" above max pool waterline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Don't Ruin an ASSE 1011 Vacuum Breaker With a Smart Timer"
+    },
+    {
+      "type": "p",
+      "text": "There is one critical installation rule most homeowners miss: standard ASSE 1011 hose-bibb vacuum breakers are NOT rated for continuous 24/7 static water pressure. If you leave your house spigot wide open all summer with an Orbit B-hyve XD Smart Hose Watering Timer or a Restmo Brass Flow Meter downstream, the internal rubber check-valve diaphragm inside a cheap ASSE 1011 can stick or weep."
+    },
+    {
+      "type": "p",
+      "text": "When using a smart timer for multi-hour fills, always turn the manual spigot handle off once the pool reaches full level. Better yet, combine an ASSE 1011 vacuum breaker with a physical air gap at the pool end by clamping your 3/4\" Flexzilla hose 2 to 4 inches above the water surface."
+    },
+    {
+      "type": "h2",
+      "text": "Correct Threading Order at the Exterior Spigot"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Vacuum Breaker First on the Spigot",
+          "text": "Thread the ASSE 1011 vacuum breaker directly onto the 3/4\" GHT hose bibb (if your sillcock does not already have an integral anti-siphon cap on top). Note that many code-compliant vacuum breakers use a breakaway set screw."
+        },
+        {
+          "name": "2. Smart Timer Second",
+          "text": "Thread your Orbit B-hyve XD Smart Timer onto the outlet of the vacuum breaker so the timer valve shuts off downstream without trapping pressurized pool water against the spigot."
+        },
+        {
+          "name": "3. Flow Meter & Pre-Filter Third",
+          "text": "Attach your Restmo Brass Water Flow Meter and Pleatco PureStart inline pre-filter after the timer, followed by your 3/4\" high-flow garden hose."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Vacuum Breakers Spray Water When You Shut the Hose Off"
+    },
+    {
+      "type": "p",
+      "text": "If your outdoor spigot shoots a 1-second burst of water out of the side vents every time you close the valve, your vacuum breaker is doing its exact job. That side-vent release relieves trapped backpressure and admits air to break any siphon. If it sprays continuously while the hose is running, the internal silicone O-ring is fouled with grit or mineral scale and needs a $10 replacement."
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your exact fill hours with 3/4\" high-flow vs. 5/8\" standard hoses and calculate municipal water rates in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it illegal to fill a swimming pool without a vacuum breaker?",
+      "a": "Under both the International Plumbing Code (IPC) and Uniform Plumbing Code (UPC) adopted across nearly all US municipalities, connecting a hose to a potable spigot without an ASSE 1011/1019 vacuum breaker or maintaining a physical air gap is a code violation—and water utilities can issue fines during cross-connection inspections."
+    },
+    {
+      "q": "Can I just hold the hose above the water instead of buying a vacuum breaker?",
+      "a": "Maintaining a physical air gap of at least 2 inches above the highest possible flood rim of the pool satisfies backflow rules, but keeping a hose securely clamped above the water for 18 to 30 hours is difficult. Installing a $12 brass ASSE 1011 vacuum breaker at the spigot gives you fail-safe protection even if the hose slips."
+    },
+    {
+      "q": "Does a vacuum breaker reduce water flow when filling a 20,000-gallon pool?",
+      "a": "A quality brass 3/4\" GHT vacuum breaker reduces flow by only about 0.5 to 1.0 GPM—meaning a 20,000-gallon fill at 13.5 GPM instead of 14.5 GPM takes 24.7 hours instead of 23.0 hours."
+    },
+    {
+      "q": "Why does my frost-free spigot have a plastic cap on top?",
+      "a": "That cap covers the integral ASSE 1019 anti-siphon vacuum breaker built into modern frost-free sillcocks. If water leaks out from under that cap while filling your pool, a $6 vacuum-breaker repair kit will restore the seal in five minutes."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "pleatco-purestart-hose-prefilter"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/water-hammer-risk-when-shutting-off-high-flow-hoses/",
+    "/garden-hose-flow-rate-and-well-water-guides/what-psi-is-normal-for-us-residential-hose-bibs/",
+    "/garden-hose-flow-rate-and-well-water-guides/why-you-should-never-drop-a-bare-hose-end-on-vinyl/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

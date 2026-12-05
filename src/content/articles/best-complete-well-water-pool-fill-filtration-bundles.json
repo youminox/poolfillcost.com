@@ -1,0 +1,77 @@
+{
+  "slug": "best-complete-well-water-pool-fill-filtration-bundles",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/best-complete-well-water-pool-fill-filtration-bundles/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best well water pool fill filter setup amazon",
+  "title": "Best Complete Well-Water Pool Fill Filtration Bundles on Amazon",
+  "seoTitle": "Well-Water Pool Fill Filter Setups on Amazon: GPM, Media, Cost",
+  "metaDescription": "Well-water pool fill filter setups compared by media, 3/4-inch GHT flow, and cost for a 15,000-gal fill at 9 GPM. Run your own fill numbers in the calculator.",
+  "excerpt": "A well-water fill can stain a pool in a single afternoon if iron and copper go in untreated. This guide shows how to stack hose filters, size them to a 9 GPM well, and budget the pumping cost.",
+  "quickAnswer": "For a private well, run a sediment-first, metal-binding inline stack on 3/4 inch GHT hose and fill at the well's sustainable rate, about 9 GPM with rest cycles. A 15,000-gal fill takes about 27.8 hours of delivery, costs roughly $3.75 in pump electricity at $0.25 per 1,000 gal, and keeps iron and copper from staining the plaster or liner.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a green garden hose from a well spigot connected to two blue inline filter cartridges in series, laying toward an empty-looking concrete swimming pool with shallow fresh water, wellhead pressure tank shed in background, golden late afternoon light, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Two inline hose filters in series on a well-water spigot feeding a backyard swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why well-water fills fail without a filter stack" },
+    { "type": "p", "text": "Municipal fill water arrives treated, with chlorine or chloramine residual and low dissolved metals. Well water is the opposite: it can carry 0.3 ppm to 5 ppm or more of iron, trace copper, manganese, hardness, and sediment. When those metals meet a pool's chlorine, they oxidize. Iron turns the water tea-colored and leaves rust stains on steps; copper can leave blue-green stains and, at high levels, turn blonde hair green." },
+    { "type": "p", "text": "The cheapest place to remove metals is at the hose, before the water enters the pool, not after. Hose-end filtration works because the contact time is short but the volume is finite: a 15,000-gal fill passes through the media once, and each filter has a rated gallon capacity." },
+    { "type": "h2", "text": "How to read well-fill math" },
+    { "type": "p", "text": "Pool volume for a rectangular pool is length x width x average depth x 7.48 gal/ft³. A 16 x 32 ft pool at 5 ft average depth holds 16 x 32 x 5 x 7.48 = 19,148 gal, while a 15 x 30 x 4.5 ft pool holds about 15,150 gal. Use 15,000 gal as the benchmark." },
+    { "type": "p", "text": "Most residential wells deliver 5 to 12 GPM sustained, and fast refills can pull the water level down to the pump intake, causing sediment surges and burnt-out pumps. The benchmark rest cycle is 45 minutes of running with 25 minutes of recovery, and the effective average flow is 9 GPM." },
+    { "type": "table", "caption": "Well fill time and pumping cost by pool size at 9 GPM average", "headers": ["Pool volume (gal)", "Fill hours at 9 GPM", "Calendar days at 10 h/day", "Pump kWh (1.45 per 1,000 gal)", "Electricity at $0.17/kWh"], "rows": [
+      ["8,000", "14.8", "1.5", "11.6", "$1.97"],
+      ["15,000", "27.8", "2.8", "21.8", "$3.70"],
+      ["20,000", "37.0", "3.7", "29.0", "$4.93"],
+      ["30,000", "55.6", "5.6", "43.5", "$7.40"]
+    ] },
+    { "type": "p", "text": "The table rounds to the benchmark of about $0.25 per 1,000 gal. The key point: the electricity is trivial compared with the staining risk. A 15,000-gal well fill costs less than $4 in power, while a municipal fill at $5 per 1,000 gal would cost $75 and a water truck at $385 per 6,500-gal load would cost about $888 for 15,000 gal." },
+    { "type": "h2", "text": "Stacking the four filters in this guide" },
+    { "type": "p", "text": "The four products on this page are inline 3/4 inch GHT filters. None is a complete whole-house system, so think of a bundle as a stack: sediment and carbon first, metal-binding resin second, and a spare for the final leg of the fill." },
+    { "type": "table", "caption": "Inline filter specs for well-water fills (as listed by the manufacturers)", "headers": ["Product", "Thread / type", "Rated capacity", "Media", "Role in the stack"], "rows": [
+      ["Pleatco PureStart Hose Pre-Filter", "3/4\" GHT inline", "Up to 40,000 gal", "Carbon + KDF", "First stage: sediment, odor, some metals"],
+      ["CuLator Metal-Removing Pre-Filter", "3/4\" GHT inline", "Up to 20,000 gal", "Metal-binding resin", "Second stage: iron, copper, manganese"],
+      ["Boogie Blue Plus Hose Filter", "3/4\" GHT high-flow", "45,000 gal", "KDF-55 + carbon", "High-flow single filter or replacement"],
+      ["Camco TastePURE 2-Pack", "3/4\" GHT", "Seasonal top-offs", "GAC + KDF", "Top-offs and spa refills"]
+    ] },
+    { "type": "ul", "items": [
+      "A 15,000-gal fill uses 75 percent of the CuLator's 20,000-gal rating, so keep a second cartridge or swap early on heavy-iron wells.",
+      "The Pleatco and Boogie Blue ratings (40,000 and 45,000 gal) cover a full fill with room for a second round of top-offs.",
+      "Series stacking adds pressure drop, so check that flow still reaches about 9 GPM at the end of the hose; use a 5-gal bucket test.",
+      "Connect filters to a hose-bib vacuum breaker only if your plumbing code requires it; the backflow device also restricts flow.",
+      "Keep arrows pointing in the direction of flow, and replace any O-rings that are flattened or cracked."
+    ] },
+    { "type": "callout", "variant": "tip", "title": "5-gallon bucket flow test", "text": "Time how long a 5-gal bucket takes to fill through the whole stack. 33 seconds equals 9 GPM. If it takes 50 seconds, you are at 6 GPM, and a 15,000-gal fill stretches to about 41.7 hours." },
+    { "type": "h2", "text": "Step-by-step: filling from a well without staining" },
+    { "type": "steps", "items": [
+      { "name": "Test the source", "text": "Use a test strip or a lab for iron, copper, and hardness. Over about 1 ppm iron, plan for a sequestrant and a second metal filter." },
+      { "name": "Connect the stack", "text": "Hose from spigot to the sediment-first filter, then the metal-binding filter, then a short hose to the pool. Keep the discharge below the water surface to limit aeration." },
+      { "name": "Run in 45/25 cycles", "text": "Run 45 minutes, rest 25. This protects the pump and lets the well recover, keeping sediment out of the stream." },
+      { "name": "Add a metal sequestrant", "text": "Add a sequestrant per the label as soon as the water covers the floor, before adding chlorine." },
+      { "name": "Test and shock last", "text": "After the fill, measure free chlorine with a Taylor FAS-DPD kit and test for metals again before shocking." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not chlorinate before filtering", "text": "Adding chlorine to unfiltered iron-rich water oxidizes metals into stains that can be difficult to remove. Always filter, sequester, and then bring the chlorine up." },
+    { "type": "h2", "text": "When a truck or a municipal top-off beats the well" },
+    { "type": "p", "text": "If your well recovers below 5 GPM, a 15,000-gal fill could take 50 hours or more, and the pump may overheat. A bulk water truck brings 6,500 gal per load at $295 to $525 and unloads in about 45 minutes, so 15,000 gal needs 2.3 loads, or three. For many owners, a blended approach works: one truck load to cover the floor, then the well for the rest." },
+    { "type": "cta", "text": "Compare your well fill against a truck delivery using the Garden Hose vs. Water Truck Calculator, then lock in your volume with the Pool Volume & Fill Cost Calculator." }
+  ],
+  "faqs": [
+    { "q": "How long does a 15,000-gal well fill take?", "a": "At an average 9 GPM with 45-minute run and 25-minute rest cycles, it takes about 27.8 hours of delivered flow, or about three days at 10 hours per day. Weak wells below 5 GPM can take 50 hours or longer." },
+    { "q": "Is one filter enough for iron-heavy water?", "a": "Usually not. A carbon and KDF unit helps with sediment and some metals, but heavy-iron water calls for a metal-binding resin stage plus a sequestrant in the pool. Verify the rated gallon capacity before starting, since a 20,000-gal cartridge on a 15,000-gal fill is near its limit." },
+    { "q": "What does well-water filling cost in electricity?", "a": "Using 1.45 kWh per 1,000 gal at $0.17 per kWh, about $0.25 per 1,000 gal, a 15,000-gal fill costs about $3.70 to $3.75. Municipal water at roughly $5 per 1,000 gal would be about $75, and a truck about $888." },
+    { "q": "Will filters change my chlorine demand?", "a": "Yes, removing metals and organics lowers the early chlorine demand. After filling, test free chlorine with a Taylor FAS-DPD kit, and measure CYA separately so you stabilize correctly." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-no-memory-hybrid-polymer-hoses-for-spring-cold/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-drain-pumps-for-lowering-cya-before-fresh-refills/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-25ft-cord-cover-pumps-for-distant-gfci-outlets/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

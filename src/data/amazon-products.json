@@ -1,0 +1,2072 @@
+[
+  {
+    "id": "restmo-brass-water-flow-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Best Overall Flow Meter",
+    "brand": "RESTMO",
+    "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+    "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+      "powerOrMaterial": "IPX6 Brass + CR2032",
+      "bestUseCase": "Pool fill volume & sewer credits"
+    },
+    "bestForPoolType": "All residential pools",
+    "features": [
+      "Tracks exact total gallons up to 99,999 gal",
+      "Heavy-duty solid brass threads resist spigot stripping",
+      "Switches seamlessly between GPM flow rate and cumulative gallons"
+    ],
+    "queryUS": "RESTMO Brass Water Flow Meter 3/4 GHT",
+    "queryES": "RESTMO medidor caudal agua manguera",
+    "ctaLabel": "Check Flow Meter on Amazon"
+  },
+  {
+    "id": "restmo-wifi-smart-water-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Wi-Fi Remote Monitor",
+    "brand": "RESTMO",
+    "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+    "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass + Hub",
+      "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+      "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+      "bestUseCase": "Multi-hour unattended fills"
+    },
+    "bestForPoolType": "Inground & large vinyl pools",
+    "features": [
+      "Push alerts when target pool gallon count is reached",
+      "Logs daily and monthly refill totals for evaporation tracking",
+      "Brass inlet prevents cracking under 60+ PSI spigots"
+    ],
+    "queryUS": "RESTMO WiFi Smart Water Flow Meter",
+    "queryES": "Medidor flujo agua inteligente WiFi",
+    "ctaLabel": "Check Wi-Fi Meter on Amazon"
+  },
+  {
+    "id": "restmo-o-flow-digital-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Compact LCD Meter",
+    "brand": "RESTMO",
+    "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+    "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Standard",
+      "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+      "powerOrMaterial": "IPX6 ABS + Brass",
+      "bestUseCase": "Tight wall spigots & top-offs"
+    },
+    "bestForPoolType": "Above-ground & spa refills",
+    "features": [
+      "Flip-screen LCD reads cleanly on awkward wall faucets",
+      "Resettable single-fill counter plus lifetime totalizer",
+      "Auto-sleep battery saver during pause intervals"
+    ],
+    "queryUS": "RESTMO Digital Water Flow Meter 4 Modes",
+    "queryES": "Medidor digital litros manguera jardin",
+    "ctaLabel": "Check Digital Meter on Amazon"
+  },
+  {
+    "id": "rainpoint-wifi-flow-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Smart App Logger",
+    "brand": "RainPoint",
+    "title": "RainPoint Wi-Fi Digital Water Flow Meter with Dual Hub",
+    "subtitle": "App-connected brass-threaded flow meter built to track weekly pool evaporation refills and full startups.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "1.3-10.5 GPM",
+      "powerOrMaterial": "Wi-Fi Gateway + AAA",
+      "bestUseCase": "Weekly top-off & leak tracking"
+    },
+    "bestForPoolType": "Inground & evaporation monitoring",
+    "features": [
+      "Charts historical water usage in gallons or liters",
+      "Alerts when continuous flow exceeds set thresholds",
+      "Pairs with RainPoint smart shutoff valves"
+    ],
+    "queryUS": "RainPoint WiFi Water Flow Meter Brass",
+    "queryES": "RainPoint medidor caudal agua WiFi",
+    "ctaLabel": "Check RainPoint on Amazon"
+  },
+  {
+    "id": "rainpoint-brass-lcd-flow-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Budget Brass Meter",
+    "brand": "RainPoint",
+    "title": "RainPoint Brass-Inlet Digital Hose Flow Meter (Gallon/Liter)",
+    "subtitle": "Simple inline gallon meter ideal for measuring spigot GPM and confirming exact pool size volume.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "+/- 5% Resolution",
+      "powerOrMaterial": "IPX6 Waterproof",
+      "bestUseCase": "Measuring spigot GPM & small pools"
+    },
+    "bestForPoolType": "Stock tanks, spas & frame pools",
+    "features": [
+      "Measures live GPM within 5 seconds of opening spigot",
+      "Durable brass swivel avoids cross-threading",
+      "Ideal for bucket-test vs. hose-refill logging"
+    ],
+    "queryUS": "RainPoint Digital Water Flow Meter Brass",
+    "queryES": "Medidor agua digital manguera bronce",
+    "ctaLabel": "Check Meter on Amazon"
+  },
+  {
+    "id": "orbit-hose-end-water-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Classic Hose Meter",
+    "brand": "Orbit",
+    "title": "Orbit 56040 Digital Hose-End Water Flow Meter",
+    "subtitle": "Entry-level inline flow meter for verifying garden hose gallons during spring pool top-offs and spa refills.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Polymer",
+      "accuracyOrRange": "0.5-10 GPM",
+      "powerOrMaterial": "Weatherproof Polymer",
+      "bestUseCase": "Occasional seasonal top-offs"
+    },
+    "bestForPoolType": "Hot tubs & seasonal top-offs",
+    "features": [
+      "One-button toggle between single-session and total gallons",
+      "Lightweight inline design works at nozzle or faucet",
+      "Simple CR2032 coin battery"
+    ],
+    "queryUS": "Orbit Digital Hose End Water Flow Meter",
+    "queryES": "Orbit contador litros manguera",
+    "ctaLabel": "Check Orbit Meter on Amazon"
+  },
+  {
+    "id": "diivoo-digital-flow-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Dual-Mode Gallon Meter",
+    "brand": "Diivoo",
+    "title": "Diivoo Digital Water Flow Meter with Brass Connector",
+    "subtitle": "Compact waterproof flow meter featuring real-time GPM readout and high-contrast angled display.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+      "powerOrMaterial": "IPX6 Sealed",
+      "bestUseCase": "Well water cycle tracking"
+    },
+    "bestForPoolType": "Private well & residential pools",
+    "features": [
+      "Angled screen visible from standing height",
+      "Tracks cumulative gallons across multiple well rest cycles",
+      "Quick-reset button for exact chemical-dilution dosing"
+    ],
+    "queryUS": "Diivoo Digital Water Flow Meter Brass",
+    "queryES": "Diivoo medidor caudal manguera",
+    "ctaLabel": "Check Diivoo on Amazon"
+  },
+  {
+    "id": "flume-2-smart-water-monitor",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Whole-Home Utility Monitor",
+    "brand": "Flume",
+    "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+    "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+    "specs": {
+      "threadOrType": "Magnetic Meter Strap",
+      "accuracyOrRange": "0.01 gal/min sensitivity",
+      "powerOrMaterial": "Wi-Fi Bridge + Battery",
+      "bestUseCase": "24/7 leak vs evaporation proof"
+    },
+    "bestForPoolType": "All metered municipal pools",
+    "features": [
+      "Distinguishes overnight pool leaks from daytime evaporation",
+      "Tracks dual-hose fills directly from the street meter",
+      "Zero pipe cutting or plumber installation required"
+    ],
+    "queryUS": "Flume 2 Smart Home Water Monitor",
+    "queryES": "Monitor inteligente consumo agua hogar",
+    "ctaLabel": "Check Flume 2 on Amazon"
+  },
+  {
+    "id": "moen-flo-smart-water-shutoff",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Mainline Smart Shutoff",
+    "brand": "Moen",
+    "title": "Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff",
+    "subtitle": "Inline main-supply ultrasonic monitor that logs large pool-fill consumption and guards against burst hoses.",
+    "specs": {
+      "threadOrType": "3/4\" NPT Inline",
+      "accuracyOrRange": "Ultrasonic Turbine",
+      "powerOrMaterial": "AC + Wi-Fi",
+      "bestUseCase": "Whole-house + pool protection"
+    },
+    "bestForPoolType": "Estate & high-value pools",
+    "features": [
+      "Logs exact gallons per fill event in the Moen app",
+      "Override mode prevents false leak shutoff during 24h fills",
+      "Tracks continuous nighttime autofill losses"
+    ],
+    "queryUS": "Moen Flo Smart Water Monitor Shutoff 3/4",
+    "queryES": "Valvula inteligente control agua hogar",
+    "ctaLabel": "Check Moen Flo on Amazon"
+  },
+  {
+    "id": "gpi-tm075-digital-turbine-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Commercial High-Flow Meter",
+    "brand": "GPI",
+    "title": "GPI TM075 3/4-Inch PVC Digital Turbine Water Meter (2\u201320 GPM)",
+    "subtitle": "High-capacity turbine meter built for dual-spigot setups, booster pumps, and pool equipment pads.",
+    "specs": {
+      "threadOrType": "3/4\" FNPT",
+      "accuracyOrRange": "+/- 3% (2-20 GPM)",
+      "powerOrMaterial": "Schedule 80 PVC",
+      "bestUseCase": "High-flow 15-20 GPM fills"
+    },
+    "bestForPoolType": "Dual hoses & pool pad plumbing",
+    "features": [
+      "Handles up to 20+ GPM without flow restriction",
+      "Factory calibrated for residential & commercial water",
+      "Ideal for utility-grade sewer credit documentation"
+    ],
+    "queryUS": "GPI TM075 3/4 Digital Water Meter",
+    "queryES": "Contador turbina digital agua 3/4",
+    "ctaLabel": "Check GPI Meter on Amazon"
+  },
+  {
+    "id": "fill-rite-digital-inline-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Heavy-Duty Utility Meter",
+    "brand": "Fill-Rite",
+    "title": "Fill-Rite 1-Inch / 3/4-Inch Digital In-Line Flow Meter",
+    "subtitle": "Rugged turbine flow meter engineered for bulk water delivery checks and high-flow pool fill manifolds.",
+    "specs": {
+      "threadOrType": "3/4\" or 1\" NPT",
+      "accuracyOrRange": "+/- 1.5% High Accuracy",
+      "powerOrMaterial": "Heavy-Duty Polymer",
+      "bestUseCase": "Verifying tanker or pump flow"
+    },
+    "bestForPoolType": "Water truck checks & large pools",
+    "features": [
+      "High +/-1.5% accuracy for verifying bulk delivery volumes",
+      "Handles higher GPM than plastic garden-hose meters",
+      "Large backlit gallon totalizer"
+    ],
+    "queryUS": "Fill-Rite Digital Inline Water Flow Meter",
+    "queryES": "Medidor caudal alta precision 1 pulgada",
+    "ctaLabel": "Check Fill-Rite on Amazon"
+  },
+  {
+    "id": "save-a-drop-water-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Submeter Budget Pick",
+    "brand": "P3 International",
+    "title": "Save A Drop P0550 Digital Hose Water Meter",
+    "subtitle": "Simple inline gallon meter used by homeowners to log exact pool refill volumes and spa top-offs.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Standard",
+      "accuracyOrRange": "+/- 5% (0.5-10 GPM)",
+      "powerOrMaterial": "Water-Resistant ABS",
+      "bestUseCase": "Quick gallon logging"
+    },
+    "bestForPoolType": "Spas & above-ground pools",
+    "features": [
+      "Displays single-fill gallons and total lifetime gallons",
+      "Attaches directly between spigot and RV/pool pre-filter",
+      "Lightweight zero-setup operation"
+    ],
+    "queryUS": "Save A Drop Digital Water Meter",
+    "queryES": "Contador litros digital grifo manguera",
+    "ctaLabel": "Check Save A Drop on Amazon"
+  },
+  {
+    "id": "gardena-aquacount-water-meter",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Ergonomic Swivel Meter",
+    "brand": "Gardena",
+    "title": "Gardena AquaCount Water Smart Flow Meter",
+    "subtitle": "Rotating display inline meter built to measure exact gallons per fill session and daily water totals.",
+    "specs": {
+      "threadOrType": "3/4\" GHT / Quick-Click",
+      "accuracyOrRange": "0.5-11 GPM",
+      "powerOrMaterial": "UV & Frost Resistant",
+      "bestUseCase": "Repeated weekly top-offs"
+    },
+    "bestForPoolType": "Daily evaporation tracking",
+    "features": [
+      "Four measurement functions via single button",
+      "UV-stabilized housing resists full sun beside pool deck",
+      "Low pressure drop across impeller"
+    ],
+    "queryUS": "Gardena AquaCount Water Flow Meter",
+    "queryES": "Gardena contador agua AquaCount",
+    "ctaLabel": "Check Gardena on Amazon"
+  },
+  {
+    "id": "brass-y-splitter-full-port",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Full-Port Dual Splitter",
+    "brand": "Morvat",
+    "title": "Morvat Heavy-Duty Brass 2-Way Hose Splitter (Full-Port)",
+    "subtitle": "High-flow brass Y-valve lets you run a flow meter on one side while dedicating full pressure to a pool fill.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Solid Brass",
+      "accuracyOrRange": "Full-Flow Ball Valves",
+      "powerOrMaterial": "Heavy Brass + Steel",
+      "bestUseCase": "Dedicated pool spigot split"
+    },
+    "bestForPoolType": "Dual-hose & metered setups",
+    "features": [
+      "Oversized ball valves avoid choking spigot GPM",
+      "Long rubberized handles shut off easily with wet hands",
+      "Prevents unscrewing fill hoses for yard tasks"
+    ],
+    "queryUS": "Heavy Duty Brass 2 Way Garden Hose Splitter Full Port",
+    "queryES": "Divisor manguera laton 2 vias grifo",
+    "ctaLabel": "Check Y-Splitter on Amazon"
+  },
+  {
+    "id": "phyn-plus-smart-water-assistant",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Ultrasonic Pipe Monitor",
+    "brand": "Phyn",
+    "title": "Phyn Plus Smart Water Assistant + Shutoff (2nd Gen)",
+    "subtitle": "High-frequency ultrasonic pressure sensor monitors household plumbing and catches silent pool autofill leaks.",
+    "specs": {
+      "threadOrType": "3/4\" to 1.25\" Mainline",
+      "accuracyOrRange": "Ultrasonic 240Hz",
+      "powerOrMaterial": "AC Powered + Wi-Fi",
+      "bestUseCase": "Autofill leak detection"
+    },
+    "bestForPoolType": "Homes with automatic pool levelers",
+    "features": [
+      "Detects subtle pressure drops caused by stuck pool autofill valves",
+      "Detailed gallon usage charts by fixture",
+      "Weatherproof outdoor/indoor rating"
+    ],
+    "queryUS": "Phyn Plus Smart Water Assistant Shutoff",
+    "queryES": "Sensor ultrasonico fugas agua hogar",
+    "ctaLabel": "Check Phyn Plus on Amazon"
+  },
+  {
+    "id": "quick-connect-brass-hose-set",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "No-Leak Brass Couplers",
+    "brand": "Gorilla Easy Connect",
+    "title": "Gorilla Easy Connect Solid Brass Quick-Connect Hose Fittings",
+    "subtitle": "Zero-drip brass quick-connect couplers for swapping flow meters, pre-filters, and nozzles in seconds.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Quick-Lock",
+      "accuracyOrRange": "Full-Bore Inner Seal",
+      "powerOrMaterial": "Machined Solid Brass",
+      "bestUseCase": "Fast filter/meter swaps"
+    },
+    "bestForPoolType": "All garden-hose pool fills",
+    "features": [
+      "Eliminates spigot leaks that waste gallons during 24h fills",
+      "Viton O-rings seal tightly under high municipal PSI",
+      "Saves threads on digital flow meters"
+    ],
+    "queryUS": "Gorilla Easy Connect Solid Brass Hose Fittings",
+    "queryES": "Conectores rapidos laton manguera",
+    "ctaLabel": "Check Brass Fittings on Amazon"
+  },
+  {
+    "id": "twinkle-star-hose-pressure-gauge",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Spigot PSI Diagnostic",
+    "brand": "Twinkle Star",
+    "title": "Twinkle Star 0-160 PSI Water Pressure Test Gauge (3/4\" Female)",
+    "subtitle": "Verifies static and dynamic spigot PSI so you can diagnose low GPM and choose the right hose diameter.",
+    "specs": {
+      "threadOrType": "3/4\" FHT Brass",
+      "accuracyOrRange": "0-160 PSI Glycerin",
+      "powerOrMaterial": "Stainless + Brass",
+      "bestUseCase": "Diagnosing low hose GPM"
+    },
+    "bestForPoolType": "Pre-fill spigot pressure check",
+    "features": [
+      "Reveals whether slow filling is caused by low PSI or a pinched hose",
+      "Glycerin-filled dial absorbs water hammer spikes",
+      "Checks well pressure tank cut-in/cut-out PSI"
+    ],
+    "queryUS": "Water Pressure Test Gauge 3/4 Hose Thread",
+    "queryES": "Manometro presion agua grifo 3/4",
+    "ctaLabel": "Check PSI Gauge on Amazon"
+  },
+  {
+    "id": "flow-meter-sewer-credit-bundle",
+    "category": "water-flow-meters-and-smart-monitors",
+    "badge": "Dual Brass Meter Pack",
+    "brand": "RESTMO",
+    "title": "RESTMO 2-Pack Brass Water Flow Meters (For Dual-Spigot Fills)",
+    "subtitle": "Run two spigots simultaneously while logging exact total gallons from both hoses for utility sewer credits.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Dual Pack",
+      "accuracyOrRange": "+/- 5% Per Hose",
+      "powerOrMaterial": "IPX6 Brass",
+      "bestUseCase": "Dual-spigot fast fills"
+    },
+    "bestForPoolType": "Large 20,000+ gal inground pools",
+    "features": [
+      "Tracks combined volume when running front and back spigots",
+      "Cuts fill time nearly in half while keeping accurate logs",
+      "Brass swivels prevent hose kinking at the faucet"
+    ],
+    "queryUS": "RESTMO Brass Water Flow Meter 2 Pack",
+    "queryES": "Pack 2 medidores caudal agua laton",
+    "ctaLabel": "Check 2-Pack on Amazon"
+  },
+  {
+    "id": "orbit-bhyve-xd-smart-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Best Smart Hose Timer",
+    "brand": "Orbit",
+    "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+    "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+    "specs": {
+      "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+      "accuracyOrRange": "1 min to 24 hr Cycles",
+      "powerOrMaterial": "2x AA + Wi-Fi Hub",
+      "bestUseCase": "Timed auto-shutoff & top-offs"
+    },
+    "bestForPoolType": "All pools using garden hose",
+    "features": [
+      "Schedule exact shutoff times from your phone anywhere",
+      "Ideal for private well 45-min run / 25-min rest cycles",
+      "IPX5 weatherproof body with solid brass swivel"
+    ],
+    "queryUS": "Orbit B-hyve XD Smart Hose Timer WiFi Hub",
+    "queryES": "Orbit B-hyve programador riego WiFi",
+    "ctaLabel": "Check B-hyve XD on Amazon"
+  },
+  {
+    "id": "orbit-bhyve-2zone-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "2-Zone Smart Valve",
+    "brand": "Orbit",
+    "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+    "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Dual Valve",
+      "accuracyOrRange": "Independent 2-Zone",
+      "powerOrMaterial": "AA + Wi-Fi Bridge",
+      "bestUseCase": "Pool fill + yard on 1 spigot"
+    },
+    "bestForPoolType": "Homes with single outdoor spigot",
+    "features": [
+      "Dedicated pool-fill zone avoids disturbing garden schedules",
+      "Manual override button for instant start/stop",
+      "Tracks estimated flow duration in app"
+    ],
+    "queryUS": "Orbit B-hyve 2 Zone Smart Hose Timer",
+    "queryES": "Programador grifo 2 zonas WiFi",
+    "ctaLabel": "Check 2-Zone Timer on Amazon"
+  },
+  {
+    "id": "linktap-g2s-wireless-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Auto-Shutoff by Gallons",
+    "brand": "LinkTap",
+    "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+    "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+    "specs": {
+      "threadOrType": "3/4\" GHT + Gateway",
+      "accuracyOrRange": "Volume & Time Cutoff",
+      "powerOrMaterial": "Zigbee Gateway + AA",
+      "bestUseCase": "Exact-gallon auto-shutoff"
+    },
+    "bestForPoolType": "Overnight & unattended fills",
+    "features": [
+      "Stops water automatically at exact target gallons (prevents flooding)",
+      "Detects hose blow-offs or clogged pre-filters automatically",
+      "2-year battery life on standard AA lithium cells"
+    ],
+    "queryUS": "LinkTap G2S Wireless Water Timer Flow Meter",
+    "queryES": "LinkTap G2S temporizador caudalimetro",
+    "ctaLabel": "Check LinkTap G2S on Amazon"
+  },
+  {
+    "id": "linktap-q1-4zone-smart-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Multi-Line Smart Controller",
+    "brand": "LinkTap",
+    "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+    "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+    "specs": {
+      "threadOrType": "3/4\" GHT 4-Zone",
+      "accuracyOrRange": "Volume Cutoff / Zone",
+      "powerOrMaterial": "Gateway + Lithium",
+      "bestUseCase": "Pool fill + spa + yard"
+    },
+    "bestForPoolType": "Large properties & pool/spa combos",
+    "features": [
+      "Independent flow meters on each outlet",
+      "Instant smartphone shutoff if flow stops or surges",
+      "Built-in frost & valve-fault protection"
+    ],
+    "queryUS": "LinkTap Q1 4 Zone Smart Water Timer",
+    "queryES": "Programador 4 zonas control caudal",
+    "ctaLabel": "Check LinkTap Q1 on Amazon"
+  },
+  {
+    "id": "rachio-smart-hose-timer-kit",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Flow-Verified Wi-Fi Timer",
+    "brand": "Rachio",
+    "title": "Rachio Smart Hose Timer with Wi-Fi Hub & Flow Monitoring",
+    "subtitle": "Precision smart valve with integrated flow detection so you know your pool hose actually kept running.",
+    "specs": {
+      "threadOrType": "3/4\" GHT + Hub",
+      "accuracyOrRange": "1 min to 12 hr Runs",
+      "powerOrMaterial": "2x AA + Wi-Fi Hub",
+      "bestUseCase": "Weekly evaporation top-offs"
+    },
+    "bestForPoolType": "App-managed backyard pools",
+    "features": [
+      "Integrated flow sensor alerts if spigot was turned off accidentally",
+      "Quick-run manual button at the faucet",
+      "Clean schedule automation for hot summer weeks"
+    ],
+    "queryUS": "Rachio Smart Hose Timer WiFi Hub",
+    "queryES": "Programador riego inteligente WiFi caudal",
+    "ctaLabel": "Check Rachio Timer on Amazon"
+  },
+  {
+    "id": "rain-bird-1zehtmr-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Simple Digital Hose Timer",
+    "brand": "Rain Bird",
+    "title": "Rain Bird 1ZEHTMR Professional Grade Digital Hose-End Timer",
+    "subtitle": "No-app contractor-grade digital faucet timer with extra-high flow rate and instant manual cancel.",
+    "specs": {
+      "threadOrType": "3/4\" GHT High-Flow",
+      "accuracyOrRange": "Up to 6 hrs / cycle",
+      "powerOrMaterial": "2x AA Weatherproof",
+      "bestUseCase": "Well-pump cycle intervals"
+    },
+    "bestForPoolType": "Offline & private well setups",
+    "features": [
+      "High internal valve flow minimizes GPM loss vs. cheap timers",
+      "Easy-to-program interval cycles for well recovery rests",
+      "Oversized dial works cleanly outdoors"
+    ],
+    "queryUS": "Rain Bird 1ZEHTMR Hose End Timer",
+    "queryES": "Rain Bird programador grifo profesional",
+    "ctaLabel": "Check Rain Bird on Amazon"
+  },
+  {
+    "id": "melnor-hydrologic-4zone-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "4-Zone Digital Manifold",
+    "brand": "Melnor",
+    "title": "Melnor HydroLogic 4-Zone Digital Water Timer",
+    "subtitle": "Allows up to 4 separate timed runs per zone\u2014ideal for pulsing private-well fills safely.",
+    "specs": {
+      "threadOrType": "3/4\" GHT 4-Outlet",
+      "accuracyOrRange": "Up to 360 min/cycle",
+      "powerOrMaterial": "2x AA + Brass Swivel",
+      "bestUseCase": "Well pump duty/rest pulsing"
+    },
+    "bestForPoolType": "Private wells & multi-use faucets",
+    "features": [
+      "Program 4 sequential fill windows with built-in rest gaps",
+      "Dedicated manual bypass valve",
+      "Fits standard US 3/4-inch garden spigots"
+    ],
+    "queryUS": "Melnor HydroLogic 4 Zone Digital Water Timer",
+    "queryES": "Melnor programador 4 salidas digital",
+    "ctaLabel": "Check Melnor 4-Zone on Amazon"
+  },
+  {
+    "id": "hunter-btt-bluetooth-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Bluetooth Pool Timer",
+    "brand": "Hunter",
+    "title": "Hunter BTT-101 Bluetooth Tap Timer with Smartphone App",
+    "subtitle": "Reliable Bluetooth hose-end timer with cycling mode for safe, non-overflowing backyard pool top-offs.",
+    "specs": {
+      "threadOrType": "3/4\" GHT + NPT",
+      "accuracyOrRange": "1 sec to 24 hr",
+      "powerOrMaterial": "2x AA Alkaline",
+      "bestUseCase": "Cycling & weekly refills"
+    },
+    "bestForPoolType": "Patio spigots near pool deck",
+    "features": [
+      "Built-in cycling mode supports short fill + rest intervals",
+      "LED status ring and manual push-button override",
+      "No Wi-Fi hub required within 32 ft"
+    ],
+    "queryUS": "Hunter BTT Bluetooth Tap Timer",
+    "queryES": "Hunter BTT programador grifo Bluetooth",
+    "ctaLabel": "Check Hunter BTT on Amazon"
+  },
+  {
+    "id": "diivoo-wifi-dual-hose-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Value Dual Wi-Fi Valve",
+    "brand": "Diivoo",
+    "title": "Diivoo Wi-Fi Sprinkler Timer 2-Zone Brass Inlet",
+    "subtitle": "Affordable dual-outlet smart hose timer with brass swivel inlet and timed shutoff alarms.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "Timed Cycles + Rain Delay",
+      "powerOrMaterial": "2.4GHz Hub + AA",
+      "bestUseCase": "Budget smart pool top-offs"
+    },
+    "bestForPoolType": "Above-ground & medium pools",
+    "features": [
+      "Brass inlet resists cross-threading on metal spigots",
+      "Run one outlet to pool autofill hose and one to garden",
+      "Voice/app remote shutoff"
+    ],
+    "queryUS": "Diivoo WiFi Water Timer 2 Zone Brass",
+    "queryES": "Diivoo programador riego WiFi 2 zonas",
+    "ctaLabel": "Check Diivoo Wi-Fi on Amazon"
+  },
+  {
+    "id": "orbit-mechanical-shutoff-timer",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Zero-Battery Mechanical",
+    "brand": "Orbit",
+    "title": "Orbit 62034 Mechanical Watering Timer (Zero Batteries)",
+    "subtitle": "Spring-wound mechanical shutoff timer for 15\u2013120 minute pool top-offs without batteries or apps.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Mechanical",
+      "accuracyOrRange": "15 to 120 Minutes",
+      "powerOrMaterial": "High-Impact ABS",
+      "bestUseCase": "Quick 1-2 inch top-offs"
+    },
+    "bestForPoolType": "Weekly evaporation refills",
+    "features": [
+      "Never overflows a pool when adding 1\u20132 inches of water",
+      "Zero batteries to corrode or die mid-summer",
+      "High manual flow through simple rotary valve"
+    ],
+    "queryUS": "Orbit Mechanical Watering Timer Hose",
+    "queryES": "Temporizador mecanico grifo manguera",
+    "ctaLabel": "Check Mechanical Timer on Amazon"
+  },
+  {
+    "id": "pool-sentry-m3000-leveler",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Deck-Side Autofill",
+    "brand": "Pool Sentry",
+    "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+    "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Float Valve",
+      "accuracyOrRange": "Adjustable 2\"-9\" Height",
+      "powerOrMaterial": "Weighted UV Polymer",
+      "bestUseCase": "Vacation & hot-summer autofill"
+    },
+    "bestForPoolType": "Pools without built-in autofill",
+    "features": [
+      "Protects pool pump from sucking air and burning out on vacation",
+      "Weighted base sits cleanly on pool coping without drilling",
+      "Shuts off reliably via internal float valve"
+    ],
+    "queryUS": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+    "queryES": "Regulador automatico nivel agua piscina",
+    "ctaLabel": "Check Pool Sentry on Amazon"
+  },
+  {
+    "id": "kona-labs-levelsmart-autofill",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Wireless Smart Autofill",
+    "brand": "Kona Labs",
+    "title": "LevelSmart Wireless Pool Autofill System (App-Enabled)",
+    "subtitle": "Wireless ultrasonic water-level sensor tucked inside the skimmer communicates with a valve at your spigot.",
+    "specs": {
+      "threadOrType": "Wireless Valve + Sensor",
+      "accuracyOrRange": "0.25-inch Precision",
+      "powerOrMaterial": "Solar/Battery Sensor",
+      "bestUseCase": "No-hose-across-deck autofill"
+    },
+    "bestForPoolType": "Inground pools with deck line",
+    "features": [
+      "Hidden skimmer sensor eliminates tripping over hoses on the deck",
+      "Protects against stuck float floods via run-time limits",
+      "Works on concrete, fiberglass, and vinyl pools"
+    ],
+    "queryUS": "LevelSmart Wireless Pool Autofill",
+    "queryES": "Sistema relleno automatico inalambrico piscina",
+    "ctaLabel": "Check LevelSmart on Amazon"
+  },
+  {
+    "id": "hudson-valve-pool-autofill",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Compact Float Valve",
+    "brand": "Hudson Valve",
+    "title": "Hudson Valve 1-Inch / 3/4-Inch Automatic Pool & Tank Leveler",
+    "subtitle": "Indestructible diaphragm water-level valve with zero exposed float arms for custom autofill boxes.",
+    "specs": {
+      "threadOrType": "1\" or 3/4\" NPT",
+      "accuracyOrRange": "Up to 100 PSI",
+      "powerOrMaterial": "Glass-Filled Nylon",
+      "bestUseCase": "Built-in autofill canisters"
+    },
+    "bestForPoolType": "Inground autofill wells & troughs",
+    "features": [
+      "No lever arm to snap or jam inside narrow canisters",
+      "Anti-siphon design handles high residential pressure",
+      "Ideal replacement for failing brass toilet-style floats"
+    ],
+    "queryUS": "Hudson Valve Automatic Water Leveler Pool",
+    "queryES": "Valvula Hudson nivel agua piscina",
+    "ctaLabel": "Check Hudson Valve on Amazon"
+  },
+  {
+    "id": "fill-o-matic-pool-leveler",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Clamped Coping Leveler",
+    "brand": "Fill-O-Matic",
+    "title": "Fill-O-Matic 3000 Automatic Pool Filler (Vinyl & Concrete)",
+    "subtitle": "Hangs cleanly over pool coping or above-ground top rails to top off lost evaporation water automatically.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Float Box",
+      "accuracyOrRange": "1.5-inch Adjustable",
+      "powerOrMaterial": "UV ABS + Stainless",
+      "bestUseCase": "Above-ground & inground top-off"
+    },
+    "bestForPoolType": "Above-ground & inground pools",
+    "features": [
+      "Clips onto above-ground rails or rests on concrete coping",
+      "Maintains mid-skimmer water level automatically",
+      "Compact footprint stays clear of pool cleaners"
+    ],
+    "queryUS": "Automatic Pool Filler Hose Float Valve",
+    "queryES": "Boyas nivel automatico agua piscina",
+    "ctaLabel": "Check Pool Filler on Amazon"
+  },
+  {
+    "id": "gardena-smart-water-control",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Precision Valve Timer",
+    "brand": "Gardena",
+    "title": "Gardena Smart Water Control Set with Gateway",
+    "subtitle": "Reliable European-engineered smart hose valve for timed fills and automated daily evaporation recovery.",
+    "specs": {
+      "threadOrType": "3/4\" GHT + Gateway",
+      "accuracyOrRange": "1 min to 10 hr",
+      "powerOrMaterial": "3x AA + Frost Alert",
+      "bestUseCase": "Automated seasonal schedules"
+    },
+    "bestForPoolType": "Daily summer top-offs",
+    "features": [
+      "Frost warning alerts before late-autumn closes",
+      "Quiet motorized ball valve avoids water-hammer bangs",
+      "Consistent app scheduling"
+    ],
+    "queryUS": "Gardena Smart Water Control Set",
+    "queryES": "Gardena Smart Water Control programador",
+    "ctaLabel": "Check Gardena Smart on Amazon"
+  },
+  {
+    "id": "rainpoint-2zone-wifi-valve",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Dual Brass Smart Timer",
+    "brand": "RainPoint",
+    "title": "RainPoint Smart+ 2-Zone Wi-Fi Hose Timer (Brass Inlet)",
+    "subtitle": "Dual-channel Wi-Fi valve lets you monitor flow duration and run a backup hose timer simultaneously.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "Independent Schedules",
+      "powerOrMaterial": "Wi-Fi Hub + AA",
+      "bestUseCase": "Dual-hose timed fills"
+    },
+    "bestForPoolType": "Medium & large pools",
+    "features": [
+      "Supports timed well-recovery pauses between cycles",
+      "Solid brass swivel handles tight hose bends",
+      "Instant remote shutoff from anywhere"
+    ],
+    "queryUS": "RainPoint 2 Zone WiFi Water Timer Brass",
+    "queryES": "RainPoint programador WiFi 2 zonas",
+    "ctaLabel": "Check RainPoint 2-Zone on Amazon"
+  },
+  {
+    "id": "eve-aqua-thread-water-controller",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Apple Home Smart Valve",
+    "brand": "Eve",
+    "title": "Eve Aqua Smart Water Controller (Thread / Matter, Brass)",
+    "subtitle": "Smart hose valve with built-in volume tracking and Apple Home / Matter automation without cloud lock-in.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "Flow Volume Estimate",
+      "powerOrMaterial": "Matter / Thread + AA",
+      "bestUseCase": "Smart-home pool top-offs"
+    },
+    "bestForPoolType": "Apple Home / Matter homes",
+    "features": [
+      "Estimates water usage per run inside the Eve app",
+      "Local Thread connectivity avoids Wi-Fi dead zones by pool",
+      "Auto-shutoff timer prevents forgotten hoses"
+    ],
+    "queryUS": "Eve Aqua Smart Water Controller Thread",
+    "queryES": "Eve Aqua controlador riego inteligente",
+    "ctaLabel": "Check Eve Aqua on Amazon"
+  },
+  {
+    "id": "insink-hose-auto-shutoff-nozzle",
+    "category": "smart-hose-timers-and-auto-shutoff-valves",
+    "badge": "Backflow Preventer Valve",
+    "brand": "Watts",
+    "title": "Watts 3/4-Inch Brass Hose Bib Vacuum Breaker (Anti-Siphon)",
+    "subtitle": "Code-compliant backflow preventer required in most US cities before submerging a garden hose in a pool.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Brass",
+      "accuracyOrRange": "ASSE 1011 Certified",
+      "powerOrMaterial": "Forged Brass",
+      "bestUseCase": "Safe submerged pool filling"
+    },
+    "bestForPoolType": "Every US municipal hose fill",
+    "features": [
+      "Prevents chlorinated pool water from siphoning into home drinking pipes",
+      "Required by most US municipal plumbing codes",
+      "Screws onto spigot behind your flow meter or timer"
+    ],
+    "queryUS": "Watts 3/4 Brass Hose Vacuum Breaker Backflow Preventer",
+    "queryES": "Valvula antirretorno laton grifo 3/4",
+    "ctaLabel": "Check Vacuum Breaker on Amazon"
+  },
+  {
+    "id": "taylor-k2006c-fas-dpd-kit",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Gold-Standard Test Kit",
+    "brand": "Taylor",
+    "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+    "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+    "specs": {
+      "threadOrType": "FAS-DPD Drop Titration",
+      "accuracyOrRange": "0.2 or 0.5 ppm FC",
+      "powerOrMaterial": "2 oz Large Reagents",
+      "bestUseCase": "Fresh-fill startup & SLAM"
+    },
+    "bestForPoolType": "All chlorine & saltwater pools",
+    "features": [
+      "Exact FAS-DPD endpoint eliminates pink color-guessing",
+      "2 oz bottles last multiple seasons including startups",
+      "Includes Watergram LSI saturation wheel for plaster protection"
+    ],
+    "queryUS": "Taylor K-2006C Complete FAS-DPD Pool Test Kit",
+    "queryES": "Taylor K-2006C kit analisis agua piscina",
+    "ctaLabel": "Check Taylor K-2006C on Amazon"
+  },
+  {
+    "id": "taylor-k2006-standard-kit",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Residential FAS-DPD Kit",
+    "brand": "Taylor",
+    "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+    "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+    "specs": {
+      "threadOrType": "FAS-DPD Drop Titration",
+      "accuracyOrRange": "0.2 ppm Resolution",
+      "powerOrMaterial": "0.75 oz Reagents",
+      "bestUseCase": "Weekly & startup testing"
+    },
+    "bestForPoolType": "Above-ground & small inground",
+    "features": [
+      "Tests CYA accurately before adding expensive stabilizer",
+      "Measures calcium hardness to protect fiberglass and plaster",
+      "Acid & base demand reagents simplify pH dosing"
+    ],
+    "queryUS": "Taylor K-2006 Complete FAS-DPD Pool Water Test Kit",
+    "queryES": "Taylor K-2006 test agua piscina",
+    "ctaLabel": "Check Taylor K-2006 on Amazon"
+  },
+  {
+    "id": "taylor-k2005-dpd-kit",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "9-Test DPD Kit",
+    "brand": "Taylor",
+    "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+    "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+    "specs": {
+      "threadOrType": "DPD Color Comparator",
+      "accuracyOrRange": "9 Water Parameters",
+      "powerOrMaterial": "0.75 oz Reagents",
+      "bestUseCase": "Chlorine & bromine spas/pools"
+    },
+    "bestForPoolType": "Pools & bromine hot tubs",
+    "features": [
+      "Tests both chlorine and bromine levels cleanly",
+      "Checks CYA stabilizer and calcium hardness on fresh fills",
+      "Includes acid/base demand tables"
+    ],
+    "queryUS": "Taylor K-2005 Pool Water Test Kit",
+    "queryES": "Taylor K-2005 kit analisis piscina",
+    "ctaLabel": "Check Taylor K-2005 on Amazon"
+  },
+  {
+    "id": "taylor-k1766-salt-test-kit",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Saltwater Drop Kit",
+    "brand": "Taylor",
+    "title": "Taylor K-1766 Sodium Chloride (Salt) Drop Test Kit",
+    "subtitle": "Argentometric titration kit reads exact salt ppm in 200-ppm increments after pouring fresh startup salt bags.",
+    "specs": {
+      "threadOrType": "Silver Nitrate Titration",
+      "accuracyOrRange": "+/- 200 ppm Salt",
+      "powerOrMaterial": "30+ Salt Tests",
+      "bestUseCase": "Saltwater startup dosing"
+    },
+    "bestForPoolType": "All saltwater chlorine pools",
+    "features": [
+      "Far more accurate than cheap digital salt pens or strips",
+      "Prevents over-salting a new fill (which forces draining!)",
+      "Crisp yellow-to-brick-red endpoint"
+    ],
+    "queryUS": "Taylor K-1766 Salt Water Test Kit",
+    "queryES": "Taylor K-1766 test sal piscina",
+    "ctaLabel": "Check Taylor K-1766 on Amazon"
+  },
+  {
+    "id": "taylor-speedstir-magnetic-mixer",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Lab-Grade Drop Mixer",
+    "brand": "Taylor",
+    "title": "Taylor 9265 SpeedStir Magnetic Stirrer with LED Backlight",
+    "subtitle": "Hands-free backlit magnetic stirrer cuts drop-testing time in half and eliminates swirl errors.",
+    "specs": {
+      "threadOrType": "LED Magnetic Stirrer",
+      "accuracyOrRange": "Consistent Swirl Rate",
+      "powerOrMaterial": "4x AA Batteries",
+      "bestUseCase": "Fast CH, TA & FAS-DPD tests"
+    },
+    "bestForPoolType": "Taylor K-2006 & K-1766 users",
+    "features": [
+      "Backlit base makes subtle FAS-DPD & CH endpoints unmistakable",
+      "Frees both hands for steady vertical reagent drops",
+      "Fits standard Taylor sample cylinders"
+    ],
+    "queryUS": "Taylor SpeedStir Magnetic Stirrer 9265",
+    "queryES": "Agitador magnetico analisis agua piscina",
+    "ctaLabel": "Check SpeedStir on Amazon"
+  },
+  {
+    "id": "lamotte-colorq-2x-pro-7",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Digital Photometer",
+    "brand": "LaMotte",
+    "title": "LaMotte ColorQ 2x PRO 7 Digital Pool & Spa Photometer",
+    "subtitle": "Dual-optic photometer displays exact digital numbers for Free Chlorine, Total Chlorine, pH, TA, CH, and CYA.",
+    "specs": {
+      "threadOrType": "Optical Photometer",
+      "accuracyOrRange": "7 Digital Tests",
+      "powerOrMaterial": "Bluetooth + AA",
+      "bestUseCase": "Zero color-matching guesswork"
+    },
+    "bestForPoolType": "Homeowners wanting digital readouts",
+    "features": [
+      "Eliminates subjective color-strip squinting",
+      "Bluetooth syncs readings to phone dosing apps",
+      "Hard-sided field carrying case included"
+    ],
+    "queryUS": "LaMotte ColorQ 2x PRO 7 Digital Pool Test Kit",
+    "queryES": "LaMotte ColorQ fotometro digital piscina",
+    "ctaLabel": "Check ColorQ PRO 7 on Amazon"
+  },
+  {
+    "id": "lamotte-colorq-2x-pro-9",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "9-Test Digital Lab",
+    "brand": "LaMotte",
+    "title": "LaMotte ColorQ 2x PRO 9-Plus Digital Water Analyzer",
+    "subtitle": "Adds copper and iron digital photometry\u2014critical for testing private well water before chlorinating a fresh fill.",
+    "specs": {
+      "threadOrType": "Optical Photometer",
+      "accuracyOrRange": "9 Tests + Iron/Copper",
+      "powerOrMaterial": "Bluetooth + Case",
+      "bestUseCase": "Well water & metal diagnostics"
+    },
+    "bestForPoolType": "Well-water & plaster startups",
+    "features": [
+      "Measures iron and copper digitally before stains form",
+      "Tests CYA, Calcium, Alkalinity, Chlorine, Bromine, and pH",
+      "Stores full fresh-fill startup history"
+    ],
+    "queryUS": "LaMotte ColorQ 2x PRO 9 Digital Pool Kit",
+    "queryES": "Fotometro piscina hierro cobre digital",
+    "ctaLabel": "Check ColorQ PRO 9 on Amazon"
+  },
+  {
+    "id": "aquachek-trutest-digital-reader",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Digital Strip Reader",
+    "brand": "AquaChek",
+    "title": "AquaChek TruTest Digital Test Strip Reader",
+    "subtitle": "Reads Free Chlorine/Bromine, pH, and Total Alkalinity digitally in 15 seconds using optical strip scanning.",
+    "specs": {
+      "threadOrType": "Digital Strip Scanner",
+      "accuracyOrRange": "FC, pH, TA Digital",
+      "powerOrMaterial": "2x AA + 25 Strips",
+      "bestUseCase": "Fast mid-week chlorine checks"
+    },
+    "bestForPoolType": "Routine mid-season maintenance",
+    "features": [
+      "Shows numeric pH and chlorine values on LCD",
+      "Stores last 9 test results in memory",
+      "Great quick supplement between weekly Taylor tests"
+    ],
+    "queryUS": "AquaChek TruTest Digital Pool Test Reader",
+    "queryES": "AquaChek TruTest lector digital tiras",
+    "ctaLabel": "Check TruTest on Amazon"
+  },
+  {
+    "id": "aquachek-select-7in1-strips",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Quick 7-in-1 Strips",
+    "brand": "AquaChek",
+    "title": "AquaChek Select 7-in-1 Pool & Spa Test Strips (50 Count)",
+    "subtitle": "Fast 15-second check for Total Hardness, Total Chlorine, Free Chlorine, Bromine, pH, TA, and CYA.",
+    "specs": {
+      "threadOrType": "7-Way Test Strips",
+      "accuracyOrRange": "7 Water Parameters",
+      "powerOrMaterial": "Desiccant Vial",
+      "bestUseCase": "Daily quick spot-checks"
+    },
+    "bestForPoolType": "Spas & daily swim checks",
+    "features": [
+      "Checks all 7 core parameters in one dip",
+      "Includes water chemistry guide booklet",
+      "Ideal backup alongside a Taylor drop kit"
+    ],
+    "queryUS": "AquaChek Select 7 in 1 Pool Test Strips",
+    "queryES": "Tiras reactivas 7 en 1 piscina AquaChek",
+    "ctaLabel": "Check AquaChek Strips on Amazon"
+  },
+  {
+    "id": "apera-ph20-waterproof-tester",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Precision Digital pH",
+    "brand": "Apera Instruments",
+    "title": "Apera Instruments AI209 PH20 Value Waterproof pH Tester",
+    "subtitle": "Lab-accurate +/-0.1 pH pocket meter for dialing in fresh-fill pH and 28-day new plaster cures.",
+    "specs": {
+      "threadOrType": "Glass Bulb pH Probe",
+      "accuracyOrRange": "+/- 0.1 pH (0-14)",
+      "powerOrMaterial": "IP67 Waterproof",
+      "bestUseCase": "New plaster pH control"
+    },
+    "bestForPoolType": "New gunite/plaster & salt pools",
+    "features": [
+      "Auto-temperature compensation and 2-point calibration buffers included",
+      "Eliminates phenol-red chlorine bleed errors at high FC",
+      "Replaceable sensor sleeve"
+    ],
+    "queryUS": "Apera Instruments PH20 Waterproof pH Meter",
+    "queryES": "Apera PH20 medidor digital pH piscina",
+    "ctaLabel": "Check Apera PH20 on Amazon"
+  },
+  {
+    "id": "apera-salt20-digital-salinity",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Digital Salt Meter",
+    "brand": "Apera Instruments",
+    "title": "Apera Instruments AI212 Salt20 Waterproof Salinity Tester",
+    "subtitle": "Direct digital ppm/ppt readout for saltwater pools and startup salt bag dosing.",
+    "specs": {
+      "threadOrType": "Conductivity Probe",
+      "accuracyOrRange": "0-10.0 ppt (0-10,000 ppm)",
+      "powerOrMaterial": "IP67 + Buffers",
+      "bestUseCase": "Saltwater startup & refills"
+    },
+    "bestForPoolType": "Saltwater chlorine generators",
+    "features": [
+      "Instant 3-second ppm reading after salt dissolves",
+      "Pre-calibrated with standard solution included",
+      "Auto-hold locks stable reading"
+    ],
+    "queryUS": "Apera Instruments Salt20 Pool Salinity Tester",
+    "queryES": "Medidor digital salinidad agua piscina",
+    "ctaLabel": "Check Apera Salt20 on Amazon"
+  },
+  {
+    "id": "waterguru-sense2-smart-monitor",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Skimmer Auto-Tester",
+    "brand": "WaterGuru",
+    "title": "WaterGuru SENSE Series 2 Smart Skimmer Pool Monitor",
+    "subtitle": "Drops into your skimmer to run automated daily Wi-Fi testing of Free Chlorine, pH, CYA, TA, and Hardness.",
+    "specs": {
+      "threadOrType": "Skimmer Cartridge Lab",
+      "accuracyOrRange": "Optical Cassette",
+      "powerOrMaterial": "Wi-Fi + C Batteries",
+      "bestUseCase": "Hands-off daily monitoring"
+    },
+    "bestForPoolType": "Busy homeowners & vacation homes",
+    "features": [
+      "Sends exact ounce/cup chemical dosing alerts to your phone",
+      "Measures water temperature and skimmer flow state",
+      "Cuts manual drop-testing frequency dramatically"
+    ],
+    "queryUS": "WaterGuru SENSE 2 Smart Pool Monitor",
+    "queryES": "Monitor inteligente quimica agua skimmer",
+    "ctaLabel": "Check WaterGuru on Amazon"
+  },
+  {
+    "id": "sutro-smart-water-monitor",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Floating Robotic Lab",
+    "brand": "Sutro",
+    "title": "Sutro Smart Pool & Spa Water Chemistry Monitor",
+    "subtitle": "Floating LaMotte-reagent analyzer tests Free Chlorine, pH, and Alkalinity 3x daily via Wi-Fi.",
+    "specs": {
+      "threadOrType": "Floating Reagent Hub",
+      "accuracyOrRange": "3x Daily Tests",
+      "powerOrMaterial": "Rechargeable + Hub",
+      "bestUseCase": "Automated sanitizer tracking"
+    },
+    "bestForPoolType": "Pools & hot tubs",
+    "features": [
+      "Uses liquid reagent cartridges instead of bare probes",
+      "Notifies you immediately after heavy rain or refill dilution",
+      "Works in chlorine, bromine, and saltwater pools"
+    ],
+    "queryUS": "Sutro Smart Pool Water Monitor",
+    "queryES": "Analizador flotante inteligente piscina",
+    "ctaLabel": "Check Sutro on Amazon"
+  },
+  {
+    "id": "lamotte-iron-copper-test-kit",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Well Water Metal Kit",
+    "brand": "LaMotte",
+    "title": "LaMotte Pool & Well Water Iron & Copper Test Strips / Kit",
+    "subtitle": "Checks raw well or hose fill water for dissolved iron and copper before adding chlorine shock.",
+    "specs": {
+      "threadOrType": "Metal Reagent Strips",
+      "accuracyOrRange": "0-5 ppm Fe / 0-3 ppm Cu",
+      "powerOrMaterial": "Sealed Vial",
+      "bestUseCase": "Pre-chlorine well screening"
+    },
+    "bestForPoolType": "Private wells & copper plumbing",
+    "features": [
+      "Catches invisible dissolved iron before chlorine turns pool brown",
+      "Helps dose exact metal sequestrant ounces",
+      "30-second test directly from garden hose bucket"
+    ],
+    "queryUS": "LaMotte Iron Copper Pool Water Test Strips",
+    "queryES": "Test hierro y cobre agua piscina",
+    "ctaLabel": "Check Metal Test on Amazon"
+  },
+  {
+    "id": "taylor-k1004-trouble-shooter",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Everyday DPD Kit",
+    "brand": "Taylor",
+    "title": "Taylor K-1004 Trooper DPD Chlorine, pH & Alkalinity Kit",
+    "subtitle": "Compact residential drop kit for daily pH, Total Alkalinity, and DPD chlorine accuracy.",
+    "specs": {
+      "threadOrType": "DPD Drop Titration",
+      "accuracyOrRange": "0.5-10 ppm Cl",
+      "powerOrMaterial": "Hard Travel Case",
+      "bestUseCase": "Simple above-ground upkeep"
+    },
+    "bestForPoolType": "Above-ground & seasonal pools",
+    "features": [
+      "True DPD reagent avoids false orthotolidine (OTO) readings",
+      "Tests Total Alkalinity and Acid Demand",
+      "Affordable entry into drop titration"
+    ],
+    "queryUS": "Taylor K-1004 Pool Water Test Kit",
+    "queryES": "Taylor K-1004 test agua piscina",
+    "ctaLabel": "Check Taylor K-1004 on Amazon"
+  },
+  {
+    "id": "taylor-r0870-r0871-refill-pack",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "FAS-DPD Reagent Refill",
+    "brand": "Taylor",
+    "title": "Taylor FAS-DPD Chlorine Refill Pack (R-0870 Powder + 2oz R-0871)",
+    "subtitle": "Fresh reagent refill for K-2006 / K-2006C owners preparing for spring pool opening or fresh-fill startup.",
+    "specs": {
+      "threadOrType": "Fresh Reagent Refill",
+      "accuracyOrRange": "0.2/0.5 ppm FC",
+      "powerOrMaterial": "2 oz R-0871 + 10g",
+      "bestUseCase": "Annual kit reagent refresh"
+    },
+    "bestForPoolType": "Existing Taylor K-2006 owners",
+    "features": [
+      "Replaces expired chlorine reagents every 12 months",
+      "2 oz R-0871 bottle handles heavy spring startup testing",
+      "Includes scoop for R-0870 DPD powder"
+    ],
+    "queryUS": "Taylor R-0870 R-0871 2oz FAS-DPD Refill",
+    "queryES": "Recambio reactivos Taylor R-0870 R-0871",
+    "ctaLabel": "Check Refill Pack on Amazon"
+  },
+  {
+    "id": "taylor-r0013-cya-refill",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "CYA Stabilizer Refill",
+    "brand": "Taylor",
+    "title": "Taylor R-0013 Cyanuric Acid (CYA) 16 oz Reagent Refill",
+    "subtitle": "Large 16 oz CYA reagent bottle for tracking stabilizer levels and deciding when a partial drain/refill is due.",
+    "specs": {
+      "threadOrType": "CYA Turbidity Reagent",
+      "accuracyOrRange": "30-100+ ppm CYA",
+      "powerOrMaterial": "16 oz Bottle",
+      "bestUseCase": "Diagnosing CYA chlorine lock"
+    },
+    "bestForPoolType": "Pools using stabilized chlorine tabs",
+    "features": [
+      "Tracks rising CYA before chlorine loses effectiveness",
+      "Large bottle covers dozens of dilution checks",
+      "Essential for deciding 30% vs 50% drain-and-refill"
+    ],
+    "queryUS": "Taylor R-0013 16 oz Cyanuric Acid Reagent",
+    "queryES": "Reactivo acido cianurico Taylor R-0013",
+    "ctaLabel": "Check CYA Refill on Amazon"
+  },
+  {
+    "id": "phosphate-test-kit-taylor",
+    "category": "pool-water-test-kits-and-digital-testers",
+    "badge": "Phosphate Diagnostic Kit",
+    "brand": "Taylor",
+    "title": "Taylor K-1106 Orthophosphate Test Kit for Swimming Pools",
+    "subtitle": "Measures phosphates introduced by municipal corrosion inhibitors (orthophosphates) in fresh fill water.",
+    "specs": {
+      "threadOrType": "Colorimetric Drop Test",
+      "accuracyOrRange": "0-1,000+ ppb",
+      "powerOrMaterial": "20-40 Tests",
+      "bestUseCase": "Preventing post-fill algae"
+    },
+    "bestForPoolType": "Municipal fills with high phosphate",
+    "features": [
+      "Many US cities add phosphates to pipes\u2014this tests fill water early",
+      "Prevents stubborn algae blooms after fresh spring fills",
+      "Fast 2-minute colorimetric readout"
+    ],
+    "queryUS": "Taylor K-1106 Phosphate Pool Water Test Kit",
+    "queryES": "Test fosfatos agua piscina piscina",
+    "ctaLabel": "Check Phosphate Kit on Amazon"
+  },
+  {
+    "id": "pleatco-purestart-hose-prefilter",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Best Pool Hose Pre-Filter",
+    "brand": "Pleatco",
+    "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+    "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Inline",
+      "accuracyOrRange": "Up to 40,000 Gallons",
+      "powerOrMaterial": "Carbon + KDF Media",
+      "bestUseCase": "Fresh fills & well water"
+    },
+    "bestForPoolType": "Well water & hard municipal water",
+    "features": [
+      "Handles full 20,000\u201330,000 gal pool fills on one cartridge",
+      "Reduces heavy metals before chlorination prevents staining",
+      "Includes anti-kink hose connector extender"
+    ],
+    "queryUS": "Pleatco PureStart Pool Hose Pre-Filter",
+    "queryES": "Prefiltro manguera llenado piscina",
+    "ctaLabel": "Check Pleatco Pre-Filter on Amazon"
+  },
+  {
+    "id": "culator-metal-eliminator-prefilter",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Heavy-Metal Pre-Filter",
+    "brand": "CuLator",
+    "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+    "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Inline",
+      "accuracyOrRange": "Up to 20,000 Gallons",
+      "powerOrMaterial": "Metal-Binding Resin",
+      "bestUseCase": "High-iron well water fills"
+    },
+    "bestForPoolType": "Private wells & stain-prone pools",
+    "features": [
+      "Prevents emerald-green or rusty-brown water after first shock",
+      "Low-restriction core preserves strong hose GPM",
+      "Screws onto any standard outdoor faucet"
+    ],
+    "queryUS": "Pool Pre Filter Garden Hose Metal Remover",
+    "queryES": "Filtro manguera elimina hierro metales piscina",
+    "ctaLabel": "Check Metal Filter on Amazon"
+  },
+  {
+    "id": "boogie-blue-plus-hose-filter",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "High-Flow Carbon/KDF",
+    "brand": "Boogie Brew",
+    "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+    "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+    "specs": {
+      "threadOrType": "3/4\" GHT High-Flow",
+      "accuracyOrRange": "45,000 Gal Capacity",
+      "powerOrMaterial": "KDF-55 + Carbon",
+      "bestUseCase": "High-GPM 3/4\" hose fills"
+    },
+    "bestForPoolType": "Large fills & city chloramines",
+    "features": [
+      "Maintains high GPM without choking 3/4-inch hoses",
+      "Strips chloramines and iron during multi-hour fills",
+      "Durable outer canister withstands high water pressure"
+    ],
+    "queryUS": "Boogie Blue Plus Garden Hose Filter",
+    "queryES": "Filtro alto caudal manguera piscina",
+    "ctaLabel": "Check Boogie Blue on Amazon"
+  },
+  {
+    "id": "camco-tastepure-2pack-filter",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "2-Pack Budget Pre-Filter",
+    "brand": "Camco",
+    "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+    "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+    "specs": {
+      "threadOrType": "3/4\" GHT 2-Pack",
+      "accuracyOrRange": "Seasonal Top-Offs",
+      "powerOrMaterial": "GAC + KDF",
+      "bestUseCase": "Spas, stock tanks & top-offs"
+    },
+    "bestForPoolType": "Hot tubs, stock tanks & small pools",
+    "features": [
+      "Flexible hose protector prevents kinking at spigot",
+      "Filters sediment and odors during weekly top-offs",
+      "2-pack covers an entire swim season"
+    ],
+    "queryUS": "Camco TastePURE Inline Water Filter 2 Pack",
+    "queryES": "Camco filtro agua manguera pack 2",
+    "ctaLabel": "Check Camco 2-Pack on Amazon"
+  },
+  {
+    "id": "flexzilla-3-4-garden-hose-50ft",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Best High-Flow 3/4\" Hose",
+    "brand": "Flexzilla",
+    "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+    "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+    "specs": {
+      "threadOrType": "3/4\" ID x 50 ft (GHT)",
+      "accuracyOrRange": "150 PSI Working Pressure",
+      "powerOrMaterial": "Hybrid Polymer + Anodized",
+      "bestUseCase": "Cutting pool fill hours by 40%"
+    },
+    "bestForPoolType": "All fast residential hose fills",
+    "features": [
+      "Drinking-water safe inner tube adds zero rubber taste/VOCs",
+      "Lays flat with zero memory so it won't kink mid-fill",
+      "Crush-resistant anodized aircraft aluminum couplings"
+    ],
+    "queryUS": "Flexzilla 3/4 inch garden hose 50 ft",
+    "queryES": "Manguera Flexzilla 19mm 15m alto caudal",
+    "ctaLabel": "Check Flexzilla 50ft on Amazon"
+  },
+  {
+    "id": "flexzilla-3-4-garden-hose-100ft",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Long-Reach 3/4\" Hose",
+    "brand": "Flexzilla",
+    "title": "Flexzilla 3/4-Inch x 100-Ft Contractor High-Flow Water Hose",
+    "subtitle": "Maintains strong GPM over long 100-foot backyard runs where standard 5/8\" hoses lose pressure.",
+    "specs": {
+      "threadOrType": "3/4\" ID x 100 ft (GHT)",
+      "accuracyOrRange": "150 PSI Burst-Rated",
+      "powerOrMaterial": "Hybrid Polymer",
+      "bestUseCase": "Long spigot-to-pool runs"
+    },
+    "bestForPoolType": "Large backyards & dual-spigot fills",
+    "features": [
+      "Minimizes friction pressure loss across 100 feet",
+      "Pairs with a second spigot for 20+ GPM dual-hose fills",
+      "All-weather flexibility down to sub-zero spring opens"
+    ],
+    "queryUS": "Flexzilla 3/4 inch garden hose 100 ft",
+    "queryES": "Manguera 19mm 30m alto caudal piscina",
+    "ctaLabel": "Check Flexzilla 100ft on Amazon"
+  },
+  {
+    "id": "continental-rubber-3-4-hose",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Commercial Rubber 3/4\"",
+    "brand": "Continental",
+    "title": "Continental ContiTech 3/4-Inch x 50-Ft Commercial Rubber Hose",
+    "subtitle": "Heavy-duty EPDM rubber contractor hose with solid brass couplings for extreme heat and high pressure.",
+    "specs": {
+      "threadOrType": "3/4\" ID Brass Couplings",
+      "accuracyOrRange": "200 PSI / 800 PSI Burst",
+      "powerOrMaterial": "Heavy-Duty EPDM Rubber",
+      "bestUseCase": "High-PSI Arizona/Texas heat"
+    },
+    "bestForPoolType": "Sunbelt pools & hot concrete decks",
+    "features": [
+      "Machined brass couplings won't gall onto aluminum or brass meters",
+      "Withstands 115\u00b0F deck heat without ballooning",
+      "True 3/4-inch internal bore maximizes GPM"
+    ],
+    "queryUS": "Continental 3/4 inch commercial rubber garden hose 50 ft",
+    "queryES": "Manguera goma profesional 19mm laton",
+    "ctaLabel": "Check Continental on Amazon"
+  },
+  {
+    "id": "zero-g-pro-3-4-hose",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Lightweight High-Flow",
+    "brand": "Teknor Apex",
+    "title": "Zero-G Pro 3/4-Inch x 50-Ft Commercial Woven Hose",
+    "subtitle": "Half the weight of rubber hoses while delivering full 3/4-inch high-flow fill capacity and brass fittings.",
+    "specs": {
+      "threadOrType": "3/4\" ID x 50 ft Brass",
+      "accuracyOrRange": "600+ PSI Burst",
+      "powerOrMaterial": "Woven Jacket + Brass",
+      "bestUseCase": "Easy storage after pool fill"
+    },
+    "bestForPoolType": "Homeowners wanting light 3/4\" hose",
+    "features": [
+      "Drinking-water safe & lead-free brass couplings",
+      "Coils effortlessly into a small deck bin after filling",
+      "Zero-kink woven outer shell"
+    ],
+    "queryUS": "Zero-G Pro 3/4 inch 50 ft hose",
+    "queryES": "Manguera ligera alto caudal 19mm",
+    "ctaLabel": "Check Zero-G Pro on Amazon"
+  },
+  {
+    "id": "little-giant-apcp-1700-pump",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Best Auto Drain & Cover Pump",
+    "brand": "Little Giant",
+    "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+    "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+    "specs": {
+      "threadOrType": "1\" NPT + 3/4\" Adapter",
+      "accuracyOrRange": "1,745 GPH (~29 GPM)",
+      "powerOrMaterial": "1/3 HP Thermoplastic",
+      "bestUseCase": "Draining 30%-50% before refill"
+    },
+    "bestForPoolType": "Partial drain & winter cover clearing",
+    "features": [
+      "Automatically shuts off when water drops below ~1.25 inches",
+      "25-foot power cord reaches outdoor GFCI outlets safely",
+      "Weighted base stays upright on steps and pool covers"
+    ],
+    "queryUS": "Little Giant APCP-1700 Pool Cover Pump",
+    "queryES": "Bomba sumergible automatica cubierta piscina",
+    "ctaLabel": "Check Little Giant on Amazon"
+  },
+  {
+    "id": "wayne-wapc250-cover-pump",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Automated Cover Pump",
+    "brand": "WAYNE",
+    "title": "WAYNE WAPC250 Automatic Pool Cover Pump (3,000 GPH)",
+    "subtitle": "High-output 3,000 GPH submersible pump with iSwitch technology for rapid pool draining and storm cleanup.",
+    "specs": {
+      "threadOrType": "1-1/4\" + 3/4\" Adapter",
+      "accuracyOrRange": "3,000 GPH (~50 GPM)",
+      "powerOrMaterial": "1/4 HP Sealed Motor",
+      "bestUseCase": "Fast rain & pool lowering"
+    },
+    "bestForPoolType": "Large inground pools & covers",
+    "features": [
+      "Senses water automatically and shuts off when dry",
+      "Freeze protection prevents pump damage in late fall",
+      "Includes check valve and rope tether"
+    ],
+    "queryUS": "WAYNE WAPC250 Automatic Pool Cover Pump",
+    "queryES": "Wayne bomba vaciado piscina automatica",
+    "ctaLabel": "Check WAYNE Pump on Amazon"
+  },
+  {
+    "id": "superior-pump-91250-utility",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Fast Utility Drain Pump",
+    "brand": "Superior Pump",
+    "title": "Superior Pump 91250 1/4 HP Thermoplastic Submersible Utility Pump",
+    "subtitle": "Moves up to 1,800 GPH to quickly lower high-calcium or high-CYA pool water before fresh refilling.",
+    "specs": {
+      "threadOrType": "1-1/4\" NPT + 3/4\" GHT",
+      "accuracyOrRange": "1,800 GPH (~30 GPM)",
+      "powerOrMaterial": "1/4 HP Copper Motor",
+      "bestUseCase": "Budget partial pool drains"
+    },
+    "bestForPoolType": "Vinyl, fiberglass & above-ground",
+    "features": [
+      "Pumps down to 1/8 inch of flat floor surfaces",
+      "Includes 3/4-inch garden hose adapter for clean street discharge",
+      "UL listed with 10-ft cord"
+    ],
+    "queryUS": "Superior Pump 91250 1/4 HP Submersible Utility Pump",
+    "queryES": "Bomba sumergible vaciado rapido 1/4 HP",
+    "ctaLabel": "Check Superior 1/4HP on Amazon"
+  },
+  {
+    "id": "superior-pump-91330-heavy",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Heavy-Duty 1/3 HP Pump",
+    "brand": "Superior Pump",
+    "title": "Superior Pump 91330 1/3 HP Thermoplastic Submersible Pump (2,400 GPH)",
+    "subtitle": "Delivers 40 GPM peak flow for draining 15,000\u201325,000 gallon pools without straining the main pool pump.",
+    "specs": {
+      "threadOrType": "1-1/4\" NPT + 3/4\" GHT",
+      "accuracyOrRange": "2,400 GPH (~40 GPM)",
+      "powerOrMaterial": "1/3 HP Motor",
+      "bestUseCase": "Full 10k-25k gal drains"
+    },
+    "bestForPoolType": "Full pool drain-and-refills",
+    "features": [
+      "Drains 10,000 gallons in roughly 4\u20135 hours with 1.5\" hose",
+      "Removable suction screen protects impeller from leaves",
+      "Ideal for acid-wash prep or liner swaps"
+    ],
+    "queryUS": "Superior Pump 91330 1/3 HP Utility Pump",
+    "queryES": "Bomba achique piscina 2400 GPH",
+    "ctaLabel": "Check Superior 1/3HP on Amazon"
+  },
+  {
+    "id": "sumpmarine-1hp-pool-drain-pump",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Rapid 1 HP Drain Pump",
+    "brand": "SumpMarine",
+    "title": "1 HP 3,700 GPH Submersible Utility Pool Draining Pump",
+    "subtitle": "High-horsepower submersible pump built for draining 20,000+ gallon inground pools before resurfacing or refills.",
+    "specs": {
+      "threadOrType": "1-1/2\" Discharge + GHT",
+      "accuracyOrRange": "3,700 GPH (~61 GPM)",
+      "powerOrMaterial": "1 HP Thermoplastic",
+      "bestUseCase": "Estate 20k-30k gal drains"
+    },
+    "bestForPoolType": "Estate pools & resurface prep",
+    "features": [
+      "Moves 60+ GPM with a 1.5-inch flat backwash hose",
+      "Built-in thermal overload protection for continuous runs",
+      "Handles small debris up to 1/5 inch"
+    ],
+    "queryUS": "1 HP Submersible Pool Drain Pump 3700 GPH",
+    "queryES": "Bomba vaciado piscina 1 HP gran caudal",
+    "ctaLabel": "Check 1HP Pump on Amazon"
+  },
+  {
+    "id": "backwash-discharge-hose-1-5in-50ft",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Flat Discharge Hose",
+    "brand": "Hose Master",
+    "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+    "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+    "specs": {
+      "threadOrType": "1.5\" ID x 50 ft + Clamps",
+      "accuracyOrRange": "90 PSI Burst",
+      "powerOrMaterial": "Reinforced PVC",
+      "bestUseCase": "Pump & backwash drainage"
+    },
+    "bestForPoolType": "Submersible drain & DE/sand filters",
+    "features": [
+      "Routes chlorinated drain water safely to cleanout or curb",
+      "Rolls completely flat for compact garage storage",
+      "Includes stainless steel worm clamps"
+    ],
+    "queryUS": "1.5 inch 50 ft Heavy Duty Pool Backwash Hose",
+    "queryES": "Manguera plana desague piscina 38mm 15m",
+    "ctaLabel": "Check Drain Hose on Amazon"
+  },
+  {
+    "id": "orbit-brass-dual-hose-adapter",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Hose-to-Skimmer Clip",
+    "brand": "Poolmate",
+    "title": "Pool Hose Weighted Fill Diffuser & Deck Clip",
+    "subtitle": "Keeps your fill hose submerged without scuffing vinyl liners or whipping out onto the lawn overnight.",
+    "specs": {
+      "threadOrType": "Weighted Polymer Clip",
+      "accuracyOrRange": "Fits 5/8\" & 3/4\" Hoses",
+      "powerOrMaterial": "UV Pool Polymer",
+      "bestUseCase": "Vinyl & plaster wall protection"
+    },
+    "bestForPoolType": "Vinyl liner & new plaster fills",
+    "features": [
+      "Prevents brass hose ends from scratching vinyl or fresh plaster",
+      "Diffuses jet flow to avoid washing away fresh startup surfaces",
+      "Stops overnight hose whipping"
+    ],
+    "queryUS": "Pool Fill Hose Diffuser Weighted Holder",
+    "queryES": "Soporte manguera llenado piscina",
+    "ctaLabel": "Check Hose Holder on Amazon"
+  },
+  {
+    "id": "rv-inline-water-filter-kdf",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Multi-Purpose KDF Filter",
+    "brand": "ClearSource",
+    "title": "Clear2O DirtGARD & Metal Pre-Filter for Garden Hoses",
+    "subtitle": "Budget KDF + micron sediment cartridge catches rust flakes from old galvanized house pipes before they enter your pool.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Cartridge",
+      "accuracyOrRange": "20-Micron + KDF",
+      "powerOrMaterial": "Polypropylene Shell",
+      "bestUseCase": "Older homes & rusty pipes"
+    },
+    "bestForPoolType": "Older plumbing & small pools",
+    "features": [
+      "Traps visible rust sediment from exterior faucets",
+      "Zero-tool twist-on installation",
+      "Ideal for spa and stock tank fills"
+    ],
+    "queryUS": "Clear2O Garden Hose Inline Water Filter",
+    "queryES": "Prefiltro sedimentos manguera jardin",
+    "ctaLabel": "Check Clear2O on Amazon"
+  },
+  {
+    "id": "flow-tite-heavy-brass-shutoff",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Full-Flow Brass Valve",
+    "brand": "Dramm",
+    "title": "Dramm Heavy-Duty Brass Full-Flow Hose Shutoff Valve",
+    "subtitle": "Machined brass ball valve lets you pause flow cleanly at the pool edge without walking back to the house spigot.",
+    "specs": {
+      "threadOrType": "3/4\" GHT Full-Port",
+      "accuracyOrRange": "Zero Flow Restriction",
+      "powerOrMaterial": "Brass + Ergonomic Grip",
+      "bestUseCase": "Instant poolside shutoff"
+    },
+    "bestForPoolType": "Every backyard hose fill",
+    "features": [
+      "Full-bore interior preserves 3/4-inch hose GPM",
+      "Ergonomic quarter-turn handle shuts off in 1 second",
+      "Leak-free Viton seal"
+    ],
+    "queryUS": "Dramm Heavy Duty Brass Hose Shutoff Valve",
+    "queryES": "Llave paso laton manguera caudal total",
+    "ctaLabel": "Check Dramm Valve on Amazon"
+  },
+  {
+    "id": "aquastrong-smart-cover-pump",
+    "category": "hose-pre-filters-hoses-and-draining-pumps",
+    "badge": "Bottom-Suction Pump",
+    "brand": "AQUASTRONG",
+    "title": "AQUASTRONG 1/3 HP Bottom-Suction Pool Drain Pump (2,259 GPH)",
+    "subtitle": "Bottom-intake utility pump removes standing water down to 1/5 inch for full pool drain-and-refills.",
+    "specs": {
+      "threadOrType": "1-1/4\" + 3/4\" Adapter",
+      "accuracyOrRange": "2,259 GPH (~37 GPM)",
+      "powerOrMaterial": "1/3 HP + Check Valve",
+      "bestUseCase": "Deep-end final draining"
+    },
+    "bestForPoolType": "Inground deep ends & stairs",
+    "features": [
+      "Bottom-suction screen drains almost every drop",
+      "Thermal overload protection for continuous pumpdowns",
+      "Includes 3/4-inch and 1-inch adapters"
+    ],
+    "queryUS": "AQUASTRONG 1/3 HP Submersible Pool Pump",
+    "queryES": "Bomba sumergible aspiracion fondo piscina",
+    "ctaLabel": "Check AQUASTRONG on Amazon"
+  },
+  {
+    "id": "sun2solar-12mil-rect-16x32",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Best 12-Mil Solar Blanket",
+    "brand": "Sun2Solar",
+    "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+    "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+    "specs": {
+      "threadOrType": "16x32 ft (Trimmable)",
+      "accuracyOrRange": "12-Mil Thermal Bubbles",
+      "powerOrMaterial": "UV-Stabilized Resin",
+      "bestUseCase": "Slashing evaporation refill costs"
+    },
+    "bestForPoolType": "16x32 ft & custom trimmed pools",
+    "features": [
+      "Saves thousands of gallons per summer in arid & windy states",
+      "Clear/blue film transmits solar warmth while locking in moisture",
+      "Easily trimmed with scissors for kidney or freeform shapes"
+    ],
+    "queryUS": "Sun2Solar 12-Mil 16x32 Solar Pool Cover",
+    "queryES": "Manta termica solar piscina 12 mil",
+    "ctaLabel": "Check 16x32 Cover on Amazon"
+  },
+  {
+    "id": "sun2solar-12mil-round-24ft",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "24ft Round Solar Cover",
+    "brand": "Sun2Solar",
+    "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+    "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+    "specs": {
+      "threadOrType": "24 ft Round",
+      "accuracyOrRange": "12-Mil UV Bubble",
+      "powerOrMaterial": "UV Polyethylene",
+      "bestUseCase": "Above-ground evaporation shield"
+    },
+    "bestForPoolType": "24 ft round above-ground pools",
+    "features": [
+      "Reduces weekly hose top-offs and chlorine UV burn-off",
+      "Raises afternoon pool temperature up to 10\u201315\u00b0F",
+      "Durable 12-mil thickness resists tearing on windy days"
+    ],
+    "queryUS": "Sun2Solar 12-Mil 24 ft Round Solar Pool Cover",
+    "queryES": "Cobertor solar redondo piscina",
+    "ctaLabel": "Check 24ft Cover on Amazon"
+  },
+  {
+    "id": "sun2solar-16mil-heavy-cover",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Ultra 16-Mil Solar Cover",
+    "brand": "Sun2Solar",
+    "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+    "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+    "specs": {
+      "threadOrType": "18x36 ft (Trimmable)",
+      "accuracyOrRange": "16-Mil Extra-Thick",
+      "powerOrMaterial": "Clear Solar Resin",
+      "bestUseCase": "Extreme desert evaporation"
+    },
+    "bestForPoolType": "18x36 ft & desert Sunbelt pools",
+    "features": [
+      "Clear film maximizes deep solar heating while cutting evaporation",
+      "Heavier 16-mil weight resists wind lift",
+      "Extends swim season in cooler climates by weeks"
+    ],
+    "queryUS": "Sun2Solar 16-Mil 18x36 Solar Pool Cover",
+    "queryES": "Manta termica 500 micras piscina",
+    "ctaLabel": "Check 16-Mil Cover on Amazon"
+  },
+  {
+    "id": "vingli-aluminum-solar-reel",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Heavy-Duty Solar Reel",
+    "brand": "VINGLI",
+    "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+    "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+    "specs": {
+      "threadOrType": "Adjustable 14-21 ft Span",
+      "accuracyOrRange": "Supports 16-Mil Covers",
+      "powerOrMaterial": "Aluminum + Stainless",
+      "bestUseCase": "Effortless daily cover use"
+    },
+    "bestForPoolType": "Inground pools with solar covers",
+    "features": [
+      "Makes daily solar cover removal effortless so you actually use it",
+      "Weighted wheel stance resists wind tipping",
+      "Includes strap & clip hardware kit"
+    ],
+    "queryUS": "VINGLI Pool Solar Cover Reel Inground",
+    "queryES": "Enrollador manta termica aluminio piscina",
+    "ctaLabel": "Check VINGLI Reel on Amazon"
+  },
+  {
+    "id": "rockys-above-ground-solar-reel",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Above-Ground Reel",
+    "brand": "Rocky's",
+    "title": "Rocky's Above-Ground Pool Solar Cover Reel System",
+    "subtitle": "Cast-aluminum end frames mount cleanly onto above-ground pool top rails or wooden decks.",
+    "specs": {
+      "threadOrType": "12-24 ft Above-Ground",
+      "accuracyOrRange": "Heavy-Duty Bearing",
+      "powerOrMaterial": "Die-Cast Aluminum",
+      "bestUseCase": "Above-ground cover rolling"
+    },
+    "bestForPoolType": "Round & oval above-ground pools",
+    "features": [
+      "Pivots out of the way for unobstructed swimming",
+      "Will not sag under wet 12-mil solar blankets",
+      "Protects blanket from folding creases"
+    ],
+    "queryUS": "Rockys Above Ground Pool Solar Cover Reel",
+    "queryES": "Enrollador cobertor piscina elevada",
+    "ctaLabel": "Check Rocky's Reel on Amazon"
+  },
+  {
+    "id": "jacks-magic-purple-stuff",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Salt & Well Sequester",
+    "brand": "Jack's Magic",
+    "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+    "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+    "specs": {
+      "threadOrType": "1 Quart Liquid Bottle",
+      "accuracyOrRange": "Treats 10,000+ Gal",
+      "powerOrMaterial": "Phosphonic Acid Blend",
+      "bestUseCase": "Saltwater & well startups"
+    },
+    "bestForPoolType": "Saltwater & well-water fills",
+    "features": [
+      "Prevents metal staining on vinyl, fiberglass, and plaster",
+      "Stable in high-salt and high-chlorine environments",
+      "Dose immediately as pool finishes filling"
+    ],
+    "queryUS": "Jacks Magic The Purple Stuff 1 Quart",
+    "queryES": "Jacks Magic secuestrante metales piscina",
+    "ctaLabel": "Check Purple Stuff on Amazon"
+  },
+  {
+    "id": "jacks-magic-pink-stuff",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Plaster & Chlorine Sequester",
+    "brand": "Jack's Magic",
+    "title": "Jack's Magic The Pink Stuff Metal & Scale Control (1 qt)",
+    "subtitle": "Standard chlorine-pool sequestering agent protects brand-new plaster and white steps from iron/copper stains.",
+    "specs": {
+      "threadOrType": "1 Quart Liquid Bottle",
+      "accuracyOrRange": "Treats 10,000+ Gal",
+      "powerOrMaterial": "Organophosphonate",
+      "bestUseCase": "Standard chlorine startups"
+    },
+    "bestForPoolType": "Plaster, vinyl & fiberglass fills",
+    "features": [
+      "Binds trace well or municipal pipe metals safely",
+      "Helps prevent scale buildup along waterline tiles",
+      "Compatible with all sanitizers"
+    ],
+    "queryUS": "Jacks Magic The Pink Stuff Pool Metal",
+    "queryES": "Secuestrante hierro cobre agua piscina",
+    "ctaLabel": "Check Pink Stuff on Amazon"
+  },
+  {
+    "id": "natural-chemistry-metal-free",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Phosphate-Free Metal Shield",
+    "brand": "Natural Chemistry",
+    "title": "Natural Chemistry Metal Free Pool Stain Preventer (1 Liter)",
+    "subtitle": "Phosphate-free chelating formula deactivates iron and copper in fresh fill water without feeding algae.",
+    "specs": {
+      "threadOrType": "1 Liter Bottle",
+      "accuracyOrRange": "1 L per 20,000 Gal",
+      "powerOrMaterial": "Phosphate-Free Formula",
+      "bestUseCase": "Zero-phosphate metal control"
+    },
+    "bestForPoolType": "Algae-sensitive fresh fills",
+    "features": [
+      "Adds zero phosphates unlike traditional HEDP sequesterants",
+      "Fast-acting before initial chlorine shock",
+      "Ideal for moderate well-water iron levels"
+    ],
+    "queryUS": "Natural Chemistry Metal Free 1 Liter",
+    "queryES": "Eliminador metales sin fosfatos piscina",
+    "ctaLabel": "Check Metal Free on Amazon"
+  },
+  {
+    "id": "puri-tech-stabilizer-cya-7lb",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Fresh-Fill Stabilizer (CYA)",
+    "brand": "Puri Tech",
+    "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+    "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+    "specs": {
+      "threadOrType": "7 lb Resealable Bag",
+      "accuracyOrRange": "Raises 20k gal ~42 ppm",
+      "powerOrMaterial": "Granular CYA",
+      "bestUseCase": "Every fresh pool startup"
+    },
+    "bestForPoolType": "All outdoor fresh-filled pools",
+    "features": [
+      "Prevents sun from destroying 80%+ of unstabilized chlorine daily",
+      "Clean dosing via skimmer sock without clumping",
+      "Pure CYA with zero hidden fillers"
+    ],
+    "queryUS": "Puri Tech Stabilizer Cyanuric Acid 7 lb",
+    "queryES": "Estabilizador cloro acido cianurico piscina",
+    "ctaLabel": "Check CYA Stabilizer on Amazon"
+  },
+  {
+    "id": "clorox-pool-liquid-stabilizer",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Instant Liquid CYA",
+    "brand": "Clorox Pool&Spa",
+    "title": "Liquid Pool Chlorine Stabilizer & Conditioner (1 Gallon)",
+    "subtitle": "Instant-dissolving liquid cyanuric acid protects fresh-fill chlorine on Day 1 without waiting 48 hours.",
+    "specs": {
+      "threadOrType": "1 Gallon Jug",
+      "accuracyOrRange": "Raises 10k gal ~32 ppm",
+      "powerOrMaterial": "Liquid CYA Salt",
+      "bestUseCase": "Fast Day-1 startup protection"
+    },
+    "bestForPoolType": "New plaster & fast startups",
+    "features": [
+      "Disperses immediately without sitting in pump baskets",
+      "Neutral pH formula won't crash water balance",
+      "Ideal for saltwater startups needing 60\u201370 ppm CYA fast"
+    ],
+    "queryUS": "Liquid Pool Stabilizer Conditioner 1 Gallon",
+    "queryES": "Estabilizador liquido cloro piscina",
+    "ctaLabel": "Check Liquid CYA on Amazon"
+  },
+  {
+    "id": "betta-se-plus-solar-skimmer",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Solar Robotic Skimmer",
+    "brand": "Betta",
+    "title": "Betta SE Plus Solar Powered Automatic Pool Skimmer Robot",
+    "subtitle": "Cordless solar-charging surface skimmer captures leaves and pollen before they sink and consume chlorine.",
+    "specs": {
+      "threadOrType": "Dual Solar + Adapter",
+      "accuracyOrRange": "Continuous Surface Clean",
+      "powerOrMaterial": "Solar + Backup Charger",
+      "bestUseCase": "Cutting pump runtime & chems"
+    },
+    "bestForPoolType": "Backyard pools near trees",
+    "features": [
+      "Reduces chemical demand and backwash water waste",
+      "Ultrasonic obstacle avoidance navigates steps and hoses",
+      "Runs 24/7 on solar energy + battery reserve"
+    ],
+    "queryUS": "Betta SE Plus Solar Pool Skimmer",
+    "queryES": "Skimmer robot solar piscina automatico",
+    "ctaLabel": "Check Betta SE Plus on Amazon"
+  },
+  {
+    "id": "solar-sun-rings-uv-cover",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Modular Evaporation Rings",
+    "brand": "Solar Sun Rings",
+    "title": "Solar Sun Rings 5-Ft UV-Resistant Pool Heating & Evaporation Discs",
+    "subtitle": "Individual 5-ft floating discs cut evaporation without needing a heavy full-pool reel.",
+    "specs": {
+      "threadOrType": "5-Ft Individual Discs",
+      "accuracyOrRange": "Modular Coverage",
+      "powerOrMaterial": "UV Vinyl + Magnets",
+      "bestUseCase": "Freeform & kidney pools"
+    },
+    "bestForPoolType": "Freeform pools without reels",
+    "features": [
+      "Easy for one person to toss on and lift off",
+      "Breaks apart cleanly when swimmers bump them",
+      "Reduces daytime water loss without scissors trimming"
+    ],
+    "queryUS": "Solar Sun Rings Pool Heating Cover",
+    "queryES": "Anillos solares flotantes piscina",
+    "ctaLabel": "Check Sun Rings on Amazon"
+  },
+  {
+    "id": "heatsavr-liquid-solar-blanket",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Liquid Evaporation Shield",
+    "brand": "Flexible Solutions",
+    "title": "Heatsavr Liquid Solar Pool Cover (1 Gallon)",
+    "subtitle": "Biodegradable invisible monolayer reduces evaporation up to ~40% on resort-style pools with waterfalls.",
+    "specs": {
+      "threadOrType": "1 Gallon Liquid",
+      "accuracyOrRange": "Invisible Surface Film",
+      "powerOrMaterial": "Food-Grade Polymer",
+      "bestUseCase": "Pools where covers don't fit"
+    },
+    "bestForPoolType": "Infinity edges, grottos & freeform",
+    "features": [
+      "Zero deck clutter or reel required",
+      "Safe for swimmers and all pool equipment",
+      "Re-forms across water surface after swimming"
+    ],
+    "queryUS": "Heatsavr Liquid Solar Pool Cover 1 Gallon",
+    "queryES": "Cobertor solar liquido antievaporacion piscina",
+    "ctaLabel": "Check Heatsavr on Amazon"
+  },
+  {
+    "id": "in-the-swim-calcium-increaser",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Calcium Hardness Builder",
+    "brand": "In The Swim",
+    "title": "Calcium Hardness Increaser for Swimming Pools (10 lb)",
+    "subtitle": "Raises soft fill-water calcium hardness to 200\u2013400 ppm to stop fresh water from etching plaster and grout.",
+    "specs": {
+      "threadOrType": "10 lb Bucket",
+      "accuracyOrRange": "Raises 10k gal ~80 ppm",
+      "powerOrMaterial": "Calcium Chloride",
+      "bestUseCase": "Soft city water & plaster"
+    },
+    "bestForPoolType": "Plaster, pebble & fiberglass fills",
+    "features": [
+      "Protects new gunite/plaster and pool heaters from corrosion",
+      "Dissolves cleanly when pre-diluted in a bucket",
+      "Essential in low-calcium Northwest & Northeast tap water"
+    ],
+    "queryUS": "Pool Calcium Hardness Increaser 10 lb",
+    "queryES": "Incrementador dureza calcio piscina",
+    "ctaLabel": "Check Calcium Increaser on Amazon"
+  },
+  {
+    "id": "skim-pro-skimmer-socks-50pk",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Fine Dust & Metal Socks",
+    "brand": "Impresa",
+    "title": "Pool Skimmer Socks Fine Mesh Filters (50-Pack)",
+    "subtitle": "Ultra-fine nylon skimmer basket liners trap fine dust, pollen, and oxidized iron particles before hitting your main filter.",
+    "specs": {
+      "threadOrType": "Universal Elastic Fit",
+      "accuracyOrRange": "Fine Micron Mesh",
+      "powerOrMaterial": "Stretch Nylon",
+      "bestUseCase": "Reducing backwash water loss"
+    },
+    "bestForPoolType": "All pool types & spring opens",
+    "features": [
+      "Slashes filter backwashing\u2014saving hundreds of refill gallons",
+      "Catches fine pollen and coagulated metals during startup",
+      "Replace in 10 seconds without touching the main filter"
+    ],
+    "queryUS": "Pool Skimmer Socks 50 Pack",
+    "queryES": "Calcetines filtro skimmer piscina 50",
+    "ctaLabel": "Check Skimmer Socks on Amazon"
+  },
+  {
+    "id": "taylors-pool-startup-alkalinity",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Alkalinity Buffer 10 lb",
+    "brand": "In The Swim",
+    "title": "Total Alkalinity Increaser (Sodium Bicarbonate, 10 lb)",
+    "subtitle": "Stabilizes fresh-fill pH bounce cleanly by bringing Total Alkalinity into the 80\u2013120 ppm buffer zone.",
+    "specs": {
+      "threadOrType": "10 lb Resealable Bag",
+      "accuracyOrRange": "Raises 10k gal ~70 ppm",
+      "powerOrMaterial": "Pure Sodium Bicarbonate",
+      "bestUseCase": "Soft-water fresh-fill buffer"
+    },
+    "bestForPoolType": "Freshly filled pools & spas",
+    "features": [
+      "Prevents erratic pH swings after adding chlorine",
+      "Pre-buffer water before plaster startup",
+      "Fast-dissolving food-grade purity"
+    ],
+    "queryUS": "Pool Total Alkalinity Increaser 10 lb",
+    "queryES": "Incrementador alcalinidad total piscina",
+    "ctaLabel": "Check Alkalinity on Amazon"
+  },
+  {
+    "id": "poolmaster-deep-leaf-rake",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Startup Debris Net",
+    "brand": "Poolmaster",
+    "title": "Poolmaster Commercial Collection Deep-Bag Leaf Rake",
+    "subtitle": "Heavy-duty aluminum frame and fine nylon deep net clears construction grit and leaves during spring openings.",
+    "specs": {
+      "threadOrType": "Fits Standard 1.25\" Pole",
+      "accuracyOrRange": "Heavy-Duty Mar-Proof",
+      "powerOrMaterial": "Aluminum + Fine Mesh",
+      "bestUseCase": "Spring opening debris pickup"
+    },
+    "bestForPoolType": "All inground & above-ground",
+    "features": [
+      "Mar-proof rim protects vinyl liners and fresh plaster",
+      "Deep bag scoops heavy wet leaves without tearing",
+      "Cuts startup chlorine demand"
+    ],
+    "queryUS": "Poolmaster Commercial Deep Bag Leaf Rake",
+    "queryES": "Recogehojas piscina profundo aluminio",
+    "ctaLabel": "Check Leaf Rake on Amazon"
+  },
+  {
+    "id": "pool-thermometer-solar-digital",
+    "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+    "badge": "Evaporation Temp Gauge",
+    "brand": "Ambient Weather",
+    "title": "Ambient Weather WS-14 Wireless Floating Pool Thermometer",
+    "subtitle": "Tracks live water temperature indoors so you know when warm water + cool nights accelerate evaporation.",
+    "specs": {
+      "threadOrType": "Wireless 915MHz Float",
+      "accuracyOrRange": "300 ft Range + Console",
+      "powerOrMaterial": "Solar + Battery Float",
+      "bestUseCase": "Monitoring heat & evap loss"
+    },
+    "bestForPoolType": "Solar-covered & heated pools",
+    "features": [
+      "Shows exact solar cover heat retention overnight",
+      "Waterproof floating probe transmits to kitchen console",
+      "Helps spot heater efficiency drops"
+    ],
+    "queryUS": "Ambient Weather Wireless Floating Pool Thermometer",
+    "queryES": "Termometro piscina inalambrico flotante",
+    "ctaLabel": "Check Thermometer on Amazon"
+  }
+]

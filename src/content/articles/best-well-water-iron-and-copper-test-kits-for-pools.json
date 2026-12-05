@@ -1,0 +1,72 @@
+{
+  "slug": "best-well-water-iron-and-copper-test-kits-for-pools",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-well-water-iron-and-copper-test-kits-for-pools/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best well water iron copper pool test kit",
+  "title": "Best Iron & Copper Test Kits Before Chlorinating a Well Fill",
+  "seoTitle": "Well Water Iron & Copper Testing Before Chlorinating a Pool Fill",
+  "metaDescription": "Well water iron and copper pool test kit guide: test before chlorinating a 15,000-gal well fill at 9 GPM and $0.25/1,000 gal. Run the fill calculator.",
+  "excerpt": "Chlorinating a well fill that carries dissolved iron or copper can turn water brown, green, or stain plaster. This guide explains what to test first, which Taylor kits help, and where a dedicated metals test is still required.",
+  "quickAnswer": "Test well water for iron and copper before adding chlorine, since oxidation turns dissolved metals into stain. The Taylor kits listed here cover pH, alkalinity, calcium hardness, and chlorine, which you need to size a sequestrant and shock, but iron and copper themselves require a dedicated metals test. A 15,000-gallon well fill at 9 GPM averages about 28 hours of pumping at roughly $0.25 per 1,000 gallons, or about $3.75 in electricity.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic view of a garden hose connected to a private well spigot filling a backyard swimming pool, a glass sample jar of slightly rust-tinted water held against a white card in the foreground, rural residential setting, soft overcast light, no text, no logos, no watermarks",
+    "alt": "Glass jar of slightly rust-tinted well water beside a hose filling a backyard swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why metals matter more than usual in a well fill" },
+    { "type": "p", "text": "Municipal water is treated and monitored. Private well water is not, and iron at 0.3 ppm or above can stain plaster and vinyl once chlorine oxidizes it from invisible dissolved ferrous iron to rust-colored ferric particles. Copper can come from the aquifer or from corroded household plumbing, and it stains pool surfaces blue-green. The time to find out is before the first dose of chlorine." },
+    { "type": "p", "text": "A fresh well fill is also the moment you have the most control. The water is clear and the pool is empty of organics, so you can treat the source or the pool before staining appears." },
+    { "type": "h2", "text": "What the listed Taylor kits do and do not measure" },
+    { "type": "p", "text": "Be clear about scope. The Taylor K-2006C, K-2006, K-2005, and K-1766 in this batch measure chlorine, pH, alkalinity, calcium hardness, CYA, bromine, and salt as listed. None of the specs list iron or copper. For metals you need a dedicated iron and copper test or a lab report; this article's recommended kits support the decisions around that result." },
+    { "type": "table", "caption": "What each listed kit contributes to a well-fill plan", "headers": ["Kit", "Method", "Role in a well fill"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD titration; FC, CC, pH, TA, CH, CYA", "Sizing sequestrant and balance; verify shock after metals are managed"],
+      ["Taylor K-2006", "FAS-DPD titration; 0.75 oz reagents", "Same method for smaller pools or weekly checks"],
+      ["Taylor K-2005", "DPD comparator; 9 parameters", "Broad screen including bromine for spas"],
+      ["Taylor K-1766", "Silver nitrate titration for salt", "Only if converting a treated well pool to salt"]
+    ] },
+    { "type": "h2", "text": "The testing order that avoids stains" },
+    { "type": "steps", "items": [
+      { "name": "Sample at the spigot", "text": "Run the well hose 2 minutes, then fill a clean glass jar. Rust color after 30 minutes standing suggests dissolved iron oxidizing." },
+      { "name": "Test iron and copper with a dedicated kit or lab", "text": "A reading of 0.2 ppm or less is usually tolerable; above that, plan a sequestrant or prefiltering." },
+      { "name": "Test pH, alkalinity and calcium with the K-2006C", "text": "Metals stay dissolved better at lower pH. Record all three before adding anything." },
+      { "name": "Add a metal sequestrant first", "text": "Dose according to the label for your gallons before chlorine, so metals are bound when oxidized." },
+      { "name": "Chlorinate gradually and recheck", "text": "Raise free chlorine in stages and verify with FAS-DPD. Watch for color change within 24 hours." }
+    ] },
+    { "type": "h2", "text": "Fill hours and cost for a well" },
+    { "type": "p", "text": "A private well delivers a nominal 9 GPM when rest cycles are averaged, with a recommended cycle of 45 minutes running and 25 minutes recovering. For a 15,000-gallon pool, 15,000 / 9 / 60 = 27.8 hours of effective flow, and because the pump rests, the wall-clock time stretches closer to 44 hours if 9 GPM is the running rate. Electricity is about 1.45 kWh per 1,000 gallons at $0.17 per kWh, around $0.25 per 1,000 gallons, which makes 15,000 gallons cost about $3.70 to $3.75." },
+    { "type": "p", "text": "Compare that with municipal water at $4.50 per CCF, about $90 for the same fill, or a water truck at $295 to $525 per 6,500-gallon load. Well water is cheap to pump but expensive to fix if metals stain a plaster surface." },
+    { "type": "callout", "variant": "benchmark", "title": "Well fill snapshot (15,000 gallons)", "text": "Pumping: about 27.8 effective hours at 9 GPM, about 44 hours on a 45/25 cycle. Electricity: about $3.75. Municipal equivalent: about $90 at $4.50/CCF. Truck equivalent: three loads at an average $385, about $1,155." },
+    { "type": "h2", "text": "Metal-related signals to watch" },
+    { "type": "ul", "items": [
+      "Water that is clear at the spigot but turns tea-colored within hours of shock: dissolved iron oxidizing.",
+      "Blue-green tint or staining near returns and heaters: copper from low pH or corrosive water.",
+      "Orange or brown staining on steps and the floor after filling: iron precipitating on the surface.",
+      "Black or purple staining: manganese, which needs its own test.",
+      "Metallic taste or smell at the well tap: confirm with a lab test before filling."
+    ] },
+    { "type": "h2", "text": "Why pH and alkalinity come first" },
+    { "type": "p", "text": "Metals oxidize faster and stain harder at high pH, and copper dissolves from heaters and pipes when pH is low. The K-2006C helps you keep pH in the 7.4 to 7.6 range while dosing, and its alkalinity test, typically reported as drop counts, lets you buffer the water so pH does not swing during the metal treatment. Keep a log with fill date, GPM and test results." },
+    { "type": "callout", "variant": "warning", "title": "Do not shock a metal-laden fill first", "text": "Shocking before sequestering can fix iron into stain that requires an acid wash or ascorbic acid treatment to remove. A few hours of testing beforehand is far cheaper than refinishing." },
+    { "type": "p", "text": "If metals are high enough that a sequestrant will not hold, consider filling through a prefilter or iron filter, or switch to a municipal-water truck delivery for the first fill and use the well for top-ups. At 6,500 gallons per load, a 15,000-gallon pool needs three loads, with an unloading time of about 45 minutes each." },
+    { "type": "cta", "text": "Run the Garden Hose vs. Water Truck Calculator to compare a well fill against truck delivery for your pool, or use the Seasonal Maintenance Estimator to budget sequestrant and chlorine across a season." }
+  ],
+  "faqs": [
+    { "q": "Do the Taylor kits test for iron and copper?", "a": "Not per the listed specs. The K-2006C, K-2006, K-2005, and K-1766 cover chlorine, pH, alkalinity, calcium, CYA, bromine, and salt. Use a dedicated iron and copper test or a lab report, then use the Taylor kit to manage pH, alkalinity, and chlorine around that result." },
+    { "q": "How long does a 15,000-gallon well fill take?", "a": "At an averaged 9 GPM, about 27.8 hours of effective flow. On a 45 minutes on, 25 minutes off cycle, wall-clock time stretches to roughly 44 hours. Electricity is about $0.25 per 1,000 gallons, so around $3.75 in total." },
+    { "q": "Is a water truck better for a well with high iron?", "a": "It can be. Three 6,500-gallon loads cost roughly $885 to $1,575, averaging $1,155, versus about $3.75 of pump electricity. Trucks make sense when source water is clearly staining or the well cannot sustain the flow." },
+    { "q": "Why test before chlorinating rather than after?", "a": "Chlorine oxidizes dissolved iron into insoluble particles that deposit as stain. Sequestrants work best when added before oxidation, so you need baseline metals, pH, and alkalinity numbers first." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-smart-wifi-pool-chemistry-monitors-2026/",
+    "/pool-water-test-kits-and-digital-testers/best-digital-ph-meters-for-new-plaster-pool-cures/",
+    "/pool-water-test-kits-and-digital-testers/best-fas-dpd-chlorine-test-kits-for-high-shock-levels/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

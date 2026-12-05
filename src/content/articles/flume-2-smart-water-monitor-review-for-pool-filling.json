@@ -1,0 +1,165 @@
+{
+  "slug": "flume-2-smart-water-monitor-review-for-pool-filling",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/flume-2-smart-water-monitor-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "flume 2 smart home water monitor & leak detector pool fill review",
+  "title": "Flume 2 Smart Home Water Monitor Review: Zero-Restriction Pool Fill & Leak Tracking",
+  "seoTitle": "Flume 2 Smart Water Monitor: Pool Fill & Leak Detection Review",
+  "metaDescription": "Flume 2 Smart Home Water Monitor review for pool owners: 0.01 gal/min sensitivity, zero GPM flow restriction, 24/7 leak vs evaporation proof, and CCF math.",
+  "excerpt": "We evaluate the Flume 2 Smart Home Water Monitor & Leak Detector for residential pool filling, dual-spigot startups, and 24/7 leak detection. Learn how strapping a magnetic sensor onto your municipal meter eliminates GPM bottlenecks.",
+  "quickAnswer": "The Flume 2 Smart Home Water Monitor (Magnetic Meter Strap, 0.01 gal/min sensitivity, No Plumbing) straps directly onto your municipal water meter, delivering zero GPM flow restriction even when running dual 20.0 GPM pool hoses or a 14.5 GPM 3/4\" contractor hose. While it measures whole-home flow rather than isolating a single spigot, its 0.01 gal/min resolution catches hidden pool autofill leaks and tracks exact CCF fill costs in real time.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic outdoor view of a residential municipal water meter box open in a grassy front lawn with a smart magnetic strap water monitor attached to the brass utility meter, with a suburban home and backyard pool fence softly visible in the background, natural daylight, sharp focus, zero text or logos.",
+    "alt": "Flume 2 smart water monitor strapped onto a residential municipal water meter in a yard meter box"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Zero Flow Restriction: Why Flume 2 Beats Hose Meters on Fast Fills"
+    },
+    {
+      "type": "p",
+      "text": "Every inline 3/4\" GHT hose flow meter introduces some internal turbine restriction and caps out around 10 to 12 GPM. If you are filling a 24,000-gallon inground pool using a high-flow 3/4\" contractor hose (14.5 GPM, or 870 gal/hr) or dual spigots combined (20.0 GPM, or 1,200 gal/hr) to finish in 20 hours instead of 47, inline hose meters become a hydraulic bottleneck."
+    },
+    {
+      "type": "p",
+      "text": "The Flume 2 Smart Home Water Monitor takes a completely different approach. Instead of cutting into pipes or threading onto a spigot, its battery-powered magnetic sensor straps around your existing municipal utility meter in the sidewalk vault or basement. Because nothing sits inside the water stream, you get zero pressure drop, zero GPM ceiling, and exact alignment with the meter your city bills you from—down to 0.01 gallons per minute."
+    },
+    {
+      "type": "h2",
+      "text": "How Flume 2 Separates Pool Fills, Evaporation, and Hidden Leaks"
+    },
+    {
+      "type": "p",
+      "text": "Because Flume 2 reads the magnetic nutation of your main utility meter 24/7, it sees everything: indoor showers, lawn irrigation, and your pool hose. During a dedicated startup fill, keeping indoor water use minimal lets you read your exact pool fill gallons and CCF (748.052 gallons per CCF) directly in the Flume app."
+    },
+    {
+      "type": "p",
+      "text": "Even more valuable is Flume 2's 0.01 gal/min leak sensitivity after the pool is full. A stuck pool autofill float valve leaking just 0.5 GPM wastes 720 gallons per day—nearly 1 CCF daily, or 21,600 gallons ($65 to $260+) on a single monthly bill. Flume 2 flags continuous 24-hour baseline flow immediately so you never mistake a broken autofill or cracked underground line for normal summer evaporation."
+    },
+    {
+      "type": "table",
+      "caption": "Flume 2 Whole-Meter Monitor vs. Inline Hose Flow Meters for Pool Filling",
+      "headers": [
+        "Feature / Scenario",
+        "Flume 2 Smart Water Monitor",
+        "Inline 3/4\" GHT Hose Meters (RESTMO / RainPoint / Diivoo)"
+      ],
+      "rows": [
+        [
+          "Installation",
+          "Magnetic strap on city meter (No plumbing)",
+          "Threads onto 3/4\" GHT outdoor spigot"
+        ],
+        [
+          "Max Flow Rate / Restriction",
+          "Unlimited (Zero pressure loss; handles 20+ GPM dual hoses)",
+          "10-12 GPM ceiling per meter"
+        ],
+        [
+          "Sensitivity / Accuracy",
+          "0.01 gal/min; matches utility meter",
+          "+/- 5% (+/- 750 gal on 15,000-gal fill)"
+        ],
+        [
+          "24/7 Autofill & Underground Leak Alerts",
+          "Yes (Catches 0.01 GPM continuous drips)",
+          "No (Only measures when hose spigot is open)"
+        ],
+        [
+          "Municipal Sewer Credit Isolation",
+          "Logs whole-home; pair with hose meter if city requires dedicated proof",
+          "Isolates pool hose gallons only"
+        ],
+        [
+          "Private Well Compatibility",
+          "No (Requires compatible municipal nutating-disc meter)",
+          "Yes (Works on any 3/4\" GHT well spigot)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check Meter Compatibility & Sewer Credit Rules First",
+      "text": "Before ordering Flume 2, verify two things: (1) Your city meter is a compatible mechanical/magnetic nutating-disc meter (Flume does not read ultrasonic/solid-state smart meters or private wells), and (2) If your utility requires a dedicated sub-meter on the outdoor spigot for a pool fill sewer credit, keep a $30-$50 brass inline meter on hand for paperwork."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Using Flume 2 for a High-Flow Pool Startup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Strap Sensor to Your Municipal Meter",
+          "text": "Open your sidewalk meter box or basement utility room, wrap the rubber strap around the brass meter body, and pair the Wi-Fi Bridge inside your home."
+        },
+        {
+          "name": "Set a Custom High-Flow Budget Alert",
+          "text": "Temporarily raise or configure a custom gallon notification in the Flume app (e.g., 14,500 gallons for a 15,000-gal pool) so you get a smartphone alert before water reaches the top of the skimmer."
+        },
+        {
+          "name": "Run Dual Spigots or a 3/4\" Contractor Hose at Full Speed",
+          "text": "Take advantage of zero flow restriction by running a 3/4\" contractor hose (14.5 GPM = 17.2 hours for 15,000 gal) or dual spigots (20.0 GPM = 12.5 hours)."
+        },
+        {
+          "name": "Monitor Overnight Baseline for Autofill Leaks",
+          "text": "Once filled, watch your 2:00 AM - 4:00 AM baseline flow in the app. Any continuous trickle above 0.05 GPM points to a running toilet or a leaking pool autofill valve."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Verdict: Who Should Choose Flume 2?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pros: Zero GPM flow restriction for 14.5-20.0 GPM fast fills; 0.01 gal/min sensitivity catches hidden pool autofill leaks 24/7; matches your exact municipal CCF utility bill; zero plumbing cuts.",
+        "Cons: Does not work on private wells or ultrasonic city meters; measures whole-home water rather than isolating just the pool hose; requires battery replacement in the meter pit every 1-2 years.",
+        "Best Fit: City-water pool owners with compatible mechanical meters who want fast dual-hose fills and year-round protection against expensive hidden leaks."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to compare a fast 20 GPM dual-spigot fill against bulk water truck delivery in your city? Run the numbers in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Flume 2 restrict water pressure when filling a pool with a 3/4\" contractor hose?",
+      "a": "No. Because Flume 2 straps externally onto your municipal water meter using a magnetic sensor, there is nothing inside the pipe to restrict flow—you get full 14.5 GPM (3/4\" hose) or 20.0 GPM (dual spigot) speed."
+    },
+    {
+      "q": "Can Flume 2 tell if my pool is leaking versus evaporating?",
+      "a": "Indirectly, yes. If you have an automatic pool fill valve, a hidden pool leak forces the autofill to run continuously, which Flume 2 detects as a 24/7 baseline flow (down to 0.01 gal/min) even at 3:00 AM when no one is home."
+    },
+    {
+      "q": "Will Flume 2 work if I fill my pool from a private well?",
+      "a": "No. Flume 2 requires a municipal water meter that uses an internal magnetic nutating disc or turbine. Private well owners should use an inline 3/4\" GHT brass flow meter like the Diivoo or RESTMO Brass."
+    },
+    {
+      "q": "How accurate is Flume 2 compared to my city water bill?",
+      "a": "Because Flume 2 counts the exact revolutions of your utility's own meter, it typically tracks within 1% to 2% of your billed CCF (748.052 gallons per CCF) total."
+    }
+  ],
+  "amazonProductIds": [
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/moen-flo-smart-water-shutoff-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/gpi-tm075-digital-turbine-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/diivoo-digital-flow-meter-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

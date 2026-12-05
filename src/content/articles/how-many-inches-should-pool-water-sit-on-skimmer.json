@@ -1,0 +1,161 @@
+{
+  "slug": "how-many-inches-should-pool-water-sit-on-skimmer",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/how-many-inches-should-pool-water-sit-on-skimmer/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ideal pool water level skimmer height",
+  "title": "Exact Skimmer Water Level Target to Prevent Pump Cavitation",
+  "seoTitle": "Ideal Pool Water Level Skimmer Height: Exact Inch Target",
+  "metaDescription": "Ideal pool water level skimmer height sits 3 to 3.5 inches up the throat (halfway). See exact gallon buffers, evaporation days left, and cavitation math.",
+  "excerpt": "Keeping your pool waterline centered on the skimmer throat prevents pump cavitation on the low end and floating weir lockouts on the high end. Here is the exact inch target, gallon buffer math, and evaporation countdown for US residential pools.",
+  "quickAnswer": "The ideal pool water level skimmer height is the exact midpoint of the rectangular skimmer opening—typically 3.0 to 3.5 inches above the bottom sill of a standard 6-to-7-inch skimmer throat. On a 16x32 ft pool (319.2 gal/inch), that gives you a safe 1.5-to-2.0-inch operating buffer (480 to 638 gallons), or roughly 5 to 8 days of summer evaporation before air vortexes reach the pump.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up looking across a residential swimming pool waterline into a white plastic wall skimmer opening, clear blue water sitting exactly halfway up the rectangular skimmer throat with floating weir door visible, bright daylight, zero text or logos",
+    "alt": "Clear pool water sitting exactly halfway up a white residential swimming pool wall skimmer throat"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Mid-Skimmer Target (In Inches)"
+    },
+    {
+      "type": "p",
+      "text": "Standard residential wall skimmers (such as Hayward, Pentair, and Jandy wide-mouth or standard throats) feature a rectangular opening measuring 5.5 to 7.0 inches tall. Your ideal pool water level skimmer height is 50% up that opening—3.0 to 3.5 inches above the bottom plastic sill, which usually aligns with the middle mounting screw on the skimmer faceplate or the center of your 6-inch waterline tile."
+    },
+    {
+      "type": "p",
+      "text": "That midpoint is not arbitrary. The hinged floating weir door inside the skimmer throat needs 1.5 to 3.5 inches of water depth above the bottom sill to ride just below the surface and create a fast, thin sheet of incoming water. That surface velocity pulls floating leaves, sunscreen oils, and pollen into the basket before they sink."
+    },
+    {
+      "type": "h2",
+      "text": "What Happens Above or Below the Sweet Spot"
+    },
+    {
+      "type": "table",
+      "caption": "Skimmer Water Height Zones & Hydraulic Impact (Standard 6.5\" Throat)",
+      "headers": [
+        "Water Height in Skimmer Throat",
+        "Hydraulic & Skimming Behavior",
+        "Action Needed (16x32 ft Pool = 319.2 gal/in)"
+      ],
+      "rows": [
+        [
+          "5.5\" – 6.5\" (Top of throat / above)",
+          "Weir door pins flat against top frame; zero surface skimming; splash-out escapes over coping.",
+          "Pump down 2.0–2.5 in (638–798 gal) or let evaporation drop it."
+        ],
+        [
+          "4.5\" – 5.25\" (Upper third)",
+          "Sluggish skimming; fine for calm days, ideal pre-storm or before heavy rain.",
+          "Monitor; no refill needed."
+        ],
+        [
+          "3.0\" – 3.5\" (Exact midpoint)",
+          "Peak weir angle and surface velocity; optimal pump suction head.",
+          "Target baseline after every top-up."
+        ],
+        [
+          "1.75\" – 2.25\" (Lower third)",
+          "Weir chatters; occasional air gulp during cannonballs or high-RPM pump ramp.",
+          "Top up 1.0–1.5 in (319–479 gal; 38–56 min @ 8.5 GPM)."
+        ],
+        [
+          "Under 1.5\" (Danger zone)",
+          "Tornado vortex forms; pump ingests air, loses prime, and risks shaft seal burn.",
+          "Shut down pump or switch valve to main drain; refill immediately."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why You Should Never Fill to the Top Screw",
+      "text": "Filling the pool all the way to the top of the skimmer throat feels like buying extra evaporation insurance, but it disables your skimmer's weir door. Without the weir creating a waterfall lip, floating debris just bobs in place and oils form a bathtub ring on your tile—plus the next kids' pool party splashes hundreds of gallons straight onto your patio."
+    },
+    {
+      "type": "h2",
+      "text": "How Many Days of Evaporation Buffer Does Mid-Skimmer Give You?"
+    },
+    {
+      "type": "p",
+      "text": "From the 3.25-inch midpoint down to the 1.50-inch cavitation threshold, you have 1.75 inches of safe vertical buffer. On a 16x32 ft pool (512 sq ft, 319.2 gallons per inch), that equals 559 gallons of usable reserve. How many days that buys you depends entirely on your climate and whether you use a solar cover."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Humid Midwest / Northeast summer (0.18 in/day): 9.7 days from mid-skimmer to danger zone.",
+        "Hot Texas / Southern California summer (0.28 in/day): 6.2 days before vortexing begins.",
+        "Peak Phoenix / Las Vegas July (0.42 in/day): Just 4.1 days from ideal height to pump air ingestion.",
+        "Covered with a 12-mil solar blanket (78% evaporation cut): Extends a 0.30 in/day summer buffer from 5.8 days out to 26+ days."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Hold Exact Skimmer Height Automatically"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Mark Your Tile With a Sharpie Dot or Tile Marker",
+          "text": "Measure 3.25 inches up from the bottom of the skimmer throat and note the matching grout line on the waterline tile so anyone in the household can check the level from the deck."
+        },
+        {
+          "name": "Deploy a Deck-Mounted Float Leveler for Trips",
+          "text": "Before leaving for a 5-to-10-day vacation, set up a Pool Sentry M-3000 Automatic Pool Water Leveler (3/4\" GHT float valve, adjustable 2\"–9\" height) on the coping to hold the exact midpoint without overfilling."
+        },
+        {
+          "name": "Watch for Unexpected Daily Drops",
+          "text": "If you use a Flume 2 Smart Home Water Monitor (0.01 gal/min sensitivity) or log garden hose top-ups with a RESTMO Brass Water Flow Meter, any sudden jump above your normal 500–800 gal/week summer refill flags a plumbing leak early."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Adjusting Your Target for Parties vs. Storms"
+    },
+    {
+      "type": "p",
+      "text": "Treat mid-skimmer as your everyday anchor, then shift intentionally by half an inch when needed. Before a kids' pool party, let water sit 0.5 inch below midpoint (2.75 inches) to absorb wave surge. Before a tropical storm or heavy summer squall, drop 1 inch below midpoint so free rainwater fills you right back to target instead of overflowing."
+    },
+    {
+      "type": "cta",
+      "text": "Want to know exactly how many gallons each inch of your pool holds and how many minutes your garden hose needs per top-up? Run your numbers in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should pool water be halfway up the skimmer?",
+      "a": "Yes. Aiming for the exact vertical center of the rectangular skimmer opening—usually 3.0 to 3.5 inches above the bottom sill—allows the floating weir door to skim surface debris cleanly while keeping enough water head to prevent pump vortexing."
+    },
+    {
+      "q": "What if my pool has a 6-inch waterline tile?",
+      "a": "Most builders set the skimmer throat so the center of the opening lines up with the horizontal center of the 6-inch ceramic waterline tile. Keeping water at the middle of that tile puts you right in the 3.0-to-3.5-inch sweet spot."
+    },
+    {
+      "q": "How many gallons is 2 inches of water in a typical pool?",
+      "a": "On a 15x30 ft pool (450 sq ft), 2 inches equals 561 gallons. On a 16x32 ft pool (512 sq ft), 2 inches equals 638 gallons, taking 75 minutes to refill with a standard 5/8-inch hose at 8.5 GPM."
+    },
+    {
+      "q": "Is it bad if pool water covers the entire skimmer opening after heavy rain?",
+      "a": "It will not hurt the pump, but your skimmer stops skimming floating leaves and oils because the weir door floats flat against the top frame. Pump or drain 1 to 2 inches down so the weir door can move freely again."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/what-happens-when-evaporation-drops-water-below-skimmer/",
+    "/pool-evaporation-and-refill-cost-guides/phoenix-and-las-vegas-annual-pool-evaporation-gallons/",
+    "/pool-evaporation-and-refill-cost-guides/partial-drain-and-refill-vs-reverse-osmosis-pool-water/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

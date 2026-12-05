@@ -1,0 +1,80 @@
+{
+  "slug": "best-phosphate-test-kits-for-municipal-tap-fills",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-phosphate-test-kits-for-municipal-tap-fills/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best pool phosphate test kit municipal water",
+  "title": "Best Phosphate Test Kits for Screening Municipal Fill Water",
+  "seoTitle": "Best Pool Phosphate Test Kit for Municipal Tap Water Fills",
+  "metaDescription": "Phosphate screening for municipal fill water: what a 15,000-gal fill really carries, which Taylor kits cover the rest, and a calculator CTA to cost it.",
+  "excerpt": "Many US utilities add orthophosphate to tap water to protect old pipes, and that phosphate rides into your pool with every gallon. You will learn how much arrives in a typical fill, how to screen for it, and which companion kits cover the chemistry a phosphate reagent cannot.",
+  "quickAnswer": "A 15,000-gallon fill from a utility that doses 1 mg/L orthophosphate (as P) delivers roughly 0.38 lb of phosphate as PO4 before you add a single chemical, and the fill itself takes about 29 hours at 8.5 GPM. None of the four Taylor kits listed here measures phosphate, so pair a dedicated phosphate reagent with a FAS-DPD kit such as the K-2006C for chlorine, pH, alkalinity, calcium, and CYA.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a small clear sample vial being filled from a brass garden hose bib beside a freshly filled backyard concrete pool, a Taylor-style drop test kit case open on the paver deck, soft morning light, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Sample vial filled from a garden hose spigot next to a new backyard pool and an open test kit case"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why Municipal Fill Water Carries Phosphate" },
+    { "type": "p", "text": "Under the federal Lead and Copper Rule, many utilities add orthophosphate or blended phosphate to build a protective scale inside aging service lines. Doses commonly land between 0.5 and 3 mg/L as phosphate, and the water leaves your hose bib with that load intact. A pool owner never sees it on the water bill, yet the fill volume multiplies it into a real mass of nutrient." },
+    { "type": "p", "text": "Do the arithmetic once. A 16 x 32 ft rectangular pool averaging 5 ft deep holds 16 x 32 x 5 x 7.48 = about 19,150 gallons. At a utility dose of 1 mg/L as P, which equals roughly 3.07 mg/L as PO4, the fill adds about 3,070 ppb of phosphate. That is far above the 100 to 200 ppb at which most algae-control guidance starts paying attention, so a brand-new fill can read high before any leaf or fertilizer enters the pool." },
+    { "type": "callout", "variant": "benchmark", "title": "Mass of phosphate in a standard fill", "text": "15,000 gal x 3.785 L/gal = 56,781 L. At 3 mg/L PO4 that is 170 g, or about 0.38 lb of phosphate. Per 1,000 gallons at the same dose you add about 11.4 g. Utilities that dose lower, near 0.5 mg/L as P, cut those figures roughly in half." },
+    { "type": "h2", "text": "What the Listed Taylor Kits Do and Do Not Measure" },
+    { "type": "p", "text": "Be precise about hardware before you buy. The four kits in this roundup are chlorine, pH, alkalinity, hardness, CYA, and salt kits. They do not contain a phosphate reagent, so none of them can report a phosphate number. They matter in this article because a high-phosphate fill still needs correct sanitizer and balance data, and because phosphate decisions only make sense next to a verified chlorine residual." },
+    { "type": "table", "caption": "Companion kits for a phosphate-aware fill workflow", "headers": ["Kit", "Method", "Resolution / range", "Role in a phosphate workflow"], "rows": [
+      ["Taylor K-2006C (2 oz bottles)", "FAS-DPD drop titration", "0.2 or 0.5 ppm FC", "Confirms chlorine so algae is not blamed on phosphate alone"],
+      ["Taylor K-2006 (0.75 oz)", "FAS-DPD drop titration", "0.2 ppm resolution", "Same chemistry in a smaller reagent volume for weekly checks"],
+      ["Taylor K-2005 high-range DPD", "Color comparator, 9 parameters", "Chlorine, bromine, pH, TA, CH, CYA", "Reads high-sanitizer spa and pool water"],
+      ["Taylor K-1766 salt kit", "Silver nitrate titration", "Plus or minus 200 ppm, 30+ tests", "Salt dosing after the fill, not phosphate"]
+    ] },
+    { "type": "h2", "text": "How to Screen Your Fill Water Before It Hits the Pool" },
+    { "type": "p", "text": "The cheapest screen is paper. Utilities publish an annual Consumer Confidence Report, and corrosion-control treatment is usually described there or in the water-quality section of the utility website. Look for the words orthophosphate, zinc orthophosphate, or polyphosphate. If you find them, assume a nonzero dose and verify with a phosphate reagent from a pool-chemical maker." },
+    { "type": "steps", "items": [
+      { "name": "Pull the hose sample first", "text": "Run the spigot for 60 seconds so standing pipe water clears, then fill a clean rinsed vial. Never test from a hose that has sat in the sun, because it can leach plasticizers and add heat." },
+      { "name": "Record the number in ppb", "text": "Write the phosphate value and the date. Reagent kits report either ppb or mg/L, and 1 mg/L equals 1,000 ppb." },
+      { "name": "Test the pool water the same day", "text": "Draw an elbow-deep sample away from returns and compare. The difference tells you whether the tap or the pool is your phosphate source." },
+      { "name": "Run a FAS-DPD baseline", "text": "Measure free chlorine, combined chlorine, pH, alkalinity, calcium, and CYA with a K-2006C or K-2006 so you know what else is off." },
+      { "name": "Decide on treatment only after a baseline", "text": "If chlorine and CYA are in range and the pool is clear, phosphate alone rarely forces action." }
+    ] },
+    { "type": "h2", "text": "Fill Hours, Cost, and the Cost of Being Wrong" },
+    { "type": "p", "text": "A phosphate-heavy fill is not an extra water cost, but timing matters. A standard 5/8 inch hose delivers about 8.5 GPM, so 15,000 gallons needs 15,000 / 8.5 = 1,765 minutes, about 29.4 hours. A 3/4 inch contractor hose at 14.5 GPM cuts that to about 17.2 hours, and two spigots at a combined 20 GPM finish in 12.5 hours. Shorter fills mean fewer hours of unmonitored open water in warm weather." },
+    { "type": "table", "caption": "15,000-gallon fill benchmarks at an illustrative $5.50 per 1,000 gal", "headers": ["Method", "Flow", "Hours to fill", "Water cost"], "rows": [
+      ["Standard 5/8 inch hose", "8.5 GPM", "29.4", "$82.50"],
+      ["3/4 inch contractor hose", "14.5 GPM", "17.2", "$82.50"],
+      ["Dual spigots", "20 GPM", "12.5", "$82.50"],
+      ["Water truck, 6,500 gal loads at $385 avg", "Truck pump", "About 2.3 loads", "About $889"],
+      ["Private well, rest cycles average", "9 GPM", "27.8", "About $3.75 electricity"]
+    ] },
+    { "type": "p", "text": "One CCF equals 748 gallons, so 15,000 gallons is 20.05 CCF. At $4.10 per CCF that is about $82, which matches the table. Sewer is normally not charged when a pool fill is metered separately, but many utilities bill sewer on total usage unless you request an irrigation or fill credit, so ask before you start." },
+    { "type": "h2", "text": "What to Buy and in What Order" },
+    { "type": "ul", "items": [
+      "Buy a dedicated phosphate reagent first if your CCR names orthophosphate. It is the only item here that answers the phosphate question.",
+      "Pair it with the Taylor K-2006C when you maintain 15,000 gallons or more, since 2 oz reagent bottles cost less per test over a season.",
+      "Choose the Taylor K-2006 for small pools where the 0.75 oz reagents will be used before expiry.",
+      "Use the K-2005 if you also run a spa and want high-range DPD comparator readings.",
+      "Add the K-1766 only for saltwater pools, where a 15,000 gallon refill needs about 400 lb of salt to reach 3,200 ppm."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not over-correct a tap-water number", "text": "Phosphate removers can cloud water and raise filter pressure when dosed heavily. Treat only when algae recurs despite 3 to 5 ppm free chlorine at the right CYA level. Always confirm chlorine with FAS-DPD before blaming phosphate." },
+    { "type": "h2", "text": "Reading the Data Over a Season" },
+    { "type": "p", "text": "Phosphate in a pool rises from three places: tap makeup water, rain and debris, and lawn fertilizer. If you add 1,000 gallons of makeup water weekly, you import roughly 11 g of PO4 per week at a 1 mg/L P dose. Over 20 summer weeks that is 220 g, about half a pound. Solar covers cut evaporation by an estimated 78 percent, which means fewer makeup gallons and less imported phosphate." },
+    { "type": "p", "text": "Log fill dates, gallons added, and test results in one place. A pool that reads 3,000 ppb at fill and settles to 500 ppb after backwashing and partial drains is behaving normally. A pool that climbs steadily with no makeup water is getting phosphate from the yard." },
+    { "type": "cta", "text": "Put your own fill into numbers with the Pool Volume & Fill Cost Calculator, then compare hose hours against a 6,500-gallon truck in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "Does the Taylor K-2006C measure phosphate?", "a": "No. The K-2006C is a FAS-DPD drop kit for free and combined chlorine, pH, alkalinity, calcium hardness, and CYA. Phosphate needs its own reagent, so treat the K-2006C as the companion that verifies sanitizer while you screen phosphate separately." },
+    { "q": "How much phosphate does a 15,000-gallon fill add?", "a": "At a utility dose of 1 mg/L as P, about 3 mg/L as PO4, a 15,000-gallon fill adds roughly 170 g or 0.38 lb of phosphate. That reads near 3,000 ppb in the pool before any other source contributes, so read your Consumer Confidence Report first." },
+    { "q": "Should I drain a high-phosphate pool and refill?", "a": "Rarely. Refilling uses the same tap water, so phosphate returns. A 15,000-gallon refill costs about $82 at $5.50 per 1,000 gallons and takes 29 hours on a 5/8 inch hose, but it solves nothing if the source is the utility." },
+    { "q": "Does well water avoid the phosphate issue?", "a": "Usually yes, since private wells are not dosed with corrosion inhibitors. A well at 9 GPM average with a 45 minute run and 25 minute rest cycle fills 15,000 gallons in about 28 hours for roughly $3.75 of pump electricity, but test it for iron and hardness instead." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-commercial-grade-photometers-for-estate-pools/",
+    "/pool-water-test-kits-and-digital-testers/best-alkalinity-and-acid-demand-kits-for-hard-water/",
+    "/pool-water-test-kits-and-digital-testers/best-above-ground-and-intex-pool-test-kits-under-40/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

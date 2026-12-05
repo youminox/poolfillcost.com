@@ -1,0 +1,178 @@
+{
+  "slug": "water-truck-for-partial-cya-drain-and-refill",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/water-truck-for-partial-cya-drain-and-refill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "water truck partial refill high cya dilution",
+  "title": "Using 1 Bulk Water Truck Load for a 50% CYA Dilution Refill",
+  "seoTitle": "Water Truck for a 50% CYA Drain and Refill: Cost, Timing & Math",
+  "metaDescription": "Use one 6,500-gal water truck ($385 avg) to cut 100 ppm CYA to 50 ppm in a 13,000-gal pool in 45 minutes vs. 12.7 hrs by hose. Run our fill calculator.",
+  "excerpt": "When stabilized trichlor tablets push cyanuric acid (CYA) past 100 ppm, draining 50% of a 13,000-gallon pool and refilling with one 6,500-gallon water truck resets chemistry in 45 minutes. Learn the exact dilution math, groundwater safety rules, and when a garden hose saves $300+.",
+  "quickAnswer": "Cyanuric acid (CYA) does not evaporate or break down quickly, so a 50% drain and refill is the only reliable fix when levels exceed 90–100 ppm. One 6,500-gallon water truck ($385 average, 45 minutes) cuts a 13,000-gallon pool from 100 ppm to 50 ppm CYA immediately, whereas a 5/8-inch garden hose at 8.5 GPM takes 12.7 hours (for ~$52–$85 in municipal water).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up on a travertine pool deck beside a partially drained US residential swimming pool, a FAS-DPD reagent drop-test kit and CYA turbidity viewing tube next to a clear water sample, bright midday sunlight reflecting off the pool water below, crisp detail, no text or brand logos",
+    "alt": "Poolside FAS-DPD water test kit and CYA testing tube beside a partially drained residential pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The CYA Lockup Trap and Exact Dilution Math"
+    },
+    {
+      "type": "p",
+      "text": "Every trichlor chlorine puck adds roughly 0.6 ppm of cyanuric acid (CYA) for every 1.0 ppm of free chlorine it delivers. Over a single 150-day US swim season, routine tablet chlorination can push CYA from 40 ppm to 100–140 ppm. At 100 ppm CYA, you must maintain 7.5 to 12 ppm Free Chlorine just to prevent green algae, and a SLAM shock requires 39 ppm Free Chlorine."
+    },
+    {
+      "type": "p",
+      "text": "Because CYA only leaves the pool through splash-out or draining, dilution is strictly linear: draining X percent of your pool volume removes X percent of your CYA. For a 13,000-gallon pool sitting at 100 ppm CYA, draining 6,500 gallons (50%) and refilling with zero-CYA potable truck water cuts CYA directly to 50 ppm. For a 19,500-gallon pool at 100 ppm CYA, one 6,500-gallon load (33.3% exchange) lowers CYA to 66.7 ppm."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Protect Vinyl Liners & Plaster Shells During a 50% Drain",
+      "text": "Never drain more than 50% of a vinyl-liner pool without leaving at least 12 inches of water in the shallow end to hold the liner taut against the walls. In high-water-table areas, verify groundwater depth before draining below 50% on fiberglass or gunite shells to prevent hydrostatic pop-up."
+    },
+    {
+      "type": "h2",
+      "text": "1-Truck CYA Dilution Across Common US Pool Sizes"
+    },
+    {
+      "type": "p",
+      "text": "If your pool is between 12,000 and 18,000 gallons, a single 6,500-gallon bulk water tanker aligns well with a safe 35% to 54% partial drain. Below is how one $385 truckload impacts CYA across four standard residential pool sizes, compared to refilling the same 6,500 gallons via garden hose."
+    },
+    {
+      "type": "table",
+      "caption": "CYA Reduction From One 6,500-Gallon Water Truck Load (Starting CYA: 100 ppm)",
+      "headers": [
+        "Pool Volume",
+        "% Drained & Refilled",
+        "New CYA Level",
+        "1 Truck Cost ($385 Avg)",
+        "5/8\" Hose Time (8.5 GPM)",
+        "3/4\" Hose Time (14.5 GPM)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "65%",
+          "35 ppm",
+          "$385 ($59.23/1k)",
+          "12.7 hrs",
+          "7.5 hrs"
+        ],
+        [
+          "13,000 gal",
+          "50%",
+          "50 ppm",
+          "$385 ($59.23/1k)",
+          "12.7 hrs",
+          "7.5 hrs"
+        ],
+        [
+          "16,250 gal",
+          "40%",
+          "60 ppm",
+          "$385 ($59.23/1k)",
+          "12.7 hrs",
+          "7.5 hrs"
+        ],
+        [
+          "19,500 gal",
+          "33%",
+          "67 ppm",
+          "$385 ($59.23/1k)",
+          "12.7 hrs",
+          "7.5 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a Water Truck Beats a Garden Hose for CYA Resets"
+    },
+    {
+      "type": "p",
+      "text": "On paper, 6,500 gallons of municipal water at $9.00 per 1,000 gallons (or $6.73 per CCF) costs just $58.50—making a garden hose $326.50 cheaper than a $385 water truck. However, three real-world factors frequently tip a CYA reset toward a single truckload:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Exposed-wall time in summer heat: Draining 6,500 gallons takes 2 to 3 hours with a submersible pump, and refilling via a 5/8-inch hose takes another 12.7 hours. In 95°F sun, leaving plaster exposed for 15 hours invites surface cracking and scaling.",
+        "Tiered municipal penalty rates: Cities in California, Arizona, and Texas often charge $14 to $22 per 1,000 gallons in upper tiers plus sewer surcharges, pushing 6,500 hose gallons to $110–$160.",
+        "Low-yield private wells: Pumping 6,500 gallons from a domestic well using a 45-minute run / 25-minute recovery rest cycle averages 9.0 GPM and takes 12 hours, risking pump thermal overload if you rush it."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Executing a 45-Minute Truck Dilution Refill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test exact starting CYA with a turbidity kit",
+          "text": "Use a Taylor K-2006C FAS-DPD kit (which includes the CYA melamine turbidity tube) rather than test strips. If CYA reads over 100 ppm, perform a 50/50 tap-water dilution test to find the true starting number."
+        },
+        {
+          "name": "Schedule the pump-down to finish 30 minutes before truck arrival",
+          "text": "Turn off the pool breaker, drop a submersible pump on the first deep-end step or shallow-end floor, and pump out 6,500 gallons (roughly 20.4 inches in a 16x32 pool) to a sanitary cleanout or approved yard discharge."
+        },
+        {
+          "name": "Receive the 6,500-gallon potable load",
+          "text": "Have the driver diffuse the 144 GPM discharge against a pool brush or submerged bucket so the stream does not scour plaster or shift a vinyl liner."
+        },
+        {
+          "name": "Circulate, sequester, and switch to liquid chlorine",
+          "text": "Run the pump for 4 hours, dose Jack's Magic The Purple Stuff if metals are present, re-test CYA and pH, and switch to 10–12.5% liquid sodium hypochlorite so CYA stays locked at 40–50 ppm."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should You Try a Simultaneous Drain-and-Fill Instead?"
+    },
+    {
+      "type": "p",
+      "text": "Some pool owners try a 'no-drain' tarp exchange or simultaneous hose-in / pump-out to avoid exposing walls. While that works for slow 8.5 GPM hose fills, it is inefficient for a 144 GPM water truck: you cannot pump 6,500 gallons out fast enough to match the truck unless you run two 2-inch trash pumps, and mixing fresh water with old water reduces dilution efficiency by 15% to 25%. A quick pre-drain followed by a 45-minute truck drop gives a cleaner chemical reset."
+    },
+    {
+      "type": "cta",
+      "text": "Calculating whether a 50% CYA refill is cheaper by hose or by bulk tanker in your zip code? Plug your pool dimensions and municipal CCF rate into the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I lower CYA from 100 ppm to 40 ppm with one 6,500-gallon water truck?",
+      "a": "Only if your pool holds roughly 10,800 gallons or less (a 60% drain and refill). In a 13,000-gallon pool, 6,500 gallons is a 50% exchange, which drops 100 ppm CYA to 50 ppm—right inside the ideal 30–50 ppm range for manually chlorinated pools."
+    },
+    {
+      "q": "How long does a 50% refill take with a 3/4-inch garden hose instead of a water truck?",
+      "a": "At 14.5 GPM, a 3/4-inch contractor hose delivers 870 gallons per hour, so 6,500 gallons takes 7.5 hours. If you run two spigots simultaneously at 20.0 GPM, it takes 5.4 hours."
+    },
+    {
+      "q": "Does CYA stick to pool walls after draining?",
+      "a": "No. Cyanuric acid is fully dissolved in the water column. Once you pump out 50% of the water and replace it with zero-CYA potable water, your CYA concentration drops by 50%."
+    },
+    {
+      "q": "Should I filter municipal hose water when topping off after a partial drain?",
+      "a": "Yes. Attaching a Pleatco PureStart 3/4-inch GHT inline pre-filter and a RESTMO brass flow meter keeps dissolved iron, copper, and sediment out of your fresh fill while tracking exact gallons for sewer-credit documentation."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/comparing-potable-stainless-vs-coated-water-tankers/",
+    "/water-truck-delivery-vs-garden-hose/preparing-pool-floor-and-skimmer-before-truck-arrives/",
+    "/water-truck-delivery-vs-garden-hose/weekend-and-rush-fees-for-summer-water-deliveries/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

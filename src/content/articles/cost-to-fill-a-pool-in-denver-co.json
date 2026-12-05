@@ -1,0 +1,176 @@
+{
+  "slug": "cost-to-fill-a-pool-in-denver-co",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-denver-co/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in denver co",
+  "title": "Cost to Fill a Pool in Denver, CO: Water & Sewer Rates",
+  "seoTitle": "Denver, CO Pool Fill Cost: 2026 Water, Sewer & Evap Math",
+  "metaDescription": "Denver, CO pool fill cost is $93.00 water-only ($6.20/1k) or $177.75 w/ sewer for 15,000 gal. See winter cap, 1.85 in/wk evap & calculator.",
+  "excerpt": "Filling a 15,000-gallon pool in Denver costs $93.00 for water alone under winter wastewater averaging or $177.75 combined. Learn how 1,000-gallon billing, Mile High evaporation rates, and solar covers affect your total budget.",
+  "quickAnswer": "In Denver, CO, filling a 15,000-gallon pool costs $93.00 for water only ($6.20 per 1,000 gallons) under winter wastewater averaging, or $177.75 at the combined rate ($11.85 per 1,000 gallons). A 20,000-gallon pool runs $124.00 water-only or $237.00 combined. Using a 5/8-inch garden hose at 8.5 GPM takes 29.4 hours for 15,000 gallons.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Denver Colorado backyard with a modern rectangular inground swimming pool, clear turquoise water filling from a high-flow garden hose with a brass flow meter on flagstone coping, distant Front Range mountains under crisp high-altitude afternoon sun, zero text or logos.",
+    "alt": "Modern rectangular swimming pool in Denver Colorado filling from a garden hose with Front Range mountains in background"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Denver Water and Wastewater Rates Explained"
+    },
+    {
+      "type": "p",
+      "text": "Denver Water bills residential customers per 1,000 US gallons rather than CCF, making pool-fill calculations transparent. At benchmark rates of $6.20 per 1,000 gallons for potable water and $5.65 per 1,000 gallons for wastewater, the combined rate is $11.85 per 1,000 gallons."
+    },
+    {
+      "type": "p",
+      "text": "Filling a 15,000-gallon pool costs $93.00 for water alone or $177.75 if sewer charges applied; a 20,000-gallon pool costs $124.00 water-only or $237.00 combined. Because Denver Water + Wastewater set your annual residential sewer cap from winter indoor consumption, spring and summer pool fills normally avoid the $5.65/1,000-gallon wastewater fee."
+    },
+    {
+      "type": "table",
+      "caption": "Denver, CO Pool Fill Cost by Volume (Winter Cap vs. Combined Sewer)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billing Units (1,000 Gal)",
+        "Water Only ($6.20/1k)",
+        "Combined w/ Sewer ($11.85/1k)",
+        "Winter-Cap Savings"
+      ],
+      "rows": [
+        ["10,000 gal (Above-Ground)", "10.0 units", "$62.00", "$118.50", "$56.50"],
+        ["15,000 gal (16'x32' Standard)", "15.0 units", "$93.00", "$177.75", "$84.75"],
+        ["20,000 gal (18'x36' Inground)", "20.0 units", "$124.00", "$237.00", "$113.00"],
+        ["25,000 gal (Large Custom)", "25.0 units", "$155.00", "$296.25", "$141.25"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "High-Altitude Evaporation: Why a Solar Cover Is Mandatory in Denver"
+    },
+    {
+      "type": "p",
+      "text": "While initial fill costs in Denver are moderate, Front Range dry air and 5,280-foot altitude drive intense surface evaporation averaging 1.85 inches per week across a 4.5-month swim season. On a 16'x32' pool (512 sq ft), 1.85 inches equals 591 gallons lost every week—roughly 11,520 gallons over 19.5 weeks if left uncovered."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Dry Altitude Evaporation Nearly Doubles Makeup Water Costs",
+      "text": "Leaving a 16'x32' Denver pool uncovered wastes ~11,520 gallons per season ($71.42 in water alone) and forces heaters to work overtime. Installing a solar cover cuts evaporation by 78%, saving ~8,985 gallons per summer."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Times vs. Front Range Tanker Trucks"
+    },
+    {
+      "type": "p",
+      "text": "A standard 5/8-inch garden hose at 8.5 GPM fills 15,000 gallons in 29.4 hours and 20,000 gallons in 39.2 hours. Upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts fill times to 17.2 hours and 23.0 hours, while running dual spigots at 20.0 GPM finishes 15,000 gallons in 12.5 hours."
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water delivery in the Denver metro averages $415 per 6,500-gallon tanker load, unloading in 45 minutes. Three loads for 15,000 gallons run $1,245, and four loads for 20,000 gallons run $1,660—over 13x the water-only municipal hose cost."
+    },
+    {
+      "type": "table",
+      "caption": "Denver 15,000-Gallon & 20,000-Gallon Fill Speed & Cost Comparison",
+      "headers": [
+        "Fill Method",
+        "Flow Rate / Load",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "Est. Cost (15k Gal)"
+      ],
+      "rows": [
+        ["1/2\" or 100-ft Hose", "5.5 GPM", "45.5 hours", "60.6 hours", "$93.00"],
+        ["Standard 5/8\" Hose", "8.5 GPM", "29.4 hours", "39.2 hours", "$93.00"],
+        ["High-Flow 3/4\" Hose", "14.5 GPM", "17.2 hours", "23.0 hours", "$93.00"],
+        ["Dual Spigots Combined", "20.0 GPM", "12.5 hours", "16.7 hours", "$93.00"],
+        ["Tanker Truck (6,500 gal)", "45 min/load", "~2.3 hrs (3 loads)", "~3.0 hrs (4 loads)", "$1,245–$1,660"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Private Well Pumping and Seasonal Electricity Costs in the Denver Metro"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners on semi-rural acreage around Littleton, Golden, or Parker who fill from a private well instead of Denver Water mains pay only for submersible pump electricity. Pumping 1,000 gallons uses roughly 1.45 kWh; at Colorado's ~$0.17/kWh residential electricity rate, water power costs about $0.25 per 1,000 gallons ($3.75 for 15,000 gallons). To prevent motor overheating and aquifer drawdown, follow a strict 45-minute run / 25-minute recovery rest cycle, which averages roughly 9.0 GPM over the total fill window (27.8 hours for 15,000 gallons)."
+    },
+    {
+      "type": "p",
+      "text": "Once your pool is full, ongoing circulation and chemistry also factor into your summer budget. Running a traditional single-speed pool pump consumes around 420 kWh per month (~$71.40/month at $0.17/kWh), whereas upgrading to a variable-speed pump drops monthly draw to roughly 135 kWh (~$22.95/month). DIY monthly chlorine and balancing chemicals average $68 per month, compared to $48/month amortized for a salt-chlorine cell or $215/month for full weekly pro service."
+    },
+    {
+      "type": "h2",
+      "text": "Smart Filling Steps and Fresh-Water Balancing"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Denver Water Outdoor Watering Rules",
+          "text": "Verify any seasonal watering-day advisories and avoid peak afternoon evaporation when running open hoses."
+        },
+        {
+          "name": "Automate Multi-Hour Fills",
+          "text": "Pair a 3/4-inch brass flow meter with a Wi-Fi shutoff timer to prevent costly backyard flooding."
+        },
+        {
+          "name": "Balance Low-Hardness Snowmelt Supply",
+          "text": "Test fresh Denver water with a FAS-DPD kit; snowmelt-fed municipal water often needs calcium hardness and alkalinity adjustments (~$145 startup chemical base for 15k gal)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Metering, Auto-Shutoff, and Test Gear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "RESTMO Brass Water Flow Meter: 3/4\" GHT brass swivel with +/- 5% accuracy (0.3–12 GPM) to track exact fill and top-off gallons.",
+        "Orbit B-hyve XD Smart Hose Watering Timer: 3/4\" GHT Wi-Fi hub timer with 1-minute to 24-hour shutoff cycles for safe overnight fills.",
+        "Flume 2 Smart Home Water Monitor: Magnetic meter strap with 0.01 gal/min sensitivity to separate high-altitude evaporation from hidden leaks.",
+        "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit: Drop-titration kit (0.2 or 0.5 ppm FC resolution, 2 oz reagents) for dialing in calcium, pH, and chlorine."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your Denver fill cost, seasonal evaporation losses, and solar cover savings in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Denver, CO?",
+      "a": "At $6.20 per 1,000 gallons for water, 15,000 gallons costs $93.00 under Denver's winter wastewater cap. If the $5.65/1,000 gal sewer fee applied, the total would be $177.75."
+    },
+    {
+      "q": "Does Denver Water charge sewer fees on pool fills?",
+      "a": "Normally no. Denver Water and Wastewater use winter consumption to set your annual residential sewer cap, so spring and summer pool fills are billed for water only."
+    },
+    {
+      "q": "How much water evaporates from a Denver pool each week?",
+      "a": "Denver's dry, high-altitude climate averages 1.85 inches of evaporation per week—about 591 gallons weekly on a 16'x32' pool. A solar cover cuts that loss by 78% to ~130 gallons per week."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool in Denver with a garden hose?",
+      "a": "A standard 5/8-inch hose at 8.5 GPM takes 39.2 hours for 20,000 gallons. Upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts the time to 23.0 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-colorado-springs-co/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-aurora-co/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-overland-park-ks/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "sumpmarine-1hp-pool-drain-pump-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/sumpmarine-1hp-pool-drain-pump-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "1 hp 3,700 gph submersible utility pool draining pump review",
+  "title": "1 HP 3,700 GPH Submersible Utility Pool Draining Pump Review: Draining 20,000+ Gallons Fast",
+  "seoTitle": "1 HP 3,700 GPH Pool Drain Pump Review: 20,000 Gal in 5.4 Hours",
+  "metaDescription": "1 HP 3,700 GPH pool drain pump review: about 61 GPM empties 20,000 gal in 5.4 hours at best. See electric cost, hose needs and refill math. Run the calculator.",
+  "excerpt": "This review shows how a 1 HP, 3,700 GPH pump changes a full pool drain from an all-day job to a half-day job, and what it costs in electricity and hose hardware. You will also see why the refill, at 39 hours on one hose, is still the bottleneck.",
+  "quickAnswer": "A 1 HP, 3,700 GPH submersible pump moves about 61 GPM, which empties a 20,000-gallon pool in about 5.5 hours at nameplate flow and 7 to 8 hours once a 1.5-inch hose adds friction. Running it costs roughly $1 in electricity, while refilling 20,000 gallons costs about $110 at an illustrative $5.50 per 1,000 gallons.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic angled view of a heavy 1 HP submersible pump with a thick gray plastic housing sitting in the deep end of a nearly empty 20,000-gallon inground pool with light blue plaster walls, a wide lay-flat hose rising up the ladder toward a driveway, bright afternoon sunlight with hard shadows, no text, no logos, no watermarks",
+    "alt": "Large submersible drain pump in the deep end of a nearly empty inground pool with a wide hose leading out"
+  },
+  "blocks": [
+    { "type": "h2", "text": "When 61 GPM is justified" },
+    { "type": "p", "text": "This pump is a 1 HP thermoplastic submersible with a 1-1/2-inch discharge and a GHT adapter, rated at 3,700 GPH, or about 61 GPM. It is aimed at estate-size pools of 20,000 to 30,000 gallons. For a typical 16 x 32 foot pool, it is overkill for a partial drain but worthwhile for a full drain before resurfacing, liner replacement, or a structural repair, where every day of an empty shell costs time." },
+    { "type": "h2", "text": "Drain-time math" },
+    { "type": "p", "text": "Time equals gallons divided by GPM. At 61.7 GPM, 20,000 gallons takes 324 minutes, or 5.4 hours. At 30,000 gallons it takes 8.1 hours. Real flow is lower because a 1 HP pump on a 50-foot, 1.5-inch hose experiences around 15 feet of friction head at 60 GPM, and total head from lift adds to that. A realistic working flow is 45 GPM, which stretches a 20,000-gallon drain to 7.4 hours." },
+    { "type": "table", "caption": "1 HP pump drain hours by pool volume", "headers": ["Pool volume", "At 61.7 GPM nameplate", "At 45 GPM working", "Compared with 30 GPM pump"], "rows": [
+      ["10,000 gal", "2.7 hours", "3.7 hours", "5.6 hours"],
+      ["20,000 gal", "5.4 hours", "7.4 hours", "11.1 hours"],
+      ["25,000 gal", "6.8 hours", "9.3 hours", "13.9 hours"],
+      ["30,000 gal", "8.1 hours", "11.1 hours", "16.7 hours"]
+    ] },
+    { "type": "h2", "text": "Electricity cost" },
+    { "type": "p", "text": "A 1 HP motor draws roughly 1.0 to 1.2 kW under load. Seven hours at 1.1 kW is 7.7 kWh, or $1.31 at $0.17 per kWh. Even at double that, the drain is a rounding error. The pump itself is the larger expense, and the bigger factor is the hose that goes with it. Running a 1 HP pump through a garden hose is the most common mistake: the pump will deliver only about 15 GPM, and the motor will run hot for hours." },
+    { "type": "callout", "variant": "warning", "title": "Check for hydrostatic pressure before a full drain", "text": "A full drain of a 20,000-gallon inground pool removes about 83 tons of water ballast. In areas with a high water table, the empty shell can float. Check with a builder, and consider a hydrostatic relief valve test before you pull the last foot." },
+    { "type": "h2", "text": "Hose and fitting requirements" },
+    { "type": "p", "text": "At 60 GPM, a 1.5-inch hose has a velocity near 11 feet per second, which is acceptable for a short lay-flat run. Friction loss is about 15 feet of head per 50 feet. Pair it with a 1.5-inch lay-flat hose rated to at least 90 PSI burst and use stainless worm-gear clamps at both ends. If you must reach 100 feet, accept that flow drops to roughly 45 GPM." },
+    { "type": "h2", "text": "The refill is the real project" },
+    { "type": "p", "text": "Emptying 20,000 gallons in 7 hours is fast. Refilling it is not. On a 5/8-inch hose at 8.5 GPM, 20,000 gallons takes 39.2 hours. On a 3/4-inch hose at 14.5 GPM it takes 23 hours. On dual spigots at 20 GPM it takes 16.7 hours. Cost at an illustrative $5.50 per 1,000 gallons is $110, or 26.74 CCF." },
+    { "type": "table", "caption": "Refilling 20,000 gallons after a full drain", "headers": ["Source", "Flow", "Hours", "Cost"], "rows": [
+      ["Light 1/2-inch hose", "5.5 GPM", "60.6", "$110 municipal"],
+      ["Standard 5/8-inch hose", "8.5 GPM", "39.2", "$110 municipal"],
+      ["High-flow 3/4-inch hose", "14.5 GPM", "23.0", "$110 municipal"],
+      ["Dual spigots", "20.0 GPM", "16.7", "$110 municipal"],
+      ["Private well (rest cycles)", "9.0 GPM", "37.0", "about $5.00 electric"],
+      ["Water truck, 3.08 loads of 6,500 gal", "45 min unload each", "about 4 trips", "$295 to $525 per load; about $1,185 at $385 average"]
+    ] },
+    { "type": "p", "text": "That table is why the water truck deserves a second look only when the municipal supply is slow or the pool is a safety hazard while empty. A truck costs ten times more but finishes in a day." },
+    { "type": "h2", "text": "Pre-filtering 20,000 gallons" },
+    { "type": "p", "text": "A full refill is the moment when metals matter most, because there is no existing water to dilute them. The 20,000-gallon metal-binding resin filter will reach capacity in one fill, so plan to replace it afterward. The 40,000-gallon carbon plus KDF unit and the 45,000-gallon KDF-55 unit have headroom for a second fill. Use one on every full refill, and test for iron and copper with a metals test before adding chlorine." },
+    { "type": "steps", "items": [
+      { "name": "Pull the pump into position", "text": "Set it on a flat board in the deep end with the discharge hose clamped and straight." },
+      { "name": "Check the waterline every 90 minutes", "text": "A 1 HP pump lowers the water about 1 inch every 4 minutes on a 16 x 32 pool." },
+      { "name": "Stop above the main drain", "text": "Keep a few inches of water over the pump intake when possible, then finish with a wet-vac or a small utility pump." },
+      { "name": "Complete the repair promptly", "text": "Do not leave the shell empty for more than a few days." },
+      { "name": "Refill through a metal pre-filter", "text": "Start the refill as soon as the repair is done and run until the skimmer is covered." }
+    ] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "ul", "items": [
+      "Best for 20,000 to 30,000 gallon pools and anyone who drains for resurfacing.",
+      "Needs a 1.5-inch discharge hose; do not use it with a garden hose.",
+      "A 2,400 GPH pump is enough for a 30% partial drain; this one is for full drains.",
+      "Plan the refill first: 39 hours on one hose means the drain is the easy part."
+    ] },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to confirm your exact gallons and see whether a full drain and refill fits your water budget." }
+  ],
+  "faqs": [
+    { "q": "How long does a 3,700 GPH pump take to drain 20,000 gallons?", "a": "At the nameplate 61.7 GPM it takes 5.4 hours. With a 50-foot 1.5-inch hose and some lift, expect 7 to 8 hours at about 45 GPM." },
+    { "q": "Can I use this pump with a garden hose?", "a": "You can attach it using the GHT adapter, but the pump will deliver only 15 to 20 GPM. Use the 1.5-inch discharge with lay-flat hose and stainless clamps to get the flow you paid for." },
+    { "q": "How much does it cost to refill 20,000 gallons?", "a": "About $110 at an illustrative $5.50 per 1,000 gallons, which is 26.74 CCF. A water truck would take about 3.1 loads and cost between $910 and $1,615, with $385 per load averaging about $1,185." },
+    { "q": "Is it safe to fully drain an inground pool?", "a": "Only if groundwater is low. A high water table can lift an empty shell. Ask a local builder or check for a hydrostatic relief valve before you drain below the mid-point of the shallow end." }
+  ],
+  "amazonProductIds": ["sumpmarine-1hp-pool-drain-pump", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/backwash-discharge-hose-1-5in-50ft-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/orbit-brass-dual-hose-adapter-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91330-heavy-review-for-pool-owners/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

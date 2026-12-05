@@ -1,0 +1,170 @@
+{
+  "slug": "how-wind-speed-triples-backyard-pool-evaporation",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/how-wind-speed-triples-backyard-pool-evaporation/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "wind speed pool evaporation increase",
+  "title": "Why a 12 MPH Backyard Breeze Triples Pool Evaporation Loss",
+  "seoTitle": "Wind Speed & Pool Evaporation: Why 12 MPH Triples Water Loss",
+  "metaDescription": "Wind speed pool evaporation increase explained: see how a 12 mph breeze spikes a 500 sq ft pool from 56 to 170 gallons/day and adds $40+/mo in refill bills.",
+  "excerpt": "Understand the boundary-layer physics behind wind-driven pool evaporation and how a 12 mph backyard breeze triples daily gallon losses. Compare windbreak landscaping, solar blanket savings, and hose refill hours across wind speeds.",
+  "quickAnswer": "Increasing wind speed across an uncovered pool from 2 mph (calm) to 12 mph roughly triples daily evaporation by stripping away the humid vapor boundary layer above the water. On a 500 sq ft pool at 84°F water and 40% humidity, water loss jumps from 56 gallons/day (1,680 gal/month) to 170 gallons/day (5,100 gal/month), adding 6.7 hours of 5/8-inch hose fill time and $41+ in extra monthly municipal water bills.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard swimming pool scene in late afternoon showing wind ripples across the water surface of a rectangular inground pool, swaying ornamental grasses and privacy hedge along the perimeter fence, warm golden hour sunlight, medium wide shot from pool deck, natural photography, zero text or logos",
+    "alt": "Inground backyard swimming pool with wind-rippled water surface surrounded by swaying perimeter privacy hedges"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Boundary-Layer Physics Behind Wind-Driven Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "When air above a swimming pool sits completely still, evaporating water molecules accumulate in a thin, humid blanket—called the vapor boundary layer—just millimeters above the surface. As that layer approaches saturation, evaporation naturally slows down."
+    },
+    {
+      "type": "p",
+      "text": "Wind destroys that protective cushion. According to ASHRAE pool evaporation engineering formulas, evaporation rate scales linearly with air velocity across the water surface (typically modeled as a wind factor of 1 + 0.19 × wind speed in mph, or similar convective mass-transfer coefficients). Every 5 mph jump in sustained breeze continuously sweeps saturated air away and replaces it with dry ambient air, forcing water molecules to escape up to three times faster."
+    },
+    {
+      "type": "h2",
+      "text": "Gallons Lost and Refill Costs from 0 MPH to 15 MPH (500 sq ft Pool)"
+    },
+    {
+      "type": "p",
+      "text": "To see what wind does to your utility bill, look at a standard 500 sq ft pool (for example, a 16x31-foot rectangular pool holding ~19,500 gallons) with 84°F water, 82°F air, and 40% relative humidity. Even without changing temperature or humidity, wind alone transforms evaporation from a minor top-off chore into a major water expense."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Evaporation & Refill Cost by Average Backyard Wind Speed (500 sq ft Pool)",
+      "headers": [
+        "Avg Wind Speed Across Water",
+        "Daily Depth Lost",
+        "Daily Gallons Lost",
+        "30-Day Gallons (CCF)",
+        "Monthly Refill at $12.00 / 1,000 Gal",
+        "5/8\" Hose Fill Time (8.5 GPM)"
+      ],
+      "rows": [
+        [
+          "0–2 mph (Sheltered Courtyard)",
+          "0.18 in/day",
+          "56 gal/day",
+          "1,680 gal (2.25 CCF)",
+          "$20.16",
+          "3.29 hours"
+        ],
+        [
+          "5 mph (Light Breeze)",
+          "0.29 in/day",
+          "90 gal/day",
+          "2,700 gal (3.61 CCF)",
+          "$32.40",
+          "5.29 hours"
+        ],
+        [
+          "10 mph (Moderate Afternoon Wind)",
+          "0.46 in/day",
+          "143 gal/day",
+          "4,290 gal (5.73 CCF)",
+          "$51.48",
+          "8.41 hours"
+        ],
+        [
+          "12 mph (Open Yard / Ridge Lot)",
+          "0.55 in/day",
+          "170 gal/day",
+          "5,100 gal (6.82 CCF)",
+          "$61.20",
+          "10.00 hours"
+        ],
+        [
+          "15 mph (Exposed Coastal / Plains)",
+          "0.68 in/day",
+          "212 gal/day",
+          "6,360 gal (8.50 CCF)",
+          "$76.32",
+          "12.47 hours"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Weather Apps Underestimate Pool-Level Wind—or Overestimate It",
+      "text": "Airport weather stations measure wind at 33 feet (10 meters) above open ground. A solid 6-foot privacy fence or dense evergreen hedge can cut ground-level wind speed across your pool by 50% to 70%, dropping a 12 mph forecast down to 4–5 mph at water level. Conversely, open chain-link fences or hilltop lots experience nearly full wind shear."
+    },
+    {
+      "type": "h2",
+      "text": "Why Wind Makes Leaks Look Like Normal Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "Losing 0.55 inches of water in a single windy day—170 gallons on a 500 sq ft pool—frequently triggers panic calls to leak-detection companies. Conversely, pool owners in windy states like Texas, Oklahoma, Arizona, and coastal Florida often ignore an actual 1/4-inch-per-day plumbing leak because they assume the wind is responsible."
+    },
+    {
+      "type": "p",
+      "text": "The only reliable way to separate wind evaporation from a leak is a 24-hour bucket test paired with flow monitoring. Because water inside a weighted 5-gallon bucket resting on the top step experiences the exact same wind speed and sun exposure as the pool itself, both water levels will drop equally if wind is the sole culprit. If you use a Flume 2 Smart Home Water Monitor (0.01 gal/min sensitivity) or a RESTMO Brass Water Flow Meter (3/4\" GHT) on your refill line, you can also spot sudden spikes in weekly gallon consumption that do not match local wind conditions."
+    },
+    {
+      "type": "h2",
+      "text": "Four Proven Ways to Cut Wind-Driven Evaporation by 65% to 85%"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Deploy a 12-Mil Bubble Solar Blanket: Covering the water with a Sun2Solar 12-mil bubble cover eliminates convective wind shear completely, cutting that 5,100-gallon monthly loss at 12 mph down to roughly 1,020 gallons (an 80% reduction).",
+        "Plant Semi-Permeable Windbreaks: Dense, solid walls can create downward turbulence on the leeward side, whereas a 50%–60% porous hedge (like arborvitae or bamboo) positioned upwind slows airspeed smoothly for a distance of 5 to 8 times the hedge height.",
+        "Avoid Liquid Covers in Windy Yards: Alcohol-based liquid solar covers blow to the downwind tile line once wind exceeds 6 mph, leaving most of the pool exposed.",
+        "Automate Smartly Without Masking Leaks: If wind drops your skimmer level rapidly during heat waves, a Pool Sentry M-3000 Automatic Pool Water Leveler keeps the pump from sucking air—just pair it with a periodic bucket test or smart meter alert."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Well Pump & Hose Time Impact During Windy Weeks"
+    },
+    {
+      "type": "p",
+      "text": "At 12 mph average wind, replacing 5,100 gallons per month through a standard 5/8-inch garden hose (8.5 GPM) requires 10 full hours of hose runtime—almost 2.5 hours every weekend. Switching to a 3/4-inch contractor hose (14.5 GPM) cuts that monthly chore to 5.86 hours. For private well owners, 5,100 gallons requires 7.4 kWh of pump electricity ($1.26 at $0.17/kWh) and over 9.4 hours of cumulative pump runtime across multiple 45-minute run / 25-minute rest recovery cycles."
+    },
+    {
+      "type": "cta",
+      "text": "Want to compare garden hose top-off hours against bulk water truck delivery or estimate seasonal water costs? Use our Garden Hose vs. Water Truck Calculator or Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much wind speed does it take to double pool evaporation?",
+      "a": "In typical summer conditions, increasing sustained wind speed from 0–2 mph to roughly 7–8 mph doubles the daily evaporation rate. Reaching 12 mph across an uncovered pool roughly triples water loss compared to calm courtyard conditions."
+    },
+    {
+      "q": "Does a 6-foot privacy fence stop wind evaporation?",
+      "a": "A solid 6-foot privacy fence reduces ground-level wind speed by roughly 50% to 70% within 20 to 30 feet of the fence line, which can cut daily evaporation by 35% to 50% compared to an open chain-link yard. However, gusts curling over the top still cause noticeable surface ripples."
+    },
+    {
+      "q": "Why does my pool lose more water on cool windy nights than hot calm days?",
+      "a": "Evaporation is driven by the vapor pressure difference between warm water and dry air plus wind velocity. On a cool, breezy night, 82°F pool water has a much higher vapor pressure than 60°F air, and steady wind strips the vapor layer continuously—causing rapid water and heat loss."
+    },
+    {
+      "q": "How many gallons per day is normal evaporation for a 15x30 pool?",
+      "a": "A 15x30-foot pool (450 sq ft) loses about 280 gallons per inch of depth. On a calm summer day (0.20 inches), that is 56 gallons/day; on a breezy 10–12 mph day (0.45–0.55 inches), normal evaporation rises to 126 to 154 gallons/day."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/heated-pool-nighttime-evaporation-heat-loss-cost/",
+    "/pool-evaporation-and-refill-cost-guides/waterfalls-spillovers-and-deck-jets-evaporation-penalty/",
+    "/pool-evaporation-and-refill-cost-guides/solar-sun-rings-evaporation-savings-freeform-pools/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

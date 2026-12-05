@@ -1,0 +1,173 @@
+{
+  "slug": "liquid-chlorine-vs-trichlor-tabs-cost-per-ppm-added",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/liquid-chlorine-vs-trichlor-tabs-cost-per-ppm-added/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "liquid chlorine vs trichlor tablets cost per ppm",
+  "title": "Liquid Chlorine vs. Trichlor Tablets: True Cost Per 10 ppm Free Chlorine",
+  "seoTitle": "Liquid Chlorine vs. Trichlor Tabs: Cost Per 10 ppm Free Chlorine",
+  "metaDescription": "Liquid chlorine (10%-12.5%) vs. trichlor tabs: compare true cost per 10 ppm FC, CYA buildup & hidden partial-drain water bills in our estimator.",
+  "excerpt": "Comparing liquid chlorine and 3-inch trichlor tablets by jug or bucket price is misleading because they deliver completely different amounts of available chlorine—and trichlor adds hidden Cyanuric Acid. Calculating the true cost per 10 ppm Free Chlorine added (plus resulting partial-drain water bills) reveals which sanitizer actually saves money.",
+  "quickAnswer": "In a 20,000-gallon pool, adding 10 ppm of Free Chlorine costs $7.50 to $10.80 with 10%-12.5% liquid chlorine versus $6.80 to $9.50 upfront with 3-inch trichlor tablets. However, every 10 ppm of FC from trichlor also adds 6.0 ppm of Cyanuric Acid (CYA), creating $120 to $220 in hidden partial-drain and refill costs that make liquid chlorine cheaper over a full season.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-by-side comparison on a clean pool deck showing a 1-gallon jug of liquid pool chlorine next to a floating chlorine tablet dispenser and a Taylor FAS-DPD drop-count test kit beside sparkling blue pool water, natural daylight, no readable brand labels or text",
+    "alt": "Liquid chlorine jug and tablet floater next to a Taylor water test kit on a pool deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cost Per 10 ppm Free Chlorine in a 20,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "To compare sanitizers fairly, ignore container weight and normalize everything to the cost of adding 10 ppm of Free Chlorine (FC) to a standard 20,000-gallon US pool—which equals 1.67 pounds of pure available chlorine gas. Because 10% liquid sodium hypochlorite weighs ~9.6 lbs per gallon (0.83 lbs available chlorine per gallon) and 12.5% commercial liquid chlorine delivers ~1.04 lbs available chlorine per gallon, you need 2.0 gallons of 10% or 1.6 gallons of 12.5% to add 10 ppm FC to 20,000 gallons."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, 3-inch trichlor tablets contain 90% available chlorine by weight. Adding 10 ppm FC to 20,000 gallons requires 1.85 pounds of trichlor (roughly four 8-ounce tablets). On paper, trichlor looks slightly cheaper—until you factor in pH adjustments and CYA dilution."
+    },
+    {
+      "type": "table",
+      "caption": "True Cost Per 10 ppm Free Chlorine Added (20,000-Gallon Pool)",
+      "headers": [
+        "Sanitizer Type",
+        "Dose for +10 ppm FC",
+        "Direct Chemical Cost",
+        "pH / Alkalinity Side Effect",
+        "CYA Added Per +10 ppm FC"
+      ],
+      "rows": [
+        [
+          "10% Liquid Chlorine ($5.40/gal)",
+          "2.0 gallons (256 fl oz)",
+          "$10.80",
+          "pH neutral (slight rise, then drops)",
+          "0 ppm"
+        ],
+        [
+          "12.5% Bulk Liquid ($4.75/gal)",
+          "1.6 gallons (205 fl oz)",
+          "$7.60",
+          "pH neutral",
+          "0 ppm"
+        ],
+        [
+          "7.5% Plain Household Bleach ($4.90/gal)",
+          "2.67 gallons (341 fl oz)",
+          "$13.08",
+          "pH neutral",
+          "0 ppm"
+        ],
+        [
+          "Trichlor 3\" Tablets ($4.50/lb)",
+          "1.85 lbs (~3.7 tabs)",
+          "$8.33 (+ ~$1.40 baking soda)",
+          "Strongly acidic (pH 2.8; drops TA)",
+          "+6.0 ppm CYA"
+        ],
+        [
+          "Cal-Hypo 68% Shock ($5.25/lb)",
+          "2.45 lbs",
+          "$12.86 (+ ~$1.10 acid)",
+          "Raises pH",
+          "0 ppm (+7.0 ppm Calcium)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Trichlor Tax: CYA Buildup & Partial Refill Bills"
+    },
+    {
+      "type": "p",
+      "text": "A sunny 20,000-gallon pool loses roughly 2.5 ppm of Free Chlorine per day—450 ppm of cumulative FC over a 180-day (6-month) swim season. If you supply all 450 ppm using trichlor tablets, you simultaneously add 270 ppm of Cyanuric Acid (45 x 6.0 ppm). Even accounting for 20% splash-out and rain dilution, your CYA easily rockets past 150 ppm in a single summer."
+    },
+    {
+      "type": "p",
+      "text": "To keep CYA under control, trichlor users end up draining and refilling 50% to 70% of their pool (10,000 to 14,000 gallons, or 13.4 to 18.7 CCF) every year or two. At $9.00 per 1,000 gallons plus $45 in startup balancers, that adds $135 to $171 in hidden water costs—pushing trichlor's real cost per 10 ppm FC to $11.50+, well above bulk 12.5% liquid chlorine."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Household Bleach Isn't Always Cheaper",
+      "text": "Many retail laundry bleaches are diluted to 6.0%-7.5% and contain splash-less thickeners or scents that foam in pools. Always check the active sodium hypochlorite percentage; 10%-12.5% pool-grade liquid chlorine almost always wins per ppm."
+    },
+    {
+      "type": "h2",
+      "text": "How to Combine Both Sanitizers for Lowest Seasonal Cost"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Start each spring with 30-40 ppm CYA using pure granular stabilizer, or run trichlor pucks for the first 4 weeks until CYA hits 40 ppm.",
+        "Switch to 10% or 12.5% liquid chlorine for the remainder of the season so CYA stays locked at 40-50 ppm and you never need a mid-summer partial drain.",
+        "Use a 12-mil solar cover overnight to cut daytime UV chlorine burnoff by 40%-50%, saving ~$25-$35/month in liquid chlorine.",
+        "Test Free Chlorine accurately to 0.2 or 0.5 ppm with a Taylor K-2006C FAS-DPD kit so you never over-dose."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Switch From Trichlor to Liquid Chlorine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Current CYA With FAS-DPD Kit",
+          "text": "Confirm CYA is between 30 and 50 ppm before removing trichlor pucks from your skimmer or floater."
+        },
+        {
+          "name": "Partial-Drain If CYA Exceeds 80 ppm",
+          "text": "Use a Little Giant APCP-1700 pump (29 GPM) to drain 50% and log the refill with a 3/4-inch brass flow meter."
+        },
+        {
+          "name": "Dose Liquid Chlorine After Sundown",
+          "text": "Pour 10%-12.5% liquid chlorine in front of a return jet at dusk so it sanitizes overnight without immediate UV loss."
+        },
+        {
+          "name": "Check pH Weekly Instead of Constant Baking Soda",
+          "text": "With trichlor gone, Total Alkalinity stabilizes and you'll only need small weekly doses of muriatic acid."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your seasonal chemical spend and water-replacement costs in our Seasonal Maintenance Estimator to see how liquid chlorine compares against tablets for your exact pool gallons."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does liquid chlorine lose strength if I buy it in bulk?",
+      "a": "Yes. Sodium hypochlorite degrades with heat and sunlight—12.5% liquid chlorine stored in a hot 95°F garage loses ~2% to 3% concentration per month. Store jugs in a cool, dark basement or buy fresh 2-to-4-week supplies."
+    },
+    {
+      "q": "Can I use trichlor tablets when I go on a 1-week vacation?",
+      "a": "Yes. Floating 3 or 4 trichlor pucks during a 7-day trip adds only ~5 to 6 ppm of CYA to a 20,000-gallon pool—a safe, convenient trade-off when you aren't home to pour liquid chlorine."
+    },
+    {
+      "q": "Why does trichlor ruin my pool's Total Alkalinity?",
+      "a": "Trichlor has a pH of roughly 2.8. Every pound of trichlor consumes alkalinity and drives pH downward, forcing you to buy baking soda (sodium bicarbonate) to prevent plaster etching or heater corrosion."
+    },
+    {
+      "q": "How much does a 50% partial drain cost if trichlor already locked my pool?",
+      "a": "Replacing 10,000 gallons (13.37 CCF) on municipal water at $8.50/1,000 gallons costs $85 (19.6 hours on a 5/8-inch 8.5 GPM hose, or 11.5 hours on a 3/4-inch 14.5 GPM hose)."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/salt-cell-replacement-cost-amortized-per-season/",
+    "/seasonal-pool-maintenance-costs/pool-filter-cartridge-replacement-and-cleaning-costs/",
+    "/seasonal-pool-maintenance-costs/green-swamp-pool-slam-chemical-cost-vs-drain-and-refill/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

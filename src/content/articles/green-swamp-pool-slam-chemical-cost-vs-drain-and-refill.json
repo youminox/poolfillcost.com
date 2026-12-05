@@ -1,0 +1,165 @@
+{
+  "slug": "green-swamp-pool-slam-chemical-cost-vs-drain-and-refill",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/green-swamp-pool-slam-chemical-cost-vs-drain-and-refill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "green algae pool slam cost vs drain and refill",
+  "title": "Green Swamp Pool: $220 Chemical SLAM vs. Drain-and-Refill Cost",
+  "seoTitle": "Green Swamp Pool: $220 Chemical SLAM vs. Drain & Refill Cost",
+  "metaDescription": "Green algae pool recovery: compare a $165-$260 liquid chlorine SLAM vs. a $140-$420 drain and refill (6,500-gal truck or hose). Check your pool math.",
+  "excerpt": "Recovering a dark green swamp pool forces a clear financial choice: spend $165 to $260 on liquid chlorine, filter media, and electricity for a 5-to-7-day SLAM, or drain and refill with fresh water. Exact chemical-demand and utility-rate math shows when draining wins by $100+.",
+  "quickAnswer": "For a 15,000-to-20,000 gallon green swamp pool with normal CYA (30-50 ppm), a liquid chlorine SLAM costs $165 to $245 in bleach, acid, and pump electricity. However, if CYA exceeds 80 ppm, the pool is full of leaves, or your municipal water rate is under $8 per 1,000 gallons, a $140 to $210 drain and hose refill is faster and cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic split-view style scene of a residential backyard swimming pool turning from murky green algae toward clear teal during treatment, a row of white liquid chlorine jugs and a Taylor FAS-DPD test kit on the concrete deck, submersible pump hose nearby, bright overcast daylight, no text or logos",
+    "alt": "Green backyard swimming pool undergoing chlorine SLAM recovery with test kit and jugs on deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The True Cost of a Green Swamp SLAM (20,000-Gallon Pool)"
+    },
+    {
+      "type": "p",
+      "text": "A proper SLAM (Shock Level And Maintain) is not a one-time dump of two bags of shock. Clearing a dark green, opaque 20,000-gallon pool requires raising Free Chlorine to 40% of your CYA level—16 ppm at 40 ppm CYA, or 32 ppm at 80 ppm CYA—and holding it there 24/7 until the water is crystal clear, Combined Chlorine is 0.5 ppm or less, and overnight chlorine loss is under 1.0 ppm."
+    },
+    {
+      "type": "p",
+      "text": "On a 20,000-gallon swamp, initial chlorine demand plus 5 to 7 days of continuous oxidation typically consumes 25 to 38 gallons of 10% liquid chlorine ($135 to $205 at $5.40/gallon), $15 in muriatic acid to drop pH to 7.2 first, and 100+ hours of continuous pump runtime ($25 to $45 in electricity). Total DIY SLAM cost lands between $175 and $265—assuming CYA isn't sky-high."
+    },
+    {
+      "type": "table",
+      "caption": "20,000-Gallon Green Swamp Recovery: SLAM vs. Hose Refill vs. Water Truck",
+      "headers": [
+        "Recovery Method",
+        "Upfront Chemicals / Water",
+        "Pump / Electricity / Gear",
+        "Total Cash Cost",
+        "Time to Swim-Ready"
+      ],
+      "rows": [
+        [
+          "DIY Liquid Chlorine SLAM (40 ppm CYA)",
+          "$150 - $205 (28-35 gal 10% bleach + acid)",
+          "$30 (140 hrs pump run) + filter clean",
+          "$180 - $235",
+          "5 - 7 days"
+        ],
+        [
+          "DIY SLAM at High CYA (90+ ppm)",
+          "$310 - $420 (55+ gal bleach)",
+          "$45 (200+ hrs pump run)",
+          "$355 - $465",
+          "7 - 12 days"
+        ],
+        [
+          "Drain + Municipal Hose Refill ($8.50/1k)",
+          "$170 water (26.74 CCF) + $65 startup chems",
+          "$4 electric (Little Giant 29 GPM drain)",
+          "$239",
+          "2 - 3 days (39 hrs 5/8\" / 23 hrs 3/4\")"
+        ],
+        [
+          "Drain + Bulk Water Truck (3 x 6,500 gal)",
+          "$1,155 (3 loads @ $385 avg) + $65 startup",
+          "$4 drain electric",
+          "$1,224",
+          "12 - 18 hours total"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Draining & Refilling Beats a SLAM Every Time"
+    },
+    {
+      "type": "p",
+      "text": "Draining and refilling isn't always more expensive—and in three common situations, it is the clear financial winner:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "CYA is 80 ppm or higher: Holding 32 to 48 ppm Free Chlorine for a week wastes $350+ in bleach, whereas a $170 municipal refill resets CYA to zero.",
+        "Thick organic debris on the floor: If the bottom is covered in rotting leaves, chlorine gets consumed by sludge instead of suspended algae, dragging a SLAM past 10 days.",
+        "Cheap municipal or well water: On a private well, 20,000 gallons costs just $4.93 in electricity (29.0 kWh at $0.17/kWh). Even with $65 in startup chemicals, a well refill costs ~$75 total—less than half the price of a SLAM."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Skip Algaecides & Flocculants During a SLAM",
+      "text": "Copper algaecides stain plaster and turn blonde hair green, while flocculants can ruin cartridge filters. Pure 10%-12.5% liquid chlorine and a Taylor K-2006C FAS-DPD kit (which reads FC up to 50 ppm) are all you need."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Fill Time & Drain Pump Logistics"
+    },
+    {
+      "type": "p",
+      "text": "If you choose to drain, use a dedicated submersible pump like the Little Giant APCP-1700 (1,745 GPH / ~29 GPM), which empties 20,000 gallons in 11.5 hours without risking damage to your main pool pump. Refilling 20,000 gallons takes 39.2 hours on a standard 5/8-inch hose (8.5 GPM), 23.0 hours on a high-flow 3/4-inch contractor hose (14.5 GPM), or 16.7 hours using dual spigots (20.0 GPM). Attach a 3/4-inch brass flow meter so you can submit exact gallonage for a municipal sewer credit."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Decision Checklist Before Buying Chlorine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test CYA & Ammonia First",
+          "text": "Run a Taylor K-2006C CYA test; if CYA is above 80 ppm or ammonia is present from winter bacteria, draining is cheaper."
+        },
+        {
+          "name": "Scoop All Solid Leaves Blind",
+          "text": "Use a deep leaf rake to remove bottom sludge before adding a single drop of chlorine or dropping a drain pump."
+        },
+        {
+          "name": "Compare Local Water vs. 30 Gallons of Bleach",
+          "text": "If 20,000 gallons of city water costs under $180 (or you have a well), draining beats a multi-week SLAM."
+        },
+        {
+          "name": "Verify Water-Table Safety",
+          "text": "Never fully drain a vinyl-liner pool or a concrete pool in saturated soil; do two 50% drain-and-refills or commit to a SLAM."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your exact municipal hose refill cost and fill hours against bulk 6,500-gallon water truck pricing in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use pool test strips for a green swamp SLAM?",
+      "a": "No. Test strips bleach out or max out at 10 ppm Free Chlorine, whereas a SLAM requires holding 16 to 35+ ppm FC. You need a FAS-DPD drop-count kit like the Taylor K-2006C."
+    },
+    {
+      "q": "How much does a pro pool company charge to turn a green pool blue?",
+      "a": "A 'green-to-clean' professional service typically costs $350 to $650 for chemicals, multiple visits, and filter teardowns—more than double a DIY SLAM or a municipal drain and refill."
+    },
+    {
+      "q": "Will draining a green pool ruin my grass?",
+      "a": "Algae-filled water with zero chlorine won't harm turfgrass, and draining onto a large lawn can actually absorb some water. Still, check city ordinances—most require draining to a sanitary sewer cleanout."
+    },
+    {
+      "q": "Why did my pool turn green again 3 days after shocking it?",
+      "a": "A single shock dose isn't a SLAM. If you stop adding chlorine before passing the Overnight Chlorine Loss Test (< 1.0 ppm drop), surviving algae spores rebound within 48 to 72 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/liquid-chlorine-vs-trichlor-tabs-cost-per-ppm-added/",
+    "/seasonal-pool-maintenance-costs/salt-cell-replacement-cost-amortized-per-season/",
+    "/seasonal-pool-maintenance-costs/calcium-hardness-buildup-when-to-dilute-hard-water-pools/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

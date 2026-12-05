@@ -1,0 +1,78 @@
+{
+  "slug": "best-high-accuracy-free-chlorine-testers-0-2-ppm",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-high-accuracy-free-chlorine-testers-0-2-ppm/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best 0.2 ppm accuracy free chlorine test kit",
+  "title": "Best 0.2-ppm High-Resolution Free Chlorine Test Kits",
+  "seoTitle": "0.2 ppm Free Chlorine Test Kit: FAS-DPD Resolution Compared",
+  "metaDescription": "0.2 ppm free chlorine test kit compared: FAS-DPD vs color comparator, with 15,000-gal chlorine dosing math and fill costs. Run your numbers in our calculator.",
+  "excerpt": "Free chlorine targets scale with cyanuric acid, so a 0.2 ppm step matters when the margin is 1 ppm. This guide explains sample volume, drop factors, and how a resolution gap turns into chlorine dollars.",
+  "quickAnswer": "Only FAS-DPD drop titration, as in the Taylor K-2006C and K-2006, resolves free chlorine to 0.2 ppm; a DPD color comparator such as the K-2005 typically steps in 0.5 to 1 ppm. In a 15,000-gallon pool, raising chlorine 1 ppm takes about 15 fluid ounces of 12.5 percent liquid chlorine, so a 0.5 ppm reading error is roughly 7 ounces of wasted or missing sanitizer per test.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic macro of a sample cell on a white card showing a faint pink DPD sample being titrated with a single drop falling from a dropper bottle, blurred backyard pool water and sun-lit patio in the background, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Dropper releasing a single titrant drop into a faint pink chlorine sample cell held over a white card beside a pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What 0.2 ppm resolution really means" },
+    { "type": "p", "text": "Resolution is the smallest change a test can show. FAS-DPD titration gives each drop a fixed chlorine value: with a larger sample (typically 25 mL) each drop equals 0.2 ppm, and with a smaller sample (10 mL) each drop equals 0.5 ppm. The sample volume is your choice, so the K-2006C line lets you trade speed for resolution. Accuracy is a related but separate matter, and it depends on reagent age, technique, and sampling location." },
+    { "type": "p", "text": "A color comparator works differently. DPD turns pink in proportion to chlorine, and you compare the sample to a printed scale or a set of standards. Typical scales read in steps such as 0.5, 1, 1.5, 2, 3, and 5 ppm. At 3 ppm, a step of 1 ppm is 33 percent of the reading, and at 1 ppm it is 100 percent." },
+    { "type": "p", "text": "In practice, you will care about 0.2 ppm resolution in three situations: low-CYA pools where the operating band is narrow, salt pools where the cell output depends on a stable target, and any pool in a SLAM where you need to confirm the overnight loss stayed below 1 ppm. For a 3-to-5 ppm pool at CYA 30, a 0.5 ppm step is enough." },
+    { "type": "h2", "text": "Chlorine targets by CYA level" },
+    { "type": "table", "caption": "Practical free chlorine bands (minimum to target) by CYA, for outdoor pools", "headers": ["CYA", "Minimum FC", "Target FC", "Band width", "Resolution worth having"], "rows": [
+      ["0 to 10 ppm", "1 ppm", "2 to 3 ppm", "About 2 ppm", "0.2 ppm; unstabilized chlorine vanishes in sun"],
+      ["30 ppm", "2 ppm", "3 to 5 ppm", "About 3 ppm", "0.5 ppm is adequate, 0.2 ppm is better"],
+      ["50 ppm", "3 ppm", "4 to 6 ppm", "About 3 ppm", "0.5 ppm"],
+      ["80 ppm", "5 ppm", "6 to 8 ppm", "About 3 ppm", "0.5 ppm; consider diluting first"],
+      ["SLAM, any CYA", "Per CYA chart", "Hold target for 24 hours", "Overnight loss under 1 ppm", "0.2 ppm to confirm the loss test"]
+    ] },
+    { "type": "p", "text": "The overnight chlorine loss test is where fine resolution earns its keep. After you dose to SLAM level and the sun is down, test at 9 pm, then again at 7 am. A loss of 0.4 ppm tells you the pool is clean. A color comparator reading 10 ppm both times can hide a 0.8 ppm loss and an unfinished SLAM." },
+    { "type": "h2", "text": "The four kits ranked on chlorine resolution" },
+    { "type": "table", "caption": "Free chlorine capability by kit (specs from product listings; confirm before ordering)", "headers": ["Kit", "Chlorine method", "Resolution", "Reagent size", "Verdict"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD drop titration", "0.2 or 0.5 ppm by sample volume", "2 oz", "Best resolution and reagent capacity"],
+      ["Taylor K-2006", "FAS-DPD drop titration", "0.2 ppm", "0.75 oz", "Same resolution, smaller bottles"],
+      ["Taylor K-2005", "DPD color comparator", "Scale steps, typically 0.5 to 1 ppm", "0.75 oz", "Good for routine checks and bromine, coarser"],
+      ["Taylor K-1766", "Salt titration, not chlorine", "200 ppm salt steps", "30+ tests", "Companion only, no chlorine reading"]
+    ] },
+    { "type": "p", "text": "The K-2006C and K-2006 produce equivalent chemistry. The difference is bottle size, covered in more detail on our 2 oz reagent page. The K-2005 deserves honest credit for a broad parameter list and low learning curve, but when the question is a 0.2 ppm chlorine step, only the titration kits answer it. The salt kit has no role here beyond cell setup." },
+    { "type": "h2", "text": "Turning resolution into chlorine dollars" },
+    { "type": "p", "text": "Adding 1 ppm free chlorine to 15,000 gallons needs 15,000 times 8.34 times 1 ppm divided by 1,000,000, or 0.125 pounds of available chlorine. A 12.5 percent liquid chlorine solution weighs about 10 pounds per gallon and contains about 1.25 pounds of available chlorine per gallon, so 1 ppm takes about 0.1 gallon, or 12.8 to 13 fluid ounces. Rounding to 15 ounces covers real-world loss." },
+    { "type": "p", "text": "Now suppose a coarse test reads 3 ppm when the pool is truly at 2.2 ppm. You skip a dose that would have added about 10 ounces, and the pool sits under its 3 ppm target at CYA 30 during peak sun. Alternatively, a coarse test reads 2 ppm when the pool is truly at 3 ppm, and you add 13 ounces you did not need. Repeated weekly across 30 weeks, this is about 25 gallons of liquid chlorine, a meaningful share of the seasonal DIY chemical benchmark of about $68 per month." },
+    { "type": "callout", "variant": "benchmark", "title": "Seasonal chemical context", "text": "DIY chemicals average about $68 per month in the seasonal benchmarks, versus about $215 per month for weekly pro service. A kit that holds chlorine within 0.5 ppm of target keeps a DIY pool near the low end, because overdosing and algae recovery are the two main cost drivers." },
+    { "type": "h2", "text": "Technique that protects 0.2 ppm resolution" },
+    { "type": "steps", "items": [
+      { "name": "Sample correctly", "text": "Invert the clean cell, submerge to elbow depth, and turn it upright at depth so surface water does not enter." },
+      { "name": "Measure the sample volume exactly", "text": "Fill to the marked line for the 25 mL, 0.2 ppm per drop mode. Overfill by 1 mL and every drop reads 4 percent too high." },
+      { "name": "Add DPD and read immediately", "text": "Add the DPD indicator and start titration within 30 seconds, since pink fades as it sits." },
+      { "name": "Titrate one drop at a time", "text": "Swirl after each drop, hold the dropper vertical, and stop when the sample turns from pink to clear. Count drops and multiply." },
+      { "name": "Log the value and the sample mode", "text": "Write 3.4 ppm (25 mL) so a later reader knows the step size." }
+    ] },
+    { "type": "ul", "items": [
+      "Store DPD and FAS reagents below 80°F and replace within a year of opening.",
+      "Rinse the sample cell with pool water, not tap water, before each test.",
+      "Hold dropper bottles vertical to keep drop size consistent, since a tilted bottle can change volume by 10 percent.",
+      "If chlorine exceeds about 5 ppm, use the smaller sample or dilute the sample with chlorine-free water, then multiply."
+    ] },
+    { "type": "h2", "text": "When fill water affects your chlorine numbers" },
+    { "type": "p", "text": "Municipal fill water carries 0.5 to 2 ppm of chloramine or free chlorine, which affects readings if you test during a top-off. After a 6,000-gallon refill at 8.5 GPM (11.8 hours), the pool may carry combined chlorine from the new water. Test free and combined chlorine, not just total, after any large fill. Well water has no residual, so it needs full chlorine dosing from zero." },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to confirm your gallons before dosing, and the Seasonal Maintenance Estimator to see how tighter chlorine control moves your yearly chemical budget." }
+  ],
+  "faqs": [
+    { "q": "Is 0.2 ppm resolution necessary for a typical backyard pool?", "a": "Not always. At CYA 30 to 50 ppm with a target band about 3 ppm wide, 0.5 ppm steps are workable. 0.2 ppm resolution matters most for low-CYA pools, salt cell setup, and SLAM overnight loss tests, where a 0.4 to 1 ppm difference changes your decision." },
+    { "q": "How much liquid chlorine adds 1 ppm to a 15,000-gallon pool?", "a": "About 13 fluid ounces of 12.5 percent sodium hypochlorite, or about 15 ounces allowing for losses. Strengths fall as liquid chlorine ages, so a 10 percent jug needs about 16 to 19 ounces. Divide the ppm gap by 1 and scale by volume." },
+    { "q": "Does a color comparator ever beat titration?", "a": "For speed and bromine or spa checks, yes. The Taylor K-2005 covers nine parameters with a low learning curve. It does not reach 0.2 ppm steps, and very high chlorine can bleach the DPD color and read low, so use titration during shocks." },
+    { "q": "Do fill hose and well differences change chlorine testing?", "a": "Yes. City water on a 5/8\" hose at 8.5 GPM brings its own residual chlorine or chloramine during a fill, while well water at about 9 GPM with a 45 minutes on, 25 minutes off cycle brings none. Retest free chlorine 4 hours after any fill larger than 2,000 gallons." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-budget-dpd-drop-kits-vs-oto-starter-kits/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-fas-dpd-kit-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/best-compact-travel-vial-kits-for-vacation-rentals/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

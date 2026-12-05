@@ -1,0 +1,191 @@
+{
+  "slug": "cost-to-fill-a-pool-in-reno-nv",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-reno-nv/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in reno nv",
+  "title": "Cost to Fill a Pool in Reno, NV: TMWA Rates & Sewer Credit Math",
+  "seoTitle": "Reno, NV Pool Fill Cost: TMWA Water Tiers & Sewer Credit Guide",
+  "metaDescription": "Reno, NV pool fills cost $76.50 with sewer credit or $148.50 combined for 15,000 gal ($5.10 water/1k) and take 17.2 hrs at 14.5 GPM. Check our calculator.",
+  "excerpt": "Filling a 15,000-gallon pool in Reno, NV costs just $76.50 when Truckee Meadows winter-baseline sewer rules exclude summer fill volume, versus $148.50 at combined rates. See how TMWA tier thresholds over 15,000 gallons, 3/4-inch hose GPM, and tanker delivery quotes compare.",
+  "quickAnswer": "A 15,000-gallon pool fill in Reno, NV costs $76.50 for water alone ($5.10 per 1,000 gal) under Truckee Meadows winter-baseline sewer billing, or $148.50 if sewer ($4.80 per 1,000 gal) applies. A 20,000-gallon pool runs $102.00 water-only ($198.00 combined), takes 23.0 hours at 14.5 GPM, and would cost $1,760 via four 6,500-gallon water trucks.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic morning shot of a high-desert Reno, Nevada residential pool with slate stone decking and Sierra Nevada pines in the background, featuring a smart Wi-Fi hose timer and brass flow meter mounted on an exterior stucco spigot with a coiled blue 3/4-inch fill hose draping over coping, natural sunlight, zero text or watermarks.",
+    "alt": "Reno Nevada high-desert backyard pool with smart hose timer and brass flow meter on spigot"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Reno (TMWA) Water Rates & Winter-Baseline Sewer Math"
+    },
+    {
+      "type": "p",
+      "text": "Truckee Meadows Water Authority (TMWA) bills Reno households in **1,000-gallon increments**, which keeps pool math clean compared with CCF-based California utilities. Our Reno municipal benchmark uses **$5.10 per 1,000 gallons** for water and **$4.80 per 1,000 gallons** for sewer—a combined **$9.90 per 1,000 gallons** ($7.41 per CCF equivalent)."
+    },
+    {
+      "type": "p",
+      "text": "The biggest money-saver for Truckee Meadows pool owners is how wastewater is billed: sewer charges generally rely on your **winter-average water baseline** rather than peak summer hose usage (`sewerPoolCreditAvailable: true`). That means filling a **15,000-gallon** pool in May or June drops from **$148.50** (combined water + sewer) down to **$76.50** in water commodity charges alone—a **$72.00 savings**. On a **20,000-gallon** shell, winter-baseline sewer saves **$96.00**, bringing the fill cost down from **$198.00** to **$102.00**."
+    },
+    {
+      "type": "table",
+      "caption": "Reno, NV Pool Fill Cost Comparison: With Sewer Baseline Credit vs. Full Combined vs. Tanker",
+      "headers": [
+        "Pool Volume",
+        "CCF Equiv.",
+        "Water Only (With Credit)",
+        "Full Combined ($9.90/1k)",
+        "Water Truck (Avg $440/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$51.00", "$99.00", "$880.00 (2 loads)", "$457.85"],
+        ["15,000 gal", "20.05 CCF", "$76.50", "$148.50", "$1,320.00 (3 loads)", "$483.35"],
+        ["20,000 gal", "26.74 CCF", "$102.00", "$198.00", "$1,760.00 (4 loads)", "$508.85"],
+        ["25,000 gal", "33.42 CCF", "$127.50", "$247.50", "$1,760.00 (4 loads)", "$534.35"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch TMWA Summer Tier Jumps Over 15,000 Gallons",
+      "text": "Even though winter-baseline sewer shields your fill from wastewater surcharges, TMWA applies steep conservation tier jumps once summer household consumption exceeds 15,000 gallons in a single billing cycle. Schedule pool fills right before a meter read so half the gallons land in month one and the remainder in month two."
+    },
+    {
+      "type": "h2",
+      "text": "Measuring Your Reno Pool Volume Accurately"
+    },
+    {
+      "type": "p",
+      "text": "High-desert Reno backyards frequently pair compact rectangular lap pools with raised spas or fiberglass kidney shells. Guessing 20,000 gallons when your pool actually holds 14,200 gallons throws off both your TMWA tier forecast and startup chlorine dosing. Measure interior wall-to-wall feet and apply the right geometric multiplier:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular or L-shape pools:** `Length x Width x Avg Depth x 7.48052` (based on 7.48052 gal per cubic foot).",
+        "**Kidney or freeform pools:** `Length x Width x Avg Depth x 6.73247`.",
+        "**Oval shells:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round above-ground pools:** `Diameter^2 x Avg Depth x 5.87519`."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For an exact **15x30 ft** rectangular pool with a 3.5 ft shallow end and 5.4 ft deep end (`4.45 ft` average water depth), total water volume equals **15,000 gallons** (`20.05 CCF`). Always measure depth to the middle of the skimmer faceplate rather than the top of the coping stone."
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Speeds, Private Wells, and Fill Hours"
+    },
+    {
+      "type": "p",
+      "text": "Because Reno sits at roughly 4,500 feet elevation with cool spring nights, shortening fill duration helps get your circulation pump primed and heater running sooner. A standard **5/8-inch hose at 45 PSI (8.5 GPM)** takes **29.4 hours** for 15,000 gallons and **39.2 hours** for 20,000 gallons. Switching to a **3/4-inch contractor hose (14.5 GPM)** cuts a 15,000-gallon fill down to **17.2 hours**, while pairing two spigots at **20.0 GPM** finishes in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Reno Hose Flow Rate & Private Well Fill Time Benchmarks",
+      "headers": [
+        "Supply Configuration",
+        "Flow Rate (GPM)",
+        "10,000 gal",
+        "15,000 gal",
+        "20,000 gal"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "30.3 hrs", "45.5 hrs", "60.6 hrs"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "19.6 hrs", "29.4 hrs", "39.2 hrs"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "11.5 hrs", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots Combined", "20.0 GPM", "8.3 hrs", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "18.5 hrs", "27.8 hrs", "37.0 hrs"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Homeowners in Washoe Valley, Spanish Springs, or Verdi on **private wells** pay roughly **$0.25 per 1,000 gallons** in pump electricity (`1.45 kWh/1,000 gal` at `$0.17/kWh`), or **$3.75** for 15,000 gallons. To protect submersible well pumps and prevent sandy sediment pull-in, enforce a **45-minute run / 25-minute recovery rest** duty cycle."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Fill vs. Reno Bulk Water Truck Economics"
+    },
+    {
+      "type": "p",
+      "text": "Potable water tanker deliveries in the Reno-Sparks metro average **$440 per 6,500-gallon load**, with each load taking about **45 minutes** to pump off. Full tanker service runs **$1,320.00** (3 loads) for 15,000 gallons and **$1,760.00** (4 loads) for 20,000 gallons—more than **17x the water-only hose cost** (`$76.50` / `$102.00`)."
+    },
+    {
+      "type": "p",
+      "text": "Water trucks remain worthwhile primarily when filling low-yield foothill wells that risk running dry, or when a **hybrid fill** (`$483.35` for 15,000 gal) delivers one 6,500-gallon truckload to cover fresh plaster before finishing with a garden hose."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Reno's 5.5-Month Swim Season & Solar Blanket Payback",
+      "text": "Reno's brisk night temperatures shorten the outdoor swim season to 5.5 months, yet low mountain humidity still evaporates 1.75 inches per week—491 gallons weekly or 11,691 gallons per season ($115.74 combined / $59.62 water-only) on a 450 sq ft pool. A solar cover cuts evaporation by 78% (saving 9,119 gallons) while slashing gas heater runtime."
+    },
+    {
+      "type": "h2",
+      "text": "How to Execute a Clean Reno Pool Fill and Startup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm Winter-Baseline Sewer Status",
+          "text": "Verify on your recent Reno/Sparks utility bill that your sewer charge is fixed to winter baseline consumption, and avoid overlapping heavy lawn irrigation during fill week."
+        },
+        {
+          "name": "Log Spigot Gallons for Tier Control",
+          "text": "Attach a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) to stop right at 14,500 gallons if you are splitting a 20,000-gallon fill across TMWA billing cycles."
+        },
+        {
+          "name": "Schedule Automated Shutoffs or Well Rests",
+          "text": "Use an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) to automate overnight shutoffs or 45-min/25-min well recovery cycles."
+        },
+        {
+          "name": "Track Top-Offs vs. Freeze-Crack Leaks",
+          "text": "Install a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) on your municipal meter to spot spring freeze-damaged underground lines immediately."
+        },
+        {
+          "name": "Test Cold Truckee River Fill Chemistry",
+          "text": "Run a full **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) panel once full, budgeting roughly $145 for startup calcium, alkalinity, stabilizer, and chlorine."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Reno pool dimensions, hose GPM, and TMWA water rate into our interactive calculators to preview exact fill hours, split-cycle savings, and seasonal chemical budgets."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you pay sewer charges when filling a pool in Reno, NV?",
+      "a": "Usually no on summer fills. Truckee Meadows wastewater billing relies on a winter-average baseline rather than summer irrigation and pool-fill peaks, cutting a 15,000-gallon fill from $148.50 combined down to $76.50 in water charges. Always confirm your account's sewer billing method before draining."
+    },
+    {
+      "q": "Why does TMWA care if a Reno pool fill exceeds 15,000 gallons?",
+      "a": "TMWA enforces tiered conservation pricing that jumps steeply once monthly summer usage crosses 15,000 gallons. Filling a 20,000-gallon pool across two billing cycles—just before and right after your meter read date—keeps more gallons in lower rate blocks."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool in Reno by garden hose?",
+      "a": "At 8.5 GPM through a standard 5/8-inch hose, 20,000 gallons takes 39.2 hours. Upgrading to a 3/4-inch high-flow contractor hose (14.5 GPM) reduces fill time to 23.0 hours, while running two hoses from separate spigots (20.0 GPM) finishes in 16.7 hours."
+    },
+    {
+      "q": "Does a solar cover pay off during Reno's 5.5-month swim season?",
+      "a": "Yes. Even with a shorter 5.5-month season, Reno's dry mountain air evaporates 1.75 inches per week—11,691 gallons per season on a 450 sq ft pool. A solar cover cuts evaporation by 78% (saving 9,119 gallons and up to $90.28 at combined rates) while dramatically reducing nighttime heat loss."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-los-angeles-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-diego-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-henderson-nv/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

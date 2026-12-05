@@ -1,0 +1,173 @@
+{
+  "slug": "rainpoint-wifi-vs-flume-2-evaporation-tracking",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/rainpoint-wifi-vs-flume-2-evaporation-tracking/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "rainpoint wifi meter vs flume 2 pool top off",
+  "title": "RainPoint Wi-Fi Hose Meter vs. Flume 2 for Pool Evaporation Tracking",
+  "seoTitle": "RainPoint Wi-Fi vs Flume 2: Best for Pool Evaporation Tracking?",
+  "metaDescription": "RainPoint Wi-Fi hose meter vs. Flume 2 compared for pool evaporation tracking: 1.3-10.5 GPM vs. 0.01 gal/min sensitivity, 748-gal CCF math, and calculator CTA.",
+  "excerpt": "Compare the RainPoint Wi-Fi hose-end flow meter against the Flume 2 municipal meter strap for tracking summer pool evaporation top-offs and hidden leaks. Learn which sensor captures low-flow autofill drips and helps you verify every CCF on your utility bill.",
+  "quickAnswer": "Choose the RainPoint Wi-Fi Digital Water Flow Meter (3/4\" GHT brass, 1.3-10.5 GPM) if you top off manually with a garden hose and want isolated per-fill gallon logs. Choose the Flume 2 Smart Home Water Monitor (0.01 gal/min magnetic meter strap) if your pool has a hard-plumbed autofill valve or you need 24/7 whole-property leak detection that distinguishes 150 gal/day of summer evaporation from a 400 gal/day structural leak.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up outdoor photograph of a brass-threaded digital hose flow meter connected to a residential brick wall spigot with a coiled blue garden hose leading toward a sunlit backyard inground swimming pool, morning natural light, shallow depth of field, photorealistic, no text or watermarks",
+    "alt": "Brass digital hose flow meter attached to a residential exterior spigot next to a backyard swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Hose-End Turbine vs. Municipal Meter Strap: Two Different Measurement Architectures"
+    },
+    {
+      "type": "p",
+      "text": "Tracking pool evaporation in US backyards comes down to where water enters your vessel. A 16x32-foot rectangular pool (512 sq ft of surface area) in dry or windy regions regularly loses 0.25 inches per day—roughly 80 gallons daily or 560 gallons per week—even without swimmers splashing water out. Adding a solar cover cuts that evaporative loss by 78%, dropping weekly makeup water to roughly 123 gallons. Without a meter, however, a homeowner cannot tell whether a sudden jump on a municipal bill is normal July evaporation, a stuck toilet flapper, or an underground return-line crack."
+    },
+    {
+      "type": "p",
+      "text": "The RainPoint Wi-Fi Digital Water Flow Meter threads directly onto a 3/4\" GHT outdoor hose bibb and spins an internal turbine rated for 1.3 to 10.5 GPM. It only counts water passing through that specific garden hose. By contrast, the Flume 2 straps magnetically around your city water meter at the curb or basement main, reading the spinning nutating disc inside the utility meter at 0.01 gal/min resolution. That architectural split determines whether you are logging deliberate hose top-offs or monitoring every drop across your entire property."
+    },
+    {
+      "type": "table",
+      "caption": "RainPoint Wi-Fi Flow Meter vs. Flume 2 vs. RESTMO Alternatives for Pool Top-Offs",
+      "headers": [
+        "Model",
+        "Connection & Thread",
+        "Flow Sensitivity / Range",
+        "Connectivity & Power",
+        "Best Pool Use Case"
+      ],
+      "rows": [
+        [
+          "RainPoint Wi-Fi Digital Water Flow Meter",
+          "3/4\" GHT Brass Inlet/Outlet",
+          "1.3-10.5 GPM",
+          "Wi-Fi Gateway + AAA Batteries",
+          "Manual hose top-offs & isolated startup logs"
+        ],
+        [
+          "Flume 2 Smart Home Water Monitor",
+          "Magnetic Strap (No Plumbing)",
+          "0.01 gal/min sensitivity",
+          "Wi-Fi Bridge + Lithium Battery Pack",
+          "24/7 autofill monitoring & leak vs. evaporation proof"
+        ],
+        [
+          "RESTMO Brass Water Flow Meter",
+          "3/4\" GHT Brass Swivel",
+          "+/- 5% (0.3-12 GPM)",
+          "IPX6 Brass + CR2032 (Local LCD)",
+          "Budget-friendly hose volume & sewer credit logs"
+        ],
+        [
+          "RESTMO Wi-Fi Smart Water Flow Meter",
+          "3/4\" GHT Brass + Hub",
+          "+/- 5% (0.3-12 GPM)",
+          "2.4GHz Wi-Fi Hub",
+          "Multi-hour unattended fills with target alerts"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Low-Flow Sensitivity Matters for Pool Autofill Valves"
+    },
+    {
+      "type": "p",
+      "text": "A standard 5/8\" garden hose running at 45 PSI delivers around 8.5 GPM, which sits comfortably inside the RainPoint Wi-Fi meter's 1.3-10.5 GPM sweet spot. If you drop a hose into the pool for 65 minutes once a week, the RainPoint logs roughly 552 gallons cleanly and pushes the session total to your phone. However, if you use a mechanical float-style pool autofill or a trickle-drip line that opens at 0.4 GPM to 0.8 GPM, a turbine rated down to 1.3 GPM can under-count or miss the trickle entirely."
+    },
+    {
+      "type": "p",
+      "text": "The Flume 2 avoids turbine stall because it piggybacks on your utility's positive-displacement meter, detecting flow down to 0.01 gal/min. When an in-deck autofill valve cracks open at 2:00 AM for 12 minutes at 0.6 GPM, Flume 2 records the 7.2-gallon event and flags continuous overnight baselines. If your pool loses 300 gallons every night between midnight and 5:00 AM when nobody is running dishwashers or irrigation, Flume 2's overnight flow graph isolates the leak immediately."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Evaporation vs. Leak Benchmark (16x32 Pool = 512 sq ft)",
+      "text": "At 7.48052 gallons per cubic foot, 1 inch of water across a 512 sq ft pool equals 319 gallons. Normal uncovered summer evaporation runs 0.15 to 0.30 inches/day (48 to 96 gal/day). Sustained makeup water above 150 to 200 gal/day without heavy swimmer splash-out warrants a bucket test and overnight meter check."
+    },
+    {
+      "type": "h2",
+      "text": "Utility Billing Math: Translating Meter Logs into CCF and Tiered Dollars"
+    },
+    {
+      "type": "p",
+      "text": "Most US municipal water utilities bill in either 1,000-gallon increments or CCF (100 cubic feet = 748.052 gallons). When you track evaporation top-offs over a 16-week summer swim season, a 560 gal/week uncovered loss totals 8,960 gallons—nearly 12.0 CCF. If your utility charges a tiered summer rate of $6.50 per CCF for water plus $7.80 per CCF for sewer, that evaporation costs $171.60 over four months. Applying a solar cover (78% evaporation reduction) cuts makeup water to 1,971 gallons (2.63 CCF), saving roughly $134 in water and sewer charges alone."
+    },
+    {
+      "type": "p",
+      "text": "If your city offers a seasonal pool-fill sewer credit, a dedicated hose-end meter such as the RESTMO Brass Water Flow Meter or RainPoint Wi-Fi meter gives you an isolated reading proving water went into the pool rather than down a sanitary drain. Flume 2 tracks whole-home usage, so unless you shut off all indoor fixtures during a full fill, you will still need to subtract baseline household consumption or pair Flume 2 with a hose-end meter for municipal rebate paperwork."
+    },
+    {
+      "type": "h2",
+      "text": "High-Flow Hose Limits and Dual-Spigot Considerations"
+    },
+    {
+      "type": "p",
+      "text": "During a full 15,000-gallon spring refill, homeowners often switch from a 5/8\" hose (8.5 GPM, 29.4 hours) to a 3/4\" contractor hose (14.5 GPM, 17.2 hours) or dual spigots (20.0 GPM combined, 12.5 hours). Note that the RainPoint Wi-Fi meter tops out at 10.5 GPM, and the RESTMO Brass and RESTMO Wi-Fi models top out at 12 GPM. Exceeding 12 GPM through a single 3/4\" GHT turbine creates backpressure and can over-spin the impeller. For high-flow 14.5 GPM single-hose fills, Flume 2 has no flow restriction because it sits outside your main pipe."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Choosing and Calibrating Your Evaporation Monitor"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your fill method",
+          "text": "Confirm whether you top off via a manual garden hose (favoring RainPoint Wi-Fi or RESTMO Wi-Fi) or a buried hard-plumbed autofill line (requiring Flume 2)."
+        },
+        {
+          "name": "Check utility meter compatibility",
+          "text": "Before ordering Flume 2, verify your curb or basement water meter uses a compatible mechanical nutating disc or positive-displacement register rather than an ultrasonic solid-state meter."
+        },
+        {
+          "name": "Run a 5-gallon bucket calibration check",
+          "text": "Time a 5-gallon bucket fill through your hose meter to confirm actual GPM stays inside the 1.3-10.5 GPM (RainPoint) or 0.3-12 GPM (RESTMO) accuracy band."
+        },
+        {
+          "name": "Log weekly gallons against solar cover use",
+          "text": "Record 14 days of uncovered vs. covered makeup gallons to establish your pool's true baseline before blaming plumbing for high water bills."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to see what weekly evaporation adds to your summer utility bill? Plug your pool dimensions and local CCF or 1,000-gallon rate into our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can RainPoint Wi-Fi track a slow pool autofill valve?",
+      "a": "Usually no. The RainPoint Wi-Fi Digital Water Flow Meter has a minimum flow threshold of 1.3 GPM. Many mechanical float autofill valves trickle at 0.3 to 0.9 GPM, which can fail to spin the turbine reliably. For slow autofill monitoring, Flume 2 (0.01 gal/min sensitivity) or a RESTMO meter rated down to 0.3 GPM is a better fit."
+    },
+    {
+      "q": "Does Flume 2 work on a private well instead of city water?",
+      "a": "No. Flume 2 requires a magnetic pulse from a standard municipal utility water meter. If your pool is filled from a private well, use a 3/4\" GHT hose-end meter like the RainPoint Wi-Fi or RESTMO Brass meter at the spigot and track pump duty/rest cycles (typically 45 minutes on, 25 minutes off)."
+    },
+    {
+      "q": "How many gallons equal 1 CCF on my water bill when checking pool top-offs?",
+      "a": "One CCF (100 cubic feet) equals 748.052 US gallons. If your weekly pool evaporation top-off logs 374 gallons, that represents exactly 0.50 CCF on a municipal bill."
+    },
+    {
+      "q": "Will a solar cover really cut my metered top-off gallons enough to pay for a flow meter?",
+      "a": "Yes, in most US climates. A solar cover reduces evaporation by roughly 78%. On an uncovered 15,000-gallon pool losing 550 gallons per week, covering the pool drops makeup water to about 121 gallons per week—saving over 6,800 gallons (9.1 CCF) across a 16-week season."
+    }
+  ],
+  "amazonProductIds": [
+    "rainpoint-wifi-flow-meter",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/best-brass-water-flow-meters-for-filling-a-pool/",
+    "/water-flow-meters-and-smart-monitors/best-wifi-smart-water-flow-meters-with-phone-app/",
+    "/water-flow-meters-and-smart-monitors/moen-flo-vs-phyn-plus-2nd-gen-pool-homes/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

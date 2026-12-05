@@ -1,0 +1,170 @@
+{
+  "slug": "how-to-spot-a-billing-tier-jump-after-filling-a-pool",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "high water bill tier jump month after pool fill",
+  "title": "Reading the Month-After Water Bill to Confirm Your Tier & Credit",
+  "seoTitle": "Spotting a High Water Bill Tier Jump After Filling Your Pool",
+  "metaDescription": "Decode your month-after water bill to spot an inclining-block tier jump after filling a pool. Verify CCF = 748 gal math, sewer credits, and meter reads.",
+  "excerpt": "The water bill that arrives 30 days after a pool fill often looks twice as high as expected because inclining-block tariffs push your marginal gallons into Tier 3 or Tier 4. Learning how to read your meter-read dates, CCF (748.052 gallons) breakdowns, and sewer credit line items lets you catch billing errors immediately.",
+  "quickAnswer": "To spot a billing tier jump after filling a pool, compare your current bill's CCF (1 CCF = 748.052 gallons) or 1,000-gallon usage against your prior 3-month baseline, then check the tiered rate table on page 2. A 15,000-gallon fill (20.05 CCF) on top of 6,000 gallons of normal household use pushes total consumption to 21,000 gallons—often tripling your marginal per-gallon rate from $3.50/kgal in Tier 1 to $10.50+/kgal in Tier 3 or Tier 4.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Overhead flat-lay photograph on a clean wooden kitchen table showing a residential municipal water bill with highlighted usage tier table, a handheld calculator, a pen, and a brass garden hose flow meter resting beside a tablet, natural window light, realistic editorial photo, zero legible brand names or text.",
+    "alt": "Municipal water bill, calculator, and brass flow meter on wooden table for reviewing billing tiers"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Anatomy of a Post-Fill Water Bill: Four Numbers to Check First"
+    },
+    {
+      "type": "p",
+      "text": "When your post-fill statement arrives, do not just stare at the 'Total Amount Due' box. Utility bills bundle fixed meter readiness fees, stormwater charges, trash collection, freshwater consumption tiers, and volumetric sewer charges onto one page. To isolate the exact cost of your pool fill, locate these four figures first:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Meter Read Dates & Days in Cycle: Check whether the cycle was 28 days or 34 days; a longer billing window captures more daily evaporation and household use alongside your fill.",
+        "Previous vs. Current Meter Register: Subtract the prior reading from the current reading and multiply by 748.052 (if billed in CCF) or 1,000 (if billed in kgal) to confirm total gallons.",
+        "Tiered Freshwater Breakdown: Look for separate line items labeled Tier 1, Tier 2, Tier 3, or Tier 4 showing how many units were billed at each escalating rate.",
+        "Volumetric Sewer & Adjustment Line: Confirm whether your wastewater charge tracks 100% of your freshwater spike or shows a pending pool-fill credit."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Inclining-Block Tiers Multiply a 15,000-Gallon Fill Cost"
+    },
+    {
+      "type": "p",
+      "text": "Most US cities use inclining-block rates to discourage heavy outdoor water consumption. Your first 4,000 to 6,000 gallons cover indoor essentials at a low Tier 1 rate. Once your pool hose runs for 29.4 hours at 8.5 GPM (15,000 gallons), every extra gallon spills into higher tiers. Notice in the model below how a 15,000-gallon fill plus 6,000 gallons of indoor use (21,000 gallons total, or 28.07 CCF) escalates across four blocks."
+    },
+    {
+      "type": "table",
+      "caption": "Sample Inclining-Block Bill Breakdown: 6,000-Gal Household + 15,000-Gal Pool Fill",
+      "headers": [
+        "Billing Block",
+        "Gallon Range",
+        "Gallons Billed in Block",
+        "Rate per 1,000 Gal",
+        "Block Subtotal"
+      ],
+      "rows": [
+        [
+          "Tier 1 (Indoor Base)",
+          "0 – 5,000 gal",
+          "5,000 gal (6.68 CCF)",
+          "$3.50 / kgal",
+          "$17.50"
+        ],
+        [
+          "Tier 2 (Standard)",
+          "5,001 – 10,000 gal",
+          "5,000 gal (6.68 CCF)",
+          "$5.25 / kgal",
+          "$26.25"
+        ],
+        [
+          "Tier 3 (High Use)",
+          "10,001 – 16,000 gal",
+          "6,000 gal (8.02 CCF)",
+          "$7.80 / kgal",
+          "$46.80"
+        ],
+        [
+          "Tier 4 (Excess/Drought)",
+          "16,001+ gal",
+          "5,000 gal (6.68 CCF)",
+          "$11.50 / kgal",
+          "$57.50"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In this example, your normal 6,000-gallon household month would cost $22.75 in freshwater. Adding a 15,000-gallon pool fill adds $125.30 in freshwater alone—and if your city charges $8.50 per 1,000 gallons for sewer without a pool credit, wastewater adds another $127.50 on top."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Split Your Fill Across Two Meter-Read Dates to Dodge Tier 4",
+      "text": "If you are draining 50% of your pool for high cyanuric acid (CYA) or refilling a 20,000-gallon shell, check your utility's meter-read calendar. Filling the first 10,000 gallons two days before the cycle closes and the remaining 10,000 gallons on day one of the new cycle keeps both halves out of punitive Tier 4 rates—often saving $45 to $95."
+    },
+    {
+      "type": "h2",
+      "text": "Troubleshooting When the Bill Looks Too High Even After a Pool Fill"
+    },
+    {
+      "type": "p",
+      "text": "Sometimes a post-fill bill comes back 8,000 or 12,000 gallons higher than your pool volume plus normal indoor use. Before assuming a meter malfunction, run a quick four-point diagnostic:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check for an estimated read",
+          "text": "Look for an 'E' next to the meter reading. If the utility estimated the previous month low, the current actual read catches up both months at once—artificially pushing you into Tier 4."
+        },
+        {
+          "name": "Verify your inline flow meter vs. curb meter",
+          "text": "Compare your 3/4-inch GHT brass flow meter log (+/- 5% accuracy) against the utility's total spike. A major gap points to an undetected leak or running toilet."
+        },
+        {
+          "name": "Inspect the pool autofill float valve",
+          "text": "A stuck autofill valve combined with a weeping skimmer gasket or vinyl seam can silently dump 500+ gallons per day after the initial fill finishes."
+        },
+        {
+          "name": "Confirm whether the sewer credit posted",
+          "text": "Many utilities apply pool-fill sewer credits on the following month's statement as a separate line-item adjustment rather than reducing the first bill."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Preventing Accidental Overfills and Future Tier Spikes"
+    },
+    {
+      "type": "p",
+      "text": "Forgetting a running garden hose overnight is one of the fastest ways to burn 4,000 gallons into Tier 4. An app-controlled 3/4-inch GHT smart hose timer shuts off automatically at your preset minute limit, while a 1/3 HP submersible utility pump (1,745 GPH / ~29 GPM) and 1.5-inch lay-flat hose let you execute partial drains cleanly before a planned split-cycle refill. Pair that with a solar cover to cut seasonal evaporation by 78% and keep monthly top-offs firmly inside Tier 1 or Tier 2."
+    },
+    {
+      "type": "cta",
+      "text": "Want to forecast your next summer water bill before opening the spigot? Run your pool volume and local tier rates through our Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did my water bill jump so much more than my neighbor's for the same 15,000-gallon fill?",
+      "a": "Inclining-block tiers punish cumulative monthly volume. If your household already uses 8,000 gallons/month indoors or for lawn irrigation, a 15,000-gallon pool fill pushes deeper into Tier 3 and Tier 4 than a 3,000-gallon/month household."
+    },
+    {
+      "q": "How do I convert CCF on my water bill back into pool gallons?",
+      "a": "Multiply the CCF number on your bill by 748.052. For example, 25 CCF equals 18,701 US gallons."
+    },
+    {
+      "q": "Can I ask the utility to re-read my meter if the post-fill bill looks wrong?",
+      "a": "Yes. Walk out to your curb meter box, record the exact dial digits, and compare them to the 'Current Read' on your bill. If the bill number is higher than what is currently on the dial, call for a misread correction."
+    },
+    {
+      "q": "Does filling faster with a 3/4-inch hose change my billing tier?",
+      "a": "No. A 3/4-inch hose at 14.5 GPM cuts a 15,000-gallon fill from 29.4 hours to 17.2 hours, which reduces the risk of forgetting the hose overnight, but total billed gallons remain identical."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/negotiating-a-one-time-courtesy-tier-waiver-after-repair/",
+    "/utility-sewer-credits-and-drought-rules/why-sewer-rates-exceed-water-rates-in-most-us-cities/",
+    "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

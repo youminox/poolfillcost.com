@@ -1,0 +1,169 @@
+{
+  "slug": "how-to-track-monthly-pool-top-offs-with-hose-meter",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/how-to-track-monthly-pool-top-offs-with-hose-meter/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "track pool top off water with hose flow meter",
+  "title": "Logging Weekly Pool Top-Offs With a Flow Meter to Catch Leaks",
+  "seoTitle": "Track Pool Top-Offs With a Hose Flow Meter: Leak vs Evap Math",
+  "metaDescription": "Track pool top-off water with a 3/4\" GHT hose flow meter at 8.5 GPM to separate normal evaporation from 1/4\" leaks. Use our Hose vs Water Truck Calculator.",
+  "excerpt": "Stop guessing whether your pool is losing water to summer heat or a hidden underground leak. Learn how to log weekly refill gallons with a 3/4-inch GHT brass flow meter, calculate expected evaporation, and document non-sewer water for municipal credits.",
+  "quickAnswer": "Threading a 3/4-inch GHT digital hose flow meter onto your outdoor spigot logs exact refill gallons within +/- 5% accuracy at standard 5.5 to 14.5 GPM hose flows. If your 16x32 ft pool requires more than 2,200 to 3,200 gallons per month (over 0.25 to 0.35 inches/day) in top-offs, your log immediately flags a leak before your municipal water bill spikes.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a solid brass digital water flow meter with LCD screen threaded onto an exterior residential brick house spigot connected to a green garden hose running toward a backyard swimming pool, natural morning sunlight, crisp focus, no legible text, no logos, no watermarks.",
+    "alt": "Brass digital hose flow meter attached to an outdoor spigot filling a residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Guessing Top-Off Minutes Never Works"
+    },
+    {
+      "type": "p",
+      "text": "Most homeowners top off their pool by dropping a garden hose over the coping, setting a mental reminder for 45 minutes, and shutting it off when the skimmer looks half-full. The problem is that residential hose flow varies wildly—from 5.5 GPM on a 100-foot 1/2-inch hose up to 14.5 GPM on a short 3/4-inch contractor hose at 55 PSI."
+    },
+    {
+      "type": "p",
+      "text": "Without an inline gallon counter, you have no baseline for what normal evaporation looks like in your yard. Worse, if a plumbing union or vinyl liner develops a slow 1/4-inch-per-day leak, you simply leave the hose running a little longer each Saturday until a $250 water bill arrives."
+    },
+    {
+      "type": "h2",
+      "text": "Normal Weekly Top-Off Benchmarks by Pool Size"
+    },
+    {
+      "type": "p",
+      "text": "To interpret your hose meter readings, compare your weekly refill gallons against your pool's surface area. Every 1 inch of water equals 0.623 gallons per square foot (7.48052 gal/ft³ ÷ 12 inches). In average US summer weather, normal evaporation ranges from 0.15 inches/day (humid Southeast) to 0.30 inches/day (dry Southwest)."
+    },
+    {
+      "type": "table",
+      "caption": "Expected Weekly Evaporation Top-Off Gallons vs. Leak Warning Thresholds",
+      "headers": [
+        "Pool Size (Surface Area)",
+        "Gallons Per 1 Inch Depth",
+        "Normal Weekly Evap (1.25\"–2.0\"/wk)",
+        "Hose Time at 8.5 GPM",
+        "Leak Alert Threshold (Weekly)"
+      ],
+      "rows": [
+        [
+          "15-ft Round (177 sq ft)",
+          "110 gal/in",
+          "138 – 220 gal/wk",
+          "16 – 26 min/wk",
+          "> 300 gal/wk"
+        ],
+        [
+          "14x28 ft Rect (392 sq ft)",
+          "244 gal/in",
+          "305 – 488 gal/wk",
+          "36 – 57 min/wk",
+          "> 650 gal/wk"
+        ],
+        [
+          "16x32 ft Rect (512 sq ft)",
+          "319 gal/in",
+          "399 – 638 gal/wk",
+          "47 – 75 min/wk",
+          "> 850 gal/wk"
+        ],
+        [
+          "20x40 ft Rect (800 sq ft)",
+          "499 gal/in",
+          "624 – 998 gal/wk",
+          "73 – 117 min/wk",
+          "> 1,300 gal/wk"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Setting Up a 4-Mode Brass Flow Meter on Your Spigot"
+    },
+    {
+      "type": "p",
+      "text": "A 3/4-inch GHT (Garden Hose Thread) brass flow meter with a Hall-effect turbine sensor threads directly between your hose bibb and your fill hose—or directly onto a deck-mounted automatic float leveler. Brass threads are strongly recommended over plastic housings because outdoor spigots see full static line pressure and UV exposure."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install With a Rubber Washer and Backflow Preventer",
+          "text": "Verify your outdoor bibb has a vacuum breaker (required by most US plumbing codes) and seat a fresh rubber hose washer inside the meter's swivel inlet to prevent thread drips."
+        },
+        {
+          "name": "Check Your Real-Time GPM Flow Rate",
+          "text": "Switch to Flow mode when you open the spigot. Knowing your exact GPM (typically 7 to 10 GPM on a 5/8-inch hose) lets you predict how long a 500-gallon top-off will take."
+        },
+        {
+          "name": "Log Single-Fill and Cumulative Total Modes",
+          "text": "Use Single mode to record each individual top-off in a phone note, and leave Total mode running untouched for the entire month so you have a verified 30-day gallon sum."
+        },
+        {
+          "name": "Cross-Check Against Your Municipal Water Bill",
+          "text": "Divide your monthly Total gallons by 748.052 to convert to CCF (hundred cubic feet) or by 1,000 to match your city's billing unit."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Using Flow Meter Logs for Municipal Sewer Credits",
+      "text": "Many US cities charge $6 to $11 per 1,000 gallons for wastewater treatment on top of drinking water rates. If your utility allows seasonal pool-fill sewer credits, dated photos of your cumulative hose flow meter reading often satisfy proof-of-fill requirements."
+    },
+    {
+      "type": "h2",
+      "text": "When to Upgrade From a Hose Meter to a Smart Water Monitor"
+    },
+    {
+      "type": "p",
+      "text": "If you have an in-ground plumbed autofill connected to your home's irrigation manifold rather than an outdoor hose bibb, a GHT hose meter cannot measure those automatic top-offs. In that setup, a magnetic strap-on water monitor attached to your main municipal meter tracks every autofill valve cycle 24/7 down to 0.01 GPM—and sends smartphone alerts if flow runs continuously past 30 or 45 minutes."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Winterize Your Meter: Bring battery-powered LCD flow meters indoors before the first hard freeze to prevent cracked turbine housings.",
+        "Account for Backwashing: Remember to subtract 100 to 300 gallons per backwash cycle from your weekly log before assuming a leak.",
+        "Track Rain Offsets: A 1-inch rainstorm adds roughly 319 gallons to a 16x32 ft pool, which should drop your weekly top-off log by a full week."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Need to calculate how long your garden hose will take to refill a drained pool—or whether a 6,500-gallon bulk water truck is faster? Run your numbers in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How accurate are 3/4-inch GHT garden hose flow meters?",
+      "a": "Quality brass turbine hose flow meters are rated to +/- 5% accuracy across 0.3 to 12 GPM. On a 500-gallon pool top-off, that means your reading is accurate within +/- 25 gallons—more than precise enough to catch a leak or estimate CCF billing."
+    },
+    {
+      "q": "How many gallons per minute does a standard US garden hose deliver?",
+      "a": "At typical 45 to 55 PSI residential water pressure, a 50-foot 5/8-inch garden hose delivers roughly 8.5 GPM (510 gallons/hour). A 3/4-inch contractor hose delivers 13 to 15 GPM, while a 100-foot 1/2-inch hose drops to around 5.5 GPM."
+    },
+    {
+      "q": "What weekly gallon jump indicates a pool leak instead of evaporation?",
+      "a": "If your weekly top-off gallons suddenly jump 35% to 50% above your multi-week summer average without a major heatwave, high wind event, or heavy pool party splash-out, run a 24-hour bucket test to check for a leak."
+    },
+    {
+      "q": "Can I leave a digital hose flow meter connected all summer?",
+      "a": "Yes, IPX6-rated brass meters are built for outdoor rain and sun exposure, though it is smart to shut off the spigot when not actively filling if you do not have a dedicated backflow preventer and pressure-rated hose."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flume-2-smart-water-monitor",
+    "pool-sentry-m3000-leveler",
+    "sun2solar-12mil-rect-16x32"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/pool-autofill-overrun-timer-prevents-1000-utility-bill/",
+    "/pool-evaporation-and-refill-cost-guides/evaporation-vs-splash-out-in-above-ground-frame-pools/",
+    "/pool-evaporation-and-refill-cost-guides/checking-multiport-valve-spider-gasket-for-waste-line-leaks/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "off-peak-time-of-use-pool-pump-scheduling-savings",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/off-peak-time-of-use-pool-pump-scheduling-savings/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "run pool pump off peak hours electricity savings",
+  "title": "Cutting Pool Pump Electricity 45% With Off-Peak TOU Scheduling",
+  "seoTitle": "Run Pool Pump Off Peak Hours Electricity Savings (45%–68% Rate Cut)",
+  "metaDescription": "Run pool pump off peak hours electricity savings reach 45%–68% on APS, PG&E, SCE & FPL Time-of-Use plans. See kWh rate tables & Seasonal Maintenance Estimator.",
+  "excerpt": "Millions of US pool owners are now billed on Time-of-Use (TOU) electric tariffs where late-afternoon kilowatt-hours cost two to four times more than morning or overnight power. Shifting your pump timer out of the 4:00 PM–9:00 PM peak window cuts electricity bills immediately without buying new hardware.",
+  "quickAnswer": "Shifting a pool pump out of 4:00 PM–9:00 PM utility peak windows saves 45% to 68% on Time-of-Use (TOU) electricity plans—typically $25 to $95 per month depending on your pump wattage and utility tariff. On a California SCE/PG&E or Arizona APS summer TOU plan, moving 420 monthly kWh from $0.45–$0.54/kWh peak tiers to $0.13–$0.24/kWh off-peak or super-off-peak tiers saves $380 to $900 per year.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US suburban backyard at golden hour dusk, swimming pool water glowing softly beside an equipment wall with a programmable digital pool pump timer and conduit, calm evening sky, 35mm architectural photography, zero text or logos.",
+    "alt": "Suburban swimming pool at dusk with digital pump timer on backyard equipment wall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Time-of-Use (TOU) Tariffs Impact Your Pool Pump Bill"
+    },
+    {
+      "type": "p",
+      "text": "Electric utilities across Arizona, California, Nevada, Florida, and the Northeast have transitioned millions of residential customers from flat-rate billing to Time-of-Use (TOU) rate plans. Under a TOU tariff, the price of a kilowatt-hour (kWh) swings dramatically based on grid demand. When air conditioners and EVs surge between 3:00 PM or 4:00 PM and 8:00 PM or 9:00 PM on weekdays, peak rates jump to 2x–4x the overnight or midday off-peak price."
+    },
+    {
+      "type": "p",
+      "text": "Because a 1.5-HP single-speed pool pump draws roughly 1.8 kW—or a variable-speed pump ramping up for a vacuum or waterfall draws 1.1 kW—running your pump during those five peak afternoon hours is one of the fastest ways to inflate a summer electric bill. Worse, many older mechanical Intermatic dial timers drift after brief power outages, silently sliding a morning schedule into the 4:00 PM–9:00 PM peak penalty window."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Pool Pump Electricity Cost: Peak vs. Off-Peak TOU Scheduling (420 kWh/Mo Single-Speed vs. 135 kWh/Mo VS)",
+      "headers": [
+        "Utility Region & TOU Plan",
+        "Peak Rate (4–9 PM)",
+        "Off-Peak / Super Off-Peak",
+        "Single-Speed Peak Cost (420 kWh)",
+        "Single-Speed Off-Peak (420 kWh)",
+        "VS Pump Off-Peak (135 kWh)"
+      ],
+      "rows": [
+        [
+          "Phoenix, AZ (APS TOU Summer)",
+          "$0.34 / kWh",
+          "$0.12 / kWh",
+          "$142.80 / mo",
+          "$50.40 / mo",
+          "$16.20 / mo"
+        ],
+        [
+          "Southern California (SCE TOU-D-4-9)",
+          "$0.54 / kWh",
+          "$0.24 / kWh",
+          "$226.80 / mo",
+          "$100.80 / mo",
+          "$32.40 / mo"
+        ],
+        [
+          "Northern California (PG&E E-TOU-C)",
+          "$0.52 / kWh",
+          "$0.36 / kWh",
+          "$218.40 / mo",
+          "$151.20 / mo",
+          "$48.60 / mo"
+        ],
+        [
+          "NV Energy / Southwest TOU",
+          "$0.42 / kWh",
+          "$0.10 / kWh",
+          "$176.40 / mo",
+          "$42.00 / mo",
+          "$13.50 / mo"
+        ],
+        [
+          "US Average Flat vs. Off-Peak Pilot",
+          "$0.26 / kWh",
+          "$0.13 / kWh",
+          "$109.20 / mo",
+          "$54.60 / mo",
+          "$17.55 / mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Watch Out for Demand Charges on Arizona & Utility Hybrid Plans"
+    },
+    {
+      "type": "p",
+      "text": "If you live in Phoenix (APS Time-of-Use with Demand Charge or SRP EZ-3/E-27) or parts of Colorado and Nevada, your electric bill may include a monthly kW Demand Charge in addition to per-kWh usage. A demand charge bills you $12 to $20 per kilowatt based on your single highest 30- or 60-minute power spike during peak hours all month."
+    },
+    {
+      "type": "p",
+      "text": "If your 1.8 kW pool pump accidentally overlaps with your 4.5 kW central air conditioner and 5.0 kW electric dryer for just one 30-minute window at 5:30 PM on a Tuesday, that 1.8 kW pump adds $22 to $36 to your demand fee for the entire billing cycle—even if you never run it on-peak again that month. Locking your pool pump out of peak hours eliminates that spike completely."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Mechanical Timer Trippers After Every Storm",
+      "text": "A 2-hour summer monsoon power outage shifts a mechanical Intermatic dial timer back by 2 hours. Over two or three outages, a 7:00 AM–1:00 PM schedule drifts into 1:00 PM–7:00 PM peak billing. Upgrading to a Wi-Fi smart pool switch or battery-backed digital timer preserves your off-peak lock."
+    },
+    {
+      "type": "h2",
+      "text": "Super Off-Peak Midday Solar vs. Overnight Scheduling"
+    },
+    {
+      "type": "p",
+      "text": "Not all off-peak hours are created equal. In California (PG&E, SCE, SDG&E) and parts of Arizona, utilities offer \"Super Off-Peak\" rates between 9:00 AM and 2:00 PM (or 10:00 AM–3:00 PM) when rooftop and utility solar floods the grid. Running your pump during midday super-off-peak hours gives you two simultaneous benefits:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Lowest kWh pricing of the day—often $0.10 to $0.24/kWh compared to $0.45+ evening peaks.",
+        "Active circulation and salt-cell chlorination during peak UV sunlight (10:00 AM–2:00 PM), preventing afternoon algae blooms without needing extra shock.",
+        "If you own rooftop solar with net-metering (NEM 3.0), running the pump on midday solar avoids exporting power at $0.05/kWh and buying it back at night for $0.35/kWh.",
+        "Overnight pumping (10:00 PM–6:00 AM) works best in desert climates where night air cools the water 2°F–4°F, reducing next-day evaporation losses."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Reprogramming Your Pool Equipment for Maximum TOU Savings"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Download your utility's exact hourly TOU tariff PDF",
+          "text": "Verify whether peak hours run 3:00–8:00 PM, 4:00–9:00 PM, or 5:00–8:00 PM, and confirm whether weekends and holidays count as off-peak."
+        },
+        {
+          "name": "Set a hard lockout window 30 minutes before and after peak",
+          "text": "If peak begins at 4:00 PM, shut off your pump by 3:30 PM and do not restart until 9:15 PM so smart-meter clock drift never triggers peak billing."
+        },
+        {
+          "name": "Pair TOU scheduling with a variable-speed pump",
+          "text": "Combining off-peak rates ($0.12–$0.24/kWh) with a 220W low-speed VS schedule drops monthly pumping cost from $140+ down to $13–$32."
+        },
+        {
+          "name": "Keep your salt cell and robotic cleaner off-peak too",
+          "text": "Schedule your robotic vacuum and any pool-heater or water-feature runs inside the same morning or overnight off-peak window."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Does Off-Peak Overnight Pumping Affect Evaporation or Chemicals?"
+    },
+    {
+      "type": "p",
+      "text": "Running your pump overnight or early morning actually reduces water evaporation slightly if you have waterfalls, deck jets, or spillovers, because spraying water into cooler, calmer night air loses less moisture than spraying into 100°F afternoon gusts. Pair off-peak pumping with a 12-mil solar cover (which cuts evaporation by ~78%) and a precision Taylor FAS-DPD test kit to keep Free Chlorine balanced, and you will trim both your electric bill and your municipal CCF water bill simultaneously."
+    },
+    {
+      "type": "cta",
+      "text": "Model how off-peak TOU electricity rates, pump speeds, and evaporation water bills add up for your pool—try our Seasonal Maintenance Estimator or Garden Hose vs. Water Truck Calculator today."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much money can I save by running my pool pump off-peak?",
+      "a": "On most US Time-of-Use utility plans, shifting pump runtime out of the 4:00 PM–9:00 PM peak window cuts electricity cost by 45% to 68%, saving $25 to $95 per month depending on your pump wattage and local kWh spread."
+    },
+    {
+      "q": "Is it better to run a pool pump at night or in the morning on TOU rates?",
+      "a": "Morning (6:00 AM to 12:00 PM) or midday super-off-peak (10:00 AM to 2:00 PM) is ideal because it circulates chlorine as UV sunlight hits the pool. Overnight (10:00 PM to 6:00 AM) is equally cheap on most plans and helps cool overheated desert pools."
+    },
+    {
+      "q": "Will my pool turn green if the pump sits off from 4:00 PM to 9:00 PM?",
+      "a": "No. As long as your Free Chlorine is maintained at the proper ratio to your Cyanuric Acid (roughly 7.5% of CYA) and your pump completes 1 full turnover during off-peak hours, a 5-hour afternoon pause will not cause algae."
+    },
+    {
+      "q": "Do variable-speed pumps still benefit from off-peak scheduling?",
+      "a": "Yes. Even though a low-speed VS pump uses only ~135 kWh/month, shifting those 135 kWh from a $0.50/kWh peak tier ($67.50) to a $0.20/kWh off-peak tier ($27.00) still saves $40.50/month—nearly $500 a year in high-rate states."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-pool-in-phoenix-and-arizona/",
+    "/seasonal-pool-maintenance-costs/cost-to-maintain-a-pool-in-miami-orlando-and-tampa/",
+    "/seasonal-pool-maintenance-costs/pool-pump-runtime-hours-calculator-formula-for-summer/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

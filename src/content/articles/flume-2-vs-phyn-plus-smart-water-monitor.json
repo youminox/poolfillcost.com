@@ -1,0 +1,177 @@
+{
+  "slug": "flume-2-vs-phyn-plus-smart-water-monitor",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/flume-2-vs-phyn-plus-smart-water-monitor/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "flume 2 vs phyn plus pool autofill leak",
+  "title": "Flume 2 vs. Phyn Plus 2nd Gen for Pool Autofill Leaks and Whole-Home Fill Tracking",
+  "seoTitle": "Flume 2 vs. Phyn Plus: Pool Autofill Leak Detection Compared",
+  "metaDescription": "Flume 2 vs. Phyn Plus for pool autofill leaks: compare 0.01 GPM strap sensitivity vs. 240Hz ultrasonic shutoff, 15,000-gal fill logs, and calculator math.",
+  "excerpt": "Compare how the Flume 2 magnetic meter strap and the Phyn Plus 2nd Gen ultrasonic shutoff valve track 15,000-gallon pool fills and isolate silent autofill leaks. Learn which architecture catches stuck float valves before your municipal bill spikes by hundreds of dollars.",
+  "quickAnswer": "For catching a stuck pool autofill valve without cutting main plumbing, the Flume 2 detects flow down to 0.01 gal/min via a magnetic strap on your utility meter, while the Phyn Plus 2nd Gen uses 240Hz ultrasonic pressure sensing on 3/4\" to 1.25\" mainlines with an integrated automatic shutoff valve. On a standard 15,000-gallon pool fill (20.05 CCF at 748.052 gal/CCF), both log total gallons, but Phyn Plus can physically close the main water line if an unattended autofill runs past your threshold, whereas Flume 2 sends app alerts so you can shut the valve manually.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial shot of a modern US residential backyard swimming pool equipment pad and nearby brass main water supply manifold in crisp morning sunlight, showing a homeowner inspecting a hose bibb and autofill line near clear turquoise pool water, shallow depth of field, DSLR 35mm lens, zero text or logos",
+    "alt": "US residential swimming pool backyard equipment area and water supply line inspected in morning light"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Pool Autofill Leaks Hide Inside Normal Household Water Bills"
+    },
+    {
+      "type": "p",
+      "text": "A residential swimming pool loses roughly 1/4 inch of water per day to summer evaporation, which equals about 125 to 180 gallons daily on a 16x32-foot rectangular pool (512 square feet of surface area). When an automatic float-style or electronic autofill valve develops a worn seat or debris under the diaphragm, it can trickle 0.5 to 1.5 GPM continuously—adding 720 to 2,160 gallons every 24 hours without visibly overflowing the deck."
+    },
+    {
+      "type": "p",
+      "text": "Because municipal water utilities bill in CCF (100 cubic feet = 748.052 US gallons) or per 1,000 gallons, a silent 1.0 GPM autofill leak wastes 30,000 to 43,200 gallons in a single 30-day billing cycle. At tiered US municipal water plus sewer rates averaging $9 to $14 per 1,000 gallons, an undetected autofill leak adds $270 to $605 to a monthly statement before you notice the salt cell warning or diluted stabilizer."
+    },
+    {
+      "type": "h2",
+      "text": "Flume 2 vs. Phyn Plus 2nd Gen: Core Hardware and Sensing Specs"
+    },
+    {
+      "type": "p",
+      "text": "Both smart monitors watch your entire property water footprint, yet they sit at opposite ends of installation complexity and leak-mitigation authority. Flume 2 straps directly onto the outside of most residential utility meters, while Phyn Plus 2nd Gen is plumbed inline on 3/4-inch to 1.25-inch main supply piping."
+    },
+    {
+      "type": "table",
+      "caption": "Flume 2 vs. Phyn Plus 2nd Gen Specifications for Pool-Equipped Homes",
+      "headers": [
+        "Feature",
+        "Flume 2 Smart Water Monitor",
+        "Phyn Plus 2nd Gen"
+      ],
+      "rows": [
+        [
+          "Installation Method",
+          "Magnetic strap on municipal meter (no pipe cutting)",
+          "Inline plumbed on 3/4\" to 1.25\" mainline"
+        ],
+        [
+          "Sensing Technology",
+          "Magnetometer reading meter nutation",
+          "Ultrasonic 240Hz pressure + flow transducer"
+        ],
+        [
+          "Low-Flow Sensitivity",
+          "0.01 gal/min continuous resolution",
+          "High-frequency micro-drip pressure test"
+        ],
+        [
+          "Automatic Shutoff Valve",
+          "No (app & push alert notifications only)",
+          "Yes (motorized ball valve on mainline)"
+        ],
+        [
+          "Power & Connectivity",
+          "Battery pack + indoor Wi-Fi bridge",
+          "AC power adapter + built-in Wi-Fi"
+        ],
+        [
+          "Best Pool Use Case",
+          "24/7 evaporation vs. leak proof & fill logs",
+          "Automated shutoff protection for autofills"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hydraulics of Tracking a Full Pool Fill vs. Catching an Autofill Drip"
+    },
+    {
+      "type": "p",
+      "text": "When you fill an 18x36-foot rectangular pool with an average depth of 5 feet, total volume is 3,240 cubic feet × 7.48052 = 24,237 US gallons (32.40 CCF). Running a standard 5/8-inch garden hose at 8.5 GPM takes 47.5 hours, whereas a high-flow 3/4-inch contractor hose at 14.5 GPM finishes in 27.9 hours. Dual spigots running 20.0 GPM complete the fill in 20.2 hours."
+    },
+    {
+      "type": "p",
+      "text": "Because Flume 2 reads the utility meter directly, it captures both indoor household fixtures and every outdoor hose bibb or dedicated pool autofill line downstream of the meter. It also avoids adding any pressure drop to your 3/4-inch or 1-inch supply line. Phyn Plus 2nd Gen, installed on the main riser entering the house, only sees pool fills and autofill lines if those outdoor spigots are plumbed downstream of the Phyn unit—an important check before hiring a plumber, since some US homes tee irrigation and pool autofill lines off before the indoor main shutoff."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Where Your Pool Autofill Tees Off the Main Line",
+      "text": "If your pool autofill or backyard hose bibb branches off your main service line underground before entering the garage or basement, an inline Phyn Plus mounted indoors will never see that flow. Flume 2 sits at the street or pit meter, so it logs 100% of water entering the property—including buried irrigation and pool autofill branches."
+    },
+    {
+      "type": "h2",
+      "text": "Separating Normal Evaporation From Structural Pool Leaks"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners often confuse normal summer evaporation with a cracked skimmer throat or leaking hydrostatic relief valve. With a whole-home monitor, you can run a 48-hour overnight baseline check:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Isolate the Pool Autofill Valve",
+          "text": "Shut off the manual isolation ball valve feeding your pool autofill for 24 hours while keeping indoor household use normal, and log your Flume 2 or Phyn Plus overnight 2:00 AM–4:00 AM baseline flow."
+        },
+        {
+          "name": "Run a Bucket Evaporation Test Simultaneously",
+          "text": "Place a 5-gallon bucket filled to the pool waterline on the top step so water temperature matches, and mark both the inside bucket level and the outside pool tile level."
+        },
+        {
+          "name": "Re-Open Autofill and Compare Gallons Logged",
+          "text": "Open the autofill valve and record the exact gallons delivered to restore the pool level. If the meter logs more than 200 gallons per day on a calm, covered pool—or if Phyn/Flume shows continuous 0.1+ GPM flow at 3:00 AM—inspect the autofill float and pool plumbing."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to Pair a Whole-Home Monitor With a Brass Hose-End Flow Meter"
+    },
+    {
+      "type": "p",
+      "text": "Even if you own a Flume 2 or Phyn Plus, many municipal water utilities require dedicated, isolated sub-meter readings of outdoor hose fills to grant a sewer-credit adjustment. Because whole-home monitors blend showers, laundry, and pool fills into daily totals unless you tag the exact fill window, pairing your smart monitor with a 3/4-inch GHT brass hose-end meter like the RESTMO Brass Water Flow Meter or RESTMO Wi-Fi Smart Water Flow Meter gives you a clean, resettable single-session gallon count (+/- 5% accuracy across 0.3–12 GPM) specifically for the pool hose."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose Flume 2 if you have a compatible municipal meter, want 15-minute DIY installation with zero plumbing cuts, and need to monitor an underground autofill line that branches before the house.",
+        "Choose Phyn Plus 2nd Gen if your autofill and hose bibbs are downstream of the indoor main riser and you want automatic motorized shutoff when a hose bursts or an autofill sticks open while you travel.",
+        "Add a RESTMO 3/4\" GHT brass meter on the spigot if your city requires dedicated hose-fill gallon documentation for a seasonal sewer credit."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to estimate your exact fill gallons, hose runtime hours, and tiered utility bill before turning on the spigot? Run your pool dimensions in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Flume 2 work if my water utility uses an ultrasonic or digital pit meter?",
+      "a": "Flume 2 relies on a magnetic field produced by a nutating-disc or rotating-piston positive-displacement meter. Most US mechanical meters from Neptune, Badger, and Sensus work out of the box, but solid-state ultrasonic or electromagnetic meters with no spinning magnet will not register. Always check your meter model before ordering."
+    },
+    {
+      "q": "Will Phyn Plus 2nd Gen shut off my water during a 15,000-gallon pool fill?",
+      "a": "By default, Phyn Plus flags unusually long continuous flow events—like an 8.5 GPM hose running for 29 hours—as potential leaks. Before starting a full pool fill or drain-and-refill, switch the app into Plumbing Check / Vacation-off or temporary Fill Mode and acknowledge the high-flow alert so the motorized valve stays open."
+    },
+    {
+      "q": "How many CCF is a 15,000-gallon pool fill on my utility bill?",
+      "a": "Because 1 CCF equals 100 cubic feet or 748.052 US gallons, a 15,000-gallon fill equals 20.05 CCF. If your municipal water plus sewer rate is $7.50 per CCF, that fill costs $150.38 unless your utility grants a sewer-credit exemption for pool water."
+    },
+    {
+      "q": "Can a solar cover reduce how often my pool autofill runs?",
+      "a": "Yes. Industry seasonal benchmarks show a fitted solar blanket cuts evaporative water loss by roughly 78%, dropping typical summer top-offs from 1,000+ gallons per week to roughly 220 gallons per week while also preserving heat and free chlorine."
+    }
+  ],
+  "amazonProductIds": [
+    "flume-2-smart-water-monitor",
+    "phyn-plus-smart-water-assistant",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/flume-2-vs-restmo-flow-meter-for-pool-fills/",
+    "/water-flow-meters-and-smart-monitors/gpi-tm075-vs-fill-rite-digital-turbine-meter/",
+    "/water-flow-meters-and-smart-monitors/flume-2-vs-moen-flo-smart-water-monitor/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

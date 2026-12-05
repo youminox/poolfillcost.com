@@ -1,0 +1,57 @@
+{
+  "slug": "hunter-btt-bluetooth-timer-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-timer-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "hunter btt-101 bluetooth tap timer with smartphone app pool review",
+  "title": "Hunter BTT-101 Bluetooth Tap Timer with Smartphone App: Pool Filling Review",
+  "seoTitle": "Hunter BTT-101 Bluetooth Timer Pool Review: Cycling Top-Offs",
+  "metaDescription": "Hunter BTT-101 Bluetooth timer pool review: 1-second to 24-hour runs and cycling mode refill 280 gal per inch of lost water. Run your numbers in our calculator.",
+  "excerpt": "This review evaluates the Hunter BTT-101 Bluetooth tap timer for pool top-offs and cycled fills. You will learn what Bluetooth range means at the spigot and how to size runs from evaporation losses.",
+  "quickAnswer": "The Hunter BTT-101 is a Bluetooth tap timer with a smartphone app, 3/4\" GHT plus NPT threading, two AA batteries, and run times from 1 second to 24 hours with a cycling mode. Replacing one inch of evaporation on a 450 sq ft pool is about 280 gallons, or 33 minutes at 8.5 GPM.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-yard spigot with a compact black-and-gray Bluetooth tap timer attached, person's hand holding a smartphone near it, hose snaking along a fence toward a backyard rectangular pool, bright midday sun, no text, no logos, no watermarks",
+    "alt": "Homeowner using a smartphone near a Bluetooth tap timer on a side-yard spigot feeding a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the Hunter BTT-101 brings to a pool hose" },
+    { "type": "p", "text": "The BTT-101 pairs a tap timer with a smartphone over Bluetooth, rather than a Wi-Fi hub and cloud account. It threads to a hose bib with 3/4\" GHT and carries an NPT thread for fixed plumbing. Run times range from 1 second to 24 hours, and a cycling mode repeats on and off intervals. Power is two AA alkaline cells." },
+    { "type": "p", "text": "Bluetooth keeps the system simple and avoids dependence on your router, but the phone must be within roughly line-of-sight range of the timer to change settings. Programs, once saved, run on their own at the tap. For a pool, that is perfectly good for weekly top-offs." },
+    { "type": "h2", "text": "Sizing top-off runs from evaporation" },
+    { "type": "p", "text": "One inch of water over one square foot is about 0.623 gallons. A 15 x 30 ft pool has a 450 sq ft surface, so each inch is about 280 gallons. In summer, an uncovered pool can lose a quarter to half an inch daily, which is 70 to 140 gallons a day, or a 1.5-inch weekly loss in cooler weeks." },
+    { "type": "p", "text": "At 8.5 GPM, 280 gallons takes 33 minutes. The timer's one-second resolution is overkill for that; the benefit is ease of fine-tuning the exact run time after a measurement." },
+    { "type": "table", "caption": "Weekly top-off runs for a 450 sq ft pool at 8.5 GPM", "headers": ["Weekly loss", "Gallons", "Run time at 8.5 GPM", "Water cost at $5.50/1,000 gal", "Cost per season (26 weeks)"], "rows": [["1 inch", "280", "33 min", "$1.54", "$40"], ["1.5 inches", "420", "49 min", "$2.31", "$60"], ["2 inches", "560", "66 min", "$3.08", "$80"], ["3 inches", "840", "99 min", "$4.62", "$120"]] },
+    { "type": "p", "text": "A solar cover cuts evaporation about 78 percent in our benchmark. That turns a 2-inch weekly loss into roughly 0.44 inch, or about 123 gallons, reducing a seasonal top-off from $80 to about $18 in water, plus savings in heating and chemicals." },
+    { "type": "callout", "variant": "benchmark", "title": "Two numbers to remember", "text": "Each inch on a 450 sq ft pool is about 280 gallons, and 8.5 GPM moves that in about 33 minutes. Program the timer in minutes of run time, and adjust after you see the skimmer line the next morning." },
+    { "type": "h2", "text": "Using cycling mode for wells and low-pressure spigots" },
+    { "type": "p", "text": "Cycling mode lets you pulse. For a private well averaging 9.0 GPM, our benchmark is 45 minutes on and 25 minutes of rest. A BTT-101 cycle set to 45 on and 25 off delivers 405 gallons per 70 minutes. That is about 5,000 gallons in 14 clock hours, comfortably gentle on the pump, and it costs about $0.25 per 1,000 gallons in electricity." },
+    { "type": "ul", "items": ["Use cycling mode for any fill larger than 2,000 gallons from a well.", "Check the pressure tank after the first two cycles and extend the rest if it short-cycles.", "On city water with a low-pressure spigot, shorten cycles so the hose does not dribble through the night.", "Keep the phone app available at the spigot during setup to confirm the program saved."] },
+    { "type": "h2", "text": "Step-by-step: first top-off program" },
+    { "type": "steps", "items": [{ "name": "Pair the phone", "text": "Stand within a few feet of the timer, enable Bluetooth, and connect through the app." }, { "name": "Measure the flow", "text": "Run a bucket test. Five gallons in 35 seconds is about 8.6 GPM." }, { "name": "Calculate the run", "text": "Gallons needed divided by measured GPM equals minutes. For 280 gallons at 8.6 GPM, about 33 minutes." }, { "name": "Schedule early morning", "text": "Run before sunrise so less of the water evaporates before it mixes and the hose stays cool." }, { "name": "Check the line", "text": "Look at the water level against the skimmer mouth over a week and adjust minutes by 10 percent." }] },
+    { "type": "h2", "text": "Limits of Bluetooth timers" },
+    { "type": "p", "text": "Bluetooth means no remote shutoff from the office. If a hose pops off at midday and you are across town, you cannot close the valve. The timer will close on schedule, so the loss is bounded by the run time. At 8.5 GPM, a 49-minute run loses at most 417 gallons, about $2.29. Cap run times at a level you can live with." },
+    { "type": "p", "text": "Wi-Fi models such as the Orbit B-hyve XD allow remote control and 24-hour cycles. The 2-Zone version lets one faucet serve the yard too. The LinkTap G2S can stop on an exact gallon count using its flow meter. If remote control or volume cutoff matters, step up." },
+    { "type": "table", "caption": "Specifications of compared timers", "headers": ["Model", "Thread", "Range", "Power", "Best use"], "rows": [["Hunter BTT-101", "3/4\" GHT + NPT", "1 sec to 24 hr", "2x AA alkaline", "Cycling and weekly refills"], ["Orbit B-hyve XD", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr", "2x AA + hub", "Timed auto-shutoff and top-offs"], ["Orbit B-hyve 2-Zone", "3/4\" GHT dual valve", "Independent 2-zone", "AA + Wi-Fi bridge", "Pool plus yard"], ["LinkTap G2S", "3/4\" GHT + gateway", "Volume and time cutoff", "Zigbee gateway + AA", "Exact-gallon shutoff"]] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "The Hunter BTT-101 is a sound choice for weekly refills and cycled well fills when you do not need remote access. Its bounded risk comes from short, well-sized runs. Keep batteries fresh and measure your actual GPM." },
+    { "type": "cta", "text": "Open the Pool Volume & Fill Cost Calculator to convert your surface area and weekly inch loss into run minutes, gallons, and dollars." }
+  ],
+  "faqs": [
+    { "q": "How many minutes does it take to replace one inch of water?", "a": "On a 450 sq ft pool, one inch is about 280 gallons, or 33 minutes at 8.5 GPM. On a smaller 300 sq ft pool, it is about 187 gallons and 22 minutes." },
+    { "q": "Does Bluetooth range matter after programming?", "a": "No. Once a program is saved, the timer runs on its own at the tap. Range only matters when you edit settings or start a manual run." },
+    { "q": "Can I use it on a well?", "a": "Yes, with cycling mode. A 45-minute run and 25-minute rest matches our well benchmark, giving about 405 gallons per cycle at 9.0 GPM and about $0.25 per 1,000 gallons in power." },
+    { "q": "How much can a solar cover save on top-offs?", "a": "At a 78 percent evaporation reduction, a 2-inch weekly loss (560 gallons) falls to about 123 gallons. At $5.50 per 1,000 gallons, that saves about $2.40 per week in water alone." }
+  ],
+  "amazonProductIds": ["hunter-btt-bluetooth-timer", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/diivoo-wifi-dual-hose-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-mechanical-shutoff-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/melnor-hydrologic-4zone-timer-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

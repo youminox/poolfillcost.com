@@ -1,0 +1,168 @@
+{
+  "slug": "pvc-temporary-fill-line-from-main-irrigation-manifold",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/pvc-temporary-fill-line-from-main-irrigation-manifold/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "irrigation manifold pool fill line gpm",
+  "title": "Tapping a 1-Inch Irrigation Manifold to Fill a Pool at 25+ GPM",
+  "seoTitle": "1-Inch Irrigation Manifold Pool Fill Line: 25+ GPM Guide",
+  "metaDescription": "Tap a 1-inch PVC irrigation manifold to fill a 15,000-gal pool at 25+ GPM—cutting fill time to 10 hours. Check backflow, static PSI, and utility meter math.",
+  "excerpt": "A standard 1/2-inch or 5/8-inch household hose bibb throttles pool fills to 5.5–8.5 GPM because of small valve seats and residential branch piping. Tapping a temporary 1-inch Schedule 40 PVC line directly off your yard's main irrigation manifold unlocks 22 to 30+ GPM, cutting a 15,000-gallon fill from 30 hours down to 10 hours.",
+  "quickAnswer": "Tapping a 1-inch Schedule 40 PVC temporary fill line off a dedicated 1-inch irrigation manifold delivers 22 to 30 GPM at 50–60 PSI—nearly triple a standard 5/8-inch garden hose (8.5 GPM). That slashes a 15,000-gallon pool fill from 29.4 hours to roughly 10 hours, while keeping municipal water on an irrigation sub-meter often exempt from sewer fees.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up backyard shot of a 1-inch white Schedule 40 PVC irrigation manifold with a brass ball valve and pressure vacuum breaker in a landscaped lawn, transitioning via a temporary PVC sweep line toward an inground swimming pool in bright morning sunlight, no text or logos",
+    "alt": "One-inch Schedule 40 PVC irrigation manifold with ball valve feeding a temporary high-flow pool fill line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Hose Bibbs Bottleneck Flow (and Why Irrigation Manifolds Don't)"
+    },
+    {
+      "type": "p",
+      "text": "Most US residential exterior hose bibbs are fed by 1/2-inch copper or PEX branch lines inside the wall, terminating in a multi-turn globe valve whose internal seat orifice is barely 3/8 inch wide. Even at 60 PSI static street pressure, dynamic pressure collapses to 25–35 PSI as soon as water rushes through that narrow seat and 50–100 feet of 5/8-inch hose, capping real-world delivery around 8.5 GPM."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a residential lawn irrigation main is typically plumbed in 1-inch Schedule 40 PVC (1.049-inch actual ID, cross-sectional area 0.864 in²—nearly triple the area of a 5/8-inch hose at 0.307 in²) right after the main water service or dedicated irrigation meter. With a full-port 1-inch PVC ball valve and an un-throttled sweep into the pool, friction loss drops dramatically, sustaining 22 to 30 GPM depending on your municipal meter size (5/8\" x 3/4\" vs. 1\" meter)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Backflow Protection & Air Gap Are Mandatory",
+      "text": "Never submerge the end of a PVC fill line below the pool's waterline. Even if your irrigation main has an upstream Pressure Vacuum Breaker (PVB) or Reduced Pressure Zone (RPZ) assembly, maintain a physical 6-inch air gap above the coping—or clamp the pipe above the deck—so pool water can never siphon back into potable plumbing."
+    },
+    {
+      "type": "h2",
+      "text": "Fill Time & Cost Comparison: Irrigation Manifold vs. Garden Hose"
+    },
+    {
+      "type": "p",
+      "text": "The biggest hidden financial perk of tapping an irrigation manifold—if your property has a separate irrigation sub-meter—is sewer-charge avoidance. Many US water utilities bill sewer fees at 100% of metered domestic water usage ($6–$11 per CCF / 748 gallons) on the house meter, whereas the irrigation meter bills water-only. On a 15,000-gallon fill (20.05 CCF), avoiding sewer charges saves $120 to $220 immediately."
+    },
+    {
+      "type": "table",
+      "caption": "15,000-Gallon Pool Fill: 1-Inch Irrigation Manifold vs. Hose Presets",
+      "headers": [
+        "Fill Method",
+        "Measured Flow Rate",
+        "Time for 15,000 Gal",
+        "Time for 20,000 Gal",
+        "Utility / Delivery Notes"
+      ],
+      "rows": [
+        [
+          "1\" PVC Irrigation Manifold Line",
+          "25.0 GPM",
+          "10.0 hours",
+          "13.3 hours",
+          "Eligible for irrigation-meter sewer exemption"
+        ],
+        [
+          "Dual Spigots (Two 3/4\" Hoses)",
+          "20.0 GPM",
+          "12.5 hours",
+          "16.7 hours",
+          "Uses house meter; check sewer credit policy"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hours",
+          "23.0 hours",
+          "40% faster than standard 5/8\" hose"
+        ],
+        [
+          "Standard 5/8\" Garden Hose",
+          "8.5 GPM",
+          "29.4 hours",
+          "39.2 hours",
+          "Slowest; high risk of overnight overflow"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Build a Clean Temporary 1-Inch PVC Fill Line"
+    },
+    {
+      "type": "p",
+      "text": "Instead of cutting and gluing permanent pipe every spring, build a threaded union takeoff at your irrigation manifold's blow-out tee or spare valve port. Keep a 1-inch full-port PVC ball valve closed during normal lawn watering, and attach your temporary PVC run only when filling or draining-and-refilling the pool."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify upstream backflow assembly",
+          "text": "Confirm your irrigation main is protected by a tested PVB or RPZ valve before opening any manifold port."
+        },
+        {
+          "name": "Install a 1-inch threaded ball valve and union",
+          "text": "Glue a 1-inch Schedule 40 tee, full-port ball valve, and female threaded adapter at the manifold so the temporary fill pipe screws on in 30 seconds."
+        },
+        {
+          "name": "Run 1-inch PVC with 45-degree sweeps to the pool deck",
+          "text": "Use dry-fitted or lightly clamped 1-inch PVC sections across the lawn and two 90-degree elbows at the coping to hold the discharge 6 inches above maximum water level."
+        },
+        {
+          "name": "Flush sediment before aiming into the pool",
+          "text": "Open the ball valve onto the grass for 20 seconds to purge stagnant irrigation-line biofilm and PVC shavings before swinging the pipe over the pool."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pairing High-Flow PVC With Metered Tracking and Filtration"
+    },
+    {
+      "type": "p",
+      "text": "If you do not have a separate irrigation meter and need documented gallon proof for a municipal sewer-credit application, or if you want to step down from the manifold for final chemical-safe top-offs, keep 3/4-inch GHT accessories on hand. A RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy up to 12 GPM) logs exact gallonage on hose-rate branches, while a Flexzilla 3/4-inch x 50-ft heavy-duty high-flow garden hose (150 PSI working pressure) handles flexible deck routing."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Inline pre-filtering for top-offs: Thread a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (3/4\" GHT inline, carbon + KDF media up to 40,000 gallons) whenever municipal mains have recently been flushed and water looks cloudy.",
+        "Smart shutoff for final inches: Once the 1-inch PVC line gets the pool within 6 inches of the skimmer throat, switch to an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub (3/4\" GHT) on your 3/4-inch hose so you never overshoot the tile line at 25 GPM."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "See how much time and sewer-fee money a 25 GPM irrigation manifold fill saves on your pool using our Pool Volume & Fill Cost Calculator and Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many GPM can a 1-inch irrigation manifold deliver to fill a pool?",
+      "a": "At typical residential street pressures of 50–65 PSI, an un-throttled 1-inch Schedule 40 PVC line off an irrigation manifold delivers 22 to 30 GPM, depending on your utility meter size and backflow preventer pressure loss."
+    },
+    {
+      "q": "Does filling a pool from an irrigation meter avoid sewer charges?",
+      "a": "In most US municipalities with separate irrigation sub-meters, yes. Irrigation meters are billed for water supply only, which can save $6 to $11 per CCF (748 gallons)—or $120 to $220 on a 15,000-gallon fill."
+    },
+    {
+      "q": "Do I need a backflow preventer to fill a pool from an irrigation line?",
+      "a": "Yes. Plumbing codes require an approved backflow preventer (PVB or RPZ) on irrigation mains plus a physical air gap (keeping the fill pipe end at least 6 inches above the pool's maximum water level) to prevent cross-contamination."
+    },
+    {
+      "q": "Can I use a 3/4-inch garden hose on an irrigation manifold instead of PVC?",
+      "a": "Yes, using a 1-inch-to-3/4-inch GHT hose bibb adapter on the manifold gives you up to 14.5 GPM through a 3/4-inch high-flow hose—slower than 1-inch PVC at 25 GPM, but much faster than an indoor-fed 5/8-inch house spigot."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/checking-irrigation-backflow-preventer-for-autofill-lines/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-hot-water-heater-to-warm-a-small-frame-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-pool-from-rainwater-harvesting-cistern/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

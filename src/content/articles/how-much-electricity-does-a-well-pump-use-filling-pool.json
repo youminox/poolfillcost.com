@@ -1,0 +1,152 @@
+{
+  "slug": "how-much-electricity-does-a-well-pump-use-filling-pool",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-much-electricity-does-a-well-pump-use-filling-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "electricity cost well pump fill 20000 gallon pool",
+  "title": "How Much Electricity Does a Well Pump Use to Fill a 20,000-Gallon Pool?",
+  "seoTitle": "Well Pump Electricity Cost to Fill a 20,000-Gallon Pool",
+  "metaDescription": "Filling a 20,000-gal pool on a private well uses ~29 kWh—just $4.93 at $0.17/kWh ($0.25 per 1,000 gal). See HP wattage math and compare water trucks.",
+  "excerpt": "Calculate the exact kilowatt-hours (kWh) and dollar cost on your electric bill to fill a 10,000- to 25,000-gallon swimming pool with a residential well pump. Compare 1/2 HP, 1 HP, and 1.5 HP submersible pumps against municipal water rates and bulk water trucks.",
+  "quickAnswer": "Filling a 20,000-gallon pool with a typical residential well pump uses roughly 29.0 kWh of electricity (1.45 kWh per 1,000 gallons), costing just $4.93 at the US average rate of $0.17/kWh—or about $0.25 per 1,000 gallons. Even in high-rate states at $0.35/kWh, the electric cost is only $10.15, making well water dramatically cheaper than municipal water or bulk trucks—provided your aquifer can handle the draw.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential backyard pool deck with a clear inground swimming pool being filled by a garden hose, an outdoor electrical subpanel and digital utility meter visible on the side of a suburban house in the soft background, bright natural daylight, zero text or logos",
+    "alt": "Residential swimming pool filling from a private well with an outdoor utility meter on the house wall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Math: Kilowatt-Hours (kWh) per 1,000 Gallons of Well Water"
+    },
+    {
+      "type": "p",
+      "text": "Most homeowners assume running a deep-well pump for 30+ hours to fill a swimming pool will spike their electric bill by $50 to $100. In reality, residential submersible well pumps are surprisingly efficient per 1,000 gallons lifted. Across typical 150- to 300-foot US residential wells, pumping 1,000 gallons of water into a pool requires an average of 1.45 kWh."
+    },
+    {
+      "type": "p",
+      "text": "At the US average residential electricity rate of $0.17 per kWh, 1,000 gallons of well water costs just $0.25 in electricity (1.45 x $0.17 = $0.2465). Compare that to US municipal water plus sewer charges, which commonly run $6.00 to $15.00 per 1,000 gallons (or $4.50 to $11.20 per CCF of 748.052 gallons), or a 6,500-gallon bulk water truck at $295 to $525 per load ($45 to $81 per 1,000 gallons)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Well Pump Electricity Benchmark: 1.45 kWh ($0.25) per 1,000 Gallons",
+      "text": "At $0.17/kWh, a full 20,000-gallon pool fill consumes ~29.0 kWh and adds roughly $4.93 to your monthly power bill—less than a single 24-hour cycle of a central air conditioner."
+    },
+    {
+      "type": "h2",
+      "text": "Well Pump Electricity Cost by Pool Size & Electric Rate"
+    },
+    {
+      "type": "p",
+      "text": "Electricity rates vary widely across the US—from ~$0.12/kWh in hydro-heavy states like Washington and Idaho up to $0.32–$0.38/kWh in California, Massachusetts, and Connecticut. The table below shows total kWh and exact dollar cost across 10,000- to 25,000-gallon pools."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Well Pump Electricity Consumption & Cost by Pool Volume (1.45 kWh / 1,000 Gal)",
+      "headers": [
+        "Pool Volume",
+        "Total kWh Used",
+        "Low Rate ($0.12/kWh)",
+        "US Avg ($0.17/kWh)",
+        "High Rate ($0.32/kWh)",
+        "Est. Municipal Water (at $8/1k gal)"
+      ],
+      "rows": [
+        ["5,000 gal (Above-Ground)", "7.25 kWh", "$0.87", "$1.23", "$2.32", "$40.00"],
+        ["10,000 gal (Small Inground)", "14.50 kWh", "$1.74", "$2.47", "$4.64", "$80.00"],
+        ["15,000 gal (Midsize Inground)", "21.75 kWh", "$2.61", "$3.70", "$6.96", "$120.00"],
+        ["20,000 gal (Standard Inground)", "29.00 kWh", "$3.48", "$4.93", "$9.28", "$160.00"],
+        ["25,000 gal (Large Inground)", "36.25 kWh", "$4.35", "$6.16", "$11.60", "$200.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Pump Horsepower and Well Depth Change kWh Usage"
+    },
+    {
+      "type": "p",
+      "text": "The 1.45 kWh per 1,000 gallons benchmark assumes a standard 3/4 HP or 1 HP submersible pump lifting from roughly 150–250 feet at ~10–12 GPM. Deeper wells and higher-horsepower motors draw more watts per hour, though faster GPM can partially offset runtime:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1/2 HP shallow submersible (700–900 watts) at 10 GPM: Uses ~1.17 to 1.50 kWh per 1,000 gallons ($0.20 to $0.26 per 1,000 gal at $0.17/kWh).",
+        "1 HP standard submersible (1,200–1,400 watts) at 12–14 GPM: Uses ~1.43 to 1.67 kWh per 1,000 gallons ($0.24 to $0.28 per 1,000 gal).",
+        "1.5 HP deep-well submersible (1,800–2,000 watts) at 12 GPM from 400+ ft: Uses ~2.50 to 2.78 kWh per 1,000 gallons ($0.43 to $0.47 per 1,000 gal, or ~$8.50–$9.45 for 20,000 gallons).",
+        "Jet pumps (above-ground shallow well): Slightly less hydraulically efficient than submersibles, typically drawing 1.60 to 2.10 kWh per 1,000 gallons."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Costs Beyond the Electric Meter"
+    },
+    {
+      "type": "p",
+      "text": "While the $4.93 electric bill for a 20,000-gallon well fill looks almost free, smart pool owners budget for three real-world side costs that do not show up on the power bill:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Metal pre-filtration and sequestrant",
+          "text": "Well water frequently carries dissolved iron, copper, and elevated calcium hardness. Threading a Pleatco PureStart inline hose pre-filter onto your hose and dosing a bottle of metal sequestrant prevents $300+ acid-wash stain removal later."
+        },
+        {
+          "name": "2. Time-of-Use (TOU) electric rate penalties",
+          "text": "If your utility charges peak TOU rates ($0.40+ per kWh) between 4:00 PM and 9:00 PM, program an Orbit B-hyve XD smart hose timer to run your 45-minute ON / 25-minute OFF duty cycles during off-peak daytime or morning hours."
+        },
+        {
+          "name": "3. Pump wear from short-cycling",
+          "text": "Using a narrow 5/8-inch or 100-foot hose that throttles flow below your pump's output forces dozens of extra electrical starts per hour. Upgrading to a 50-ft 3/4-inch Flexzilla hose and tracking volume with a RESTMO brass flow meter keeps the pump running smoothly at lower amps."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Well Electricity vs. Bulk Water Truck Cost"
+    },
+    {
+      "type": "p",
+      "text": "Financially, a 20,000-gallon well fill costs roughly $5 in electricity plus $30–$60 in pre-filter/sequestrant chemicals, whereas three 6,500-gallon bulk water truckloads (19,500 gallons) cost $885 to $1,575 ($1,155 average at $385/load). You should only pay for a water truck when your well has low aquifer recovery (under 5 GPM), you are filling fresh plaster that cannot tolerate 3 days of rest cycles, or your water has severe iron/sulfur contamination."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your well pump electricity cost against local municipal water rates and bulk delivery in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I calculate my own well pump's exact electricity cost per 1,000 gallons?",
+      "a": "Multiply your pump's running kilowatts (kW = Volts x Amps / 1,000) by the hours needed to pump 1,000 gallons (1,000 / GPH), then multiply by your electric rate ($/kWh). For example, a 1.2 kW pump delivering 720 GPH (12 GPM) takes 1.39 hours per 1,000 gallons: 1.2 x 1.39 = 1.67 kWh, or $0.28 at $0.17/kWh."
+    },
+    {
+      "q": "Does a well pump use more electricity on startup?",
+      "a": "Yes, brief locked-rotor inrush current spikes 3x to 5x running amps for less than one second on startup. While that spike barely affects your kWh total, frequent short-cycling heats motor windings and shortens start-capacitor life—another reason to use a 3/4-inch high-flow hose."
+    },
+    {
+      "q": "Is it cheaper to fill a pool from a well or city water?",
+      "a": "Almost always from a well. Even in high-cost electric states ($0.32/kWh), 20,000 gallons of well water costs under $10 in electricity, compared to $100 to $250+ on most US municipal water and sewer tariffs."
+    },
+    {
+      "q": "Will running my pool pump to circulate the new well water cost more than the well pump?",
+      "a": "Yes. A legacy single-speed pool circulation pump uses roughly 420 kWh per month ($71.40/mo at $0.17/kWh), and even a variable-speed pool pump uses ~135 kWh/month ($22.95/mo)—far more than the one-time $4.93 well-pump electricity cost to fill the pool."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/preventing-brown-iron-stains-when-filling-from-well/",
+    "/garden-hose-flow-rate-and-well-water-guides/copper-stains-from-well-or-old-copper-pipes/",
+    "/garden-hose-flow-rate-and-well-water-guides/well-pump-duty-cycle-schedule-for-filling-a-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

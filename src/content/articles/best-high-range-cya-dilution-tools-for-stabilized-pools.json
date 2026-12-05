@@ -1,0 +1,72 @@
+{
+  "slug": "best-high-range-cya-dilution-tools-for-stabilized-pools",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-high-range-cya-dilution-tools-for-stabilized-pools/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best test kit measuring cya over 100 ppm",
+  "title": "Best Test Kits for Measuring High CYA (>100 ppm) Before Draining",
+  "seoTitle": "Test Kit Measuring CYA Over 100 ppm: Dilution Before Draining",
+  "metaDescription": "Measure CYA over 100 ppm with a Taylor kit and 1:1 dilution, then price the partial drain: 10,000 gal on a 15,000-gal pool. Use our fill calculator.",
+  "excerpt": "Cyanuric acid is removed only by replacing water, so an accurate reading above 100 ppm decides how many gallons you drain. This guide covers the dilution technique, the drain formula, and what each Taylor kit contributes.",
+  "quickAnswer": "Stabilizer test tubes top out near 100 ppm, so for a high pool mix the sample 1:1 with tap water and double the result. To go from 120 ppm CYA to 40 ppm you replace two-thirds of the water: 10,000 gallons in a 15,000-gallon pool, which takes 19.6 hours on a 5/8\" hose at 8.5 GPM or about 11.5 hours on a 3/4\" hose at 14.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-angle shot of a clear plastic test tube with a black dot at its base being filled with pool water mixed with tap water from a measuring cup, pool coping and turquoise water in soft background, bright overcast daylight, no text, no logos, no watermarks",
+    "alt": "Clear turbidity test tube with a black dot being filled with diluted pool water beside a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why high CYA is a water-volume problem" },
+    { "type": "p", "text": "Cyanuric acid (CYA) shields chlorine from sunlight, but it does not break down in pool water and nothing in a filter removes it. Every pound of trichlor tablet or dichlor shock adds some. Trichlor adds about 0.9 ppm CYA per 1 ppm of chlorine delivered in a 15,000-gallon pool over time, and dichlor adds about 0.9 ppm CYA for each 1 ppm of chlorine. After a few summers, pools often exceed 100 ppm." },
+    { "type": "p", "text": "At that level chlorine becomes sluggish. A pool at CYA 100 needs about 7 to 8 ppm free chlorine to get the same sanitizing power that 3 ppm gives at CYA 30. Algae blooms appear in water that tests as having plenty of chlorine. The only fix is dilution, which means the accuracy of your CYA reading is worth real money." },
+    { "type": "p", "text": "The standard CYA test uses melamine, which clouds the water in proportion to CYA. You pour sample into a tube until a black dot on the bottom disappears, then read the scale. Most tubes stop at 100 ppm, so a pool above that shows only that the dot is still visible at the top mark. You need a dilution technique to read beyond it." },
+    { "type": "h2", "text": "The 1:1 dilution method for readings above 100 ppm" },
+    { "type": "steps", "items": [
+      { "name": "Measure equal parts", "text": "Fill a clean container to a marked line with pool water, then add the same volume of tap water. Use a measuring cup, not an estimate; a 10 percent error in volume becomes a 10 percent error in CYA." },
+      { "name": "Mix and test", "text": "Swirl the diluted sample, then add the CYA reagent per kit directions and match the black dot. Read the scale." },
+      { "name": "Multiply by two", "text": "A reading of 70 on the diluted sample means 140 ppm in the pool. For a 1:2 sample (one part pool, two parts tap), multiply by three." },
+      { "name": "Correct for tap CYA", "text": "Municipal tap water contains zero CYA, so no adjustment is needed. If you use well or reclaimed water that has stabilizer, test it first." },
+      { "name": "Repeat once", "text": "Run the test twice and average. Turbidity tests vary by about 10 ppm at the endpoint." }
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Read at the same light and temperature each time", "text": "Melamine turbidity changes with water temperature and ambient light. Test in shade at about 70 to 85°F, and let the mixed sample sit 30 seconds. Cold samples under 60°F read low, which can hide a problem you plan to drain for." },
+    { "type": "h2", "text": "From reading to gallons: the drain formula" },
+    { "type": "p", "text": "Once you know the CYA and the target, the replacement fraction is one minus target divided by current. Going from 120 to 40 is 1 minus 40/120, or 66.7 percent. In a 15,000-gallon pool, that is 10,000 gallons. If you want 50 ppm instead, the fraction is 58.3 percent and the volume is 8,750 gallons. A pool with CYA of 160 aiming for 40 requires 75 percent, or 11,250 gallons." },
+    { "type": "table", "caption": "Water replacement to reach CYA 40 ppm in a 15,000-gallon pool (fill water assumed 0 ppm CYA; $5.50 per 1,000 gal example)", "headers": ["Current CYA", "Fraction to replace", "Gallons", "Hours at 8.5 GPM", "Hours at 14.5 GPM", "Municipal water cost", "Truck loads (6,500 gal)"], "rows": [
+      ["80 ppm", "50.0%", "7,500", "14.7", "8.6", "$41.25", "1.2"],
+      ["100 ppm", "60.0%", "9,000", "17.6", "10.3", "$49.50", "1.4"],
+      ["120 ppm", "66.7%", "10,000", "19.6", "11.5", "$55.00", "1.5"],
+      ["150 ppm", "73.3%", "11,000", "21.6", "12.6", "$60.50", "1.7"],
+      ["200 ppm", "80.0%", "12,000", "23.5", "13.8", "$66.00", "1.8"]
+    ] },
+    { "type": "p", "text": "Draining and refilling in one step is rarely perfect. As the pool refills, you can run the drain and hose together, a technique called continuous exchange, which mixes new water in and requires more total volume than batch replacement to hit the same target. A safe rule is to plan on batch replacement and retest at 24 hours." },
+    { "type": "p", "text": "The truck column shows why many owners choose a hose. At an average of $385 per load, two loads cost $770 compared with about $55 on the meter for 10,000 gallons. The truck wins only when time, low supply pressure, or a private well with limited recovery makes the hose impractical. Well water costs about $0.25 per 1,000 gallons in pumping electricity, or roughly $2.50 for 10,000 gallons, but plan on the 45 minutes on and 25 minutes off cycle." },
+    { "type": "h2", "text": "What each Taylor kit contributes" },
+    { "type": "ul", "items": [
+      "Taylor K-2006C (2 oz reagents): the best choice for repeated CYA checks, since dilution testing uses extra reagent per reading and you will likely test CYA several times during a drain and refill.",
+      "Taylor K-2006 (0.75 oz reagents): identical test method, adequate if you only test CYA once before and once after a drain.",
+      "Taylor K-2005 (9-parameter DPD comparator): includes a CYA test but is a color-comparison kit; use it for routine checks, not for a drain decision above 100 ppm.",
+      "Taylor K-1766 (salt titration): irrelevant to CYA, but in a salt pool it prevents guessing about how much salt you lose to the drain: about 240 pounds of salt per 9,000 gallons at 3,200 ppm."
+    ] },
+    { "type": "h2", "text": "Smarter ways to avoid the drain next time" },
+    { "type": "p", "text": "Once you have drained to 40 ppm, switch to liquid chlorine or a salt-chlorine generator, which add no CYA. Liquid chlorine (10 to 12.5 percent sodium hypochlorite) costs more per available chlorine pound than trichlor but adds no stabilizer. Over a season, that avoids 30 to 60 ppm of CYA buildup and the drain it would force every two to three years." },
+    { "type": "p", "text": "Keep an annual record. If CYA rises by 25 ppm a year on trichlor tablets, you will cross 100 ppm in four years, and the drain costs $55 in water plus about 20 hours of hose time plus rebalancing chemicals, or $770 if you use two truck loads. A solar cover cuts evaporation by about 78 percent, which also reduces how often you add mineral-bearing top-off water." },
+    { "type": "callout", "variant": "benchmark", "title": "Drain budget for 120 ppm CYA", "text": "Replace 10,000 gallons. Hose: 19.6 hours at 8.5 GPM and about $55 on a $5.50 per 1,000 gallon meter. Two trucks: $770 and about 1.5 hours of unloading at 45 minutes per load. Add startup chemicals: the seasonal benchmark for a 15,000-gallon base is about $145." },
+    { "type": "cta", "text": "Enter your pool dimensions and CYA reading into the Pool Volume & Fill Cost Calculator to price the exact drain and refill, then compare hose and truck options in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "Can I measure CYA above 100 ppm with a standard tube?", "a": "Not directly. Dilute the sample 1:1 with tap water, run the test, and multiply by two. A diluted reading of 70 ppm means 140 ppm in the pool. Use accurate measuring cups and repeat the test twice, since the endpoint varies by about 10 ppm." },
+    { "q": "How many gallons do I drain to take CYA from 120 to 40 ppm?", "a": "Two-thirds of the pool. In a 15,000-gallon pool that is 10,000 gallons, about 19.6 hours of refill on a 5/8\" hose at 8.5 GPM or 11.5 hours at 14.5 GPM. Retest after 24 hours of circulation and trim with a small second drain if needed." },
+    { "q": "Does the sewer meter charge me for drained pool water?", "a": "Often yes if the water goes to the sewer through a cleanout, and the sewer rate can match or exceed the water rate. Check your utility for a sewer credit or a pool-drain discharge rule. Draining 10,000 gallons to a landscape area, where permitted, avoids sewer volume charges." },
+    { "q": "Will a salt-chlorine generator fix high CYA?", "a": "No. Generators add no CYA, but they do not remove it either. They prevent further buildup once you have diluted. Plan to drain to the range recommended for salt systems, typically 60 to 80 ppm, and test every month with a K-2006 family kit." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-limescale-and-lsi-balancing-test-kits-for-plaster/",
+    "/pool-water-test-kits-and-digital-testers/best-compact-travel-vial-kits-for-vacation-rentals/",
+    "/pool-water-test-kits-and-digital-testers/best-reagent-kits-with-long-shelf-life-and-2oz-bottles/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

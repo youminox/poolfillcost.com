@@ -1,0 +1,184 @@
+{
+  "slug": "annual-evaporation-bill-for-unheated-vs-heated-pools",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/annual-evaporation-bill-for-unheated-vs-heated-pools/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "heated vs unheated pool annual evaporation bill",
+  "title": "Unheated vs. 84°F Heated Pool: Annual Evaporation Bill Compared",
+  "seoTitle": "Heated vs Unheated Pool Annual Evaporation Bill: 2026 Cost Math",
+  "metaDescription": "Heated vs unheated pool annual evaporation bill: an 84°F 16x32 pool loses 18,000–32,000 gal/yr ($180–$450+ water). Run your numbers in our calculator.",
+  "excerpt": "Heating a residential pool to 84°F increases nighttime vapor pressure differential by more than 50% compared to an unheated 74°F pool, nearly doubling annual refill water consumption. For a 16x32 ft uncovered pool, that difference adds 8,000 to 15,000 extra gallons—and $100 to $250+ in municipal water and sewer charges—every swim season.",
+  "quickAnswer": "Over a 180-day US swim season, an uncovered 16x32 ft unheated pool (averaging 74°F) loses roughly 9,200 to 12,600 gallons ($110–$152 at $12/1,000 gal), whereas the same pool heated to 84°F loses 17,200 to 25,850 gallons ($207–$310, or $400+ in Sunbelt tier-3 water districts). Adding a 12-mil solar cover slashes evaporation by 78%, dropping an 84°F pool's annual refill bill down to roughly $58.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US suburban backyard inground rectangular 16x32 swimming pool at crisp early morning dawn, faint natural steam mist rising gently off the warm 84-degree water surface into cool morning air, travertine coping, pool heater equipment pad visible softly in background, natural golden-blue morning light, wide-angle architectural photo, no text, no logos, no watermarks.",
+    "alt": "Early morning mist rising off an 84-degree heated rectangular residential swimming pool in a US backyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Heating Water to 84°F Accelerates Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "Evaporation is not driven by air temperature alone—it is driven by the vapor pressure difference between the water surface and the air immediately above it, amplified by wind speed. Water at 74°F exerts a saturation vapor pressure of 0.845 inches of mercury (inHg), while water heated to 84°F exerts 1.180 inHg—nearly 40% higher escaping pressure before wind is even factored in."
+    },
+    {
+      "type": "p",
+      "text": "The sharpest spike happens overnight. When evening air drops to 60°F at 50% relative humidity (an ambient vapor pressure of 0.260 inHg), an unheated 74°F pool has a driving differential of 0.585 inHg. An 84°F heated pool has a differential of 0.920 inHg—a 57% stronger evaporation pull all night long, which is why heated pools visibly steam at dawn."
+    },
+    {
+      "type": "table",
+      "caption": "Annual Evaporation & Refill Water Bill: Unheated vs. 84°F Heated 16x32 ft Pool (512 sq ft, 180-Day Season)",
+      "headers": [
+        "Pool Setup",
+        "Avg Daily Loss (in/day)",
+        "Seasonal Gallons Lost",
+        "CCF Equivalent",
+        "Hose Runtime (8.5 GPM)",
+        "Annual Water Bill ($12/1,000 gal)"
+      ],
+      "rows": [
+        [
+          "Unheated (72–76°F, uncovered)",
+          "0.18 in/day",
+          "10,340 gal",
+          "13.8 CCF",
+          "20 hrs 16 min",
+          "$124.08"
+        ],
+        [
+          "Heated to 84°F (uncovered, moderate climate)",
+          "0.34 in/day",
+          "19,535 gal",
+          "26.1 CCF",
+          "38 hrs 18 min",
+          "$234.42"
+        ],
+        [
+          "Heated to 84°F (uncovered, dry/windy Sunbelt)",
+          "0.48 in/day",
+          "27,580 gal",
+          "36.9 CCF",
+          "54 hrs 05 min",
+          "$330.96"
+        ],
+        [
+          "Heated to 84°F + 12-Mil Solar Cover (78% reduction)",
+          "0.075 in/day",
+          "4,300 gal",
+          "5.7 CCF",
+          "8 hrs 26 min",
+          "$51.60"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Regional Municipal Water Tiers: When Evaporation Triggers Penalty Rates"
+    },
+    {
+      "type": "p",
+      "text": "Using a flat national average of $12.00 per 1,000 gallons (combined water and sewer) understates the real bill in high-growth Sunbelt and coastal metros. Many US water utilities use inclining block rates: the first 4 to 8 CCF per month are billed at $5–$8 per CCF, while outdoor irrigation and pool top-offs push a household into Tier 3 or Tier 4 rates of $11 to $15 per CCF ($14.70 to $20.05 per 1,000 gallons)."
+    },
+    {
+      "type": "p",
+      "text": "In cities like Phoenix, Scottsdale, Austin, or San Diego where swim seasons stretch 220 to 270 days, an uncovered 84°F pool routinely evaporates 26,000 to 34,000 gallons per year. At Tier 3 municipal rates without a sewer cap, that single evaporation load adds $380 to $540 per year to your utility statement—more than the cost of a full 6,500-gallon bulk water truck delivery ($385 average)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Hidden Multiplier: Evaporation Also Wastes 70% of Your Pool Heating Energy",
+      "text": "Every 1 gallon of pool water that evaporates carries away roughly 8,300 BTU of latent heat. Losing 20,000 gallons from an uncovered 84°F pool equals 166 million BTU of wasted heat—the equivalent of 1,660 therms of natural gas before heater efficiency losses. Stopping evaporation saves far more on gas or heat-pump electricity than on water alone."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Runtime, Autofillers, and Skimmer Starvation Risk"
+    },
+    {
+      "type": "p",
+      "text": "Replacing 19,535 to 27,580 gallons over a summer translates to 38 to 54 hours of flow through a standard 5/8-inch garden hose at 8.5 GPM (or 22 to 32 hours through a high-flow 3/4-inch contractor hose at 14.5 GPM). On a heated pool during a dry, windy week, water level can drop 2.5 to 3.5 inches—enough to drop below the skimmer weir and starve your circulation pump."
+    },
+    {
+      "type": "p",
+      "text": "Running a pump dry for even a few hours can warp shaft seals and overheat PVC fittings. If you travel or run a heater continuously, a deck-mounted float valve like the Pool Sentry M-3000 Automatic Pool Water Leveler attaches to a 3/4-inch GHT garden hose and holds water height steady within your 2-to-9-inch target window. Just pair any autofiller with a smart water monitor so a hidden plumbing leak cannot run unchecked."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut an 84°F Pool's Evaporation Bill by 75% to 90%"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Deploy a 12-Mil Solar Cover Overnight: Using a Sun2Solar Clear/Blue 12-mil cover cuts evaporation by roughly 78% (75%–90% range), reducing a 19,535-gallon annual loss to ~4,300 gallons and saving $182+ in water plus $400–$900 in heating fuel.",
+        "Drop Thermostat Setpoint by 2°F to 4°F: Lowering water temperature from 84°F to 80°F reduces saturation vapor pressure from 1.180 inHg to 1.032 inHg, cutting evaporation by roughly 18%–22%.",
+        "Run Variable-Speed Pumps at Lower RPM Overnight: High surface agitation from spillovers, deck jets, and waterfalls increases air-water contact area and spikes evaporation.",
+        "Install Windbreaks Around Exposed Decks: A 4-to-6-foot privacy fence or dense landscaping hedge cuts surface wind speed by 30%–50%, directly lowering evaporative loss.",
+        "Meter Top-Off Gallons for Sewer Credits: A RESTMO 3/4-inch GHT brass water flow meter logs exact refill gallons if your utility offers an annual sewer-abatement credit for outdoor pool water."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Separating Normal 84°F Evaporation From a Structural Leak"
+    },
+    {
+      "type": "p",
+      "text": "Because an uncovered 84°F pool legitimately loses 1/3 to 1/2 inch per day during cool, dry nights, owners often mistake a minor return-line or light-niche leak for normal heated evaporation. Conversely, a leak detection service call costs $300 to $550, so you want hard data before scheduling one."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run a 24-Hour Bucket Test",
+          "text": "Fill a 5-gallon bucket with pool water, set it on the top step so both water temperatures match at 84°F, and mark both levels. After 24 hours with the pump running normally, compare the drop inside the bucket versus the pool."
+        },
+        {
+          "name": "Check Overnight Meter Flow",
+          "text": "Strap a Flume 2 Smart Water Monitor onto your municipal meter to spot continuous 0.01+ GPM autofill trickles at 3:00 AM when no household fixtures are running."
+        },
+        {
+          "name": "Compare Pump-On vs. Pump-Off Loss",
+          "text": "If the pool loses twice as much water with the pump running compared to pump-off, suspect a pressure-side return line or backwash multiport valve gasket rather than evaporation."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Wondering whether your seasonal top-off bill is cheaper via garden hose or bulk water delivery, or want to model your exact pool dimensions? Test your numbers in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much more water does an 84°F heated pool lose than an unheated pool?",
+      "a": "An uncovered 84°F pool typically loses 75% to 110% more water than an unheated pool in the same yard because warmer water has a much higher vapor pressure, especially when nighttime air cools into the 50s or 60s. On a 16x32 ft pool, that means 19,500–27,500 gallons per season versus 10,300 gallons unheated."
+    },
+    {
+      "q": "How much does a solar cover save on an 84°F heated pool's water bill?",
+      "a": "A 12-mil solar bubble cover reduces evaporation by 75% to 90% (78% benchmark). On a 16x32 ft heated pool losing 19,535 gallons per season at $12 per 1,000 gallons, covering the pool cuts refill water from $234 down to about $52 per year—saving roughly $182 in water alone plus hundreds of dollars in heater fuel."
+    },
+    {
+      "q": "Does running a pool waterfall or spa spillover increase evaporation?",
+      "a": "Yes. Waterfalls, deck jets, and raised spa spillovers atomize heated 84°F water into droplets and expose far more surface area to moving air. Running water features only while swimming—rather than 8 hours a day—can trim seasonal evaporation by 10% to 15%."
+    },
+    {
+      "q": "Can I get a municipal sewer credit for pool evaporation refills?",
+      "a": "Many US water utilities offer a summer sewer cap or an outdoor pool-fill sewer credit because evaporated water never enters the sanitary sewer. Tracking your hose refills with a 3/4-inch GHT brass flow meter or a smart meter monitor provides the gallon documentation most utilities require."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-water-does-a-pool-lose-to-evaporation-per-day/",
+    "/pool-evaporation-and-refill-cost-guides/weekly-pool-evaporation-cost-by-us-climate-zone/",
+    "/pool-evaporation-and-refill-cost-guides/reclaiming-rainwater-from-pool-deck-or-cover-safely/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

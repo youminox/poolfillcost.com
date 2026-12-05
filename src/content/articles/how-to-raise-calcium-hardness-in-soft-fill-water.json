@@ -1,0 +1,169 @@
+{
+  "slug": "how-to-raise-calcium-hardness-in-soft-fill-water",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-to-raise-calcium-hardness-in-soft-fill-water/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "raise calcium hardness fresh plaster fiberglass fill",
+  "title": "Raising Calcium Hardness in Soft Tap Water to Protect Plaster",
+  "seoTitle": "Raise Calcium Hardness in Soft Tap Water for Plaster & Fiberglass",
+  "metaDescription": "Raise calcium hardness fresh plaster fiberglass fill guide: exact 15,000-gal calcium chloride doses ($145 startup base, 8.5 GPM). Calculate fill costs.",
+  "excerpt": "Soft municipal tap water in the Pacific Northwest, New England, and Mountain West often arrives at 25 to 60 ppm Calcium Hardness—low enough to etch fresh plaster and blister gelcoat. Learn the exact calcium chloride dosing math, dissolution rules, and surface-specific targets for plaster, fiberglass, and vinyl pools.",
+  "quickAnswer": "To raise Calcium Hardness (CH) from 40 ppm to 250 ppm in a 15,000-gallon plaster pool (a 29.4-hour fill at 8.5 GPM), you need roughly 34.4 pounds of 77–80% calcium chloride flake or 28.4 pounds of 94–100% anhydrous calcium chloride, added in split batches of no more than 10 pounds per 10,000 gallons. Fiberglass pools need 150 to 220 ppm CH to protect gelcoat and heaters, while vinyl pools only require 50 to 150 ppm.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential inground plaster swimming pool with crystal-clear soft tap water, a white 5-gallon mixing bucket on concrete deck beside a drop-count FAS-DPD water test kit and a 3/4-inch brass water flow meter attached to a garden hose, bright morning sunlight reflecting off blue plaster walls, no text or watermarks",
+    "alt": "Residential inground plaster pool during startup calcium chloride balancing with test kit and hose flow meter on deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Soft Fill Water Aggressively Attacks Plaster and Gelcoat"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners in Seattle, Portland, Boston, Denver, and Atlanta enjoy low-mineral municipal water that feels great in the shower—typically 20 to 60 ppm Calcium Hardness (CH). In a swimming pool, however, calcium-starved water is chemically hungry. Under the Langelier Saturation Index (LSI), water with low calcium, low Total Alkalinity, or cool spring temperatures (55°F–65°F) carries a negative LSI below -0.50."
+    },
+    {
+      "type": "p",
+      "text": "To satisfy its calcium equilibrium, aggressive soft water leaches calcium hydroxide directly out of Portland cement plaster, pebble finishes, and tile grout, leaving behind rough, pitted surfaces and chalky dust. Even fiberglass pools are not immune: gelcoat manufacturers warn that prolonged exposure to CH below 120 ppm can accelerate osmotic blistering and chalking, while gas heaters with copper heat exchangers corrode faster when LSI stays negative."
+    },
+    {
+      "type": "h2",
+      "text": "Target Calcium Hardness by Pool Surface Type"
+    },
+    {
+      "type": "p",
+      "text": "Before buying buckets of calcium chloride, confirm your pool shell material and verify your exact fill volume. A 15,000-gallon rectangular pool (2,005 ft³ at 7.48052 gal/ft³) filled at 8.5 GPM takes 29.4 hours, or 17.2 hours on a 3/4-inch 14.5 GPM hose. Tracking exact gallons with a 3/4-inch GHT brass flow meter like the RESTMO Brass Water Flow Meter (+/- 5% accuracy) prevents over-dosing—because once CH climbs too high, the only way to lower it is a partial drain and refill."
+    },
+    {
+      "type": "table",
+      "caption": "Calcium Chloride Dosing to Raise CH by +150 ppm (e.g., 50 ppm to 200 ppm)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Surface Target Range",
+        "77–80% Dihydrate Flake",
+        "94–100% Anhydrous Pellets",
+        "Recommended Split Doses"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "Plaster: 250–350 ppm",
+          "16.4 lbs",
+          "13.5 lbs",
+          "2 doses (8.2 lbs each)"
+        ],
+        [
+          "15,000 gal",
+          "Plaster: 250–350 ppm",
+          "24.6 lbs",
+          "20.3 lbs",
+          "3 doses (8.2 lbs each)"
+        ],
+        [
+          "20,000 gal",
+          "Fiberglass: 150–220 ppm",
+          "32.8 lbs",
+          "27.0 lbs",
+          "3–4 doses (8–10 lbs each)"
+        ],
+        [
+          "25,000 gal",
+          "Vinyl: 50–150 ppm",
+          "41.0 lbs",
+          "33.8 lbs",
+          "4 doses (10 lbs each)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Exothermic Heat Warning When Dissolving Calcium Chloride",
+      "text": "Calcium chloride releases intense heat as it dissolves in water. Always add calcium chloride slowly into a 5-gallon bucket already filled with cold pool water—never pour water onto dry pellets—and stir with a wooden or heavy plastic paddle until dissolved before broadcasting around the deep end."
+    },
+    {
+      "type": "h2",
+      "text": "Safe Dissolution and Dosing Sequence on Startup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Test Tap Water CH Before Adding Anything",
+          "text": "Use a drop-count FAS-DPD kit such as the Taylor K-2006C (2 oz reagents) to measure exact source CH, TA, and pH. Test strips frequently misread CH by 50 to 100 ppm on soft fills."
+        },
+        {
+          "name": "2. Adjust Total Alkalinity and pH First",
+          "text": "Set TA to 80–100 ppm and pH to 7.2–7.4 before adding calcium. If pH is above 7.8 when you broadcast concentrated calcium chloride, localized clouding and calcium carbonate precipitation can occur instantly."
+        },
+        {
+          "name": "3. Pre-Dissolve and Split Large Calcium Additions",
+          "text": "Never add more than 10 pounds of calcium chloride per 10,000 gallons in a single 4-hour window. Dissolve each 8- to 10-pound batch in a 5-gallon bucket of pool water and pour slowly along the perimeter with the pump running."
+        },
+        {
+          "name": "4. Hold Off on Sodium Carbonate (pH Up) for 24 Hours",
+          "text": "If you need to raise pH and CH on the same day, separate sodium carbonate and calcium chloride additions by at least 24 hours so they do not react in concentrated plumes to create milky water."
+        },
+        {
+          "name": "5. Add Sequestering Agent and Stabilizer",
+          "text": "If your soft tap water travels through copper plumbing or well lines, add Jack's Magic The Purple Stuff (phosphonic acid blend, 1 quart per 10,000+ gallons) and stabilize chlorine with Puri Tech granular CYA via a skimmer sock."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Budgeting Calcium Hardness into Your Startup Cost"
+    },
+    {
+      "type": "p",
+      "text": "Our baseline $145 startup chemical budget for a 15,000-gallon pool assumes moderate municipal water. When filling a soft-water plaster pool from 40 ppm up to 250 ppm CH, expect to spend an extra $40 to $65 on 30 to 35 pounds of calcium chloride. Even with that chemical add-on, filling 15,000 gallons (20.05 CCF) via municipal tap water ($70 to $160 in most soft-water cities) remains dramatically cheaper than ordering two 6,500-gallon water trucks at $385 average per load ($770+ plus a hose top-off)—especially since bulk water trucks in soft-water regions usually haul the exact same municipal hydrant water."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Freshly plastered pools (0–28 days old) require specialized NPC startup care: many builders wait 48 to 72 hours before adding calcium chloride while brushing plaster dust twice daily.",
+        "Unlike chlorine or pH, calcium does not evaporate; you only lose CH through splash-out, backwashing, or winter rain dilution.",
+        "Using a solar cover cuts evaporation by 78%, reducing the amount of soft tap water you top off all summer and keeping CH steadier."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your exact fill gallons, hose duration, and startup chemical budget in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do vinyl liner pools need calcium chloride added to soft fill water?",
+      "a": "Usually no, unless CH is below 30 ppm and you have a gas pool heater or saltwater chlorine generator. Vinyl liners do not contain cement, so soft water will not etch the liner. Keeping CH between 50 and 150 ppm is plenty for vinyl pools, whereas plaster pools need 250 to 350 ppm."
+    },
+    {
+      "q": "Why did my pool turn cloudy right after adding calcium chloride?",
+      "a": "Cloudiness happens when pH or Total Alkalinity was too high (pH above 7.6 or TA above 120 ppm) during the calcium addition, or when dry calcium pellets were broadcast directly without pre-dissolving. Lower pH to 7.2 with muriatic acid and run the filter continuously for 24 to 48 hours to clear it."
+    },
+    {
+      "q": "What is the difference between 77% flake and 94% anhydrous calcium chloride?",
+      "a": "Anhydrous calcium chloride pellets are 94% to 100% pure calcium chloride by weight, meaning you need about 18% less product by weight than 77–80% dihydrate flakes to achieve the same ppm increase. Anhydrous pellets also generate slightly more heat when dissolved, so stir carefully in a bucket of water."
+    },
+    {
+      "q": "Can I use ice-melt calcium chloride from a hardware store in my pool?",
+      "a": "Avoid generic driveway ice melt. Hardware-grade ice melt often contains magnesium chloride, sodium chloride, anti-caking dyes, or heavy metal impurities that can stain plaster or throw off water balance. Always use pool-grade calcium chloride."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/dosing-metal-sequestrant-when-filling-from-well/",
+    "/fresh-fill-water-chemistry-and-startup/why-fresh-well-water-turns-green-right-after-shock/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-lower-high-ta-and-ph-in-hard-municipal-fills/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

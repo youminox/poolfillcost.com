@@ -1,0 +1,161 @@
+{
+  "slug": "best-hose-timers-for-private-well-duty-rest-cycles",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-hose-timers-for-private-well-duty-rest-cycles/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best hose timer for well pump rest cycle pool",
+  "title": "Best Interval Hose Timers for Safe Private-Well Pool Fills & Rest Cycles",
+  "seoTitle": "Best Hose Timers for Private Well Pool Fills (Duty & Rest Cycles)",
+  "metaDescription": "Protect your submersible well pump from thermal burnout. Compare interval smart hose timers for 45-min run / 25-min rest pool fills (~9.0 GPM avg).",
+  "excerpt": "Prevent submersible well pump burnout and dry-well cavitation when filling a swimming pool from a private well. Learn how to automate 45-minute run and 25-minute recovery rest cycles with programmable smart hose timers.",
+  "quickAnswer": "Filling a swimming pool continuously from a private well risks overheating the submersible pump motor and drawing down the borehole below the intake. The safest approach is an interval-capable smart timer—such as the Orbit B-hyve XD Smart Hose Watering Timer or LinkTap G2S Wireless Water Timer—programmed for a 45-minute run / 25-minute recovery rest cycle, delivering roughly 9.0 GPM average (540 gallons per active hour at ~$0.25 per 1,000 gallons in electricity).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic rural American backyard with a residential wellhead casing near a wooden barn and a smart wireless hose timer attached to a brass yard hydrant, a heavy-duty garden hose stretching across green grass toward an inground swimming pool in bright morning sunlight, no text, no logos, no watermarks.",
+    "alt": "Smart wireless hose timer on a rural yard hydrant feeding a garden hose toward a swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Continuous Pool Fills Destroy Private Well Pumps"
+    },
+    {
+      "type": "p",
+      "text": "Municipal water customers can leave a hose running for 15 hours straight without stressing anything except their wallet. Private well owners face a completely different hydraulic constraint. A submersible well pump relies on cool groundwater flowing past its motor housing and a stable static water column in the borehole. If your household well recharges at 5 GPM while your open garden hose pulls 10 to 12 GPM, continuous pumping draws down the casing until the pump sucks air, cavitates, or trips its thermal overload."
+    },
+    {
+      "type": "p",
+      "text": "Even high-yield wells benefit from duty/rest cycling. Running a standard 45-minute fill followed by a 25-minute recovery rest keeps motor winding temperatures safe, lets the borehole recharge, and maintains normal household water pressure for showers and toilets. With electricity averaging $0.17/kWh and well pumping consuming roughly 1.45 kWh per 1,000 gallons, your direct pumping cost is only about $0.25 per 1,000 gallons—making well water extraordinarily cheap as long as you protect the pump."
+    },
+    {
+      "type": "h2",
+      "text": "Best Interval Hose Timers for Well Duty/Rest Cycles"
+    },
+    {
+      "type": "table",
+      "caption": "Smart Hose Timers Capable of Automated Well Duty & Recovery Rest Cycles",
+      "headers": [
+        "Timer Model",
+        "Thread & Connection",
+        "Interval / Cycle Scheduling",
+        "Power & Radio",
+        "Well-Fill Advantage"
+      ],
+      "rows": [
+        [
+          "LinkTap G2S Wireless Water Timer",
+          "3/4\" GHT + Gateway",
+          "Multi-Start Cycles + Gallon Cap",
+          "Zigbee Gateway + AA",
+          "Shuts off on low/zero flow if well draws down"
+        ],
+        [
+          "Orbit B-hyve XD Smart Hose Timer",
+          "3/4\" GHT + Wi-Fi Hub",
+          "Multiple Start Times / Soak Cycles",
+          "2x AA + Wi-Fi Hub",
+          "Easy 45-min on / 25-min off repeating blocks"
+        ],
+        [
+          "Orbit B-hyve 2-Zone Smart Timer",
+          "3/4\" GHT Dual Valve",
+          "Independent 2-Zone Intervals",
+          "AA + Wi-Fi Bridge",
+          "Alternates pool fill & yard without overlapping"
+        ],
+        [
+          "LinkTap Q1 4-Zone Smart Timer",
+          "3/4\" GHT 4-Zone",
+          "Per-Zone Volume & Interval Control",
+          "Gateway + Lithium",
+          "Staggers pool, spa & garden well demand"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Math Behind a 45-Min Run / 25-Min Rest Pool Fill"
+    },
+    {
+      "type": "p",
+      "text": "When you factor in a 45-minute active run followed by a 25-minute rest (a 70-minute total cycle), your effective net fill rate averages roughly 9.0 GPM across the active window—or about 405 gallons per 45-minute burst at 9.0 GPM. Over 12 cycles (14 hours of wall-clock time), you safely move roughly 4,860 gallons into your pool for about $1.22 in electricity, without ever overheating your pressure switch or starving the borehole."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Test Well Water Metals & Hardness Before a Full Pool Fill",
+      "text": "Private well water often carries dissolved iron, manganese, and elevated calcium hardness. Always attach a disposable hose-end metal pre-filter, test pH and total alkalinity with a Taylor kit, and keep a 6,500-gallon bulk water truck ($295–$525 per load) in mind for initial fills above 10,000 gallons to avoid staining plaster or vinyl."
+    },
+    {
+      "type": "h2",
+      "text": "Why Flow-Fault Detection Matters on Low-Yield Wells"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Dry-Run Alerting: The LinkTap G2S and LinkTap Q1 monitor real-time GPM. If your well pump's low-pressure cutoff switch trips mid-cycle, flow drops to zero and the LinkTap app alerts your phone immediately.",
+        "Zero-Overlap Scheduling: On a 2-zone controller like the Orbit B-hyve 2-Zone or LinkTap Q1, you can lock Zone 2 (lawn sprinklers) out of the pool-fill schedule so your well never feeds two heavy loads at once.",
+        "Pressure-Tank Cycling Relief: Running 45 minutes continuously at a matched flow keeps the well pump running steadily in its efficiency curve rather than rapid short-cycling on and off every 90 seconds."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Program Your Well Duty/Rest Schedule"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm Well Recovery Rate",
+          "text": "Check your well driller's log for GPM yield. If yield is under 6 GPM, shorten active runs to 30 minutes and extend recovery rests to 30 minutes."
+        },
+        {
+          "name": "Program Staggered Start Times",
+          "text": "In the Orbit B-hyve or LinkTap app, set 45-minute run blocks spaced 70 minutes apart (for example, 6:00 AM, 7:10 AM, 8:20 AM, 9:30 AM) during daytime hours."
+        },
+        {
+          "name": "Compare Bulk Water Truck Break-Even",
+          "text": "If you need a full 15,000-gallon fill on a low-yield well, ordering two 6,500-gallon municipal water truck loads ($295–$525 each, 45 minutes per unload) finishes the job in one afternoon with zero well wear."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare the electricity cost and multi-day timeline of filling from your private well against a 6,500-gallon bulk water delivery in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost in electricity to fill a 15,000-gallon pool from a private well?",
+      "a": "At an average pump draw of 1.45 kWh per 1,000 gallons and $0.17/kWh electricity, pumping 15,000 gallons costs roughly $3.65 to $3.75 in electricity—about $0.25 per 1,000 gallons."
+    },
+    {
+      "q": "What is the safest duty/rest cycle for filling a pool on a private well?",
+      "a": "A standard benchmark is 45 minutes of active pumping followed by 25 minutes of recovery rest. Low-yield wells under 5 GPM should use shorter 25-to-30-minute runs with 30-minute rests."
+    },
+    {
+      "q": "Can a smart hose timer tell if my well runs dry?",
+      "a": "Flow-metering valves like the LinkTap G2S and LinkTap Q1 detect when GPM drops to zero during an active cycle and send an instant flow-fault alert to your smartphone."
+    },
+    {
+      "q": "Should I fill a new pool completely from a well or buy trucked water?",
+      "a": "For fills over 10,000 gallons, many well owners order one or two 6,500-gallon municipal water truck loads ($295–$525 each) to avoid iron staining and multi-day well stress, then use their well with a smart timer for weekly 1-inch top-offs."
+    }
+  ],
+  "amazonProductIds": [
+    "orbit-bhyve-xd-smart-timer",
+    "orbit-bhyve-2zone-timer",
+    "linktap-g2s-wireless-timer",
+    "linktap-q1-4zone-smart-timer"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-wifi-hose-timers-for-vacation-evaporation-top-offs/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-mechanical-no-battery-timers-for-quick-top-offs/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-automatic-pool-fillers-for-above-ground-pools/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

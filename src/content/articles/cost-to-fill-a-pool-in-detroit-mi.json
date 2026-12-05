@@ -1,0 +1,60 @@
+{
+  "slug": "cost-to-fill-a-pool-in-detroit-mi",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-detroit-mi/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in detroit mi",
+  "title": "Cost to Fill a Pool in Detroit, MI: Water & Sewer Rates",
+  "seoTitle": "Detroit, MI Pool Fill Cost: $215.25 per 15,000 Gallons",
+  "metaDescription": "Detroit pool fill cost: $215.25 for 15,000 gal at $14.35/1,000 gal, or $81 with a pool sewer credit. See hose GPM, tanker prices, and run the calculator.",
+  "excerpt": "This guide prices 15,000- and 20,000-gallon fills in Detroit at $5.40 water and $8.95 sewer per 1,000 gallons, and shows how large the sewer share really is. You will also see how DWSD and GLWA suburb credits work and when a tanker is worth the premium.",
+  "quickAnswer": "A 15,000-gallon pool costs about $215.25 to fill in Detroit with water and sewer billed at $14.35 per 1,000 gallons, or $81.00 if a pool sewer credit or deduct meter removes the $8.95 sewer charge. A 20,000-gallon pool runs $287.00 or $108.00, and a 3/4\" hose at 14.5 GPM finishes 15,000 gallons in about 17 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overcast morning in a Detroit-area backyard, a pool owner's gloved hand adjusting a brass deck-level hose spigot while a wide 3/4 inch hose runs into a freshly filling gunite pool with a light blue tint, shallow depth of field, brick two-story house in background, no text, no words, no logos, no watermarks",
+    "alt": "Wide garden hose running into a freshly filling in-ground pool behind a brick home in the Detroit, Michigan area"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Detroit pool fill math at $5.40 water and $8.95 sewer" },
+    { "type": "p", "text": "Detroit's combined rate of $14.35 per 1,000 gallons is split $5.40 for water and $8.95 for sewer, so sewer is 62% of what you pay. That ratio is the single most important number in this article: if your fill is billed for sewer, the sewer line item is larger than the water line. On a CCF basis, water costs about $4.04 per 748 gallons and the combined bill about $10.73 per CCF." },
+    { "type": "table", "caption": "Detroit pool fill cost by volume (water $5.40 + sewer $8.95 per 1,000 gal)", "headers": ["Pool volume", "CCF billed", "Water + sewer ($14.35)", "Water only ($5.40)", "Sewer share"], "rows": [["10,000 gal", "13.37", "$143.50", "$54.00", "$89.50"], ["15,000 gal", "20.05", "$215.25", "$81.00", "$134.25"], ["20,000 gal", "26.74", "$287.00", "$108.00", "$179.00"], ["30,000 gal", "40.10", "$430.50", "$162.00", "$268.50"]] },
+    { "type": "p", "text": "A round 24-foot above-ground pool with a 52-inch wall holds about 5.87 gallons per cubic foot of diameter squared times depth in feet, which is 24 × 24 × 4.33 × 5.875 = 14,654 gallons filled to the wall and closer to 13,200 at a normal operating level. A 16 × 32 in-ground with a 4 ft average depth is roughly 15,300 gallons. Both fall near the 15,000-gallon line in the table." },
+    { "type": "h2", "text": "DWSD, GLWA suburbs, and why your address changes the bill" },
+    { "type": "p", "text": "Detroit Water and Sewerage Department customers and the many suburbs that buy water through the Great Lakes Water Authority do not all pay the same retail rate. The figures here are a Detroit benchmark; suburban Oakland and Macomb county communities run higher combined rates, sometimes by a wide margin, because they layer local system charges on top of wholesale costs. Treat the table as a floor, not a ceiling, if you live outside the city limits." },
+    { "type": "p", "text": "The structure of the credit is also address-dependent. DWSD and GLWA suburbs offer summer pool sewer credits or deduct meters, which means a second, separately metered line that bills water only. If your home has a deduct meter, the pool fill goes through that line and the sewer charge never attaches. If not, you typically request a one-time adjustment after the fill." },
+    { "type": "callout", "variant": "compliance", "title": "Ask about a deduct meter before you fill", "text": "A deduct meter has to be installed and registered ahead of time, and an after-the-fact adjustment may need documentation. Call your water department first and ask whether it uses a deduct meter or a credit request, what proof it requires, and how many gallons it will credit per season." },
+    { "type": "h2", "text": "What a sewer credit is worth in Detroit" },
+    { "type": "p", "text": "Because Detroit's sewer rate is so high, a successful credit is worth more here than in nearly any other Midwest metro in this series. On a 15,000-gallon fill the credit is worth $134.25; on 20,000 gallons, $179.00. Even a modest 10,000-gallon top-off after a winter drain saves $89.50. If you are comparing a flow meter that costs a modest amount against a single season of credit, the meter pays for itself on the first fill." },
+    { "type": "steps", "items": [{ "name": "Identify your meter type", "text": "Read your statement and confirm whether you are on a standard residential meter, a deduct meter, or a suburban meter with its own pool program." }, { "name": "Meter the hose, not just the house", "text": "Thread a 3/4\" GHT brass meter onto the spigot so the pool volume is recorded separately from indoor use." }, { "name": "Log gallons and date", "text": "Photograph the total-gallons display at the start and finish of every session. If you fill over several days, log each day." }, { "name": "Submit to the right office", "text": "File with the city or your suburb's utility department, not the regional authority, unless your bill tells you otherwise." }] },
+    { "type": "h2", "text": "Hose fill times in Detroit" },
+    { "type": "p", "text": "Municipal pressure in older Detroit neighborhoods can be uneven, and long runs from a front-yard spigot cut flow dramatically. Measure your real rate by timing a 5-gallon bucket: 35 seconds is about 8.5 GPM, and 20 seconds is 15 GPM." },
+    { "type": "table", "caption": "Hose fill hours at Detroit's combined $14.35 rate", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal", "Hourly water + sewer"], "rows": [["Long 1/2\" run", "5.5", "45.5 hr", "60.6 hr", "$4.74"], ["Standard 5/8\" (45 PSI)", "8.5", "29.4 hr", "39.2 hr", "$7.32"], ["3/4\" contractor hose", "14.5", "17.2 hr", "23.0 hr", "$12.48"], ["Two spigots", "20.0", "12.5 hr", "16.7 hr", "$17.22"]] },
+    { "type": "p", "text": "Running two hoses from two bibs on the same service line can drop the pressure on both. Test your combined output with a bucket before you plan around 20 GPM. If the combined number is lower than 14.5 GPM, one 3/4\" hose is faster and simpler." },
+    { "type": "h2", "text": "Tanker trucks in the Detroit market" },
+    { "type": "p", "text": "The average Detroit-area load of 6,500 gallons is about $365, or $56.15 per 1,000 gallons. That is 3.9 times the combined municipal rate and 10.4 times the water-only rate. The premium is smaller than in cheaper-water cities only because Detroit's sewer rate is so high, but the hose still wins on cost every time." },
+    { "type": "table", "caption": "Tanker versus hose in Detroit (average $365 per 6,500-gallon load)", "headers": ["Pool volume", "Loads", "Tanker cost", "Hose with sewer", "Hose with credit"], "rows": [["10,000 gal", "2", "$730", "$143.50", "$54.00"], ["15,000 gal", "3", "$1,095", "$215.25", "$81.00"], ["20,000 gal", "4", "$1,460", "$287.00", "$108.00"]] },
+    { "type": "p", "text": "A tanker also needs truck access: a driveway that can hold a 10-ton vehicle, overhead clearance for a boom or chute, and a path for the discharge hose. Many Detroit lots with narrow side yards or alley access do not qualify, and the driver may refuse to put a hose over a fence without a signed waiver." },
+    { "type": "h2", "text": "Evaporation and chemistry for a four-month season" },
+    { "type": "p", "text": "Detroit's swim season averages about 4 months and evaporation runs near 1.1 inches per week. A 512 ft² pool loses roughly 351 gallons a week, or about 6,100 gallons over 17.4 weeks. At the worst-case combined rate that is about $88 in top-off water; a solar cover that holds back 78% of the loss saves about 4,760 gallons and roughly $68." },
+    { "type": "p", "text": "After the fill, use a drop-count FAS-DPD kit to read free and combined chlorine at the 0.2 to 0.5 ppm resolution that matters for a new pool, then log your baseline pH, total alkalinity, calcium hardness, and cyanuric acid. Test your own tap before assuming anything about hardness." },
+    { "type": "ul", "items": ["Confirm whether your address qualifies for a deduct meter or credit before you start the fill.", "Time a 5-gallon bucket to learn your real GPM before you commit to a schedule.", "Put a smart timer with a hard shutoff between the spigot and meter so overnight fills stop on schedule.", "Cover the pool after the fill to protect against evaporation and debris.", "Save your hose meter photos until the credit appears on a statement."] },
+    { "type": "cta", "text": "Enter your pool dimensions in the Pool Volume & Fill Cost Calculator with Detroit's $5.40 water and $8.95 sewer rates, or run the Seasonal Maintenance Estimator to budget top-offs, chemicals, and power for the whole swim season." }
+  ],
+  "faqs": [
+    { "q": "What does it cost to fill a 20,000-gallon pool in Detroit?", "a": "About $287.00 when both water ($5.40) and sewer ($8.95) are billed, which is 26.74 CCF at roughly $10.73 per CCF. If the sewer charge is credited or excluded through a deduct meter, the cost falls to $108.00, a saving of $179.00." },
+    { "q": "Do Detroit suburbs pay the same as the city?", "a": "Often not. Suburban Oakland and Macomb county communities run higher combined rates because of local system charges. Use $14.35 per 1,000 gallons as a Detroit city benchmark and check your own statement for the per-CCF or per-1,000-gallon rates before you budget." },
+    { "q": "How long does a 15,000-gallon pool take to fill from a hose?", "a": "A standard 5/8\" hose at 8.5 GPM takes about 29.4 hours, a 3/4\" contractor hose at 14.5 GPM about 17.2 hours, and two good spigots at a combined 20 GPM about 12.5 hours. A long 1/2\" run at 5.5 GPM takes 45.5 hours." },
+    { "q": "Is a 6,500-gallon water truck worth it in Detroit?", "a": "Rarely. A load averages about $365, so 15,000 gallons costs about $1,095 across three loads against $215.25 on the hose with sewer or $81.00 with a credit. Choose a tanker only when you cannot get enough pressure, need the pool full within a day, or the city has restricted outdoor use." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-grand-rapids-mi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-milwaukee-wi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fort-wayne-in/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

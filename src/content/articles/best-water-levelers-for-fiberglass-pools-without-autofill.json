@@ -1,0 +1,78 @@
+{
+  "slug": "best-water-levelers-for-fiberglass-pools-without-autofill",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-water-levelers-for-fiberglass-pools-without-autofill/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best portable pool leveler fiberglass pool",
+  "title": "Best Portable Pool Water Levelers for Fiberglass Pools",
+  "seoTitle": "Portable Water Levelers for Fiberglass Pools Without Autofill",
+  "metaDescription": "Portable water leveling for fiberglass pools without autofill: metered 3/4\" GHT timers, 8.5 GPM, about 250 gal per inch. Run your fill cost in our calculator.",
+  "excerpt": "Fiberglass shells tolerate steady water levels better than dramatic swings, but many owners skip the plumbed autofill. This guide shows how a metered hose timer works as a portable leveler and what it costs to run.",
+  "quickAnswer": "A 14 x 28 foot fiberglass pool holds about 245 gallons per inch of surface depth, so a metered 3/4\" GHT timer set to 250 gallons returns the level in about 29 minutes at 8.5 GPM, for roughly $1.25 at $5 per 1,000 gallons. No consumer hose timer is a float valve, so pair it with a vacuum breaker and a weekly level check. Choose a volume-cutoff model for the most repeatable results.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-angle view of a light blue fiberglass swimming pool with a curved tanning ledge and stair entry, a garden hose with a small smart timer on a nearby spigot, water level at mid-skimmer, tidy suburban backyard fence, soft overcast daylight, no text, no logos, no watermarks",
+    "alt": "Light blue fiberglass pool with a hose and smart timer on a nearby spigot and water at mid-skimmer"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What a portable leveler is, and what it is not" },
+    { "type": "p", "text": "A true water leveler uses a float or sensor in the pool to open a valve when the level drops and close it when the level recovers. The product list for this guide contains four smart hose timers, not float-style devices. They act as portable levelers through a different principle: you measure how many gallons restore the level, then program the valve to deliver that amount on a schedule. That is less reactive than a float, but it requires no plumbing, no trenching, and no permit." },
+    { "type": "p", "text": "Fiberglass pools add a particular reason to keep the level steady. The shell sits in the ground, and groundwater pressure can push on it when the pool is low. Dropping the water level a great deal can raise that risk, which is why manufacturers advise against draining a fiberglass shell without guidance. A steady level at mid-skimmer is the simple habit that avoids the problem, and top-offs after rain or evaporation support it." },
+    { "type": "callout", "variant": "warning", "title": "Never drain a fiberglass pool without manufacturer guidance", "text": "High groundwater can lift an empty or low shell. Rely on your installer's written instructions before lowering water, and do not use a timer-based leveler as a substitute for monitoring a pool that has already dropped well below the skimmer." },
+    { "type": "h2", "text": "Gallons per inch for common fiberglass shapes" },
+    { "type": "p", "text": "Fiberglass pools are typically freeform, so surface area is smaller than the rectangle that surrounds them. For a quick estimate, multiply the length by width, then apply an oval factor near 0.8 for gentle curves. A 14 x 28 foot shell then has about 314 square feet of surface, or 314 x 0.623 = roughly 196 gallons per inch. For a 16 x 32 rectangular-style shell with no curves, 512 square feet gives about 319 gallons per inch. Use the numbers below as planning figures." },
+    { "type": "table", "caption": "Top-off planning for common fiberglass surface areas", "headers": ["Surface area (sq ft)", "Gallons per inch", "1-inch top-off time at 8.5 GPM", "1-inch cost at $5 per 1,000 gal", "Weekly loss at 1/4 in/day"], "rows": [
+      ["250", "156", "18 min", "$0.78", "273 gal"],
+      ["314", "196", "23 min", "$0.98", "343 gal"],
+      ["392", "244", "29 min", "$1.22", "427 gal"],
+      ["512", "319", "38 min", "$1.60", "558 gal"]
+    ] },
+    { "type": "p", "text": "Weekly loss assumes a quarter inch per day, a typical figure for sunny, windy summer weeks. A solar cover that removes about 78 percent of that evaporation cuts a 392 square foot pool's weekly loss from about 427 gallons to about 94." },
+    { "type": "h2", "text": "How each timer works as a leveler" },
+    { "type": "table", "caption": "Leveler-relevant specs", "headers": ["Model", "Thread", "Cutoff type", "Power", "Role as a leveler"], "rows": [
+      ["LinkTap G2S wireless timer", "3/4\" GHT + gateway", "Volume and time", "Zigbee gateway + AA", "Delivers a set gallon top-off each cycle"],
+      ["LinkTap Q1 4-zone timer", "3/4\" GHT 4-zone", "Volume per zone", "Gateway + lithium", "Pool, spa, and yard with flow monitoring"],
+      ["Orbit B-hyve XD smart timer", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr cycles", "2x AA + hub", "Short timed top-offs on a schedule"],
+      ["Orbit B-hyve 2-zone timer", "3/4\" GHT dual valve", "Independent 2-zone", "AA + Wi-Fi bridge", "Pool on one zone, lawn on the other"]
+    ] },
+    { "type": "p", "text": "If you want the closest behavior to a float, pick a volume-cutoff timer and run it every one to two days. Smaller, frequent additions track evaporation better than a large weekly refill. The timed Orbit models do the same work if you calibrate minutes to your measured GPM." },
+    { "type": "h2", "text": "Selection checklist" },
+    { "type": "ul", "items": [
+      "Confirm 3/4\" GHT threads on the spigot-side and hose-side, and add a hose-bibb vacuum breaker upstream.",
+      "Prefer volume cutoff if your home pressure varies by more than 15 PSI during the day.",
+      "Choose a multi-zone model only if the same faucet supplies irrigation.",
+      "Check battery access, as a timer on a patio wall sees heat and rain.",
+      "Verify that the app stores schedules on the valve, so a Wi-Fi outage does not skip a top-off.",
+      "Measure your own GPM with a 5-gallon bucket test before trusting a default minutes setting."
+    ] },
+    { "type": "h2", "text": "Calibrate the leveler to your shell" },
+    { "type": "steps", "items": [
+      { "name": "Mark the target level", "text": "Pick mid-skimmer, or the point where the skimmer door sits roughly half submerged, and mark it on the wall with a waterline clip." },
+      { "name": "Measure a baseline loss", "text": "Wait three sunny days without rain and measure the drop in inches with a ruler against the tile." },
+      { "name": "Convert inches to gallons", "text": "Multiply the inches lost by gallons per inch from your surface area." },
+      { "name": "Program the schedule", "text": "Set the timer to deliver that gallon count every two days, either by volume or by minutes at your measured GPM." },
+      { "name": "Review each week", "text": "Adjust by 15 to 20 percent if the level is more than half an inch off target." }
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Rain is the opposite problem", "text": "A one-inch rain adds about 196 gallons on a 314 square foot shell. Pause the schedule for two days after heavy rain, and keep the skimmer and overflow path clear so extra water can leave without flooding the equipment pad." },
+    { "type": "h2", "text": "Cost over a season" },
+    { "type": "p", "text": "On a 392 square foot pool at a quarter inch per day for 150 warm days, you add about 150 x 61 gallons, which is about 9,150 gallons, or roughly 12.2 CCF. At $5 per 1,000 gallons that is about $46 per season. With a solar cover removing 78 percent of evaporation, the same pool needs about 2,010 gallons and about $10. The hardware cost is larger than the water cost, so the leveling convenience is the real purchase, along with the protection of keeping the pump primed and the shell stable." },
+    { "type": "cta", "text": "Open the Seasonal Maintenance Estimator to see your annual top-off water, with and without a solar cover, based on your shell's surface area." }
+  ],
+  "faqs": [
+    { "q": "Is a smart hose timer a real autofill replacement for fiberglass pools?", "a": "Not exactly. A float-based autofill reacts to the actual water level, while a timer delivers a programmed amount. With a weekly level check and a volume-cutoff schedule, a timer keeps most fiberglass pools within about half an inch at a fraction of the install cost." },
+    { "q": "How many gallons does one inch of water add to a typical fiberglass pool?", "a": "Multiply surface area in square feet by 0.623. A 314-square-foot shell takes about 196 gallons per inch, and a 512-square-foot shell about 319. At 8.5 GPM, those are about 23 and 38 minutes, costing about $1 and $1.60 at $5 per 1,000 gallons." },
+    { "q": "Can I use a private well to top off a fiberglass pool?", "a": "Yes. A well averaging 9 GPM with a 45-minute run and 25-minute rest cycle handles top-offs easily. Electricity runs about $0.25 per 1,000 gallons at 1.45 kWh and $0.17 per kWh, so a 196-gallon top-off costs about $0.05." },
+    { "q": "How do I check whether my water chemistry is fine after topping off?", "a": "Retest with a Taylor FAS-DPD kit after larger additions, since fresh tap water dilutes chlorine, cyanuric acid, and calcium. A 200-gallon addition to a 15,000-gallon pool dilutes about 1.3 percent, so small top-offs rarely need rebalancing." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-smart-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-pool-autofill-accessories-for-plaster-startup-cures/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

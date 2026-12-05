@@ -1,0 +1,77 @@
+{
+  "slug": "taylor-k1766-vs-apera-salt20-digital-salt-meter",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k1766-vs-apera-salt20-digital-salt-meter/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k1766 vs aprera salt20 digital salinity",
+  "title": "Taylor K-1766 Salt Drop Kit vs. Apera Salt20 Digital Salinity Meter",
+  "seoTitle": "Taylor K-1766 vs Apera Salt20: Salt Drop Kit or Digital Meter?",
+  "metaDescription": "Taylor K-1766 vs Apera Salt20 salinity meter: 200 ppm drop steps vs 0-10,000 ppm digital reading for 15,000-gal salt startups. Use our fill calculator.",
+  "excerpt": "Startup salt dosing is a pounds-per-gallon problem, and the tool you use to read salinity determines how much salt you buy. This comparison shows the dosing math and where each tester helps.",
+  "quickAnswer": "The Taylor K-1766 is a silver nitrate titration kit that reads salt in 200 ppm steps for 30+ tests, and the Apera Salt20 is an IP67 conductivity probe that reads 0-10,000 ppm directly. A 15,000-gallon pool needs about 400 lb of salt to rise from 0 to 3,200 ppm, and a 200 ppm step equals about 25 lb, so the digital meter trims over-ordering on small top-offs.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a person's hands pouring a bag of pool salt into a clear backyard swimming pool shallow end with white granules swirling in the water, a small waterproof digital probe meter and a titration kit vial resting on the pool coping, bright midday sun, three quarter angle, no text, no words, no logos, no watermarks",
+    "alt": "Pool salt being poured into a backyard pool with a digital salinity probe and titration vial resting on the pool edge"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two ways to measure salinity" },
+    { "type": "p", "text": "Salt chlorine generators need water in a narrow salinity range, commonly 2,700 to 3,400 ppm depending on the cell. The Taylor K-1766 measures chloride by silver nitrate titration: you add drops to a sample until the color changes and count drops, with each drop worth 200 ppm. The Apera Salt20 uses a conductivity probe with a 0-10.0 ppt range, equivalent to 0-10,000 ppm, and displays the result directly." },
+    { "type": "p", "text": "Conductivity does not measure sodium chloride specifically. It measures total dissolved ions. In a pool with high calcium hardness, high CYA from trichlor, or a lot of mineral water, a conductivity meter can read slightly above the true chloride level. Titration is chloride-specific, which is why it is the reference method." },
+    { "type": "table", "caption": "Taylor K-1766 vs Apera Salt20 by verified specification", "headers": ["Spec", "Taylor K-1766", "Apera Salt20"], "rows": [
+      ["Method", "Silver nitrate titration", "Conductivity probe"],
+      ["Resolution", "200 ppm per drop", "Digital readout"],
+      ["Range", "Plus or minus 200 ppm", "0-10.0 ppt (0-10,000 ppm)"],
+      ["Tests or build", "30+ salt tests", "IP67 plus calibration buffers"],
+      ["Chloride specific", "Yes", "No, total ions"],
+      ["Best use", "Saltwater startup dosing", "Saltwater startup and refills"]
+    ] },
+    { "type": "h2", "text": "Startup salt math" },
+    { "type": "p", "text": "Adding 1 ppm of salt requires about 0.00834 lb per 1,000 gallons, which gives roughly 8.34 lb of salt per 1,000 gallons per 1,000 ppm. A 15,000-gallon pool needs about 125 lb to add 1,000 ppm. To reach 3,200 ppm from a 0 ppm fresh fill takes about 400 lb, which is ten 40-lb bags. Every 200 ppm step is about 25 lb, so a drop count error of one drop is half a bag." },
+    { "type": "table", "caption": "Startup salt needed to reach 3,200 ppm by pool volume", "headers": ["Pool volume", "Salt from 0 to 3,200 ppm", "40-lb bags", "Salt per 200 ppm step"], "rows": [
+      ["10,000 gal", "267 lb", "7 bags", "17 lb"],
+      ["15,000 gal", "400 lb", "10 bags", "25 lb"],
+      ["20,000 gal", "534 lb", "14 bags", "33 lb"],
+      ["30,000 gal", "800 lb", "20 bags", "50 lb"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Refill dilution cost", "text": "A 5,000-gallon partial drain on a 15,000-gallon salt pool at 3,200 ppm lowers salinity by one third, to about 2,130 ppm, and costs $27.50 in water at $5.50 per 1,000 gallons, plus about 133 lb of salt to restore. Salt is a bigger cost than the water, so measure first." },
+    { "type": "h2", "text": "Where the digital meter earns its place" },
+    { "type": "p", "text": "The Salt20 is built for repeat measurements. A 200 ppm titration step is fine for the first dose, but for top-offs after rain, backwash, and splash-out, the step is too coarse. If your cell shuts off at 2,600 and wants 3,000, a drop kit may show 2,600 or 2,800, and the difference is 25 lb." },
+    { "type": "p", "text": "The meter needs calibration with buffer solutions and a temperature-aware method. Rinse the probe with distilled water, calibrate with the right standard, and dry it between uses. Skipping calibration makes the digital display look precise while drifting by 200 to 500 ppm." },
+    { "type": "h2", "text": "Where the titration kit holds up" },
+    { "type": "p", "text": "The K-1766 has no electronics and no drift, so it is an excellent cross-check. A single kit supports 30+ tests, which is plenty for one fill and a season of top-offs. If the meter and the drop count disagree by more than 400 ppm, trust the titration and recalibrate the meter." },
+    { "type": "h2", "text": "Startup salting procedure" },
+    { "type": "steps", "items": [
+      { "name": "Fill the pool first", "text": "A 15,000-gallon fill takes about 29.4 hours at 8.5 GPM, and salt is added once water is at its operating level." },
+      { "name": "Balance chemistry", "text": "Set pH, alkalinity, and CYA before salting, then turn off the cell." },
+      { "name": "Broadcast salt across the deep end", "text": "Pour bags in a line with the pump running. Brush the pile to speed dissolving." },
+      { "name": "Run the pump 24 hours", "text": "Let circulation mix the salt before testing. Undissolved salt on the floor reads as low." },
+      { "name": "Test and top off in half doses", "text": "Add 75 percent of the calculated remainder, retest, and finish with the last 25 percent." }
+    ] },
+    { "type": "ul", "items": [
+      "Use the K-1766 as your reference and for first-fill dosing.",
+      "Use the Salt20 for weekly checks, top-offs, and quick sanity checks.",
+      "Rinse the probe in tap or distilled water, never in chlorine shock.",
+      "Check the cell manual for its recommended range before ordering salt."
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Pair with a chlorine kit", "text": "Salinity alone does not tell you whether the pool is sanitized. Keep a Taylor K-2006C or K-2006 drop kit for free chlorine and CYA, since a salt cell works best when CYA sits around 60 to 80 ppm." },
+    { "type": "cta", "text": "Price the fill, the salt, and the first-month chemicals together in the Seasonal Maintenance Estimator, and check your fill hours in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How many 40-lb bags of salt does a 15,000-gallon pool need?", "a": "About ten bags, or 400 lb, to reach 3,200 ppm from a 0 ppm fresh fill. Each 200 ppm step is about 25 lb." },
+    { "q": "Does the Apera Salt20 read exact sodium chloride?", "a": "No. It measures conductivity and converts to ppm, so high hardness or CYA can nudge readings. Cross-check against titration." },
+    { "q": "What does a partial drain do to my salt?", "a": "It dilutes it proportionally. Draining 5,000 gallons from 15,000 cuts salt by a third. The $27.50 of refill water is minor compared with replacing roughly 133 lb of salt." },
+    { "q": "Does well water add salt?", "a": "Some wells carry 200 to 600 ppm of dissolved solids. Test the hose water first. A well pumping about 9.0 GPM with a 45 minute run, 25 minute rest cycle takes about 27.8 hours to fill 15,000 gallons, so you have time to test." }
+  ],
+  "amazonProductIds": ["taylor-k1766-salt-test-kit", "apera-salt20-digital-salinity", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/apera-ph20-vs-taylor-phenol-red-ph-test/",
+    "/pool-water-test-kits-and-digital-testers/waterguru-sense2-vs-sutro-smart-pool-monitor/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-colorq-pro-7-vs-pro-9-plus/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

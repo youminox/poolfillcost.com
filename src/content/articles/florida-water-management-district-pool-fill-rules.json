@@ -1,0 +1,174 @@
+{
+  "slug": "florida-water-management-district-pool-fill-rules",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/florida-water-management-district-pool-fill-rules/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "florida sfwmd swfwmd pool filling restrictions",
+  "title": "Florida Water Management Rules: Filling Pools on Restricted Days",
+  "seoTitle": "Florida SFWMD & SWFWMD Pool Filling & Top-Off Rules",
+  "metaDescription": "Florida SFWMD & SWFWMD pool filling rules: navigate 2-day watering schedules, 12,000-gal refill exemptions, and 8.5 GPM flow. Run our Maintenance Estimator.",
+  "excerpt": "Learn how Florida's South Florida (SFWMD), Southwest Florida (SWFWMD), and St. Johns River (SJRWMD) Water Management Districts regulate residential pool top-offs and full refills. Understand year-round watering day exemptions, high water table risks, and smart hose metering.",
+  "quickAnswer": "Under Florida's SFWMD, SWFWMD, and SJRWMD year-round conservation rules, residential swimming pool top-offs to maintain skimmer water levels are exempt from two-day-per-week or one-day-per-week lawn irrigation schedules, provided you use a hand-held hose with an automatic shutoff nozzle or a float-controlled auto-fill line. For a 12,000-gallon Florida screen-enclosure pool (16.04 CCF, taking 23.5 hours at 8.5 GPM), full drain-and-refills are permitted unless a Phase II or Phase III Water Shortage Order is active—and must always respect high water table hydrostatic-relief rules.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Florida backyard swimming pool inside a screened lanai enclosure with lush palms outside, travertine pool deck, a brass water flow meter and smart Wi-Fi hose timer connected to a garden hose filling the pool, bright tropical morning sunlight, zero text or watermarks.",
+    "alt": "Florida screened-in swimming pool with a brass flow meter and smart timer on the garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Florida Water Management Districts Regulate Pool Watering"
+    },
+    {
+      "type": "p",
+      "text": "Unlike states where cities set independent drought rules from scratch, Florida divides water regulation across five regional Water Management Districts—with the South Florida Water Management District (SFWMD), Southwest Florida Water Management District (SWFWMD), and St. Johns River Water Management District (SJRWMD) covering the vast majority of residential pools. Even when rainfall is normal, year-round landscape irrigation restrictions apply."
+    },
+    {
+      "type": "p",
+      "text": "Homeowners frequently confuse lawn-watering days (typically two days per week in SFWMD/SJRWMD and one or two days per week in SWFWMD depending on drought phase) with swimming pool rules. Fortunately, Florida Administrative Code chapters governing year-round water conservation explicitly distinguish closed-loop pool maintenance from turf irrigation, though local county ordinances can impose stricter Phase II or Phase III shortage rules during dry spring months."
+    },
+    {
+      "type": "table",
+      "caption": "Florida Water Management District Pool Filling Rules (12,000-Gallon Pool Benchmark)",
+      "headers": [
+        "District",
+        "Year-Round Top-Off Rule",
+        "Phase II / III Shortage Order",
+        "12,000-Gal Refill Time (8.5 vs 14.5 GPM)",
+        "Key Compliance Requirement"
+      ],
+      "rows": [
+        [
+          "SFWMD (South Florida)",
+          "Allowed any day via shutoff/auto-fill",
+          "Top-offs allowed; new/refills may need permit",
+          "23.5 hrs (5/8\") vs 13.8 hrs (3/4\")",
+          "Zero runoff; check county sewer credit rules"
+        ],
+        [
+          "SWFWMD (Tampa / Sarasota)",
+          "Exempt from 1-day/wk lawn limits",
+          "Maintain pump level; no wasteful overflow",
+          "23.5 hrs (5/8\") vs 13.8 hrs (3/4\")",
+          "Hand-held or auto-shutoff nozzle mandatory"
+        ],
+        [
+          "SJRWMD (Orlando / Jax)",
+          "Allowed any day for equipment safety",
+          "Modified shortage orders restrict full drains",
+          "23.5 hrs (5/8\") vs 13.8 hrs (3/4\")",
+          "Avoid 10 AM–4 PM waste; log meter gallons"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Full Draining in Florida Carries Structural Pop-Up Risk"
+    },
+    {
+      "type": "p",
+      "text": "Before draining a 12,000-gallon (16.04 CCF) or 15,000-gallon (20.05 CCF) inground pool in Florida—even when water district rules allow it—you must account for Florida's shallow groundwater table. In coastal counties, around Orlando's chain of lakes, and across South Florida, groundwater often sits just 2 to 4 feet below the pool deck."
+    },
+    {
+      "type": "p",
+      "text": "If you pump out 12,000 gallons during or right after the summer rainy season without opening the hydrostatic relief valve in the main drain, upward water pressure can float an entire gunite or fiberglass shell out of the ground. For routine high-CYA or salt-level corrections, partial 30% to 50% drain-and-refills (3,600 to 6,000 gallons) keep enough ballast weight in the deep end while staying well under most municipal sewer-credit and drought-tier thresholds."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Drain a Florida Pool Completely Without Checking Groundwater Depth",
+      "text": "Floating a pool shell can cause $25,000+ in structural damage. If you only need to lower cyanuric acid or calcium, use a Little Giant APCP-1700 submersible pump (~29 GPM) to remove 30% to 50% of the water, then immediately refill using a metered hose. Keep the pump's float switch positioned so the shallow end never drops below safe ballast depth."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Cost, Sewer Credits, and Well-Pump Math"
+    },
+    {
+      "type": "p",
+      "text": "In Florida municipalities like Miami-Dade, Tampa, Jacksonville, and Orlando, combined water and wastewater rates typically range from $7.50 to $13.50 per 1,000 gallons in upper residential blocks. Refilling a 12,000-gallon pool without a utility sewer credit costs roughly $90 to $162. Many Florida utilities grant a once-per-year pool-fill wastewater adjustment if you document the exact gallons added using a RESTMO Brass Water Flow Meter or before-and-after main meter photos."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "City water refill (12,000 gal at $10.50/1,000 gal combined): ~$126.00 (drops to ~$55–$75 if sewer credit is approved).",
+        "Private Florida irrigation/shallow well (~9.0 GPM average with 45 min run / 25 min recovery rest cycles): 12,000 gallons takes 22.2 hours of total elapsed time and costs ~$3.00 in electricity (1.45 kWh per 1,000 gal at $0.17/kWh).",
+        "Note on Florida well water: High iron and tannins in shallow Florida wells can stain marcite plaster brown; always test or pre-filter well water before filling."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Compliance for Florida Pool Refills"
+    },
+    {
+      "type": "p",
+      "text": "Follow these steps to stay compliant with SFWMD, SWFWMD, or SJRWMD rules while avoiding municipal water-waste fines."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Active Drought Phase Orders",
+          "text": "Check your Water Management District website for any temporary Phase II or Phase III Water Shortage Orders that override standard year-round pool exemptions."
+        },
+        {
+          "name": "Attach a Flow Meter and Smart Shutoff Timer",
+          "text": "Connect a RESTMO Brass Water Flow Meter (3/4\" GHT) and Orbit B-hyve XD Smart Timer at the spigot so you never overflow chlorinated water onto your lanai deck or street."
+        },
+        {
+          "name": "Route Drain Water Away From Storm Drains",
+          "text": "Use a 1.5-inch x 50-ft reinforced PVC discharge hose to send backwash or partial-drain water to your sanitary sewer cleanout or permeable lawn area—never into a retention pond or canal."
+        },
+        {
+          "name": "Balance Startup Chemistry and Cover When Idle",
+          "text": "After refilling 12,000 gallons, use a solar cover when the pool is idle to cut evaporation by 78% and reduce ongoing top-off and chemical costs."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Rainwater Overflow vs. Dry-Season Top-Offs"
+    },
+    {
+      "type": "p",
+      "text": "During Florida's wet season (June through September), afternoon downpours frequently raise pool water levels by 2 to 4 inches in a single week, requiring homeowners to pump out excess water rather than fill. Conversely, dry-season months (November through April) bring low humidity and brisk breezes that evaporate 1 to 1.5 inches per week—roughly 312 to 468 gallons per week on a 500-square-foot pool. Installing an automated hose timer keeps top-offs consistent without violating local watering rules."
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your Florida pool's annual water top-offs, solar cover savings, and pump electricity costs in the Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I top off my pool on a non-watering day in Tampa (SWFWMD) or Miami (SFWMD)?",
+      "a": "Yes. Both SWFWMD and SFWMD year-round conservation rules exempt topping off a swimming pool to maintain proper skimmer and pump operation, provided you use an automatic fill valve or a hose equipped with a shutoff nozzle or timer."
+    },
+    {
+      "q": "Is it legal to drain Florida pool water into a backyard canal or retention pond?",
+      "a": "No. Florida environmental regulations and county stormwater codes prohibit discharging chlorinated or saltwater pool water directly into canals, retention ponds, lakes, or street storm drains. Route drain hoses to your sanitary sewer cleanout or a permeable lawn area after dechlorination."
+    },
+    {
+      "q": "How long does it take to fill a 12,000-gallon Florida pool with a 5/8-inch hose?",
+      "a": "At a standard 8.5 GPM flow rate, 12,000 gallons takes 23.5 hours. Upgrading to a 3/4-inch high-flow contractor hose at 14.5 GPM cuts the fill time to 13.8 hours."
+    },
+    {
+      "q": "Can I use my Florida lawn well to fill my swimming pool?",
+      "a": "Yes, in most counties private wells are allowed for pool fills, and electricity costs average just $0.25 per 1,000 gallons ($3.00 for 12,000 gallons). However, Florida well water often contains high dissolved iron and sulfur that turn pool water green or brown when shocked with chlorine, so pre-filtering and metal sequestration are essential."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/is-it-legal-to-drain-chlorinated-pool-water-to-the-street/",
+    "/utility-sewer-credits-and-drought-rules/draining-a-saltwater-pool-city-sewer-vs-storm-drain-rules/",
+    "/utility-sewer-credits-and-drought-rules/texas-stage-2-watering-restrictions-pool-exemptions/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

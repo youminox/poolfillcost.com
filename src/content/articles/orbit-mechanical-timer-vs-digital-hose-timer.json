@@ -1,0 +1,71 @@
+{
+  "slug": "orbit-mechanical-timer-vs-digital-hose-timer",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/orbit-mechanical-timer-vs-digital-hose-timer/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "mechanical hose timer vs digital timer pool top off",
+  "title": "Mechanical Hose Timer vs. Digital Timer for Pool Top-Offs: Zero Batteries or Programmable?",
+  "seoTitle": "Mechanical vs Digital Hose Timer for Pool Top-Offs: 120 Min Cap",
+  "metaDescription": "Mechanical hose timer vs digital timer pool top off: 15-120 minute spring dial vs 6-hour digital cycles, with 8.5 GPM gallons and costs. Try our calculator.",
+  "excerpt": "A spring-wound mechanical timer and a programmable digital hose timer solve the same top-off problem with opposite trade-offs. See which one fits a one-to-two inch refill and which suits well-pump cycling.",
+  "quickAnswer": "The Orbit 62034 mechanical timer is spring-wound for 15 to 120 minutes with no batteries, which at 8.5 GPM delivers 128 to 1,020 gallons, or 0.4 to 3.2 inches on a 16x32 pool. The Rain Bird 1ZEHTMR digital timer runs up to 6 hours per cycle on 2 AA batteries and suits scheduled or well-pump interval fills.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic macro-style scene of a hand turning the dial of a simple spring-wound mechanical hose timer attached to a faucet beside a flagstone pool deck, green hose leading toward a rectangular swimming pool, bright sunny afternoon, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Hand turning the dial of a mechanical hose timer on a faucet beside a flagstone pool deck"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two Designs, Two Failure Behaviors" },
+    { "type": "p", "text": "The Orbit 62034 is a 3/4-inch GHT mechanical timer in high-impact ABS with a 15 to 120 minute dial and no batteries. You twist the dial, water flows, and a spring unwinds the timer back to zero. The Rain Bird 1ZEHTMR is a contractor-grade 3/4-inch GHT digital hose-end timer with a high-flow design, up to 6 hours per cycle, 2 AA batteries, and an instant manual cancel. Neither connects to an app, and neither measures gallons." },
+    { "type": "p", "text": "The important contrast is what happens when something goes wrong. A mechanical timer has no battery to die, and its worst case is a mechanical jam that keeps water on. A digital timer's worst cases are a dead battery leaving the valve shut, which is safe, or a fault in the programming. For a pool, the mechanical design has one compelling virtue: you cannot accidentally program it for 6 hours. Its hard maximum is 120 minutes, so the worst top-off event is 1,020 gallons at 8.5 GPM." },
+    { "type": "h2", "text": "Dial Settings Translated into Pool Inches" },
+    { "type": "table", "caption": "Water delivered by common run times at 8.5 GPM, with inches on a 16x32 pool (319 gallons per inch) and cost at $5.00 per 1,000 gallons", "headers": ["Run Time", "Gallons", "Inches added", "Cost", "Device that can do it"], "rows": [
+      ["15 min", "128", "0.40", "$0.64", "Mechanical or digital"],
+      ["37.5 min", "319", "1.00", "$1.59", "Mechanical or digital"],
+      ["75 min", "638", "2.00", "$3.19", "Mechanical or digital"],
+      ["120 min", "1,020", "3.20", "$5.10", "Mechanical maximum"],
+      ["6 hr (360 min)", "3,060", "9.59", "$15.30", "Digital only"],
+      ["Well: 45 min run", "405 (at 9 GPM)", "1.27", "$0.10 electricity", "Digital repeat cycles"]
+    ] },
+    { "type": "p", "text": "For the typical weekly evaporation of about 2 inches, a mechanical timer set to roughly 75 minutes does the job. You have to be present to wind it, and that is both its weakness and its safety feature. If you want the pool topped off every morning without you, a mechanical timer cannot do it." },
+    { "type": "h2", "text": "When Digital Wins: Scheduling and Well Pumps" },
+    { "type": "p", "text": "A digital hose timer repeats on a schedule. That lets you set a daily 10-minute top-off, which delivers about 85 gallons, 0.27 inch, a close match to the roughly 1/4 inch daily summer evaporation. It also fits well-pump interval work: run 45 minutes, rest 25 minutes, using two programs per day. A well delivering about 9 GPM averaged with rest cycles costs about $0.25 per 1,000 gallons in electricity, so a 3,060-gallon, 6-hour run is about $0.77." },
+    { "type": "p", "text": "The tradeoff is battery management. Weatherproof 2 AA cells typically last a season, but replace them at the start of each summer. A dead battery usually leaves the valve closed, so the pool simply drops and you notice it on the next skimmer check." },
+    { "type": "callout", "variant": "warning", "title": "A 6-hour cycle is a long time to overflow", "text": "At 8.5 GPM, 6 hours adds 3,060 gallons, nearly 9.6 inches on a 16x32 pool. If you use a digital timer for top-offs, program no more than 90 minutes and use a smart timer if you need longer runs." },
+    { "type": "h2", "text": "Durability, Freeze Protection, and Hose Hygiene" },
+    { "type": "p", "text": "ABS mechanical timers are inexpensive but can crack if left on a freezing bib with trapped water. Brass-inlet digital timers survive better but still need to be drained and stored indoors below freezing. Use a fresh washer at the faucet, and add a hose-bib vacuum breaker if your local code requires backflow protection for pool fill hoses. Also keep the nozzle end out of the pool water, since a submerged hose can siphon pool water back toward the potable line when pressure drops." },
+    { "type": "ul", "items": [
+      "Mechanical (Orbit 62034): 15 to 120 minutes, no batteries, best for quick 1 to 2 inch top-offs while you are home.",
+      "Digital (Rain Bird 1ZEHTMR): up to 6 hours per cycle, 2 AA, repeat schedules and well-pump intervals.",
+      "Neither measures gallons; convert gallons to minutes from a bucket-test GPM.",
+      "For app alerts and remote shutoff, step up to a Wi-Fi timer like the Orbit B-hyve XD."
+    ] },
+    { "type": "h2", "text": "How to Choose and Set Either One" },
+    { "type": "steps", "items": [
+      { "name": "Decide who is in control", "text": "If you will be home for every top-off, choose mechanical. If you need unattended schedules, choose digital." },
+      { "name": "Run a bucket test", "text": "Fill a 5-gallon bucket and time it. 35 seconds is about 8.6 GPM." },
+      { "name": "Convert inches to minutes", "text": "Gallons needed divided by GPM. 319 gallons at 8.5 GPM is 37.5 minutes." },
+      { "name": "Set a conservative first run", "text": "Use 75 percent of the calculated time and measure the actual rise on the tile." },
+      { "name": "Mark and recheck", "text": "Adjust and record the final setting on the pool equipment pad." }
+    ] },
+    { "type": "p", "text": "In dollars the choice is minor, since both deliver the same water at the same price. The decision is about control and risk: how much water could the device put in if you forgot it, and can it do the repeated schedule you want. For a 16x32 pool, a forgotten mechanical timer wastes at most 1,020 gallons, which costs $5.10. A forgotten 6-hour digital run costs $15.30." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to see how much water and money weekly top-offs add up to over a full pool season." }
+  ],
+  "faqs": [
+    { "q": "How much water does a 120-minute mechanical run add?", "a": "At 8.5 GPM it adds 1,020 gallons, or about 3.2 inches on a 16x32 pool. At $5 per 1,000 gallons that is $5.10, or 1.36 CCF at 748 gallons per CCF. Pressure changes can alter the actual figure." },
+    { "q": "Which timer is better on a private well?", "a": "The digital timer, because it can repeat intervals. Run about 45 minutes, rest 25 minutes, averaging 9 GPM. The pump electricity is about $0.25 per 1,000 gallons, so a 1,020-gallon top-off costs about 26 cents." },
+    { "q": "Will either timer catch a leak?", "a": "No. Neither measures gallons. If your pool needs more than 2 to 3 inches weekly, perform a bucket test, and compare to your water meter. A solar cover can lower evaporation by about 78 percent, so a high loss with a cover points to a leak." },
+    { "q": "Do I need a backflow preventer on the faucet?", "a": "Most US codes require a hose-bib vacuum breaker on threaded outdoor faucets, and many are built in to modern spigots. Never leave a hose end submerged in pool water. Check local rules if you plan a permanent hose feed." }
+  ],
+  "amazonProductIds": ["orbit-mechanical-shutoff-timer", "rain-bird-1zehtmr-timer", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-vs-orbit-bhyve-2zone/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rainpoint-2zone-wifi-vs-diivoo-2zone-wifi/",
+    "/smart-hose-timers-and-auto-shutoff-valves/gardena-smart-water-control-vs-linktap-g2s/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

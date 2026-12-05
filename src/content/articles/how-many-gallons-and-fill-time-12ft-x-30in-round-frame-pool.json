@@ -1,0 +1,89 @@
+{
+  "slug": "how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 12 ft x 30 in round frame pool",
+  "title": "How Many Gallons in a 12 ft x 30 in Round Frame Pool? Fill Time & Cost",
+  "seoTitle": "12 ft x 30 in Round Frame Pool: 1,777 Gallons, Hose Fill Time & Cost",
+  "metaDescription": "A 12 ft x 30 in round frame pool holds about 1,777 gallons, fills in 3.5 hours on a standard hose, and costs roughly $14 of city water. Use our fill calculator.",
+  "excerpt": "A 12 ft x 30 in frame pool holds about 1,777 US gallons at a 25-inch water depth. You will see how that number is built, how long a hose needs, what the water costs, and how to avoid the liner wrinkles that start in the first few inches.",
+  "quickAnswer": "A 12 ft x 30 in round frame pool filled to 2.1 ft of water holds about 1,777 US gallons (2.38 CCF). At 8.5 GPM a standard garden hose needs about 3.5 hours, and a 3/4-inch high-flow hose at 14.5 GPM needs about 2.0 hours. City water costs roughly $7.11 at $4 per 1,000 gallons, $14.22 at $8, and $21.32 at $12.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead-angle photo of a 12 foot round metal-frame pool with a gray liner and a small ladder, half full, a brass flow meter and garden hose connected to a spigot in the foreground, late afternoon sun on a suburban backyard, no text, no logos, no watermarks",
+    "alt": "Half-filled 12 foot round frame pool with a brass flow meter and garden hose connected at a backyard spigot"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Where 1,777 gallons comes from" },
+    { "type": "p", "text": "A 12 ft x 30 in frame pool has a 6 ft radius, a 113.10 square foot footprint, and a typical working water depth of about 2.1 ft (roughly 25 inches). The liner wall is 30 inches tall, but the water line sits a few inches under the top rail so the frame is never asked to hold more than it was designed for. Volume is 113.10 x 2.1 = 237.5 cubic feet, and 237.5 x 7.48052 gives 1,777 US gallons." },
+    { "type": "p", "text": "Compare this with the 10 ft version of the same pool, which holds 1,175 gallons. Going up two feet in diameter adds 51% more water because volume scales with the square of the radius: 36 square feet of extra footprint at roughly 2 ft depth. That is why the 12 ft frame pool needs about an hour longer on the same hose even though the wall height is identical." },
+    { "type": "table", "caption": "Build-up of the 12 ft x 30 in volume", "headers": ["Item", "Calculation", "Result"], "rows": [
+      ["Radius", "12 ft / 2", "6 ft"],
+      ["Surface area", "3.1416 x 6 x 6", "113.10 sq ft"],
+      ["Working water depth", "about 25 in", "2.1 ft"],
+      ["Volume", "113.10 x 2.1", "237.5 cu ft"],
+      ["US gallons", "237.5 x 7.48052", "1,777 gal"],
+      ["Billing units", "1,777 / 748.052", "2.38 CCF"],
+      ["Gallons per inch", "113.10 x 7.48052 / 12", "about 70.5 gal/in"],
+      ["Water weight", "1,777 x 8.34 lb", "about 14,800 lb"]
+    ] },
+    { "type": "h2", "text": "Hose fill time: what 3.5 hours really means" },
+    { "type": "p", "text": "At the standard 5/8-inch hose benchmark of 8.5 GPM, every inch of water in this pool takes about 8.3 minutes. A full fill is therefore a morning or evening task, not an all-day one. The numbers move a lot depending on your supply, so use the table that matches your actual setup." },
+    { "type": "table", "caption": "Fill time for 1,777 gallons by supply", "headers": ["Supply", "Flow (GPM)", "Hours to fill", "Practical note"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "5.4", "Needs a second session"],
+      ["Standard 5/8-inch hose", "8.5", "3.5", "Single afternoon"],
+      ["Private well (avg with rest)", "9.0", "3.3", "Watch pump cycling"],
+      ["High-flow 3/4-inch hose", "14.5", "2.0", "Check at 1 hour"],
+      ["Two spigots combined", "20.0", "1.5", "May drop household pressure"]
+    ] },
+    { "type": "p", "text": "Real flow is almost always lower than the preset when you have a long hose, a kinked reel, a pressure-reducing valve, or a sprinkler zone running at the same time. The bucket test takes one minute: time how long a 5-gallon bucket takes to fill, divide 300 by those seconds, and you have your true GPM." },
+    { "type": "h2", "text": "City water cost for a 12 ft x 30 in pool" },
+    { "type": "p", "text": "The fill is 2.38 CCF. Here is what that costs under three rate structures, with sewer included where noted. Combined water and sewer charges above $10 per 1,000 gallons are common in large metros, while smaller systems with cheap groundwater can be under $4." },
+    { "type": "table", "caption": "Water bill impact of one 1,777-gallon fill", "headers": ["Scenario", "Rate per 1,000 gal", "Rate per CCF", "Fill cost"], "rows": [
+      ["Low (water only)", "$4", "$2.99", "$7.11"],
+      ["Mid (water + sewer)", "$8", "$5.98", "$14.22"],
+      ["High (water + sewer)", "$12", "$8.98", "$21.32"]
+    ] },
+    { "type": "p", "text": "Tiered rates matter more than the headline figure. If your first tier ends at 5 CCF per month and you are already at 4, the 2.38 CCF fill pushes you into a higher tier for the remainder. Check your bill for tier breakpoints, and consider filling early in the billing cycle so your baseline usage does not stack on top." },
+    { "type": "h2", "text": "Getting the liner right in the first inches" },
+    { "type": "p", "text": "The 12 ft frame pool is the most common big-box size, and most first-year problems come from the first 2 to 3 inches of water. Vinyl liners are stretched by the weight of water, so wrinkles that you do not smooth on the floor become permanent creases. Put roughly 70 to 140 gallons in (one to two inches), walk the floor barefoot to push wrinkles outward, then continue filling." },
+    { "type": "p", "text": "Pools in direct afternoon sun also behave differently from shaded ones. Vinyl at 90 °F and above is more flexible, which makes it easier to seat, but the same warm liner can also stretch unevenly on a cold fill. If the weather is cool, try to fill in the middle of the day so the liner is warmest when it is settling." },
+    { "type": "ul", "items": [
+      "A tanker is a poor fit: 1,777 gallons is 27% of a 6,500-gallon load, and a full-load charge of $295 to $525 equals roughly $166 to $295 per 1,000 gallons.",
+      "A private well uses about 1.45 kWh per 1,000 gallons, so this fill costs about $0.44 in electricity at $0.17 per kWh.",
+      "Use a 3/4-inch GHT meter inline so you can log the exact gallons if your utility offers a sewer adjustment.",
+      "Do not leave a hose running unattended overnight without a shutoff; 12 ft frame legs are not designed to hold extra depth."
+    ] },
+    { "type": "h2", "text": "Startup chemistry for a 1,777-gallon fill" },
+    { "type": "p", "text": "To bring fresh water to 40 ppm cyanuric acid, you need about 0.6 lb of stabilizer, which is only about 9.6 ounces by weight. Dissolve it in a bucket of warm water or in a sock hung near the return, and allow 48 hours of circulation before testing, because CYA dissolves slowly and gives false-low readings if you test early. Salt is optional on frame pools, but if you add a small cell, one 40-lb bag brings 1,777 gallons to about 2,700 ppm." },
+    { "type": "callout", "variant": "benchmark", "title": "12 ft x 30 in at a glance", "text": "1,777 gallons, 2.38 CCF, about 70.5 gallons per inch, 3.5 hours at 8.5 GPM, 2.0 hours at 14.5 GPM, and about $14.22 on a mid-range combined rate. Tanker loads required: one, at 27% of capacity." },
+    { "type": "callout", "variant": "tip", "title": "Use a drop-count kit for the first fill", "text": "Strip tests are fine for pH, but FAS-DPD titration reads free chlorine in 0.2 or 0.5 ppm steps and measures CYA precisely. You only need it twice in the first week of a new fill, and it avoids over-dosing stabilizer." },
+    { "type": "h2", "text": "A reliable fill sequence" },
+    { "type": "steps", "items": [
+      { "name": "Measure true flow", "text": "Do the 5-gallon bucket test at the hose end to learn whether you have 8.5, 5.5, or more GPM." },
+      { "name": "Seed the liner", "text": "Add about 140 gallons, smooth the floor, and confirm the walls are standing straight." },
+      { "name": "Run a timed fill", "text": "Set a smart timer to 3.0 hours at 8.5 GPM or 1.7 hours at 14.5 GPM, then check against the fill line." },
+      { "name": "Log the meter", "text": "Write down the final total gallons from the flow meter and compare to 1,777 to see your actual fill loss or overfill." },
+      { "name": "Start circulation", "text": "Run the filter pump continuously for the first 24 hours and test free chlorine, pH, and alkalinity." }
+    ] },
+    { "type": "cta", "text": "Compare hose speed, well pump duty, and tanker delivery for your own pool in the Garden Hose vs. Water Truck Calculator, or enter your local rate in the Pool Volume & Fill Cost Calculator." }
+  ],
+  "faqs": [
+    { "q": "Why does a 12 ft x 30 in pool hold 1,777 gallons and not more?", "a": "Because 30 inches is the wall height, not the water depth. The normal fill line is about 25 inches, which gives 237.5 cubic feet. If you fill to the top rail at 2.5 ft the volume would be about 2,115 gallons, but that overloads the frame and invalidates most warranties." },
+    { "q": "How long does a 5/8-inch hose really take?", "a": "About 3.5 hours at 8.5 GPM. If your house pressure is closer to 35 PSI or the hose is 100 ft long, you may see only 5.5 GPM and need 5.4 hours. A bucket test tells you which case you are in." },
+    { "q": "Will my sewer bill go up from filling a frame pool?", "a": "It can, if sewer is billed on current-month water use. The 2.38 CCF fill adds roughly $7 to $21 depending on your rate. Utilities that base sewer on the winter average typically do not charge sewer on summer fills; call your billing office to confirm before you start." },
+    { "q": "Can I speed things up with two hoses?", "a": "Yes. Two hoses on separate spigots deliver about 20 GPM combined and fill the pool in roughly 1.5 hours. The catch is household pressure: showers and irrigation will weaken while both are running, and older homes with 1/2-inch supply lines may not reach the full figure." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "flexzilla-3-4-garden-hose-50ft", "taylor-k2006c-fas-dpd-kit", "orbit-bhyve-xd-smart-timer"],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-42in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "partial-drain-for-high-cya-cost-vs-extra-chlorine-cost",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/partial-drain-for-high-cya-cost-vs-extra-chlorine-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "high cya chlorine cost vs partial drain refill",
+  "title": "High CYA Cost Trap: Paying $180 Refill vs. $450 Extra Chlorine",
+  "seoTitle": "High CYA Cost Trap: $180 Partial Refill vs. $450 Extra Chlorine",
+  "metaDescription": "High CYA at 100+ ppm forces 7.5+ ppm FC targets, costing $450+ in extra chlorine vs. a $180 partial drain & refill. Run your CYA dilution math now.",
+  "excerpt": "When Cyanuric Acid (CYA) climbs past 100 ppm from stabilized chlorine tablets, keeping algae away requires holding Free Chlorine above 7.5 to 12 ppm all summer—costing $450+ in extra sanitizer and shock. A targeted 50% to 60% partial drain and refill typically costs $90 to $180 and pays for itself within weeks.",
+  "quickAnswer": "On a 20,000-gallon pool at 120 ppm CYA, maintaining the required 9-14 ppm Free Chlorine (7.5%-11.5% of CYA) adds $380 to $520 in extra seasonal chlorine and algae-recovery chemicals. Draining and refilling 60% (12,000 gallons / 16.04 CCF) to reset CYA to 48 ppm costs $95 to $180 in municipal water and takes 13.8 to 23.5 hours by hose.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a Taylor FAS-DPD pool water test kit comparator tube and reagent dropper bottles on a poolside stone ledge beside a clear blue 20,000-gallon inground swimming pool, garden hose with brass flow meter coiled on deck, natural morning light, no text or watermarks",
+    "alt": "Taylor FAS-DPD water test kit on poolside stone ledge beside a 20,000-gallon pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The CYA-to-Chlorine Ratio: Why High Stabilizer Skyrockets Costs"
+    },
+    {
+      "type": "p",
+      "text": "Cyanuric Acid (CYA) shields Free Chlorine from ultraviolet sunlight, but it also chemically binds most of that chlorine in a reserve state. According to the industry-standard FC/CYA relationship, non-saltwater pools must maintain a minimum Free Chlorine level of 7.5% of their CYA reading—and a SLAM shock level of 40% of CYA—to prevent green algae."
+    },
+    {
+      "type": "p",
+      "text": "At a healthy 40 ppm CYA, you only need 3.0 to 5.0 ppm Free Chlorine. When trichlor tablets push CYA to 120 ppm, your minimum FC target jumps to 9.0 ppm (with a 12-14 ppm daily target). Worse, if algae takes hold at 120 ppm CYA, a SLAM requires holding 48 ppm Free Chlorine—nearly impossible without dumping $250+ of liquid chlorine in 48 hours."
+    },
+    {
+      "type": "table",
+      "caption": "20,000-Gallon Pool: Cost of Fighting High CYA vs. 60% Partial Drain & Refill",
+      "headers": [
+        "Scenario (20,000-Gal Pool)",
+        "Daily FC Target",
+        "Extra Seasonal Chlorine & Shock",
+        "Drain/Refill Water + Startup Cost",
+        "Net 6-Month Cost Difference"
+      ],
+      "rows": [
+        [
+          "Keep 40 ppm CYA (Baseline)",
+          "3 - 5 ppm",
+          "$0 extra ($68-$82/mo base)",
+          "$0",
+          "Baseline"
+        ],
+        [
+          "Fight 100 ppm CYA All Season",
+          "7.5 - 11 ppm",
+          "+$320 - $410 (extra bleach + algaecide)",
+          "$0",
+          "+$320 to +$410"
+        ],
+        [
+          "Fight 140 ppm CYA + 1 Algae Bloom",
+          "10.5 - 15 ppm (55 ppm SLAM)",
+          "+$480 - $640",
+          "$0",
+          "+$480 to +$640"
+        ],
+        [
+          "60% Partial Drain (12,000 gal) to 48 ppm",
+          "4 - 6 ppm",
+          "$0 extra",
+          "$108 water ($9/1k) + $45 startup = $153",
+          "Saves $167 to $487"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Exact Dilution Formula & Hose Fill Time"
+    },
+    {
+      "type": "p",
+      "text": "Because commercial CYA-reducing enzymes rarely work reliably in outdoor pools, physical water replacement is the only guaranteed fix. Use this formula: Drain Percentage = 1 - (Target CYA / Current CYA). To drop a 20,000-gallon pool from 120 ppm down to 48 ppm, you need to replace 60% of the water, or 12,000 gallons (16.04 CCF)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Draining 12,000 gallons with a Little Giant APCP-1700 submersible pump (1,745 GPH / ~29 GPM) takes 6.9 hours.",
+        "Refilling 12,000 gallons with a standard 5/8-inch hose (8.5 GPM) takes 23.5 hours; a high-flow 3/4-inch contractor hose (14.5 GPM) finishes in 13.8 hours.",
+        "Dual spigots (20.0 GPM combined) refill 12,000 gallons in exactly 10.0 hours.",
+        "At $9.00 per 1,000 gallons (water + sewer), 12,000 gallons costs $108—or ~$54 if your utility grants a sewer credit."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Test Strips Miss the 100+ ppm CYA Trap",
+      "text": "Most 6-way test strips top out at 100 ppm CYA or smear colors above 80 ppm. Use the Taylor K-2006C turbidity test—and perform a 50/50 pool-water and tap-water dilution (multiplying the result by 2)—to catch 120 to 200 ppm CYA accurately."
+    },
+    {
+      "type": "h2",
+      "text": "How to Stop CYA From Climbing Back Up"
+    },
+    {
+      "type": "p",
+      "text": "Every 8-ounce trichlor tablet adds roughly 3.3 ppm of CYA to a 10,000-gallon pool (1.65 ppm to a 20,000-gallon pool). Using just two 3-inch tablets per week in a 20,000-gallon pool adds 13.2 ppm CYA every month—nearly 80 ppm over a 6-month season. Once your CYA reaches 40 to 50 ppm after your partial refill, switch to unstabilized 10% or 12.5% liquid chlorine (or a saltwater generator) for daily dosing and save trichlor pucks strictly for 1-week vacations."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Partial Drain Protocol for High CYA"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify CYA With a 50/50 Dilution Test",
+          "text": "Mix equal parts pool water and tap water in your Taylor K-2006C kit and double the reading if CYA exceeds 100 ppm."
+        },
+        {
+          "name": "Pump Down 50% to 60% Safely",
+          "text": "Drop a Little Giant APCP-1700 pump onto the deep-end floor; stop before exposing a vinyl liner's shallow floor or stressing groundwater."
+        },
+        {
+          "name": "Refill & Log Exact Gallons",
+          "text": "Run a 3/4-inch hose through a RESTMO brass flow meter so you can claim sewer-credit rebates and dose startup chemicals accurately."
+        },
+        {
+          "name": "Switch to Liquid Chlorine",
+          "text": "Hold 4-6 ppm Free Chlorine with unstabilized liquid chlorine and cover overnight with a solar blanket to cut UV burnoff."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact pool volume, current CYA level, and local water rate in our Seasonal Maintenance Estimator or Pool Volume & Fill Cost Calculator to compare your refill bill against extra chlorine spend."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I drain and refill at the same time to save my vinyl liner?",
+      "a": "Simultaneous drain-and-fill is possible by pumping warm/cold water from the deep end while filling at the shallow end, but water mixes (~70%-80% efficiency). Two consecutive 30%-40% partial drains give more predictable dilution without risking liner shift."
+    },
+    {
+      "q": "What if I am on a private well with a high CYA pool?",
+      "a": "A 12,000-gallon well refill uses only 17.4 kWh ($2.96 at $0.17/kWh), making partial dilution dramatically cheaper than buying extra chlorine. Run 45 minutes on and 25 minutes off (~34.5 hours total)."
+    },
+    {
+      "q": "Is 60 ppm CYA too high for a non-saltwater pool?",
+      "a": "60 ppm is manageable if you maintain 5-7 ppm Free Chlorine, especially in sunny Southwest states. However, once CYA passes 80-90 ppm, partial dilution becomes more economical."
+    },
+    {
+      "q": "How much does a bulk water truck cost for a 50% partial refill?",
+      "a": "A 6,500-gallon bulk water truck averages $385 ($295-$525) and unloads in 45 minutes. For a 10,000-gallon partial refill, two loads (~$770) usually cost more than extra chlorine unless municipal water is unavailable."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/calcium-hardness-buildup-when-to-dilute-hard-water-pools/",
+    "/seasonal-pool-maintenance-costs/green-swamp-pool-slam-chemical-cost-vs-drain-and-refill/",
+    "/seasonal-pool-maintenance-costs/how-often-should-you-drain-and-refill-a-swimming-pool/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

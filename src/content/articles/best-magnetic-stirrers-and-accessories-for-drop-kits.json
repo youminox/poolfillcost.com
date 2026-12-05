@@ -1,0 +1,78 @@
+{
+  "slug": "best-magnetic-stirrers-and-accessories-for-drop-kits",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-magnetic-stirrers-and-accessories-for-drop-kits/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best magnetic stirrer for pool drop test kit",
+  "title": "Best Magnetic Stirrers & SpeedStir Tools for Drop Titration",
+  "seoTitle": "Magnetic Stirrer for Pool Drop Test Kits: SpeedStir & Add-Ons",
+  "metaDescription": "Magnetic stirrer for pool drop test kits: how swirling error skews FAS-DPD counts and what a 25,000-gal over-dose costs near $138. See the calculator.",
+  "excerpt": "Hand swirling is the weakest link in drop titration, and a few drops of error can send a dose off by pounds of chemical. This guide covers stirrer specs, accessories, and what an error costs in gallons and dollars.",
+  "quickAnswer": "A compact battery or USB magnetic stirrer with a small PTFE bar and a speed setting around 200 to 400 rpm gives a repeatable swirl for FAS-DPD and calcium titrations in kits like the Taylor K-2006C. A one-drop error on free chlorine is 0.2 ppm, which in a 25,000-gallon pool equals about 4.8 fluid ounces of 12.5 percent liquid chlorine per misread, so repeatable mixing prevents repeated overdosing.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic macro of a small black magnetic stirrer base under a clear titration vial with a tiny white stir bar spinning in pink water, beside a Taylor-style kit case on a poolside teak table, shallow depth of field, warm late-afternoon light, a blurred backyard pool behind, no text, no logos, no watermarks",
+    "alt": "Compact magnetic stirrer under a test vial with a spinning stir bar on a poolside table"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why swirl technique changes your chemistry numbers" },
+    { "type": "p", "text": "In FAS-DPD titration you add reagent drop by drop and the sample turns from pink to clear when the free chlorine is neutralized. Each drop of titrant is worth 0.2 ppm in the 0.2 setting or 0.5 ppm in the coarser setting. If you swirl irregularly, the pink can appear to fade before the titrant mixes, you stop a drop early, and you read low. Do that three times in a season and you chase chlorine you do not need to add." },
+    { "type": "p", "text": "Calcium and alkalinity tests suffer in the same way. A magnetic stirrer replaces your wrist with a constant, hands-free vortex so you can count drops without looking away from the vial." },
+    { "type": "h2", "text": "What a misread costs in chlorine" },
+    { "type": "p", "text": "A one-drop error on the 0.2 ppm test changes free chlorine by 0.2 ppm. In a 25,000-gallon pool, raising chlorine by 1 ppm takes about 25,000 gallons times 8.34 pounds per gallon times 1 ppm over a million, which is 0.21 pounds of available chlorine. A gallon of 12.5 percent liquid chlorine has about 1.04 pounds of available chlorine, so 1 ppm requires roughly 3.2 fluid ounces per 1,000 gallons or 25,000 gallons times that factor. The math works out to about 26 fluid ounces per 1 ppm for the pool, and 5 ounces for a 0.2 ppm miss." },
+    { "type": "table", "caption": "Chlorine added for a titration misread, 25,000-gallon pool", "headers": ["Misread", "Free chlorine error", "12.5% liquid chlorine wasted", "Result"], "rows": [
+      ["1 drop (0.2 ppm test)", "0.2 ppm", "About 5 fl oz", "Minor, but repeats weekly"],
+      ["3 drops", "0.6 ppm", "About 16 fl oz", "Over-chlorination pushes CYA relationship off"],
+      ["5 drops", "1.0 ppm", "About 26 fl oz", "Noticeable chemical cost across a season"],
+      ["10 drops on 0.5 ppm test", "5.0 ppm", "About 130 fl oz, over 1 gallon", "Hours of lost swim time"]
+    ] },
+    { "type": "p", "text": "The chemical cost is small per misread, but the pattern matters. In a season of 30 tests, a consistent 2-drop low read adds up to roughly 150 fluid ounces of liquid chlorine, more than a gallon, plus the risk that you believe your pool is under-chlorinated when it is not." },
+    { "type": "h2", "text": "Stirrer specifications that matter" },
+    { "type": "ul", "items": [
+      "Speed range of about 100 to 600 rpm with a low setting. You want a gentle vortex with no air bubbles, which would otherwise reduce a color endpoint.",
+      "A PTFE-coated stir bar about 10 to 15 mm long, sized for a 10 to 25 mL sample vial. Oversized bars splash.",
+      "A flat base with a non-slip foot, because a poolside table is rarely level.",
+      "Power by AA batteries or USB-C, since an outlet is rarely at the pool.",
+      "A white or lighted platform that helps you see the endpoint color.",
+      "Water-resistant casing, since sample splashes are inevitable."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not reuse a bar that has contacted undiluted reagents", "text": "Rinse the stir bar in clean tap water between tests. Residual DPD or calcium reagent on a bar skews the next sample and can stain the vial." },
+    { "type": "h2", "text": "Which listed kits benefit most" },
+    { "type": "p", "text": "The Taylor K-2006C and K-2006 FAS-DPD kits rely on counting drops, and a stirrer improves repeatability for both chlorine and calcium titrations. The K-2006C ships with 2 oz reagent bottles, the K-2006 with 0.75 oz, and both give 0.2 ppm resolution on the fine setting. The Taylor K-2005 is a DPD color comparator and does not need stirring beyond a gentle swirl after reagent addition. The Taylor K-1766 salt titration with silver nitrate benefits from steady stirring because the endpoint, a change from yellow to brick-red, appears abruptly." },
+    { "type": "table", "caption": "Stirrer usefulness by kit", "headers": ["Kit", "Method", "Stirrer value", "Reason"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD and calcium drops", "High", "Many drop counts per panel"],
+      ["Taylor K-2006", "FAS-DPD and calcium drops", "High", "Same method, smaller reagents"],
+      ["Taylor K-2005", "DPD color comparator", "Low", "Color match, not drop count"],
+      ["Taylor K-1766", "Silver nitrate salt titration", "Medium", "Abrupt endpoint needs steady mixing"]
+    ] },
+    { "type": "h2", "text": "How to use a stirrer in a chlorine titration" },
+    { "type": "steps", "items": [
+      { "name": "Set up on a level surface", "text": "Place the stirrer on a flat table in shade. Direct sun fades the DPD color." },
+      { "name": "Add sample and indicator", "text": "Fill the vial to the line, add the DPD powder or reagent, and drop in the bar." },
+      { "name": "Start the stirrer slowly", "text": "Increase the speed until a shallow vortex forms without a deep funnel that pulls in air." },
+      { "name": "Add titrant one drop at a time", "text": "Count drops and wait one to two seconds between drops so the color change registers." },
+      { "name": "Record and rinse", "text": "Write the count immediately, then rinse the vial and the bar with tap water." }
+    ] },
+    { "type": "h2", "text": "Other accessories worth the money" },
+    { "type": "p", "text": "A white ceramic tile or index card behind the vial gives a neutral background. A spare set of sample vials avoids carryover. A dedicated 10 mL syringe helps measure titrant if a dropper tip chips. A zip case keeps reagents out of direct sun and a small waterproof notebook logs the numbers. A magnifier lamp helps if your eyes struggle to see a pale endpoint." },
+    { "type": "p", "text": "These accessories cost little compared with the water in the pool itself. A 25,000-gallon pool holds about 33 CCF, and replacing 20 percent of it, 5,000 gallons, costs about $27.50 at $5.50 per 1,000 gallons. Accurate tests are cheap insurance against decisions that trigger that kind of refill." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to total your monthly chemicals and test supplies for a pool of your size." }
+  ],
+  "faqs": [
+    { "q": "Do I need a magnetic stirrer for a Taylor kit?", "a": "No, a steady hand swirl works, but a stirrer improves repeatability for the K-2006 and K-2006C because titration counts drive dosing. It is most useful if several people test the same pool." },
+    { "q": "What does a titration error cost in a 25,000-gallon pool?", "a": "A 0.2 ppm miss equals about 5 fluid ounces of 12.5 percent liquid chlorine. A 1 ppm miss is about 26 fluid ounces. Weekly errors add up, and a refill triggered by a bad CYA reading of 5,000 gallons costs about $27.50 in water at $5.50 per 1,000 gallons." },
+    { "q": "How fast should the stirrer run?", "a": "Use roughly 200 to 400 rpm, just enough to form a small vortex without pulling air into the sample, which can fade the color." },
+    { "q": "Does a stirrer help with a salt test?", "a": "Yes. The K-1766 silver nitrate test shows an abrupt color change and steady mixing keeps the endpoint sharp, which matters because each drop represents about 200 ppm of salt." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-hot-tub-and-bromine-water-test-kits-on-amazon/",
+    "/pool-water-test-kits-and-digital-testers/best-above-ground-and-intex-pool-test-kits-under-40/",
+    "/pool-water-test-kits-and-digital-testers/best-taylor-reagent-refill-packs-for-spring-opening/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

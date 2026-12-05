@@ -1,0 +1,173 @@
+{
+  "slug": "how-long-after-adding-cya-should-you-retest-levels",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "when to retest cya stabilizer after adding",
+  "title": "Why CYA Takes 48 Hours to Read Accurately on a Test Kit",
+  "seoTitle": "When to Retest CYA Stabilizer After Adding: 48-Hour Dissolution Math",
+  "metaDescription": "Why CYA stabilizer takes 48 hours to register after a fresh fill, exact 42 ppm dosing per 20,000 gal, and 15,000-gal startup costs in our Estimator.",
+  "excerpt": "Avoid double-dosing cyanuric acid (CYA) on a fresh pool fill by understanding why granular stabilizer takes 48 to 72 hours to register on turbidity tests. Learn exact sock-method dosing and liquid vs. granular cost math.",
+  "quickAnswer": "Wait at least 48 hours (and up to 7 days in cold water below 60°F) after granular cyanuric acid (CYA) completely dissolves before retesting CYA levels. Because granular CYA dissolves slowly and must fully hydrate before it reacts with melamine reagent in a Taylor K-2006C turbidity tube, testing after 4 hours often reads near 0 ppm—tricking pool owners into adding a second dose that spikes CYA above 80 ppm and forces a partial drain.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a Taylor pool water test kit turbidity view tube held upright over a sunlit backyard pool deck, showing a white nylon skimmer sock hanging in front of a pool return jet in the soft-focus background, natural daylight, zero text or logos",
+    "alt": "Pool water test kit turbidity tube on a sunlit deck with skimmer sock by return jet"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Expensive Trap of Retesting CYA Too Early on a Fresh Fill"
+    },
+    {
+      "type": "p",
+      "text": "Fresh municipal tap water and private well water contain zero cyanuric acid (CYA). Without stabilizer, bright US summer sunlight destroys 75% to 90% of unstabilized Free Chlorine within 2 to 3 hours. Naturally, adding CYA is one of the first steps in your $145 fresh-fill startup budget—right after metering your 15,000 gallons (29.4 hours at 8.5 GPM) and balancing pH."
+    },
+    {
+      "type": "p",
+      "text": "The classic startup mistake happens 6 hours later: you run a CYA turbidity test, see the black dot clearly at the bottom of the tube, and assume you under-dosed. If you dump in another 5 lbs of granular stabilizer, both doses eventually finish dissolving and lock your pool at 90–100 ppm CYA. At that level, your pool requires nearly 8–12 ppm Free Chlorine just to sanitize effectively, and the only way to remove excess CYA is draining and paying for thousands of gallons of replacement water."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Trust Your Weight Math Over Early Test Readings",
+      "text": "100% pure granular cyanuric acid—like Puri Tech Cyanuric Acid (7 lb resealable bag)—raises 20,000 gallons by approximately 42 ppm (or raises 15,000 gallons by ~56 ppm). Weigh your target dose accurately and assume it is in the water the moment the sock empties."
+    },
+    {
+      "type": "h2",
+      "text": "Dissolution & Retest Timeline: Granular vs. Sock Method vs. Liquid CYA"
+    },
+    {
+      "type": "p",
+      "text": "How fast CYA becomes readable on a melamine turbidity test depends entirely on water temperature, pump circulation, and application method. Broadcasting dry granules onto the pool floor leaves undissolved crystals sitting in corners where they can bleach vinyl liners or etch fresh plaster, while pouring them straight into the skimmer can trap undissolved grains in your filter for a week."
+    },
+    {
+      "type": "table",
+      "caption": "CYA Application Methods, Dissolution Speed, and Accurate Retest Wait Times",
+      "headers": [
+        "CYA Product & Method",
+        "Time to Dissolve (75°F+)",
+        "Cold Water (<60°F) Time",
+        "Safe Retest Wait Time",
+        "Primary Risk if Misapplied"
+      ],
+      "rows": [
+        [
+          "Granular in Skimmer Sock (By Return Jet)",
+          "12 – 24 hours (with squeezing)",
+          "3 – 5 days",
+          "48 hours after sock is empty",
+          "Minimal; safest method for all surfaces"
+        ],
+        [
+          "Granular Poured into Skimmer Basket",
+          "24 – 72 hours (inside filter)",
+          "5 – 7+ days",
+          "5 – 7 days (do not backwash!)",
+          "Backwashing flushes undissolved CYA to waste"
+        ],
+        [
+          "Granular Broadcast on Pool Floor",
+          "48 – 96 hours",
+          "7+ days",
+          "5 – 7 days",
+          "Acidic granules bleach vinyl & etch plaster"
+        ],
+        [
+          "Liquid Stabilizer (Monosodium Cyanurate)",
+          "Instant dispersion",
+          "1 – 2 hours",
+          "24 hours",
+          "Costs ~2x more per ppm; settles if unshaken"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Exact CYA Dosing Math for 10,000, 15,000, and 20,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "To hit the standard US residential target of 30–40 ppm CYA for liquid-chlorine pools (or 60–70 ppm for saltwater chlorine generators), start with your exact fill volume—ideally verified via a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) during your initial hose fill. Using 100% pure granular cyanuric acid, every 13 ounces by weight raises 10,000 gallons by 10 ppm."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "10,000-gallon pool: Add 2.5 lbs (40 oz) of granular CYA to reach 30 ppm, or 5.0 lbs to reach 60 ppm for a saltwater cell.",
+        "15,000-gallon pool: Add 3.75 lbs (60 oz) of granular CYA to reach 30 ppm, or 7.5 lbs to reach 60 ppm for a saltwater cell.",
+        "20,000-gallon pool: Add 5.0 lbs (80 oz) to reach 30 ppm, or one full 7 lb bag of Puri Tech Cyanuric Acid to reach ~42 ppm."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Sock Method for Fast, Safe Dissolution"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh the Granular CYA Dose",
+          "text": "Measure your exact target weight (for example, 3.75 lbs for 30 ppm in a 15,000-gallon pool) rather than guessing by scoop volume."
+        },
+        {
+          "name": "Load into a Nylon Skimmer Sock or Knee-High",
+          "text": "Pour the granules into a clean nylon sock and tie a knot at the top. Hang it off a pole or weighted noodle directly in front of a deep-end return jet—or place it loosely inside the skimmer basket while the pump runs."
+        },
+        {
+          "name": "Squeeze Every Few Hours Once Softened",
+          "text": "After soaking for 2–3 hours, the granules turn soft and chalky. Gently squeeze the sock in front of the return jet for 60 seconds; clouds of milky CYA will disperse and dissolve completely within minutes."
+        },
+        {
+          "name": "Wait 48 Hours Before Testing with Taylor K-2006C",
+          "text": "Allow the pump to circulate normally for 48 hours after the sock is empty. Run the Taylor K-2006C CYA test outdoors with your back to the sun, holding the view tube at waist height for accurate optical readings."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why You Should Avoid Backwashing for 7 Days if You Poured CYA into the Skimmer"
+    },
+    {
+      "type": "p",
+      "text": "If you already poured granular CYA directly into the skimmer without a sock, the grains are sitting inside your sand, cartridge, or DE filter. Backwashing within the first week will flush $15 to $25 worth of undissolved stabilizer straight into your yard or sewer—along with 200+ gallons of freshly metered water. Wait a full 7 days before backwashing or rinsing cartridges."
+    },
+    {
+      "type": "cta",
+      "text": "Project your annual stabilizer, chlorine, and solar cover savings in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does cyanuric acid lower my pool's pH and Total Alkalinity?",
+      "a": "Yes, slightly. Cyanuric acid is a weak acid, so adding 40 ppm of CYA lowers pH by roughly 0.1 to 0.2 units and adds about 13 ppm of cyanurate alkalinity to your Total Alkalinity test. Always recheck pH 24–48 hours after CYA dissolves."
+    },
+    {
+      "q": "How much chlorine do I lose if I wait 48 hours for CYA to dissolve on a fresh fill?",
+      "a": "Until CYA dissolves, treat your pool as having 0–15 ppm stabilizer and dose 2–3 ppm of liquid chlorine each evening after sunset. Adding chlorine at dusk gives it 10–12 hours of UV-free circulation overnight."
+    },
+    {
+      "q": "Can a solar cover reduce how much CYA and chlorine I need after a fresh fill?",
+      "a": "Yes. A UV-opaque solar cover cuts water evaporation by up to 78% and blocks direct UV rays from breaking down Free Chlorine. That allows you to run near the lower 30 ppm end of the CYA range while cutting monthly chemical costs below the $68 DIY average."
+    },
+    {
+      "q": "Why does my Taylor CYA test read 40 ppm in sunlight and 60 ppm indoors?",
+      "a": "Melamine turbidity tests are calibrated specifically for bright, indirect outdoor daylight. Indoor fluorescent or LED lighting makes the water appear cloudier than it is, causing false high CYA readings by 15–25 ppm. Always read the tube outdoors with the sun behind you."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+    "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

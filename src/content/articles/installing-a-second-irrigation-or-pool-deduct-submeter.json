@@ -1,0 +1,157 @@
+{
+  "slug": "installing-a-second-irrigation-or-pool-deduct-submeter",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/installing-a-second-irrigation-or-pool-deduct-submeter/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "second water meter deduct meter pool fill cost",
+  "title": "Installing a Deduct Submeter for Pool Fills: Cost vs. Payback",
+  "seoTitle": "Pool Deduct Submeter Cost vs. Payback: Is a 2nd Meter Worth It?",
+  "metaDescription": "Compare installing a $350–$1,800 deduct submeter vs. a 3/4\" hose flow meter for pool sewer credits. Calculate payback years in our calculator.",
+  "excerpt": "A utility-approved deduct submeter permanently separates outdoor pool and irrigation gallons from your sanitary sewer bill, eliminating annual sewer credit paperwork. However, with hardware, backflow preventers, and licensed plumber installation costing $350 to $1,800+, payback can take 2 to 8 years depending on your municipal sewer rate.",
+  "quickAnswer": "Installing a permanent deduct submeter costs $350 to $900 for an inline residential submeter (or $1,200 to $2,500+ for a second municipal street tap) and saves $8 to $15 per 1,000 outdoor gallons in sewer fees. If your pool and lawn use 40,000 gallons per year at a $10/1,000-gal sewer rate, you save $400/year—paying back a $750 deduct meter in under 2 years.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a brass residential deduct water submeter with shutoff ball valves and copper piping mounted neatly on an exterior stucco house wall above a backyard hose bibb, sunlit American patio and swimming pool edge softly visible in background, crisp 50mm lens, natural daylight, zero text or watermarks.",
+    "alt": "Brass deduct water submeter installed on copper exterior plumbing above a backyard pool hose bibb"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Deduct Submeter vs. Second Street Meter: Know the Difference"
+    },
+    {
+      "type": "p",
+      "text": "When homeowners ask their water department about a 'second meter' for pool fills and lawn sprinklers, utilities usually offer one of two distinct configurations. Understanding which option your city permits determines both your upfront installation cost and your ongoing monthly fixed fees."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Inline Deduct Submeter (Behind Primary Meter): Plumbed into your existing main line—typically on the dedicated branch feeding exterior hose bibbs, an auto-fill line, or irrigation zones. Every gallon still passes through your main street meter, and the utility subtracts ('deducts') the submeter's reading from your volumetric sewer bill.",
+        "Second Municipal Street Tap (Separate Irrigation Account): A brand-new service connection tapped from the city main with its own curb box, meter, and monthly base readiness charge ($12 to $35/month). Because of tap fees ($1,200 to $3,500+), a second street meter rarely pays back for a pool alone."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Payback Comparison: Deduct Submeter vs. Second Street Meter vs. Hose Flow Meter",
+      "headers": [
+        "Metering Option",
+        "Typical Installed Cost",
+        "Ongoing Monthly Fee",
+        "Annual Sewer Savings (40,000 gal @ $10/1k)",
+        "Simple Payback Period"
+      ],
+      "rows": [
+        [
+          "3/4\" GHT Inline Hose Flow Meter (Manual Credit)",
+          "$30 – $55",
+          "$0.00 / mo",
+          "$150 / yr (one 15k fill credit)",
+          "Immediate (1st fill)"
+        ],
+        [
+          "Plumbed Inline Deduct Submeter (Utility Approved)",
+          "$450 – $950",
+          "$0 – $4 / mo",
+          "$400 / yr (pool + irrigation)",
+          "1.2 – 2.5 years"
+        ],
+        [
+          "Second Municipal Irrigation Street Meter",
+          "$1,500 – $3,200",
+          "$15 – $30 / mo ($180–$360/yr)",
+          "$400 / yr gross ($40–$220 net)",
+          "7 – 15+ years"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Much Outdoor Water Does a Pool Actually Consume?"
+    },
+    {
+      "type": "p",
+      "text": "To calculate your deduct meter payback accurately, separate one-time fills from annual evaporation. A 15,000-gallon uncovered pool in a warm US climate loses roughly 1.5 to 2.5 inches of water per week during peak summer—around 400 to 700 gallons weekly, or 10,000 to 18,000 gallons over a 25-week swim season. Add a 5,000-gallon spring partial drain-and-refill for CYA dilution, and a pool alone uses 15,000 to 23,000 gallons per year."
+    },
+    {
+      "type": "p",
+      "text": "If your municipal sewer rate is $11.00 per 1,000 gallons ($8.23 per CCF), deducting 20,000 gallons saves $220 per year on the pool alone. Pair that with 30,000 gallons of summer lawn irrigation, and total annual sewer savings reach $550—paying back a $750 deduct submeter in 16 months."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Utility Approval and Backflow Rules Are Mandatory",
+      "text": "Never buy and install an unapproved brass submeter without calling your water utility first. Most cities require a specific AWWA-certified meter brand (such as Neptune, Badger, or Sensus), an exterior remote-read touch pad, and a certified RPZ or PVB backflow preventer inspected by a licensed plumber."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Evaluating and Installing a Pool Deduct Submeter"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify City Deduct Meter Eligibility",
+          "text": "Confirm your utility allows residential deduct submeters (cities with Winter Quarter Averaging usually do not, because summer outdoor water is already sewer-exempt). Request their approved meter spec sheet and permit fee schedule."
+        },
+        {
+          "name": "Audit Your Plumbing Layout",
+          "text": "Check whether your backyard hose bibb and pool auto-fill valve branch off a single accessible copper or PEX line in the basement, crawlspace, or utility closet. Re-piping finished drywall adds $400 to $1,000 in labor."
+        },
+        {
+          "name": "Factor in Solar Cover Savings First",
+          "text": "A solar blanket reduces pool evaporation by 78%, cutting a 15,000-gallon annual evaporation loss down to 3,300 gallons. If you cover your pool and rarely drain it, a $750 deduct meter may never pay back."
+        },
+        {
+          "name": "Use an Inline Hose Flow Meter When Deduct Submeters Aren't Worth It",
+          "text": "If your city charges a $15+ monthly meter fee or denies residential deduct meters, thread a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% across 0.3 to 12 GPM) onto your spigot for major fills and pair it with an Orbit B-hyve XD Smart Hose Watering Timer to prevent costly overflows."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why a Deduct Meter Still Doesn't Eliminate Tiered Water Supply Costs"
+    },
+    {
+      "type": "p",
+      "text": "A deduct submeter only removes wastewater sewer charges—it does not waive potable water supply rates or inclining-block tiers. On a 20,000-gallon fill (26.74 CCF), pushing your main meter into Tier 4 water supply ($10 to $16 per 1,000 gallons) still hits your bill. Combining a deduct submeter with a split-cycle fill schedule or a 1/3 HP Little Giant APCP-1700 drain pump (~29 GPM) and 1.5-inch lay-flat hose for controlled partial dilutions keeps both supply and sewer charges under control."
+    },
+    {
+      "type": "cta",
+      "text": "Want to test whether a deduct submeter pays back for your pool size and local sewer rate? Run your exact gallons and municipal $/1,000-gal or $/CCF rates in our Garden Hose vs. Water Truck Calculator and Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a deduct submeter remove fixed monthly sewer fees?",
+      "a": "No. A deduct submeter only subtracts the volumetric sewer rate (per 1,000 gallons or per CCF) on water passing through the outdoor line. You still pay your monthly fixed sewer base charge and volumetric sewer fees on indoor water."
+    },
+    {
+      "q": "Can I install a 3/4-inch GHT hose flow meter instead of a plumbed deduct submeter?",
+      "a": "You cannot use a portable GHT hose flow meter for permanent monthly sewer deductions, because it can be removed between readings. However, many cities accept timestamped photos of a calibrated 3/4-inch GHT meter for a one-time annual pool-fill sewer credit."
+    },
+    {
+      "q": "What if I connect my pool auto-fill line to a deduct submeter?",
+      "a": "That is ideal—connecting a mechanical float auto-fill line to a plumbed deduct submeter automatically excludes 100% of summer evaporation top-offs from sewer billing, provided the line has an approved backflow preventer."
+    },
+    {
+      "q": "Is a bulk water truck cheaper than installing a deduct meter for a one-time fill?",
+      "a": "For a single 13,000-gallon fill, two 6,500-gallon water trucks average $770 total ($385 per load) with zero sewer fees and zero plumbing modifications. If you only fill once every 5 to 7 years, trucks or one-time hose credits beat a $1,500+ second meter."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/why-photo-proof-of-hose-flow-meter-wins-sewer-adjustments/",
+    "/utility-sewer-credits-and-drought-rules/tiered-water-billing-how-splitting-fills-across-cycles-saves/",
+    "/utility-sewer-credits-and-drought-rules/winter-quarter-averaging-explained-for-pool-owners/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "nitrates-and-phosphates-in-agricultural-well-water",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/nitrates-and-phosphates-in-agricultural-well-water/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "agricultural well water nitrates phosphates algae",
+  "title": "Agricultural Well Water: Screening Nitrates & Phosphates Early",
+  "seoTitle": "Agricultural Well Water: Nitrates, Phosphates & Algae Math",
+  "metaDescription": "Rural well water with 15+ ppm nitrates and 1,000 ppb phosphates triggers rapid algae blooms. Compare 9 GPM well fills vs. $385 water trucks in our tool.",
+  "excerpt": "Shallow and agricultural-zone wells frequently pull fertilizer runoff containing 10 to 40 ppm nitrates and 500 to 2,500 ppb phosphates directly into a newly filled pool. Screening fill water before pumping 15,000 gallons prevents relentless algae blooms and runaway chemical bills.",
+  "quickAnswer": "Agricultural well water loaded with nitrates (above 10 ppm) and phosphates (above 500 ppb) acts like liquid fertilizer the moment sunlight hits your pool, causing chlorine demand to double and green algae to rebound within 48 hours of shocking. Screening a 5-gallon sample before filling lets you decide whether to treat phosphates at startup ($35–$55 per quart of lanthanum-based remover) or bypass the well entirely with two 6,500-gallon municipal water truck loads ($385 average per load).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic rural US backyard swimming pool surrounded by open farmland in the distance, showing a pool water test kit and a 3/4-inch garden hose with inline pre-filter on concrete coping, clear sunlight, zero text or logos",
+    "alt": "Rural backyard swimming pool near farmland with water test kit and garden hose pre-filter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Rural Well Water Turns Pools Green Overnight"
+    },
+    {
+      "type": "p",
+      "text": "Pool owners on rural acreage in the Midwest, California's Central Valley, Florida, and the Mid-Atlantic often assume clear, cold well water is clean for swimming. Yet shallow wells (under 150 feet) near row crops, orchards, pastures, or septic drain fields routinely draw nitrogen and phosphorus fertilizers into the aquifer."
+    },
+    {
+      "type": "p",
+      "text": "Because the EPA drinking-water Maximum Contaminant Level (MCL) for nitrate-nitrogen is 10 ppm—and phosphates are not regulated in private wells at all—well water can look crystal clear at the spigot while carrying 15 to 30 ppm nitrates and 1,000+ ppb phosphates. Once pumped into an unchlorinated pool under 85°F summer sun, algae spores from windborne dust multiply explosively."
+    },
+    {
+      "type": "h2",
+      "text": "Nitrates vs. Phosphates: What You Can Remove and What You Cannot"
+    },
+    {
+      "type": "p",
+      "text": "Understanding the chemical difference between nitrates and phosphates is critical before you spend hundreds of dollars on pool store chemicals:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Phosphates (Orthophosphates): Measured in parts per billion (ppb). Ideal pool levels sit below 100–200 ppb. Phosphates can be stripped out of pool water using lanthanum-based commercial phosphate removers, which bind phosphates into a fine precipitate caught by your pool filter.",
+        "Nitrates (NO3-): Measured in parts per million (ppm). Nitrates cannot be removed by pool chemicals, shock, or standard cartridge/sand filters—only Reverse Osmosis (RO) or dilution with low-nitrate water lowers nitrate levels.",
+        "The Chlorine Interaction: While keeping Free Chlorine consistently at 7.5% to 10% of your Cyanuric Acid (CYA) level prevents algae even in moderate nitrates, any lapse in chlorination—or a 3-day vacation—triggers an immediate bloom when nitrates exceed 15 ppm and phosphates exceed 500 ppb."
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Agricultural Well Screening Benchmarks & 15,000-Gallon Pool Action Plan",
+      "headers": [
+        "Well Water Nitrate / Phosphate Level",
+        "Algae & Chlorine Risk",
+        "Recommended Action Before/During Fill",
+        "Est. Treatment or Alternative Cost (15k Gal)"
+      ],
+      "rows": [
+        [
+          "Nitrates < 5 ppm / Phosphates < 200 ppb",
+          "Low (Normal)",
+          "Fill via well (45/25 rest cycles, ~9 GPM) + inline pre-filter",
+          "$3.75 well electricity + normal $145 startup"
+        ],
+        [
+          "Nitrates 5–15 ppm / Phosphates 300–1,000 ppb",
+          "Moderate",
+          "Fill via well + dose lanthanum phosphate remover on day 2",
+          "$3.75 electricity + $40–$65 phosphate treatment"
+        ],
+        [
+          "Nitrates 15–30 ppm / Phosphates 1,000–2,500 ppb",
+          "High (Rapid Blooms)",
+          "Consider 1–2 bulk municipal water truck loads + higher FC/CYA ratio",
+          "$385–$770 water trucks (or $90+/mo extra chlorine)"
+        ],
+        [
+          "Nitrates > 30 ppm (Above EPA MCL)",
+          "Severe",
+          "Do not fill from well; order municipal water truck delivery",
+          "~$770 for two 6,500-gal truck loads + 2k top-off"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Inline Carbon/KDF Pre-Filters Do Not Strip Nitrates or Phosphates",
+      "text": "A 3/4-inch GHT inline hose pre-filter is essential on well fills to trap sand, silt, iron, and copper, but carbon and KDF media cannot remove dissolved nitrates or orthophosphates. Always test raw spigot water before filling."
+    },
+    {
+      "type": "h2",
+      "text": "Well Fill Economics vs. Bulk Municipal Water Trucks"
+    },
+    {
+      "type": "p",
+      "text": "On paper, pumping 15,000 gallons from a private well costs only $3.75 in electricity ($0.25 per 1,000 gallons at 1.45 kWh and $0.17/kWh), whereas two 6,500-gallon municipal bulk water truck loads average $385 per load ($770 total) and unload in 45 minutes per load. However, if agricultural well water forces you to run $60/month in extra liquid chlorine and phosphate removers across a 5-month season ($300/year) plus constant filter cleanings, ordering clean municipal truck water for the initial fill often pays for itself within two summers—and spares your well pump 28 hours of 45-minute run / 25-minute rest duty."
+    },
+    {
+      "type": "h2",
+      "text": "How to Pre-Screen Agricultural Well Water in 15 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush the Well Tank for 3 Minutes",
+          "text": "Run the exterior spigot onto the driveway for 3 minutes so your sample comes directly from the aquifer rather than standing pressure-tank water."
+        },
+        {
+          "name": "Test Nitrates and Phosphates Separately",
+          "text": "Use a dedicated aquarium/pool nitrate-nitrite drop kit and a low-range phosphate test kit (or take a clean sample bottle to a local pool supply store for digital spin testing)."
+        },
+        {
+          "name": "Log Flow Rate and Rest Cycles",
+          "text": "If the well tests clean enough to fill, attach a 3/4-inch brass flow meter and set a smart hose timer to automate 45-minute run / 25-minute recovery cycles (~9.0 GPM average)."
+        },
+        {
+          "name": "Establish Chlorine Early During the Fill",
+          "text": "Once water covers the deep-end floor by 12 inches, add an initial dose of 10% liquid chlorine and stir with a pool brush so algae cannot take root during a 28-hour well fill."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Deciding between a 28-hour private well fill and a 90-minute bulk water truck delivery? Compare exact costs and fill timelines in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does high-dose chlorine shock destroy nitrates in pool water?",
+      "a": "No. Chlorine oxidizes ammonia and algae cells, but nitrates (NO3-) are already in their fully oxidized nitrogen state. Shocking kills the algae feeding on nitrates, but the nitrates themselves remain until diluted or removed via Reverse Osmosis."
+    },
+    {
+      "q": "Will a solar cover help if my well water has moderate nitrates?",
+      "a": "Yes, for two reasons: an opaque or dark solar cover blocks UV sunlight needed for algae photosynthesis and cuts evaporation by up to 78%, which dramatically reduces how much nitrate-laden well water you have to top off each week."
+    },
+    {
+      "q": "How long does lanthanum phosphate remover take to clear a 15,000-gallon pool?",
+      "a": "After dosing, water turns cloudy for 12 to 24 hours as lanthanum binds phosphates into microscopic particles. Running your filter continuously and cleaning/backwashing cartridges after 24–48 hours clears the water completely."
+    },
+    {
+      "q": "Can I blend 50% truck water and 50% well water to save money?",
+      "a": "Yes. Ordering one 6,500-gallon municipal water truck load (~$385 average) and topping off the remaining 8,500 gallons from your well cuts nitrate concentration nearly in half while trimming well pump run time by 12 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/sediment-sand-in-well-water-protecting-pool-filter/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-calibrate-a-digital-hose-flow-meter/",
+    "/garden-hose-flow-rate-and-well-water-guides/high-calcium-hard-arizona-texas-fill-water/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

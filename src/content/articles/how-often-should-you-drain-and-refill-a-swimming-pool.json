@@ -1,0 +1,169 @@
+{
+  "slug": "how-often-should-you-drain-and-refill-a-swimming-pool",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/how-often-should-you-drain-and-refill-a-swimming-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how often drain and refill swimming pool years",
+  "title": "How Often Should You Drain & Refill Your Pool? (3–7 Year CYA/TDS Math)",
+  "seoTitle": "How Often to Drain & Refill a Pool: 3-7 Year CYA & TDS Math",
+  "metaDescription": "Drain and refill your pool every 3-7 years based on CYA, calcium hardness & TDS math. Compare $140-$420 refill bills vs. chemical costs in our tool.",
+  "excerpt": "Most US inground swimming pools need a full or major partial drain and refill every 3 to 7 years—not because water expires, but because dissolved solids, calcium hardness, and cyanuric acid accumulate beyond chemical control. Knowing the exact ppm thresholds prevents premature draining and structural floating.",
+  "quickAnswer": "Plan on draining and refilling a US residential pool every 3 to 5 years in warm Sunbelt climates (high evaporation and calcium hardness) and every 5 to 7 years in northern freeze-thaw climates with heavy rain dilution. Trigger a drain when Cyanuric Acid (CYA) tops 90-100 ppm, Calcium Hardness exceeds 500-600 ppm, or Total Dissolved Solids (TDS) climbs 1,500+ ppm above your tap water baseline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic shot of a residential backyard inground pool partially drained with a submersible utility pump resting on the shallow steps and a discharge hose running across the concrete deck, Taylor drop-count water test kit on a patio table nearby, clear afternoon daylight, no text or logos",
+    "alt": "Submersible utility pump draining an inground residential swimming pool with water test kit nearby"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Pools Need Draining Every 3 to 7 Years (The Dilution Math)"
+    },
+    {
+      "type": "p",
+      "text": "When water evaporates from your pool, pure H2O leaves into the air while every dissolved mineral, stabilizer molecule, and salt stays behind. Over years of topping off with hard municipal water and dosing chlorine, three non-evaporating metrics climb steadily: Cyanuric Acid (CYA), Calcium Hardness (CH), and Total Dissolved Solids (TDS). Once those numbers cross critical thresholds, balancing pH and preventing algae costs far more than fresh fill water."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Drain & Refill Triggers, Timelines, and Typical US Refill Costs (20,000-Gal Pool)",
+      "headers": [
+        "Water Metric",
+        "Ideal Range",
+        "Drain/Dilute Trigger",
+        "Typical Time to Reach Trigger",
+        "50% vs 100% Municipal Refill Cost"
+      ],
+      "rows": [
+        [
+          "Cyanuric Acid (CYA)",
+          "30 - 50 ppm (70-80 SWG)",
+          "> 90 - 100 ppm",
+          "1 - 3 years (if using trichlor)",
+          "$95 (50%) / $190 (100%)"
+        ],
+        [
+          "Calcium Hardness (CH)",
+          "250 - 400 ppm",
+          "> 500 - 600 ppm",
+          "3 - 5 years (Sunbelt hard water)",
+          "$110 (50%) / $220 (100%)"
+        ],
+        [
+          "Total Dissolved Solids (TDS)",
+          "< 1,500 ppm over tap",
+          "> 2,500 - 3,000 ppm (non-salt)",
+          "5 - 7 years (liquid/salt pools)",
+          "$100 (50%) / $200 (100%)"
+        ],
+        [
+          "Combined Chlorine / Algae Swamp",
+          "0.0 - 0.2 ppm CC",
+          "Severe black/green neglect",
+          "As needed after winter/neglect",
+          "$190 - $240 (100% municipal)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Regional Differences: Sunbelt 3-Year Cycle vs. Northern 7-Year Cycle"
+    },
+    {
+      "type": "p",
+      "text": "Geography dictates your drain interval more than pool size. In Phoenix, Las Vegas, or Southern California, municipal tap water often enters the pool at 200 to 300 ppm Calcium Hardness, and annual evaporation exceeds 60 inches. That concentrates calcium by 200+ ppm per year, pushing a pool past 600 ppm CH within 3 to 4 years—forcing partial or full drains to protect heaters and plaster."
+    },
+    {
+      "type": "p",
+      "text": "In contrast, pools in Ohio, Pennsylvania, or New England are partially winterized (lowered 12 to 18 inches below the skimmer each fall) and diluted by 35 to 45 inches of rain and snowmelt. That natural annual exchange of 25% to 40% of pool volume allows liquid-chlorine or saltwater pools to run 5 to 7+ years before TDS or calcium requires a full reset."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hydrostatic Pressure Warning for Empty Pools",
+      "text": "Never fully drain a vinyl-liner pool (liner will shrink and pull out of the bead) or a fiberglass/concrete pool in a high water table without pulling hydrostatic relief plugs. A 50% partial drain-and-refill done twice drops CYA/CH by 75% with zero pop-up risk."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Math: Garden Hose Refill vs. Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "For a 20,000-gallon pool (26.74 CCF), a 100% municipal hose refill costs $140 to $260 in most US cities ($5.25 to $9.75 per 1,000 gallons), plus $45 to $75 in startup chemicals to re-establish alkalinity, calcium, and CYA. Using a standard 5/8-inch garden hose at 8.5 GPM takes 39.2 hours; stepping up to a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 23.0 hours."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Bulk water trucks: A 6,500-gallon tanker averages $385 ($295-$525) and unloads in 45 minutes. Filling 20,000 gallons requires 3 loads (~$1,155), making trucks best for rural wells or plaster startups.",
+        "Private well refills: 20,000 gallons uses 29.0 kWh ($4.93 at $0.17/kWh), but requires 45-minute run / 25-minute rest cycles—stretching a full fill to ~57 hours.",
+        "Drain pump speed: A Little Giant APCP-1700 submersible pump moves 1,745 GPH (~29 GPM), emptying 20,000 gallons in 11.5 hours."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Execute a Safe, Low-Cost Drain & Refill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test Source Water & Pool Water First",
+          "text": "Use a Taylor K-2006C FAS-DPD kit on both your pool and your tap spigot so you know the exact dilution math."
+        },
+        {
+          "name": "Confirm Local Discharge Rules",
+          "text": "Dechlorinate below 0.5 ppm and check whether your city requires draining to the sanitary sewer cleanout rather than the storm drain."
+        },
+        {
+          "name": "Choose Partial vs. Full Drain",
+          "text": "If groundwater is high or you own a vinyl liner, drain 50% with a submersible pump, refill, circulate, and repeat if needed."
+        },
+        {
+          "name": "Track Refill Gallons With a Flow Meter",
+          "text": "Mount a 3/4-inch brass water flow meter on the spigot to document exact gallons for municipal sewer-credit rebates."
+        },
+        {
+          "name": "Balance Immediately Upon Refill",
+          "text": "Adjust pH, total alkalinity, calcium hardness, and 30-40 ppm CYA within 24 hours of restarting the pump."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your municipal hose refill bill against 6,500-gallon water truck quotes in our Garden Hose vs. Water Truck Calculator before scheduling your next drain."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a reverse osmosis (RO) trailer instead of draining and refilling?",
+      "a": "Mobile RO filtration removes calcium, CYA, and TDS while recycling ~85% of your water, typically costing $450 to $850 for a 15,000-25,000 gallon pool. It makes sense in drought-restricted areas or where municipal water exceeds $15/1,000 gallons, though a $180 hose refill is cheaper elsewhere."
+    },
+    {
+      "q": "Does draining a pool void my plaster warranty?",
+      "a": "Leaving plaster dry in hot direct sunlight can cause crazing, cracking, or delamination. If you drain a plaster pool, work overnight or in cool weather, keep walls wet with a hose, and refill immediately."
+    },
+    {
+      "q": "How do I calculate how much water to drain to fix high CYA or calcium?",
+      "a": "The dilution percentage equals 1 minus (Target ppm / Current ppm). For example, dropping CYA from 100 ppm to 40 ppm requires draining 60% of the pool (1 - 40/100 = 0.60)."
+    },
+    {
+      "q": "Will my city waive the sewer fee when I refill my pool?",
+      "a": "Many US utilities offer a summer sewer credit or pool-fill adjustment once per year if you submit meter readings or photos from a 3/4-inch brass flow meter showing the water didn't enter the sewer."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/partial-drain-for-high-cya-cost-vs-extra-chlorine-cost/",
+    "/seasonal-pool-maintenance-costs/calcium-hardness-buildup-when-to-dilute-hard-water-pools/",
+    "/seasonal-pool-maintenance-costs/cost-to-run-a-15ft-or-18ft-round-intex-pool-all-summer/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

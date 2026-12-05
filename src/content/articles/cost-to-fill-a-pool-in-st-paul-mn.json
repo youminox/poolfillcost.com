@@ -1,0 +1,168 @@
+{
+  "slug": "cost-to-fill-a-pool-in-st-paul-mn",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-paul-mn/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in st. paul mn",
+  "title": "Cost to Fill a Pool in St. Paul, MN: Water & Sewer Rates",
+  "seoTitle": "St. Paul, MN Pool Fill Cost: 2026 Water & Sewer Rates",
+  "metaDescription": "St. Paul, MN pool fill cost is $87.00 water-only ($5.80/1k gal) or $195.00 w/ sewer for 15,000 gal. Check 15-CCF tiers & run our truck calculator.",
+  "excerpt": "Filling a 15,000-gallon pool in St. Paul, MN costs $87.00 for water alone under winter sewer averaging or $195.00 if wastewater charges apply. Learn how SPRWS CCF billing, 15-CCF conservation tiers, and hose vs. tanker costs compare.",
+  "quickAnswer": "In St. Paul, MN, filling a 15,000-gallon pool costs $87.00 for water only ($5.80 per 1,000 gallons) thanks to winter sewer averaging, versus $195.00 at the combined water-and-sewer rate ($13.00 per 1,000 gallons). A 20,000-gallon pool runs $116.00 water-only ($260.00 combined). A 5/8-inch garden hose at 8.5 GPM takes 29.4 hours for 15,000 gallons.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic St. Paul Minnesota residential yard with a classic rectangular concrete swimming pool filling from two garden hoses connected to dual outdoor spigots, brass flow meter visible near the coping, lush green lawn and brick colonial home in warm afternoon sun, no text or watermarks.",
+    "alt": "Rectangular swimming pool in St. Paul Minnesota filling from garden hoses with a brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "St. Paul Water Rates and CCF Billing Math"
+    },
+    {
+      "type": "p",
+      "text": "Saint Paul Regional Water Services (SPRWS) bills residential accounts by CCF (100 cubic feet = 748.052 gallons). At benchmark rates of $5.80 per 1,000 gallons for water ($4.34 per CCF) and $7.20 per 1,000 gallons for sewer ($5.39 per CCF), the combined rate equals $13.00 per 1,000 gallons ($9.72 per CCF)."
+    },
+    {
+      "type": "p",
+      "text": "A 15,000-gallon pool equals 20.05 CCF ($87.00 water-only), while a 20,000-gallon pool equals 26.74 CCF ($116.00 water-only). Because both volumes exceed 15 CCF (11,221 gallons), check your seasonal conservation tier schedule before running a full-drain refill in peak summer."
+    },
+    {
+      "type": "table",
+      "caption": "St. Paul, MN Pool Fill Cost by Volume (Winter Averaging vs. Combined Rate)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "CCF Volume (748 gal)",
+        "Water Only ($5.80/1k)",
+        "Combined w/ Sewer ($13.00/1k)",
+        "Winter Averaging Savings"
+      ],
+      "rows": [
+        ["10,000 gal (Above-Ground)", "13.37 CCF", "$58.00", "$130.00", "$72.00"],
+        ["15,000 gal (16'x32' Standard)", "20.05 CCF", "$87.00", "$195.00", "$108.00"],
+        ["20,000 gal (18'x36' Inground)", "26.74 CCF", "$116.00", "$260.00", "$144.00"],
+        ["25,000 gal (Large Custom)", "33.42 CCF", "$145.00", "$325.00", "$180.00"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Winter Sewer Averaging and the 15-CCF Conservation Threshold"
+    },
+    {
+      "type": "p",
+      "text": "SPRWS uses winter sewer averaging to cap residential wastewater charges based on your indoor winter usage. As a result, a spring or early-summer pool fill is billed only for water ($5.80/1,000 gal), saving $108.00 on a 15,000-gallon pool and $144.00 on a 20,000-gallon pool."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Seasonal Conservation Tiers Above 15 CCF",
+      "text": "15 CCF equals 11,221 gallons. Filling a 15,000-gallon (20.05 CCF) or 20,000-gallon (26.74 CCF) pool in a single billing period pushes usage past that threshold. Staggering a full fill across a billing-cycle cutoff keeps more gallons in the base tier."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Flow Rates vs. Bulk Water Tankers in St. Paul"
+    },
+    {
+      "type": "p",
+      "text": "A standard 5/8-inch garden hose delivering 8.5 GPM takes 29.4 hours to fill 15,000 gallons and 39.2 hours for 20,000 gallons. Switching to a 3/4-inch contractor hose at 14.5 GPM cuts fill times to 17.2 hours (15k) and 23.0 hours (20k), while dual spigots at 20.0 GPM finish 15,000 gallons in 12.5 hours."
+    },
+    {
+      "type": "p",
+      "text": "Bulk water delivery in St. Paul averages $375 per 6,500-gallon tanker load, unloading in 45 minutes. Three loads for 15,000 gallons cost roughly $1,125, and four loads for 20,000 gallons run $1,500—more than 12 times the water-only municipal hose cost."
+    },
+    {
+      "type": "table",
+      "caption": "Garden Hose vs. Bulk Water Truck Comparison (15,000 & 20,000 Gal)",
+      "headers": [
+        "Method",
+        "Flow Rate / Load",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "Est. Cost (15k Gal)"
+      ],
+      "rows": [
+        ["1/2\" or 100-ft Hose", "5.5 GPM", "45.5 hours", "60.6 hours", "$87.00"],
+        ["Standard 5/8\" Hose", "8.5 GPM", "29.4 hours", "39.2 hours", "$87.00"],
+        ["High-Flow 3/4\" Hose", "14.5 GPM", "17.2 hours", "23.0 hours", "$87.00"],
+        ["Dual Spigots Combined", "20.0 GPM", "12.5 hours", "16.7 hours", "$87.00"],
+        ["Tanker Truck (6,500 gal)", "45 min/load", "~2.3 hrs (3 loads)", "~3.0 hrs (4 loads)", "$1,125–$1,500"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Managing Evaporation and Startup Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "During St. Paul's 4.0-month swim season, pools lose roughly 1.05 inches per week to evaporation—about 335 gallons weekly on a 16'x32' (512 sq ft) pool, or 5,800 gallons per season uncovered. A solar cover reduces evaporation by 78%, cutting seasonal makeup water to roughly 1,276 gallons."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm Billing Cycle Dates",
+          "text": "Check your SPRWS bill date so large fills can be split before and after the 15-CCF threshold if needed."
+        },
+        {
+          "name": "Automate Shutoff for Overnight Fills",
+          "text": "Use a smart hose timer set below your estimated fill hours so you never overfill the skimmer."
+        },
+        {
+          "name": "Balance Water Immediately",
+          "text": "Test pH, total alkalinity, calcium hardness, and free chlorine with a FAS-DPD kit before adding startup sanitizer (~$145 base for 15k gal)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Metering, Shutoff, and Test Gear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "RESTMO Brass Water Flow Meter: 3/4\" GHT brass swivel meter with +/- 5% accuracy across 0.3–12 GPM for tracking exact CCF and gallon totals.",
+        "Orbit B-hyve XD Smart Hose Watering Timer: 3/4\" GHT Wi-Fi hub timer with 1-minute to 24-hour shutoff cycles for safe multi-hour fills.",
+        "Flume 2 Smart Home Water Monitor: Magnetic meter strap with 0.01 gal/min sensitivity to separate normal evaporation from plumbing leaks.",
+        "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit: Drop-count titration (0.2 or 0.5 ppm FC resolution, 2 oz reagents) for accurate fresh-fill balancing."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your hose fill time and cost against local tanker delivery in our Garden Hose vs. Water Truck Calculator using St. Paul's $5.80/1,000 gal water rate."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in St. Paul, MN?",
+      "a": "At $5.80 per 1,000 gallons for water, 15,000 gallons costs $87.00 under St. Paul's winter sewer averaging. If the $7.20/1,000 gal sewer rate were billed, the combined total would be $195.00."
+    },
+    {
+      "q": "Why does 15 CCF matter for St. Paul pool owners?",
+      "a": "15 CCF equals 11,221 gallons. Most inground pools (15,000 to 20,000 gallons) exceed 15 CCF, which can trigger higher seasonal conservation water tiers if filled all within one billing cycle."
+    },
+    {
+      "q": "How long does a 20,000-gallon fill take in St. Paul?",
+      "a": "With a 5/8-inch hose at 8.5 GPM, 20,000 gallons takes 39.2 hours. Using a 3/4-inch contractor hose at 14.5 GPM reduces fill time to 23.0 hours, and dual hoses at 20.0 GPM finish in 16.7 hours."
+    },
+    {
+      "q": "When does a water truck make sense in St. Paul?",
+      "a": "At $375 per 6,500-gallon load ($1,125+ for 15,000 gallons), trucks only make sense when you need rapid 2–3 hour filling for a new vinyl liner or have a private well with low recovery."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-kansas-city-mo/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-louis-mo/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-minneapolis-mn/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

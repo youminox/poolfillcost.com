@@ -1,0 +1,191 @@
+{
+  "slug": "how-long-to-run-pump-after-adding-fresh-fill-chemicals",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-long-to-run-pump-after-adding-fresh-fill-chemicals/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how long run pool pump after startup chemicals",
+  "title": "Pump Circulation Hours During the First 72 Hours of Pool Startup",
+  "seoTitle": "How Long to Run Pool Pump After Startup Chemicals: 72-Hour Guide",
+  "metaDescription": "How long to run a pool pump after startup chemicals: 24–72 hr turnover math, GPM flow rates & kWh electric cost ($0.17/kWh). Use our fill cost calculator.",
+  "excerpt": "Running your pool pump too briefly after adding fresh-fill startup chemicals leaves heavy salt brine, muriatic acid, and calcium chloride pooled on the floor—risking liner bleaching and plaster etching. Here is the exact turnover and electricity math for the first 72 hours.",
+  "quickAnswer": "Run your pool pump continuously for at least 24 hours after adding fresh-fill startup chemicals—and 48 to 72 hours if you added pool salt, dissolved heavy calcium doses, or are starting up fresh plaster. At a typical 45 GPM circulation rate, a 15,000-gallon pool achieves one full turnover in 5.5 hours, and running a variable-speed pump at medium speed for 72 hours costs roughly $1.50 to $3.00 in electricity at $0.17/kWh.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic modern variable-speed residential pool pump and cartridge filter on a concrete equipment pad with PVC plumbing and clear pool water visible in background backyard, morning sunlight, crisp shadows, zero text or logos",
+    "alt": "Variable-speed residential pool pump and cartridge filter on backyard equipment pad"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Turnover Math Governs Fresh-Fill Chemical Mixing"
+    },
+    {
+      "type": "p",
+      "text": "When you pour liquid chlorine, muriatic acid, or dissolved calcium chloride into a 15,000- or 20,000-gallon pool, those chemicals are denser than fresh water. Without active pump circulation, concentrated muriatic acid (specific gravity ~1.16) sinks straight to the deep-end main drain, where it can etch plaster or wrinkle vinyl within an hour. Similarly, undissolved pool salt or granular stabilizer needs continuous hydraulic shear to disperse evenly."
+    },
+    {
+      "type": "p",
+      "text": "Pool hydraulics measure mixing in turnovers: total pool gallons divided by your pump's flow rate in gallons per minute (GPM) times 60. However, one theoretical turnover only exchanges about 63% of the water molecules in a rectangular basin due to dead zones in corners and steps. Achieving 95%+ uniform chemical distribution requires roughly three full turnovers—usually 16 to 24 hours of uninterrupted pump runtime."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "First-72-Hour Electricity Cost: Variable-Speed vs. Single-Speed",
+      "text": "At the US average electricity rate of $0.17/kWh, running a 1.5 HP single-speed pump (1,800 watts) for 72 continuous hours consumes 129.6 kWh ($22.03). Running a variable-speed pump at 1,800–2,200 RPM (350 watts, ~35 GPM) for the same 72 hours uses only 25.2 kWh ($4.28) while delivering cleaner filtration."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Pump Runtime by Startup Chemical Type"
+    },
+    {
+      "type": "p",
+      "text": "Not every startup chemical needs the same mixing window. Liquid sodium hypochlorite disperses rapidly, whereas granular cyanuric acid (CYA) in a skimmer sock and 300+ pounds of pool salt require extended circulation before you can trust your drop-kit test results."
+    },
+    {
+      "type": "table",
+      "caption": "Minimum Pump Runtime and Re-Test Wait Times After Fresh-Fill Additions",
+      "headers": [
+        "Chemical Added",
+        "Minimum Pump Runtime",
+        "Wait Time Before Re-Testing",
+        "Wait Time Before Swimming",
+        "Key Hydraulic Rule"
+      ],
+      "rows": [
+        [
+          "Liquid Chlorine (10%–12.5%)",
+          "4–6 hours",
+          "2 hours",
+          "1–2 hours (if FC < 5 ppm)",
+          "Pour slowly in front of return jet"
+        ],
+        [
+          "Muriatic Acid / Soda Ash",
+          "4–6 hours",
+          "2–4 hours",
+          "1–2 hours (if pH 7.2–7.8)",
+          "Dilute 10:1 in bucket; brush deep end"
+        ],
+        [
+          "Calcium Chloride / Baking Soda",
+          "8–12 hours",
+          "6–8 hours",
+          "2–4 hours",
+          "Add 4–6 hours apart to prevent clouding"
+        ],
+        [
+          "Granular CYA (Skimmer Sock)",
+          "24–48 hours",
+          "48–72 hours",
+          "Immediately (once dissolved)",
+          "Squeeze sock gently; never dump in skimmer"
+        ],
+        [
+          "Pool Salt (300–500 lb Startup)",
+          "24 hours (Cell OFF)",
+          "24 hours",
+          "4–6 hours (after brushing)",
+          "Keep salt cell OFF for 24 hrs"
+        ],
+        [
+          "Metal Sequesterant",
+          "24–48 hours",
+          "24 hours",
+          "4 hours",
+          "Circulate 4 hrs before adding chlorine"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "72-Hour Startup Circulation Schedule for a 15,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "Whether you filled via a 5/8-inch garden hose (8.5 GPM, 29.4 hours), a 3/4-inch high-flow hose (14.5 GPM, 17.2 hours), or three 6,500-gallon water truck loads ($295–$525 per load), your 72-hour circulation clock starts the moment water reaches mid-skimmer and the pump primes."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Hours 0–12: Prime, Sequester, and Balance Base Water",
+          "text": "Run the pump at medium-high speed (45–55 GPM) to purge air from the filter, distribute metal sequesterant, and mix initial alkalinity and calcium chloride additions."
+        },
+        {
+          "name": "Hours 12–24: Dial pH, Hang CYA Sock, and Chlorinate",
+          "text": "Verify Total Alkalinity and pH with a Taylor K-2006C kit, adjust pH to 7.4–7.6, hang granular CYA in front of a return jet, and dose liquid chlorine to 3–5 ppm."
+        },
+        {
+          "name": "Hours 24–48: Salt Addition (If Saltwater) & Fine Filtration",
+          "text": "Keep the salt chlorine generator OFF, brush pool salt across the floor until dissolved, and continue 24-hour circulation. Watch filter pressure—if it rises 8–10 PSI from startup dust, backwash or rinse cartridges."
+        },
+        {
+          "name": "Hours 48–72: Final Verification and Normal Schedule Transition",
+          "text": "Verify salt ppm with a drop kit before turning on the salt cell, test CYA and LSI, and step down to a normal daily schedule (typically 8–12 hours/day on a variable-speed pump)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Pump Cost After the First 72 Hours"
+    },
+    {
+      "type": "p",
+      "text": "Once your fresh fill clears the initial 72-hour startup window, ongoing circulation becomes your biggest monthly utility expense. Standard single-speed pumps average 420 kWh per month ($71.40/month at $0.17/kWh), whereas variable-speed pumps tuned to low-RPM overnight and midday skimming average just 135 kWh per month ($22.95/month)—saving nearly $50 every month all season."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Never run a pump dry during fill-up: wait until water is halfway up the skimmer faceplate before switching on the breaker.",
+        "If you filled from a private well (9.0 GPM average with 45-min run / 25-min recovery rest cycles), start circulation only after the entire fill finishes.",
+        "Pairing a variable-speed pump with a solar cover (78% evaporation reduction) keeps both electric bills and chemical top-off costs near rock bottom."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why New Plaster Pools Need 7 to 14 Days of Continuous Run Time"
+    },
+    {
+      "type": "p",
+      "text": "While vinyl and fiberglass fresh fills transition to normal 8-to-12-hour daily timers after 48–72 hours, newly plastered gunite pools shed fine calcium hydroxide plaster dust for up to two weeks. Running your pump continuously at 30–40 GPM for the first 7 to 10 days keeps that dust suspended so the filter captures it instead of letting it cure into rough scale on your floor."
+    },
+    {
+      "type": "cta",
+      "text": "Compare hose vs. water truck fill times and model your pump electricity plus chemical costs in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I turn off my pool pump overnight right after adding startup chemicals?",
+      "a": "No. Shutting off the pump within the first 12 to 24 hours lets heavy chemicals like dissolved salt, calcium chloride, and muriatic acid settle into the deep end, creating corrosive pockets and inaccurate water tests."
+    },
+    {
+      "q": "How long should I run the pump before testing CYA after adding stabilizer?",
+      "a": "Even after granular cyanuric acid completely dissolves out of a skimmer sock (usually 4 to 8 hours with squeezing), wait a full 48 hours of circulation before testing CYA. Testing too early often under-reports CYA by 10 to 20 ppm."
+    },
+    {
+      "q": "Is high speed better than low speed for mixing startup chemicals?",
+      "a": "For the first 4 to 6 hours after adding heavy salt or muriatic acid, medium-high speed (45–55 GPM) helps sweep the deep end. Once mixed, dropping to low speed (25–35 GPM) saves 70%+ electricity while still turning the pool over."
+    },
+    {
+      "q": "What if my filter pressure spikes during the first 72 hours of startup?",
+      "a": "A 8–10 PSI rise over clean baseline pressure means your filter is trapping startup dust, well-water iron precipitate, or calcium cloudiness. Clean your cartridge or backwash your sand/DE filter immediately so circulation flow stays strong."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/can-you-add-salt-and-stabilizer-at-the-same-time/",
+    "/fresh-fill-water-chemistry-and-startup/brushing-new-plaster-twice-daily-dust-control-math/",
+    "/fresh-fill-water-chemistry-and-startup/testing-salt-ppm-with-drop-kit-vs-salt-cell-display/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

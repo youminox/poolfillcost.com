@@ -1,0 +1,147 @@
+{
+  "slug": "running-two-garden-hoses-at-once-to-fill-pool",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/running-two-garden-hoses-at-once-to-fill-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fill pool with two garden hoses gpm gain",
+  "title": "Filling a Pool With Two Garden Hoses: Real GPM Gain vs. Pressure Drop",
+  "seoTitle": "Two Garden Hoses for Pool Fill: Real GPM Gain & Pressure Math",
+  "metaDescription": "Does running two hoses double pool fill speed? See why dual spigots hit ~20 GPM vs. 13-15 GPM on a shared trunk and calculate your fill hours.",
+  "excerpt": "Find out how much faster two garden hoses actually fill a swimming pool—and why running a second hose rarely doubles your GPM. Learn how to test your home's pressure drop and avoid starving indoor plumbing or private wells.",
+  "quickAnswer": "Running two garden hoses from two separate outdoor spigots typically boosts combined flow from 8.5 GPM to 15–20 GPM (900 to 1,200 GPH), cutting fill time by 43% to 57% rather than a full 50%–100% double. On a 20,000-gallon pool, jumping from one 5/8-inch hose (8.5 GPM, 39.2 hours) to dual hoses (20.0 GPM) drops total fill time to 16.7 hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard swimming pool being filled simultaneously by two garden hoses draped over opposite corners of the stone coping, clear blue water rippling from two streams, bright afternoon sunshine, clean residential patio, zero text or logos",
+    "alt": "Two garden hoses filling a residential swimming pool from opposite corners of the deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Two Garden Hoses Rarely Double Your Flow Rate"
+    },
+    {
+      "type": "p",
+      "text": "If one 5/8-inch garden hose delivers 8.5 GPM, it is natural to assume two hoses will deliver 17.0 GPM, or that two 3/4-inch hoses will hit 29.0 GPM. In practice, your home's main water service line—usually a 3/4-inch or 1-inch copper, PEX, or PVC trunk entering from the street meter—has its own maximum flow capacity before dynamic pressure collapses."
+    },
+    {
+      "type": "p",
+      "text": "When you open a second outdoor spigot, total demand on that main trunk spikes, dropping dynamic pressure at both spigots by 10 to 20 PSI. Because each hose now sees lower starting pressure, a spigot that delivered 8.5 GPM alone might drop to 6.5 or 7.5 GPM when its twin is open. Combined flow on a standard 3/4-inch municipal service line usually lands between 14.0 and 20.0 GPM."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Real Dual-Hose Benchmark: 15 to 20 GPM",
+      "text": "On a 3/4-inch municipal water main, two 5/8-inch hoses on separate spigots typically combine for 14 to 16 GPM. Upgrading both lines to 3/4-inch ID hoses on a 1-inch service main pushes combined output to ~20.0 GPM (1,200 GPH)."
+    },
+    {
+      "type": "h2",
+      "text": "Single Hose vs. Two Hoses: Pool Fill Time Comparison"
+    },
+    {
+      "type": "p",
+      "text": "Even with pressure drop factored in, adding a second hose on a separate spigot is the fastest zero-truck way to finish a residential pool fill in a single day. The table below compares single-hose setups against dual-hose setups across 10,000- to 25,000-gallon pools."
+    },
+    {
+      "type": "table",
+      "caption": "Single Hose vs. Dual-Hose Pool Fill Hours (Municipal Supply)",
+      "headers": [
+        "Setup Configuration",
+        "Typical Combined GPM",
+        "Hourly Output (GPH)",
+        "10,000 Gal Pool",
+        "15,000 Gal Pool",
+        "20,000 Gal Pool",
+        "25,000 Gal Pool"
+      ],
+      "rows": [
+        ["1x 5/8\" Hose (50 ft)", "8.5 GPM", "510 GPH", "19.6 hrs", "29.4 hrs", "39.2 hrs", "49.0 hrs"],
+        ["1x 3/4\" Contractor Hose (50 ft)", "14.5 GPM", "870 GPH", "11.5 hrs", "17.2 hrs", "23.0 hrs", "28.7 hrs"],
+        ["2x 5/8\" Hoses (Shared Trunk)", "15.0 GPM", "900 GPH", "11.1 hrs", "16.7 hrs", "22.2 hrs", "27.8 hrs"],
+        ["2x Hoses (Dual 3/4\" Spigots)", "20.0 GPM", "1,200 GPH", "8.3 hrs", "12.5 hrs", "16.7 hrs", "20.8 hrs"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Test Your True Dual-Hose GPM in 60 Seconds"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Open both spigots simultaneously",
+          "text": "Connect both hoses to their respective outdoor faucets and open both valves 100%. Do not test one hose while the other is closed, or you will miss the shared-trunk pressure drop."
+        },
+        {
+          "name": "2. Bucket-test Hose A while Hose B is running into the pool",
+          "text": "Time how many seconds Hose A takes to fill a 5-gallon bucket to the 5-gallon mark while Hose B is running full blast. Divide 300 by those seconds to get Hose A's live loaded GPM."
+        },
+        {
+          "name": "3. Bucket-test Hose B while Hose A is running into the pool",
+          "text": "Repeat the 5-gallon bucket test on Hose B while Hose A stays open. Add Hose A's GPM and Hose B's GPM together—that sum is your true combined pool-fill rate."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Running Two Hoses Causes Problems"
+    },
+    {
+      "type": "p",
+      "text": "Before you run two hoses wide open for 16 hours straight, check three residential plumbing constraints that can turn a fast fill into an expensive headache:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Private wells: Most residential submersible well pumps deliver 7 to 12 GPM total. Running two hoses simply drains the pressure tank faster, forces the pump to run continuously without recovery rest, and risks overheating or drawing sediment into the pool.",
+        "Low indoor house pressure: Pulling 18 to 20 GPM outdoors on a 3/4-inch main can drop indoor shower and toilet-fill pressure to a trickle, and may trigger tankless water heaters to shut off due to low flow.",
+        "Neighbor's hose (with permission): If you are filling fresh plaster on a tight deadline, borrowing a neighbor's outdoor spigot via a second 50-ft Flexzilla 3/4-inch hose bypasses your home's main trunk entirely, giving you a true 25+ GPM combined fill—just track their gallons with a RESTMO brass flow meter so you can reimburse them accurately."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Filtering and Automating a Two-Hose Fill"
+    },
+    {
+      "type": "p",
+      "text": "If your municipal water has elevated iron, manganese, or chloramines—or if you are filling with a second hose from an older galvanized branch—attach a Pleatco PureStart inline pre-filter to each hose end so dissolved metals do not stain fresh plaster or vinyl. For overnight safety, an Orbit B-hyve XD smart timer on the primary spigot lets you schedule an automatic shutoff before the water reaches the top of the skimmer throat."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact fill hours and water utility cost at 15 to 20 GPM in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I use two 5/8-inch hoses or one 3/4-inch hose to fill my pool?",
+      "a": "One 50-foot 3/4-inch contractor hose (14.5 GPM) delivers nearly the same flow as two 5/8-inch hoses on a shared trunk (15.0 GPM) with half the clutter. If you want maximum speed, run two 3/4-inch hoses on separate spigots to reach ~20.0 GPM."
+    },
+    {
+      "q": "Can I run two garden hoses from a private well to fill my pool faster?",
+      "a": "No. A private well pump has a fixed maximum output (often 8 to 12 GPM). Splitting that flow into two hoses will not create more water—it will only prevent the pump from building cut-out pressure and can overheat the motor."
+    },
+    {
+      "q": "Does running two hoses at once double my water bill?",
+      "a": "No, unless your utility uses a peak-demand surcharge (very rare for residential meters). Municipal water is billed by total volume—typically per 1,000 gallons or per CCF (748.052 gallons). Two hoses simply reach your pool's target volume in fewer hours."
+    },
+    {
+      "q": "How do I reimburse a neighbor if I borrow their spigot as my second hose?",
+      "a": "Thread a 3/4-inch GHT brass water flow meter onto their spigot before starting. Multiply the recorded gallons by their local tiered water rate (plus sewer rate if their utility does not grant a credit) to pay them the exact dollar amount."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-a-y-splitter-vs-two-separate-house-spigots/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-a-pool-from-a-private-well-safely/",
+    "/garden-hose-flow-rate-and-well-water-guides/does-100-foot-garden-hose-reduce-pool-fill-gpm/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

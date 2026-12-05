@@ -1,0 +1,162 @@
+{
+  "slug": "does-delivered-truck-water-have-high-calcium-or-metals",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/does-delivered-truck-water-have-high-calcium-or-metals/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "bulk truck water calcium hardness metals test",
+  "title": "Testing Delivered Truck Water for Metals, Hardness & Chloramines",
+  "seoTitle": "Truck Water Metals & Calcium Test: Prevent Pool Stains on Fill",
+  "metaDescription": "Bulk water trucks can carry 250+ ppm calcium, iron, or chloramines. Learn the 5-minute Taylor FAS-DPD & metal test before shocking a fresh fill.",
+  "excerpt": "Even potable bulk water delivered in a 6,500-gallon tanker can arrive with elevated calcium hardness, trace iron from hydrant mains, or municipal chloramines. Testing a sample before adding shock prevents permanent plaster discoloration and scale buildup.",
+  "quickAnswer": "Delivered truck water frequently has 100 to 350+ ppm Calcium Hardness (especially from limestone aquifers or Southwestern utilities) and can pick up trace iron or copper from hydrant lines or tanker fittings. Always run a 5-minute drop-count baseline test with a Taylor K-2006C kit and add a phosphonic sequestrant before raising chlorine above 3 ppm.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up on a travertine pool deck showing a pool water drop-count titration test kit with clear comparator vials and dropper bottles beside a freshly filled sparkling blue swimming pool, natural morning light, shallow depth of field, zero text or brand logos.",
+    "alt": "Pool water titration test kit beside a freshly filled backyard swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Bulk Truck Water Chemistry Varies Load by Load"
+    },
+    {
+      "type": "p",
+      "text": "Two 6,500-gallon water deliveries in the same zip code can have completely different water profiles. A tanker filled from a surface-water municipal hydrant may test at 75 ppm Calcium Hardness (CH), 90 ppm Total Alkalinity (TA), and 1.5 ppm chloramines. A tanker filled from a deep-well or spring depot ten miles away can arrive at 340 ppm CH, 260 ppm TA, 0.0 ppm chlorine, and 0.4 ppm dissolved iron."
+    },
+    {
+      "type": "p",
+      "text": "Because a 15,000-gallon pool holds 125,000 pounds of water, whatever minerals arrive in those two or three truckloads stay in your pool until you drain or dilute. You cannot filter out dissolved calcium or hardness with a standard sand, cartridge, or DE pool filter."
+    },
+    {
+      "type": "h2",
+      "text": "Target Ranges vs. High-Risk Truck Water Readings"
+    },
+    {
+      "type": "table",
+      "caption": "Baseline Fresh-Fill Truck Water Benchmarks for US Pools",
+      "headers": [
+        "Water Parameter",
+        "Ideal Fresh-Fill Range",
+        "High-Risk Truck Reading",
+        "Immediate Risk & Fix"
+      ],
+      "rows": [
+        [
+          "Calcium Hardness (CH)",
+          "150–250 ppm (vinyl) / 250–350 ppm (plaster)",
+          "> 400 ppm",
+          "White scale on tile & salt cells; keep pH 7.2–7.4 & sequester"
+        ],
+        [
+          "Total Alkalinity (TA)",
+          "80–120 ppm",
+          "> 180 ppm",
+          "Rapid pH bounce & cloudy water; lower with muriatic acid"
+        ],
+        [
+          "Iron / Copper (Metals)",
+          "0.0 ppm",
+          ">= 0.2 ppm",
+          "Green/brown water or wall stains on shock; dose sequestrant first"
+        ],
+        [
+          "Combined Chlorine (CC)",
+          "0.0–0.2 ppm",
+          "0.5–3.0 ppm (chloramines)",
+          "Chlorine demand on startup; calculate breakpoint shock"
+        ],
+        [
+          "pH",
+          "7.2–7.6",
+          "> 8.0",
+          "Calcium precipitation & cloudy fill; adjust acid before chlorine"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Test a Truck Sample Before and During Unloading"
+    },
+    {
+      "type": "p",
+      "text": "Smart pool owners do not wait until 19,500 gallons are sitting in the shell to discover iron or 400 ppm hardness. Before the driver fully commits the load—or as soon as the first 500 gallons pool in the deep end—draw a clean sample in a plastic cup. Use a Taylor K-2006C FAS-DPD drop-count kit rather than paper test strips, which routinely misread high-alkalinity and chloramine-treated fills."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Free & Combined Chlorine (FC / CC)",
+          "text": "Use the FAS-DPD titration at 0.2 or 0.5 ppm resolution. If CC reads 1.0 to 3.0 ppm while FC is near zero, your hauler filled from a chloraminated municipal system."
+        },
+        {
+          "name": "Titrate Calcium Hardness and Total Alkalinity",
+          "text": "Record exact drop counts for CH and TA. If CH exceeds 350 ppm, keep pH on the lower end (7.2 to 7.4) to keep the Langelier Saturation Index (LSI) balanced."
+        },
+        {
+          "name": "Run a Bucket Chlorine-Metal Stress Test",
+          "text": "Add 5 drops of liquid chlorine to a 5-gallon bucket of truck water and wait 10 minutes. If the water tints yellow, green, or rust-brown, dissolved iron or manganese is present—dose Jack's Magic The Purple Stuff into the pool before adding any chlorine."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Shock Unsequestered Metal-Bearing Water",
+      "text": "Dumping calcium hypochlorite or liquid bleach into a pool with 0.3 ppm dissolved iron instantly turns the water murky green or brown and deposits stubborn stains on plaster, steps, and fiberglass. Always circulate a phosphonic sequestrant for 2 to 4 hours first."
+    },
+    {
+      "type": "h2",
+      "text": "Managing Chloramines and Hose Top-Offs"
+    },
+    {
+      "type": "p",
+      "text": "If your truck water comes from a city using chloramines, do not panic—chloramines are normal in US municipal water and simply consume extra chlorine during startup as ammonia is oxidized. Budget roughly $145 in baseline startup chemicals for a 15,000-gallon pool, plus an extra $20 to $35 in liquid chlorine if initial CC exceeds 2.0 ppm."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a Pleatco PureStart inline pre-filter on your garden hose whenever topping off the last 1,000 to 2,000 gallons after truck delivery to strip trace iron and sediment.",
+        "Attach a RESTMO brass water flow meter to track exact top-off gallons so your chemical dosing calculations match true pool volume.",
+        "Avoid filling above 350 ppm Calcium Hardness if you run a saltwater chlorine generator, because high calcium accelerates scale plating on titanium cell blades."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallonage before dosing sequestrant or acid with the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a water truck driver give me a water quality report before delivery?",
+      "a": "Reputable municipal-sourced haulers can name the city utility they fill from, allowing you to check the utility's annual Consumer Confidence Report (CCR) for average hardness and chloramines. Spring haulers should have state potable testing logs on file."
+    },
+    {
+      "q": "Why did my fresh truck-filled pool turn green as soon as I added chlorine?",
+      "a": "That is classic iron or copper oxidation, not algae. Dissolved metals invisible in raw water react with chlorine to form colored oxides. Lower pH to 7.2, add a metal sequestrant like Jack's Magic The Purple Stuff, and run the pump 24 hours."
+    },
+    {
+      "q": "Is 300 ppm calcium hardness in truck water bad for a vinyl liner pool?",
+      "a": "Vinyl liners do not need high calcium like plaster does, but 300 ppm is completely manageable. Keep pH between 7.2 and 7.4 and Total Alkalinity around 80 to 90 ppm so calcium does not precipitate as scale on ladders or heaters."
+    },
+    {
+      "q": "Should I use a Taylor K-2006C kit or test strips on a brand-new fill?",
+      "a": "Always use a drop-count FAS-DPD kit like the Taylor K-2006C. Fresh fills require exact calcium hardness and alkalinity numbers to prevent etching new plaster or scaling salt cells, and strips often drift by 40 to 80 ppm."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/drought-ban-workarounds-legal-bulk-water-delivery/",
+    "/water-truck-delivery-vs-garden-hose/how-many-water-trucks-to-fill-10000-gallon-pool/",
+    "/water-truck-delivery-vs-garden-hose/buying-spring-water-vs-municipal-hydrant-truck-water/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

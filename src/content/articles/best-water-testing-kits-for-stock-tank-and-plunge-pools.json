@@ -1,0 +1,79 @@
+{
+  "slug": "best-water-testing-kits-for-stock-tank-and-plunge-pools",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-water-testing-kits-for-stock-tank-and-plunge-pools/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best water test kit stock tank plunge pool",
+  "title": "Best Compact Water Test Kits for Stock Tank & Plunge Pools",
+  "seoTitle": "Stock Tank & Plunge Pool Test Kits: 300-Gallon Dosing Math",
+  "metaDescription": "Stock tank and plunge pool test kits: dose a 300-gallon tank by the teaspoon, fill it in 35 minutes at 8.5 GPM for about $1.65, then use the calculator.",
+  "excerpt": "A 100 to 500 gallon tank concentrates every dosing error, because one extra capful can swing chlorine by several ppm. You will learn how small-volume math works and which of the listed Taylor kits suit tiny water bodies.",
+  "quickAnswer": "A 300-gallon stock tank fills in about 35 minutes on a 5/8 inch hose at 8.5 GPM and costs about $1.65 in water at $5.50 per 1,000 gallons. Raising free chlorine by 3 ppm in that volume needs only about 3.4 grams of available chlorine, so use a drop-count FAS-DPD kit such as the Taylor K-2006 rather than coarse strips.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic galvanized oval stock tank used as a backyard plunge pool on a gravel patio, garden hose draping over the rim, a small compact test kit with dropper bottles on a wooden stool beside it, soft overcast light, no text, no logos, no watermarks",
+    "alt": "Galvanized stock tank plunge pool with a garden hose and a compact test kit on a wooden stool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Small Water Bodies Fail Fast" },
+    { "type": "p", "text": "A standard 2 x 2 x 8 ft oval stock tank holds about 100 gallons at a practical fill level, and a larger 8 ft round tank holds 300 to 400 gallons. A cold plunge or soaking tank in a backyard typically falls between 150 and 500 gallons. At those sizes, a single splash-out can drop the level by several gallons, and a swimmer's body load is huge relative to the water volume." },
+    { "type": "p", "text": "Small volume amplifies chemistry. One gram of calcium hypochlorite at 65 percent available chlorine in 300 gallons of water produces roughly 0.65 g of chlorine in 1,136 liters, which is about 0.57 ppm. A scoop meant for a 15,000-gallon pool would deliver 50 times that." },
+    { "type": "callout", "variant": "benchmark", "title": "Volume and fill benchmarks", "text": "A round tank 8 ft across and 2 ft deep holds pi x 4 x 4 x 2 x 7.48 = about 752 gallons at full depth, and about 563 gallons at 18 inches. The round-pool multiplier of 5.875 per ft of diameter squared per foot of depth gives 8 x 8 x 1.5 x 5.875 = 564 gallons, which matches. A 100-gallon tank costs about $0.55 to fill at $5.50 per 1,000 gallons." },
+    { "type": "h2", "text": "Fill Time and Cost for Small Tanks" },
+    { "type": "table", "caption": "Fill benchmarks for small tanks at $5.50 per 1,000 gal", "headers": ["Tank", "Gallons", "Hose", "Fill time", "Water cost"], "rows": [
+      ["2 x 2 x 8 ft oval stock tank", "100", "5/8 inch, 8.5 GPM", "11.8 min", "$0.55"],
+      ["Mid-size plunge tank", "300", "5/8 inch, 8.5 GPM", "35.3 min", "$1.65"],
+      ["8 ft round tank at 18 in", "564", "5/8 inch, 8.5 GPM", "66 min", "$3.10"],
+      ["Same tank", "564", "3/4 inch, 14.5 GPM", "39 min", "$3.10"],
+      ["Large 500 gal plunge pool", "500", "Dual spigots, 20 GPM", "25 min", "$2.75"]
+    ] },
+    { "type": "p", "text": "One CCF is 748 gallons, so even a 564-gallon tank is only 0.75 CCF. Utility minimum charges often swallow such small volumes, which is why fill cost is trivial and chemistry is the real expense." },
+    { "type": "h2", "text": "Choosing a Kit for 100 to 500 Gallons" },
+    { "type": "table", "caption": "Listed Taylor kits and their fit for small tanks", "headers": ["Kit", "Method", "Spec", "Fit"], "rows": [
+      ["Taylor K-2006", "FAS-DPD drop titration", "0.2 ppm resolution, 0.75 oz reagents", "Best fit: small reagent volume matches small water volume"],
+      ["Taylor K-2006C", "FAS-DPD drop titration", "0.2 or 0.5 ppm FC, 2 oz reagents", "Good if you also own a larger pool"],
+      ["Taylor K-2005", "DPD color comparator", "9 parameters incl. bromine", "Fits tanks sanitized with bromine"],
+      ["Taylor K-1766", "Silver nitrate titration", "Plus or minus 200 ppm, 30+ tests", "Only for saltwater tanks"]
+    ] },
+    { "type": "p", "text": "Small tanks rarely need a 2 oz reagent set. Reagent shelf life is about a year for many DPD components, so a 0.75 oz set matches how fast a hobbyist will use it. If you share a kit between a tank and a full-size pool, the K-2006C covers both." },
+    { "type": "h2", "text": "Dosing Routine for a 300-Gallon Tank" },
+    { "type": "steps", "items": [
+      { "name": "Fill and circulate", "text": "Fill to the working level and run the pump or a small filter for at least 30 minutes before testing." },
+      { "name": "Test the raw fill", "text": "Run a pH and alkalinity test on the fill water. Tap water near 120 ppm alkalinity is a common starting point." },
+      { "name": "Dose in tiny increments", "text": "Add one eighth of a scoop at a time. For a 3 ppm free chlorine target use no more than about 5.2 g of 65 percent calcium hypochlorite, which is roughly one level teaspoon." },
+      { "name": "Retest after 20 minutes", "text": "Use the drop count to confirm free chlorine before anyone enters." },
+      { "name": "Cover when idle", "text": "A lid blocks sunlight, which otherwise burns off unstabilized chlorine within a few hours." },
+      { "name": "Drain on a schedule", "text": "Dump and refill every 2 to 4 weeks. At 300 gallons that costs about $1.65 and 35 minutes, so replacement is cheaper than long chemical correction." }
+    ] },
+    { "type": "h2", "text": "Why Small Tanks Reward Replacement Over Correction" },
+    { "type": "p", "text": "In a 15,000-gallon pool, fixing a pH problem might cost $10 in acid and save $82 of water. In a 300-gallon tank the arithmetic flips: refill water is $1.65, while an hour of testing and correction is worth more than that. This is the main strategic difference between small and large water bodies." },
+    { "type": "ul", "items": [
+      "Keep the water cool and covered to slow chlorine loss and algae growth.",
+      "Rinse swimmers before they enter, since sunscreen and body oils lift chlorine demand in tiny volumes.",
+      "Use a drop kit rather than a strip when the target is a narrow range, since 0.2 ppm resolution beats a color block.",
+      "Avoid metal contact with strong chlorine in galvanized tanks, which can corrode zinc coatings over time.",
+      "Test pH weekly; stock tanks have little buffering at low alkalinity."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Electrical and metal cautions", "text": "Use only GFCI-protected outlets near water, and keep corded pumps out of reach of swimmers. Do not use strong acid or high-dose chlorine directly in bare galvanized steel without diluting." },
+    { "type": "h2", "text": "Well Water Sources for Small Tanks" },
+    { "type": "p", "text": "If a private well feeds your tank, flow averages about 9 GPM with rest cycles, which fills 300 gallons in about 33 minutes. The pumping electricity is about $0.25 per 1,000 gallons at 1.45 kWh and $0.17 per kWh, or about $0.08 for 300 gallons. Test well water for iron: even 0.3 ppm iron will stain a light-colored liner or tank coating." },
+    { "type": "cta", "text": "Check your tank's volume and fill cost in the Pool Volume & Fill Cost Calculator, or compare hose time against delivered water in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How long does it take to fill a 300-gallon plunge tank?", "a": "About 35 minutes on a 5/8 inch hose at 8.5 GPM, or about 21 minutes on a 3/4 inch hose at 14.5 GPM. The water costs roughly $1.65 at $5.50 per 1,000 gallons." },
+    { "q": "Which listed kit is best for a stock tank?", "a": "The Taylor K-2006 FAS-DPD kit, because its 0.75 oz reagents match a small water volume and its 0.2 ppm resolution handles the narrow targets that small tanks need." },
+    { "q": "Do I need a salt kit for a stock tank?", "a": "Only if you run a salt chlorine generator. To reach 3,200 ppm in 300 gallons you need only about 8 lb of salt, so the K-1766 is optional for most tank owners." },
+    { "q": "Is it cheaper to drain and refill than to correct chemistry?", "a": "Often yes. A 300-gallon refill costs about $1.65 in tap water and 35 minutes of hose time, which usually costs less than the reagent and labor needed to fix a badly drifted tank." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-combo-kits-for-testing-both-tap-water-and-pool/",
+    "/pool-water-test-kits-and-digital-testers/best-calibrated-ph-and-salt-buffer-solutions-for-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-skimmer-installed-pool-monitors-vs-drop-testing/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

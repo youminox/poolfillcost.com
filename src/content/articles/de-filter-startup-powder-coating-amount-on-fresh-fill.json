@@ -1,0 +1,184 @@
+{
+  "slug": "de-filter-startup-powder-coating-amount-on-fresh-fill",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/de-filter-startup-powder-coating-amount-on-fresh-fill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how much de powder after fresh fill clean filter",
+  "title": "Exact DE Powder Dosage When Starting Up a Clean Fresh-Filled Pool",
+  "seoTitle": "DE Filter Startup Powder Dosage on Fresh Pool Fill (Sq Ft Chart)",
+  "metaDescription": "Exact DE powder coating math for fresh pool fills (1 lb per 10 sq ft), plus 15,000-gal fill hours at 8.5 GPM and $145 startup costs in our Calculator.",
+  "excerpt": "Learn the exact diatomaceous earth (DE) powder coating weight per square foot of filter grid area after a fresh pool fill. Avoid grid blinding, backpressure spikes, and wasted water while dialing in your pump and chemistry startup.",
+  "quickAnswer": "A clean diatomaceous earth (DE) filter requires 1 pound of DE powder by weight—not volume—for every 10 square feet of filter grid area (1.0 lb per 10 sq ft), meaning a standard 48 sq ft DE filter needs 4.8 lbs (roughly 9.6 standard 1-lb-equivalent coffee-can scoops, since 1 lb of DE equals about 2 dry quarts). On a 15,000-gallon pool filled at 8.5 GPM via a standard 5/8\" garden hose (29.4 hours), coating the grids before adding startup chemicals ($145 baseline) prevents fresh-fill plaster dust and sequestered metals from clogging bare filter fabric.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view of a residential US inground swimming pool equipment pad in morning sunlight, showing a clean vertical diatomaceous earth filter tank, pressure gauge, PVC plumbing, and a plastic measuring scoop next to a pool skimmer, shot at eye level with natural shadows, zero text or logos",
+    "alt": "Residential pool equipment pad with DE filter tank, pressure gauge, and measuring scoop near skimmer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Fresh-Fill DE Filter Coating Uses Weight Instead of Volume"
+    },
+    {
+      "type": "p",
+      "text": "When you finish filling a 15,000-gallon swimming pool—whether it took 29.4 hours through a single 5/8\" garden hose at 8.5 GPM or 2.3 loads from a 6,500-gallon bulk water truck—your diatomaceous earth (DE) filter must be coated before you circulate startup chemicals. Bare polypropylene filter grids are not designed to trap fine particulates on their own; they rely on a uniform 1/16-inch cake of fossilized diatom skeletons to filter down to 2–5 microns."
+    },
+    {
+      "type": "p",
+      "text": "The biggest mistake pool owners make on a fresh-fill startup is confusing fluid ounces with dry weight. Because DE powder is ultra-light and fluffy, 1 pound by weight occupies roughly 2 dry quarts (about two standard 1-lb coffee cans or two heaping 16-oz kitchen measuring cups, though scoop sizes vary). Always weigh your initial charge on a kitchen scale or use the manufacturer's calibrated scoop, because under-coating allows plaster dust and precipitated iron to embed permanently in the grid weave, while over-coating bridges the grids together and forces an immediate backwash."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Backwash Your Fresh Fill Too Early",
+      "text": "Backwashing a DE filter consumes 150 to 300 gallons of freshly paid water in just 2–3 minutes. On a municipal tier where water plus sewer runs $8 to $14 per 1,000 gallons (or $5.98 to $10.47 per CCF at 748 gallons), unnecessary backwashes erase your fill budget and dump newly dissolved cyanuric acid (CYA) and sequestering agents straight to waste."
+    },
+    {
+      "type": "h2",
+      "text": "DE Powder Dosage Chart by Filter Grid Area (100% Clean Start vs. 80% Backwash)"
+    },
+    {
+      "type": "p",
+      "text": "On a brand-new fill where the grids have been acid-washed or hosed completely clean, you apply 100% of the rated DE charge: 1 pound per 10 square feet of effective filtration area. By contrast, after a routine mid-season backwash, roughly 20% of the old DE remains trapped in the manifold and grid pleats, so you only recharge at 80% (0.8 lbs per 10 sq ft). Mixing up those two numbers on a fresh fill leaves 20% of your grid surface exposed to sticky startup debris."
+    },
+    {
+      "type": "table",
+      "caption": "Exact DE Powder Startup Dosage by Filter Size (Clean Fresh-Fill Grids vs. Routine Backwash)",
+      "headers": [
+        "Filter Grid Area (sq ft)",
+        "Typical Pool Size (gal)",
+        "Fresh-Fill Clean Start (100% Weight)",
+        "Approx. 1-lb DE Scoops (Dry)",
+        "Routine Backwash Recharge (80% Weight)"
+      ],
+      "rows": [
+        [
+          "24 sq ft",
+          "8,000 – 12,000 gal",
+          "2.4 lbs",
+          "~5 scoops",
+          "1.9 lbs"
+        ],
+        [
+          "36 sq ft",
+          "12,000 – 16,000 gal",
+          "3.6 lbs",
+          "~7.2 scoops",
+          "2.9 lbs"
+        ],
+        [
+          "48 sq ft",
+          "15,000 – 22,000 gal",
+          "4.8 lbs",
+          "~9.6 scoops",
+          "3.8 lbs"
+        ],
+        [
+          "60 sq ft",
+          "20,000 – 30,000 gal",
+          "6.0 lbs",
+          "~12 scoops",
+          "4.8 lbs"
+        ],
+        [
+          "72 sq ft",
+          "28,000 – 40,000 gal",
+          "7.2 lbs",
+          "~14.4 scoops",
+          "5.8 lbs"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Slurry Application During Pool Startup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Full Water Level and Prime the Pump",
+          "text": "Confirm water sits halfway up the skimmer throat before turning on the pump. If you filled with a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy across 0.3–12 GPM), record your exact final gallon total for municipal sewer credit documentation."
+        },
+        {
+          "name": "Record Clean Baseline Filter Pressure",
+          "text": "Bleed all air from the top air-relief valve until a steady stream of water shoots out, then close the valve. Note the bare-grid PSI (typically 8–14 PSI on a variable-speed pump at high prime RPM)."
+        },
+        {
+          "name": "Mix DE Powder into a 5-Gallon Slurry Bucket",
+          "text": "Fill a clean 5-gallon bucket with pool water, add your weighed DE charge (for example, 4.8 lbs for a 48 sq ft filter), and stir into a smooth, milk-like slurry. Never dump dry powder directly into the skimmer, as it can clump inside the underground suction line."
+        },
+        {
+          "name": "Pour Slowly into the Nearest Skimmer",
+          "text": "With the pump running on high speed (2,800–3,200 RPM) and the main drain partially closed so suction favors the skimmer, pour the slurry slowly over 2–3 minutes. Wait 5 minutes between batches if splitting into two buckets."
+        },
+        {
+          "name": "Confirm Pressure Rise and Add Startup Chemicals",
+          "text": "Your pressure gauge should rise by 1–2 PSI once the grids are coated. Wait 15 minutes before adding Jack's Magic The Purple Stuff (phosphonic acid blend treating 10,000+ gal per quart) or dissolving Puri Tech Cyanuric Acid (7 lb bag raises 20,000 gal by ~42 ppm) in a skimmer sock."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Startup Chemistry Interacts with Freshly Coated DE Grids"
+    },
+    {
+      "type": "p",
+      "text": "Once your DE grids are coated, sequence your $145 baseline startup chemical additions carefully so you do not foul the fresh cake. First, test tap water baseline pH, Total Alkalinity (TA), and Calcium Hardness (CH) using a Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (0.2 or 0.5 ppm FC resolution with 2 oz reagents). If your municipal or well fill water carries dissolved iron or copper, add a sequestering agent like Jack's Magic The Purple Stuff before shocking."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Avoid pouring granular CYA directly into the skimmer onto bare or freshly coated DE grids unless it is enclosed in a fine nylon skimmer sock; loose granules pack between the grids and create hard, impermeable crusts.",
+        "Never add aluminum-based flocculants (alum) or polymer clarifiers while filtering through DE; both products glue diatomaceous earth particles into a rubbery film that requires a full teardown and acid soak.",
+        "If you are starting up new plaster, expect filter pressure to climb 8–10 PSI above your clean baseline within the first 24–48 hours as calcium hydroxide dust loads the DE cake."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cellulose Fiber vs. Traditional DE on a Fresh Fill"
+    },
+    {
+      "type": "p",
+      "text": "Some US municipalities restrict backwashing silica-based DE into storm drains. If you use biodegradable cellulose fiber alternatives, remember that cellulose is significantly lighter than mined diatomaceous earth: 1 pound of cellulose replaces roughly 5 to 8 pounds of DE by volume, so a 48 sq ft filter typically takes only 1.2 to 1.5 lbs of cellulose fiber. Always check the bag's square-footage table rather than applying the 1 lb per 10 sq ft mineral DE rule."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallonage, hose fill hours at 5.5 to 20 GPM, and truck vs. tap water costs in the Garden Hose vs. Water Truck Calculator before starting your filter."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons of water does it take to backwash a DE filter after a fresh fill?",
+      "a": "A typical 2-minute backwash followed by a 30-second rinse cycle discharges 150 to 300 gallons of pool water at 60–100 GPM pump flow. On a municipal water utility charging $9.00 per 1,000 gallons (or $6.73 per CCF at 748 gallons), each backwash wastes $1.35 to $2.70 in water plus proportional amounts of newly added CYA and liquid chlorine."
+    },
+    {
+      "q": "Can I use a 5/8\" garden hose to rinse DE grids before reassembling the filter?",
+      "a": "Yes. A standard 5/8\" garden hose at 45 PSI delivers about 8.5 GPM with a spray nozzle, which provides enough velocity to flush old DE and scale from the pleats without tearing the polypropylene fabric. Never use a high-pressure washer, which can slice the seams and allow DE powder to blow straight back into your fresh-filled pool."
+    },
+    {
+      "q": "Why did DE powder blow back into my pool right after startup?",
+      "a": "Immediate DE blow-back after a fresh-fill coating usually means a torn grid, a cracked plastic manifold at the top of the assembly, a missing standpipe O-ring, or an open/worn multiport valve spider gasket. Shut off the pump immediately, inspect the manifold and O-ring, and vacuum the settled DE to waste rather than recirculating it."
+    },
+    {
+      "q": "Should I run a variable-speed pump at low RPM when coating a DE filter?",
+      "a": "No. Low RPMs (1,200–1,600 RPM) lack the hydraulic velocity needed to lift DE slurry evenly to the top of 24-inch or 36-inch vertical grids. Always run the pump at 2,800–3,200 RPM for at least 15 minutes while adding the slurry, then drop to a lower energy-saving RPM (~135 kWh/month vs. ~420 kWh/month for single-speed pumps) once the pressure gauge stabilizes."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/winter-refill-startup-when-pool-water-is-below-55f/",
+    "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-store-startup-liquid-chlorine-and-muriatic-acid/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "jacks-magic-pink-stuff-review-for-pool-upkeep",
+  "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+  "path": "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-pink-stuff-review-for-pool-upkeep/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "jack's magic the pink stuff metal & scale control review",
+  "title": "Jack's Magic The Pink Stuff Metal & Scale Control (1 qt) Review for New Plaster and Chlorine Startups",
+  "seoTitle": "Jack's Magic Pink Stuff Review: Startup Stain Control Math",
+  "metaDescription": "Jack's Magic Pink Stuff review: 1 qt treats 10,000+ gal. Dose, fill-hour, and plaster-startup math for a 15,000-gallon pool. Run your costs now.",
+  "excerpt": "New plaster and white steps are most vulnerable to metal stains in the first weeks after a fill. This review applies the Pink Stuff's 1 quart per 10,000+ gallons spec to real startup volumes, hose hours, and water costs.",
+  "quickAnswer": "Pink Stuff is an organophosphonate sequestrant in a 1 quart bottle that treats 10,000+ gallons, aimed at standard chlorine-pool startups and new plaster. A 15,000-gallon pool needs about 1.5 quarts for the initial dose, and the water itself costs about $75 at $5.00 per 1,000 gallons and takes about 29.4 hours on a 5/8-inch hose at 8.5 GPM. Add it as the fill begins and before any chlorine or shock.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic view looking down into a freshly plastered white-finish swimming pool being filled, a garden hose draping over the coping, a plain unlabeled pink liquid bottle and a water sample vial placed on the deck, clear morning light, no people, no text, no logos, no watermarks",
+    "alt": "Newly plastered pool being filled with a garden hose and a pink liquid bottle with a water sample vial on the deck"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Where the Pink Stuff Fits" },
+    { "type": "p", "text": "Jack's Magic The Pink Stuff is an organophosphonate metal and scale control sold as a 1 quart bottle with a stated treatment of 10,000+ gallons. It is positioned for standard chlorine-pool startups, where the main risks are iron and copper that arrive in the fill water or from new equipment, and where freshly finished plaster and white steps will show a stain at the first oxidation event." },
+    { "type": "p", "text": "The related Purple Stuff is a phosphonic acid blend aimed at saltwater and well or high-TDS fresh fills. If your pool is chlorine-sanitized on municipal water, the Pink Stuff is the better match for the job; if you are on a salt cell or a well, read the Purple review. Both follow the same rule: sequester first, chlorinate second." },
+    { "type": "h2", "text": "Why the First 28 Days Are Different" },
+    { "type": "p", "text": "New plaster cures by releasing calcium hydroxide into the water, which pushes pH upward and makes any free metals more likely to precipitate. Even a municipal source can pick up copper from new pipes or a heat exchanger, and a pool with 0.2 ppm copper can stain a white plaster surface. Prevention costs a fraction of an acid wash." },
+    { "type": "table", "caption": "Initial dose from the stated 1 quart per 10,000+ gallons for common startup volumes (confirm on the label)", "headers": ["Pool", "Volume (gal)", "Quarts for initial dose", "Fill time at 8.5 GPM"], "rows": [
+      ["18 ft round, 4 ft", "7,615", "0.8", "14.9 hours"],
+      ["24 ft round, 4 ft", "13,536", "1.4", "26.5 hours"],
+      ["Startup benchmark", "15,000", "1.5", "29.4 hours"],
+      ["16x32 ft, 4.5 ft avg", "17,233", "1.7", "33.8 hours"],
+      ["18x36 ft, 5 ft avg", "24,237", "2.4", "47.5 hours"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "A 15,000-gallon startup in numbers", "text": "Water at $5.00 per 1,000 gallons is $75, the site's startup chemicals base for this size is $145, and one quart plus half a quart of sequestrant is the stain insurance that comes with it. Truck delivery would be 2.3 loads, so three at $385 average is $1,155." },
+    { "type": "h2", "text": "Fill Source Comparison" },
+    { "type": "table", "caption": "15,000-gallon fill by source", "headers": ["Source", "Flow", "Fill time", "Cost"], "rows": [
+      ["Standard 5/8-inch hose", "8.5 GPM", "29.4 hours", "$75.00 at $5.00 per 1,000 gal"],
+      ["Light 1/2-inch hose or 100 ft run", "5.5 GPM", "45.5 hours", "$75.00"],
+      ["High-flow 3/4-inch hose", "14.5 GPM", "17.2 hours", "$75.00"],
+      ["Two hoses on two spigots", "20 GPM", "12.5 hours", "$75.00"],
+      ["Private well, rest cycles", "9 GPM avg", "27.8 hours", "$3.75 electricity"],
+      ["Water truck", "6,500 gal per load", "3 loads", "$885 to $1,575 (low to high end)"]
+    ] },
+    { "type": "h2", "text": "Dosing Workflow" },
+    { "type": "steps", "items": [
+      { "name": "Sample the hose water", "text": "Fill a clean vial from the outdoor spigot and test iron and copper. Note the level so you have a baseline." },
+      { "name": "Dose at the first gallons", "text": "Add roughly half of the calculated sequestrant as the pool starts to fill, pouring it near the hose stream to disperse." },
+      { "name": "Circulate once the skimmer is covered", "text": "Run the pump for several hours and add the second half so late-arriving metals are also bound." },
+      { "name": "Balance, then chlorinate", "text": "Set pH and alkalinity according to your plaster startup guide. Start chlorine and verify free chlorine with a Taylor FAS-DPD test." },
+      { "name": "Brush and retest weekly", "text": "Brush new plaster daily for the first weeks, retest metals weekly, and re-dose if copper or iron rises." }
+    ] },
+    { "type": "h2", "text": "What the Pink Stuff Does Not Do" },
+    { "type": "ul", "items": [
+      "It does not remove existing stains; it only prevents new ones. Stain removal needs an ascorbic acid or dedicated stain treatment.",
+      "It does not replace calcium or pH control. Scale still forms if calcium hardness and pH run high.",
+      "It is not permanent, since organophosphonates break down under heavy chlorine. Plan periodic maintenance doses.",
+      "It does not fix an iron-rich well on its own; heavy iron needs filtration at the hose or well."
+    ] },
+    { "type": "p", "text": "Phosphonates can also contribute to measured phosphate over time as they degrade. If you run a phosphate-sensitive program in algae-prone climates, track the phosphate level and compare the maintenance dose you actually need with a phosphate-free alternative such as the Natural Chemistry formula covered in our other review." },
+    { "type": "callout", "variant": "tip", "title": "Cover the new fill", "text": "After the pool is balanced, a solar blanket reduces evaporation by about 78%. On a 15,000-gallon pool with roughly 450 sq ft of surface that saves about 1,650 gallons per month, which keeps your balanced chemistry from being diluted by constant top-offs." },
+    { "type": "h2", "text": "Cost Context for Owners Budgeting a Season" },
+    { "type": "p", "text": "Using the site seasonal benchmarks, DIY chemicals average $68 per month, a salt cell amortizes to $48 per month, and a weekly pro service runs $215 per month. A sequestrant is a one-time startup add-on in this budget and does not change the monthly average much, but skipping it can turn a $145 startup into a staining repair. Use the estimator to place it in your own season." },
+    { "type": "cta", "text": "Open the Pool Volume & Fill Cost Calculator to confirm your pool gallons before measuring any chemical dose." }
+  ],
+  "faqs": [
+    { "q": "How much Pink Stuff does a 15,000-gallon pool need?", "a": "At 1 quart per 10,000+ gallons, the initial dose is about 1.5 quarts. Follow the bottle label for exact amounts and plan a maintenance dose after metals are retested." },
+    { "q": "Should I add it before or after chlorine?", "a": "Before. Add it as the fill starts, circulate, balance pH and alkalinity, then chlorinate. A 15,000-gallon fill takes about 29.4 hours on a 5/8-inch hose at 8.5 GPM, so splitting the dose across the fill is practical." },
+    { "q": "Does it work on existing stains?", "a": "No. It is a preventive sequestering agent. Existing iron or copper stains need a stain remover such as an ascorbic acid treatment, followed by sequestrant dosing to keep metals from replating." },
+    { "q": "How does it compare with the Purple Stuff?", "a": "The Pink Stuff is an organophosphonate aimed at standard chlorine startups, while the Purple Stuff is a phosphonic acid blend aimed at saltwater and well or high-TDS fresh fills. Both list a 1 quart bottle that treats 10,000+ gallons, so choose based on your water source and sanitizer." }
+  ],
+  "amazonProductIds": ["jacks-magic-pink-stuff", "sun2solar-12mil-rect-16x32", "sun2solar-12mil-round-24ft", "sun2solar-16mil-heavy-cover"],
+  "related": [
+    "/solar-covers-startup-chemicals-and-maintenance-gear/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/natural-chemistry-metal-free-review-for-pool-upkeep/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/puri-tech-stabilizer-cya-7lb-review-for-pool-upkeep/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-stuff-review-for-pool-upkeep/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

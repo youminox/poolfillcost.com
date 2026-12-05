@@ -1,0 +1,162 @@
+{
+  "slug": "testing-tap-water-ph-ta-calcium-before-filling-pool",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/testing-tap-water-ph-ta-calcium-before-filling-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "test fill hose tap water before filling pool",
+  "title": "Why You Should Test Your Garden Hose Tap Water Before Filling",
+  "seoTitle": "Test Garden Hose Tap Water Before Filling a Pool (pH, TA, CH)",
+  "metaDescription": "Test fill hose tap water before filling 15,000 gal (29.4 hrs at 8.5 GPM) to catch metals, high TA, or soft calcium early + Pool Volume & Fill Cost Calculator.",
+  "excerpt": "Waiting 29 hours for a garden hose to fill a 15,000-gallon pool before testing water chemistry costs you time and invites iron stains or cloudy calcium scale. Testing a 5-gallon bucket of hose water before you start lets you pre-buy exact chemicals and intercept metals before they touch your pool walls.",
+  "quickAnswer": "Flush your outdoor spigot for 2 minutes and test a sample with a FAS-DPD drop kit before filling. Catching extreme pH (under 7.0 or over 8.2), high Total Alkalinity (160+ ppm), soft Calcium Hardness (under 100 ppm), or dissolved iron/copper lets you stage exact chemical doses—and metal sequesterants—while your 15,000-gallon pool (20.05 CCF) fills over 17 to 29 hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic morning shot on a backyard patio table beside a residential swimming pool: a clear glass water sample filled from a garden hose next to a Taylor FAS-DPD drop-count test kit, comparator block, and a brass water flow meter connected to a coiled hose, natural sunlight, zero text or brand logos",
+    "alt": "Clear garden hose water sample beside a drop-count pool test kit and brass flow meter on a patio table"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 5-Minute Pre-Fill Hose Test That Saves Hundreds in Startup Mistakes"
+    },
+    {
+      "type": "p",
+      "text": "Every municipal water district and private well delivers a completely different chemical profile. Across the United States, municipal tap water ranges from ultra-soft 35 ppm Calcium Hardness in the Pacific Northwest and New England to 320+ ppm Calcium Hardness and 200+ ppm Total Alkalinity in Phoenix, Las Vegas, or San Antonio. Private wells add another wildcard: dissolved ferrous iron, manganese, or low-pH acidic water that can turn a freshly chlorinated pool emerald green or rust brown overnight."
+    },
+    {
+      "type": "p",
+      "text": "Testing your hose water before turning on the fill line takes five minutes and gives you a 17-to-29-hour head start (on a 15,000-gallon pool at 14.5 GPM or 8.5 GPM) to pick up the exact pounds of baking soda, calcium chloride, muriatic acid, or metal sequesterant you need—without overbuying from your $145 base startup budget."
+    },
+    {
+      "type": "h2",
+      "text": "What to Test in Your Source Water (and How to Interpret It)"
+    },
+    {
+      "type": "table",
+      "caption": "Pre-Fill Tap Water Test Parameters and Immediate Action Triggers",
+      "headers": [
+        "Test Parameter",
+        "Typical US Municipal Range",
+        "Private Well Risk",
+        "Action Before / During Fill"
+      ],
+      "rows": [
+        [
+          "pH",
+          "7.0 – 8.4 (often high to protect city pipes)",
+          "5.8 – 7.2 (acidic well water)",
+          "Have muriatic acid ready if >7.8; soda ash or aeration if <7.0."
+        ],
+        [
+          "Total Alkalinity (TA)",
+          "40 – 220 ppm",
+          "20 – 300+ ppm",
+          "Buy baking soda if <70 ppm; plan acid/aeration cycles if >130 ppm."
+        ],
+        [
+          "Calcium Hardness (CH)",
+          "30 – 350 ppm",
+          "10 – 400+ ppm",
+          "Pre-buy calcium chloride if <150 ppm (critical for plaster/heaters)."
+        ],
+        [
+          "Free & Combined Chlorine",
+          "0.5 – 2.5 ppm (or chloramines)",
+          "0.0 ppm",
+          "Note CC for chloramines; plan Day-1 liquid chlorine dose."
+        ],
+        [
+          "Iron / Copper (Metals)",
+          "0.0 – 0.3 ppm (older mains)",
+          "0.3 – 3.0+ ppm",
+          "Add Jack's Magic Purple Stuff BEFORE any chlorine touches the pool."
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check Water Softener Bypass Before Connecting Your Fill Hose",
+      "text": "Never fill a swimming pool through a whole-house ion-exchange water softener. Softeners strip calcium down to 0 ppm and dump extra sodium into the water, forcing you to buy 25+ lbs of calcium chloride to protect plaster and heater gaskets while straining your resin tank."
+    },
+    {
+      "type": "h2",
+      "text": "How to Run an Accurate Hose Water Baseline Test"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush the Spigot and Hose for 2 Minutes",
+          "text": "Stagnant water sitting inside a copper pipe or rubber garden hose picks up trace copper and elevated temperatures. Run the hose onto the lawn for 2 full minutes before collecting a clean sample."
+        },
+        {
+          "name": "Attach Your 3/4-Inch GHT Brass Flow Meter",
+          "text": "Thread a brass flow meter (+/- 5% accuracy, 0.3–12 GPM) onto the spigot so you capture exact cumulative gallons for both chemical dosing and municipal sewer-credit documentation."
+        },
+        {
+          "name": "Run pH, TA, CH, and Chlorine Tests with a FAS-DPD Kit",
+          "text": "Use a drop-count kit like the Taylor K-2006C rather than paper strips. Record your baseline pH, Total Alkalinity, Calcium Hardness, Free Chlorine, and Combined Chlorine."
+        },
+        {
+          "name": "Run the 24-Hour Bleach Bucket Test for Well Water",
+          "text": "If you are filling from a private well (averaging 9.0 GPM with 45-min run / 25-min rest cycles at $0.25 per 1,000 gallons), fill a white 5-gallon bucket with well water and add 1/2 teaspoon of liquid bleach. If it turns tea-brown or green within an hour, you have dissolved iron or copper and MUST use a pre-fill hose filter plus metal sequesterant."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Special Considerations for Bulk Water Truck Deliveries"
+    },
+    {
+      "type": "p",
+      "text": "If you order 6,500-gallon water trucks ($295 low-end to $525 high-end, $385 average per load, 45 minutes per unload) instead of waiting on a garden hose, ask the hauler which municipal hydrant or water authority they draw from. Grab a sample from the truck's discharge hose during the first 5 minutes of unloading so you can run the exact same pH, TA, and Calcium Hardness baseline while the remaining 6,000+ gallons pour in."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "City water utilities frequently raise tap pH to 8.0–8.4 with orthophosphates or lime to prevent lead and copper pipe corrosion—expect to need muriatic acid on Day 1.",
+        "Always check whether your water utility offers a once-per-year pool-fill sewer credit; meter readings from your fill hose flow meter or truck delivery receipts are standard proof.",
+        "Keep a 5/8-inch vs. 3/4-inch hose flow comparison in mind: upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts a 15,000-gallon fill from 29.4 hours down to 17.2 hours."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallons, municipal CCF or 1,000-gallon water cost, and hose fill duration in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I test my tap water before or after the pool is full?",
+      "a": "Do both. Testing a flushed hose sample before filling lets you stage metal sequesterants, calcium chloride, or muriatic acid in advance. Testing again once the pool is full and circulated for 4 hours confirms the blended chemistry—especially if you topped off a partial drain or mixed trucked water with hose water."
+    },
+    {
+      "q": "Why does my tap water have 200 ppm Total Alkalinity right out of the spigot?",
+      "a": "Groundwater aquifers in limestone-rich regions (Texas, Florida, the Midwest, and the Desert Southwest) naturally carry high bicarbonate levels. Knowing this before filling tells you to stock muriatic acid and plan aeration cycles rather than wasting money on alkalinity increaser."
+    },
+    {
+      "q": "Can I use a carbon RV hose filter to remove metals and chloramines while filling?",
+      "a": "An inline carbon/KDF garden hose filter reduces trace chlorine, sediment, and some dissolved metals, though it restricts flow slightly (dropping a 5/8-inch hose from ~8.5 GPM toward 5.5–6.5 GPM). For heavy well iron, combine a hose pre-filter with a bottle of phosphonic-acid metal sequesterant in the pool."
+    },
+    {
+      "q": "How do I convert my city water bill's CCF rate into pool fill cost?",
+      "a": "One CCF (hundred cubic feet) equals 748.052 US gallons. Divide your pool's exact gallon volume (Length x Width x Avg Depth x 7.48052 for rectangular pools) by 748.052 to get CCFs—for example, 15,000 gallons equals 20.05 CCF—and multiply by your city's tiered water and sewer rates."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/adjusting-total-alkalinity-first-on-fresh-filled-pool/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-lower-high-ta-and-ph-in-hard-municipal-fills/",
+    "/fresh-fill-water-chemistry-and-startup/adding-chlorine-to-fresh-fill-tap-water-first-day/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

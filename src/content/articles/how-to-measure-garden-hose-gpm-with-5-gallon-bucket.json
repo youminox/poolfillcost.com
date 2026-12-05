@@ -1,0 +1,172 @@
+{
+  "slug": "how-to-measure-garden-hose-gpm-with-5-gallon-bucket",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/how-to-measure-garden-hose-gpm-with-5-gallon-bucket/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how to measure garden hose gpm bucket test",
+  "title": "How to Measure Your Exact Garden Hose GPM in 30 Seconds (5-Gallon Bucket Test)",
+  "seoTitle": "5-Gallon Bucket Test: Measure Garden Hose GPM in 30 Seconds",
+  "metaDescription": "Measure your garden hose GPM in 30 seconds with a 5-gallon bucket. Convert seconds to fill hours for 15k-25k gal pools and run the calculator.",
+  "excerpt": "Learn how to time a standard 5-gallon bucket to calculate your exact garden hose gallons per minute (GPM) before starting a multi-day pool fill. Use that live flow rate to predict fill hours, catch spigot bottlenecks, and decide whether a second hose or water truck makes sense.",
+  "quickAnswer": "Time how many seconds it takes your fully open garden hose to fill a 5-gallon bucket to the 5-gallon mark, then divide 300 by that number of seconds (GPM = 300 / seconds). For example, a 35-second fill equals 8.57 GPM (514 gallons per hour), which fills a 15,000-gallon pool in 29.2 hours; a 21-second fill equals 14.29 GPM (857 gallons per hour), cutting that same fill to 17.5 hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a homeowner's hands holding a dark green 5/8-inch garden hose spraying clear water into a clean white 5-gallon plastic utility bucket on a sunlit concrete patio beside an inground residential swimming pool, natural morning sunlight, crisp water droplets, shallow depth of field, zero text or logos",
+    "alt": "Garden hose filling a 5-gallon bucket beside a residential swimming pool for a GPM flow test"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Guessing Your Hose GPM Throws Off Every Pool Fill Plan"
+    },
+    {
+      "type": "p",
+      "text": "Most US pool owners assume a garden hose delivers 10 to 12 gallons per minute (GPM), but real residential spigot output ranges anywhere from 4.5 GPM on a restricted 1/2-inch hose or throttled pressure-reducing valve (PRV) up to 15.0 GPM on an unrestricted 3/4-inch line at 60 PSI. Guessing 10 GPM when your spigot actually outputs 6.0 GPM turns an expected 25-hour fill for a 15,000-gallon pool into a 41.7-hour marathon—nearly two full days."
+    },
+    {
+      "type": "p",
+      "text": "Knowing your exact GPM before you drop the hose into the deep end also protects your pool finish and your water bill. Plaster and pebble finishes should be filled continuously without stopping at mid-wall to avoid hydration ring lines, and municipal sewer-credit applications often require documented fill volumes or metered flow logs. A 30-second bucket test gives you the true hydraulic baseline at your specific spigot, with your specific hose, under your home's actual static and dynamic water pressure."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: The 5-Gallon Bucket Flow Rate Test"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Verify the 5-gallon calibration line",
+          "text": "Standard 5-gallon hardware-store buckets often hold 5.2 to 5.4 gallons when filled to the very brim. Measure 5 gallons using a 1-gallon jug or mark 1.5 inches below the rim (the internal ridge on most commercial pails) so your timing ends at exactly 5.0 US gallons."
+        },
+        {
+          "name": "2. Eliminate household water draw",
+          "text": "Shut off dishwashers, washing machines, irrigation zones, and indoor showers for two minutes. On municipal 3/4-inch service lines or private well pressure tanks, a single running toilet or sprinkler zone can rob 2.5 to 4.0 GPM from your outdoor hose bibb."
+        },
+        {
+          "name": "3. Open the spigot completely and purge air",
+          "text": "Attach the exact hose—and any inline pre-filter such as a Pleatco PureStart carbon/KDF cartridge—that you plan to use for the pool fill. Turn the hose bibb counterclockwise until it stops, let water run for 10 seconds to clear air pockets and stabilize dynamic pressure, and hold the hose end just above the bucket."
+        },
+        {
+          "name": "4. Time the fill from zero to 5 gallons",
+          "text": "Start your phone stopwatch the instant the water stream enters the bucket and hit lap/stop the moment the water surface reaches your 5.0-gallon mark. Repeat the test twice and average the seconds if your home is on a private well cycling between 40 and 60 PSI."
+        },
+        {
+          "name": "5. Divide 300 by your recorded seconds",
+          "text": "Because there are 60 seconds in a minute and 5 gallons in the test volume, 60 x 5 = 300. Divide 300 by your fill time in seconds to get exact GPM, then multiply GPM by 60 to get gallons per hour (GPH)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 300-Second Formula & Inline Filter Check",
+      "text": "Formula: GPM = 300 / Seconds to Fill 5 Gallons. Always run the bucket test WITH your inline sediment/metal pre-filter or brass flow meter attached—a fresh Pleatco PureStart pre-filter typically trims 0.5 to 1.0 GPM, which adds 2 to 4 hours on a 20,000-gallon fill."
+    },
+    {
+      "type": "h2",
+      "text": "Bucket Test Conversion Table: Seconds to GPM and Pool Fill Hours"
+    },
+    {
+      "type": "p",
+      "text": "Once you have your stopwatch time, use the reference table below to translate seconds into GPM, gallons per hour (GPH), and total continuous fill hours for common US residential pool volumes (10,000, 15,000, 20,000, and 25,000 gallons)."
+    },
+    {
+      "type": "table",
+      "caption": "5-Gallon Bucket Fill Time to GPM and Total Pool Fill Hours",
+      "headers": [
+        "5-Gal Fill Time",
+        "Flow Rate (GPM)",
+        "Hourly Output (GPH)",
+        "10,000 Gal Pool",
+        "15,000 Gal Pool",
+        "20,000 Gal Pool",
+        "25,000 Gal Pool"
+      ],
+      "rows": [
+        ["60 seconds", "5.00 GPM", "300 GPH", "33.3 hrs", "50.0 hrs", "66.7 hrs", "83.3 hrs"],
+        ["50 seconds", "6.00 GPM", "360 GPH", "27.8 hrs", "41.7 hrs", "55.6 hrs", "69.4 hrs"],
+        ["40 seconds", "7.50 GPM", "450 GPH", "22.2 hrs", "33.3 hrs", "44.4 hrs", "55.6 hrs"],
+        ["35 seconds", "8.57 GPM", "514 GPH", "19.4 hrs", "29.2 hrs", "38.9 hrs", "48.6 hrs"],
+        ["30 seconds", "10.00 GPM", "600 GPH", "16.7 hrs", "25.0 hrs", "33.3 hrs", "41.7 hrs"],
+        ["25 seconds", "12.00 GPM", "720 GPH", "13.9 hrs", "20.8 hrs", "27.8 hrs", "34.7 hrs"],
+        ["21 seconds", "14.29 GPM", "857 GPH", "11.7 hrs", "17.5 hrs", "23.3 hrs", "29.2 hrs"],
+        ["15 seconds", "20.00 GPM", "1,200 GPH", "8.3 hrs", "12.5 hrs", "16.7 hrs", "20.8 hrs"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Your Bucket Test Score Tells You About Your Plumbing"
+    },
+    {
+      "type": "p",
+      "text": "If your 5-gallon bucket takes 45 seconds or longer (6.67 GPM or less) on a municipal connection, you likely have a hydraulic bottleneck before the water even leaves the nozzle. The most common culprits are a 1/2-inch garden hose, a 100-foot run of coiled 5/8-inch hose, a clogged vacuum-breaker screen on the frost-free sillcock, or a home PRV set below 45 PSI."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "5.0 to 6.5 GPM (46 to 60 sec): Typical of a 1/2-inch hose, a 100-foot 5/8-inch hose at low city pressure, or a multi-turn gate valve that is partially corroded.",
+        "8.0 to 9.5 GPM (32 to 38 sec): Normal baseline for a 50-foot 5/8-inch hose at 45–55 PSI on a standard 3/4-inch GHT outdoor spigot.",
+        "13.5 to 15.0 GPM (20 to 22 sec): High-flow performance achieved with a 3/4-inch ID contractor hose (like a 50-ft Flexzilla 3/4-inch hose) fed by a full-port ball valve.",
+        "18.0 to 22.0 GPM (14 to 17 sec combined): Achievable only by running two separate hoses from two independent outdoor spigots fed by separate branches off the main."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bucket Test vs. Inline Brass Water Flow Meter for Sewer Credits"
+    },
+    {
+      "type": "p",
+      "text": "While the 5-gallon bucket test is ideal for estimating fill duration, it is only a snapshot. Municipal water pressure fluctuates by 5 to 15 PSI between 6:00 AM peak irrigation hours and 2:00 AM overnight, which shifts your actual GPM over a 24-hour fill. If your water utility offers a pool-fill sewer credit (often saving $4.00 to $9.00 per 1,000 gallons or CCF of wastewater charges), a stopwatch estimate will not satisfy utility billing."
+    },
+    {
+      "type": "p",
+      "text": "Threading a RESTMO Brass Water Flow Meter onto your spigot gives you live GPM, single-session gallons, and cumulative total gallons on an LCD screen within +/- 5% accuracy across a 0.3 to 12 GPM range. Pairing that meter with an Orbit B-hyve XD smart hose timer also lets you program an exact shutoff duration based on your bucket-tested GPH so you never overflow the skimmer overnight."
+    },
+    {
+      "type": "h2",
+      "text": "When Slow Bucket Results Point Toward a Water Truck"
+    },
+    {
+      "type": "p",
+      "text": "If your bucket test clocks 50 seconds (6.0 GPM) and you are filling a 20,000-gallon pool, you are looking at 55.6 continuous hours—or 3 to 4 days if you shut the hose off overnight or rest a private well. By comparison, a bulk water delivery truck carries roughly 6,500 gallons per load and unloads in about 45 minutes for $295 to $525 per load ($385 average). Even ordering one or two 6,500-gallon truckloads to cover the deep end, then finishing the shallow end with your hose, can protect fresh plaster and eliminate multi-day pump stress."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your measured GPM and pool dimensions into the Pool Volume & Fill Cost Calculator or compare hose fill hours against local bulk delivery in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a 1-gallon milk jug instead of a 5-gallon bucket for the GPM test?",
+      "a": "A 1-gallon jug introduces too much reaction-time error. At 12 GPM, a 1-gallon jug fills in just 5 seconds, so a 0.5-second delay on your stopwatch creates a 10% error (1.2 GPM off). A 5-gallon bucket stretches the test to 20–45 seconds, keeping human timing error under 2%."
+    },
+    {
+      "q": "Why did my garden hose GPM drop mid-fill compared to my morning bucket test?",
+      "a": "Residential water pressure changes throughout the day. Neighborhood lawn irrigation between 5:00 AM and 8:00 AM or evening appliance use can drop municipal static pressure by 10 PSI, reducing hose output by 1.0 to 2.0 GPM. On a private well, the pump cycles between cut-in (40 PSI) and cut-out (60 PSI), so average flow is lower than peak tank pressure."
+    },
+    {
+      "q": "Does a spray nozzle or brass shutoff valve reduce GPM during a bucket test?",
+      "a": "Yes. Even on the 'full' setting, most pistol-grip spray nozzles restrict internal orifices to 3/8 inch or smaller, cutting flow by 30% to 45%. Always remove spray nozzles and test with an open 3/4-inch GHT hose end—or only with the exact inline pre-filter and flow meter you will leave attached during the fill."
+    },
+    {
+      "q": "How many gallons is 1 CCF on my water bill compared to my bucket test?",
+      "a": "One CCF (one hundred cubic feet) equals 748.052 US gallons (commonly rounded to 748 gallons). If your bucket test shows 8.5 GPM (510 GPH), your hose delivers 1 CCF roughly every 88 minutes of continuous flow."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/5-8-vs-3-4-garden-hose-pool-fill-time-difference/",
+    "/garden-hose-flow-rate-and-well-water-guides/does-100-foot-garden-hose-reduce-pool-fill-gpm/",
+    "/garden-hose-flow-rate-and-well-water-guides/step-by-step-first-fill-checklist-for-new-homeowners/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "slug": "calculating-sewer-credit-dollars-before-you-call-utility",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/calculating-sewer-credit-dollars-before-you-call-utility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "calculate pool fill sewer credit savings amount",
+  "title": "How to Calculate Your Exact Sewer Credit Savings Before Calling",
+  "seoTitle": "Calculate Pool Fill Sewer Credit Savings Before Calling Your Utility",
+  "metaDescription": "Calculate your exact pool fill sewer credit savings in USD before calling your utility. Covers CCF = 748 gal math, 15,000-gal fills, and meter proof.",
+  "excerpt": "Most US municipal water utilities charge a volumetric wastewater fee for every gallon entering your home meter, even when pool water evaporates instead of entering the sanitary sewer. By converting your pool volume into CCF (748.052 gallons) or 1,000-gallon billing units beforehand, you can verify whether a sewer credit saves $45 or $240 before spending 30 minutes on hold.",
+  "quickAnswer": "To calculate your pool fill sewer credit savings, divide your metered fill gallons by 748.052 (for CCF billing) or 1,000 (for kgal billing), then multiply by your utility's volumetric sewer rate. For a 15,000-gallon fill (20.05 CCF) at an $8.50 per 1,000-gallon or $6.36 per CCF wastewater rate, a full sewer credit removes $127.50 from your bill—though many cities cap credits at 80% or deduct a $15–$35 administrative fee.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up outdoor photograph of a residential backyard swimming pool edge in bright afternoon sunlight, a solid brass digital water flow meter attached between a brass hose bibb and a heavy-duty garden hose running into clear blue pool water, natural shadows on concrete coping, crisp depth of field, zero text or logos.",
+    "alt": "Brass digital water flow meter connected to a backyard hose filling a residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Utilities Charge Sewer Fees on Pool Fills by Default"
+    },
+    {
+      "type": "p",
+      "text": "Residential water meters measure total inflow at the curb, not outflow at the sanitary lateral. Because municipalities rarely install separate residential wastewater meters, billing software assumes every gallon passing through your domestic meter eventually goes down a sink, shower, or toilet. When you run a standard 5/8-inch garden hose at 8.5 GPM for 29.4 hours to fill a 15,000-gallon pool, the billing system sees 15,000 gallons of presumed sewage."
+    },
+    {
+      "type": "p",
+      "text": "Most US utilities allow a one-time annual pool-fill sewer adjustment if you prove the water stayed in your yard. However, utility customer service reps rarely compute the exact net credit over the phone until the next billing cycle closes. Running the math yourself before calling ensures you know whether the credit exceeds any processing fee, whether your city uses winter-quarter averaging (which might already shield you), and how much documentation you need to submit."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Formula: Gallons to CCF or 1,000-Gallon Billing Units"
+    },
+    {
+      "type": "p",
+      "text": "Check the back of your most recent water bill for the volumetric unit. US utilities split roughly evenly between 1,000-gallon increments (kgal) and hundred cubic feet (CCF, where 1 CCF = 748.052 US gallons). If your pool is rectangular, multiply length × width × average depth × 7.48052 to get exact gallons. Round pools use diameter² × average depth × 5.87519, while oval pools use length × width × average depth × 6.08."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure exact metered fill volume",
+          "text": "Record your curb meter dial before opening the spigot and immediately after shutting off the hose, or use an inline 3/4-inch GHT brass flow meter (+/- 5% accuracy) to log total gallons."
+        },
+        {
+          "name": "Convert gallons to utility billing units",
+          "text": "Divide fill gallons by 1,000 if billed per kgal, or divide by 748.052 if billed per CCF. A 15,000-gallon fill equals 15.00 kgal or 20.05 CCF."
+        },
+        {
+          "name": "Multiply by your marginal sewer rate",
+          "text": "Locate the volumetric wastewater charge (not the fixed monthly base service fee) and multiply by your fill units. Do not include stormwater or trash fees, which are flat charges."
+        },
+        {
+          "name": "Subtract baseline consumption and admin fees",
+          "text": "Some utilities only credit usage above your 3-month average household consumption, or deduct a $15 to $35 adjustment processing fee from the gross credit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sewer Credit Savings by Pool Size and Municipal Rate"
+    },
+    {
+      "type": "p",
+      "text": "Wastewater rates vary dramatically across US metros, from under $4.00 per 1,000 gallons in low-cost aquifers to over $14.00 per 1,000 gallons in cities upgrading EPA-mandated treatment plants. The table below models gross sewer credit savings across four common residential pool volumes and three US wastewater rate tiers."
+    },
+    {
+      "type": "table",
+      "caption": "Estimated Gross Sewer Credit Value by Pool Volume and Wastewater Rate",
+      "headers": [
+        "Pool Fill Volume",
+        "CCF Equivalent (748.052 gal)",
+        "Low Sewer Rate ($4.50/kgal)",
+        "Mid Sewer Rate ($8.50/kgal)",
+        "High Sewer Rate ($13.50/kgal)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Above-Ground)",
+          "13.37 CCF",
+          "$45.00",
+          "$85.00",
+          "$135.00"
+        ],
+        [
+          "15,000 gal (16x32 In-Ground)",
+          "20.05 CCF",
+          "$67.50",
+          "$127.50",
+          "$202.50"
+        ],
+        [
+          "20,000 gal (18x36 In-Ground)",
+          "26.74 CCF",
+          "$90.00",
+          "$170.00",
+          "$270.00"
+        ],
+        [
+          "28,000 gal (20x40 In-Ground)",
+          "37.43 CCF",
+          "$126.00",
+          "$238.00",
+          "$378.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Winter-Quarter Averaging Before Filing",
+      "text": "Roughly one-third of US cities (including many in Texas, Arizona, and Colorado) already cap your summer sewer bill at your December–February winter water average. If your utility uses winter-quarter averaging, you are not being billed sewer fees on summer pool fills—and calling for a credit will yield $0."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Deductions That Shrink Your Net Credit"
+    },
+    {
+      "type": "p",
+      "text": "Even when your city offers a formal pool-fill sewer credit, the fine print often trims 15% to 35% off the theoretical maximum. Knowing these deductions upfront prevents surprise shortfalls on your adjusted statement:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Minimum volume thresholds: Many utilities refuse adjustments under 5,000 gallons (6.68 CCF), meaning routine weekly top-offs for evaporation do not qualify unless you have a permanent deduct meter.",
+        "Administrative processing fees: Utilities frequently charge a $15 to $35 clerical fee per adjustment, which wipes out half the benefit on a small 7,500-gallon above-ground fill at low sewer rates.",
+        "Partial-credit formulas: Some municipalities only credit 80% of the calculated pool volume, or require you to subtract your prior 12-month daily household average from the fill window.",
+        "Freshwater tier jumps remain intact: A sewer credit only removes the wastewater portion of your bill. If a 20,000-gallon fill pushes your freshwater consumption into Tier 3 or Tier 4, you still pay the higher per-gallon supply rate."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Proof Utilities Accept Without Pushback"
+    },
+    {
+      "type": "p",
+      "text": "Utility billing clerks reject verbal estimates like 'my pool is about 18 by 36.' To get immediate approval, pair timestamped curb-meter photos with an inline mechanical or digital flow meter. A solid brass 3/4-inch GHT flow meter like the RESTMO Brass Water Flow Meter logs cumulative gallons within +/- 5% across 0.3 to 12 GPM—ideal for a standard 5/8-inch hose running at 8.5 GPM. If you are draining 30% to 50% of the pool first to lower high cyanuric acid (CYA) before refilling, a 1/3 HP submersible pump rated at 1,745 GPH (~29 GPM) paired with a 1.5-inch reinforced PVC backwash hose empties 7,500 gallons in roughly 4.3 hours, keeping your drain-and-refill dates cleanly inside a single billing window."
+    },
+    {
+      "type": "p",
+      "text": "For unattended overnight fills, an app-controlled 3/4-inch GHT smart hose timer prevents costly deck overflows that waste water and complicate meter-read audits. Taking a clear photo of the flow meter totalizer next to your pool water level gives billing supervisors irrefutable proof that the volume bypassed the sanitary sewer."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to verify your exact fill gallons, hose duration, and potential sewer credit? Run your pool dimensions and local water/sewer rates through our Pool Volume & Fill Cost Calculator before calling your utility."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a pool fill sewer credit also remove high-tier freshwater charges?",
+      "a": "No. A sewer credit only refunds or removes the volumetric wastewater charge per CCF (748.052 gallons) or 1,000 gallons. You still owe the freshwater supply rate, including any inclining-block tier jump triggered by filling a 15,000- or 20,000-gallon pool in a single billing cycle."
+    },
+    {
+      "q": "How long does it take to fill a 15,000-gallon pool if I want to log it in one meter window?",
+      "a": "At 8.5 GPM through a standard 5/8-inch garden hose at 45 PSI, a 15,000-gallon fill takes 29.4 hours. Upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts the fill to 17.2 hours, while dual spigots at 20.0 GPM finish in 12.5 hours—making same-weekend meter verification easy."
+    },
+    {
+      "q": "Can I claim a sewer credit if I use a 6,500-gallon bulk water truck instead of my hose?",
+      "a": "No, because bulk water delivery trucks ($295 to $525 per 6,500-gallon load, averaging $385) never pass through your residential municipal water meter. You pay zero municipal water or sewer fees on trucked water."
+    },
+    {
+      "q": "What if my utility bills in CCF instead of 1,000-gallon units?",
+      "a": "Divide your pool's exact gallon volume by 748.052 to convert to CCF (hundred cubic feet). For example, a 18,000-gallon pool equals 24.06 CCF. Multiply 24.06 by your bill's per-CCF wastewater rate to find your gross sewer credit before any admin fee."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/documenting-vinyl-liner-leak-for-emergency-water-leak-credit/",
+    "/utility-sewer-credits-and-drought-rules/seasonal-deduct-meter-installation-cost-and-permit-steps/",
+    "/utility-sewer-credits-and-drought-rules/hydrostatic-pop-up-risk-high-water-table-drain-rules/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

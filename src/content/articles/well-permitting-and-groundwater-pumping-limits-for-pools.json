@@ -1,0 +1,157 @@
+{
+  "slug": "well-permitting-and-groundwater-pumping-limits-for-pools",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "groundwater drought rules private well pool fill",
+  "title": "Private Well Groundwater Advisories During Severe Summer Droughts",
+  "seoTitle": "Private Well Groundwater Drought Rules for Filling a Pool",
+  "metaDescription": "Understand groundwater drought rules for private well pool fills: pumping limits, 45-min run / 25-min rest cycles, $0.25/1,000 gal power cost, and trucks.",
+  "excerpt": "Homeowners on private wells often assume they are exempt from city drought rules, yet state water boards and county groundwater districts increasingly enforce pumping limits during severe summer droughts. Running a 15,000-gallon pool fill continuously off a low-yield residential well risks burning out your submersible pump and violating regional aquifer advisories.",
+  "quickAnswer": "Pumping 15,000 gallons from a private well costs only ~$3.75 in electricity (1.45 kWh per 1,000 gallons at $0.17/kWh, or $0.25/kgal), but requires 45-minute run / 25-minute recovery rest cycles to protect the well bore—stretching a 15,000-gallon fill to 27.8+ hours at 9.0 GPM average. During Stage 2–3 groundwater droughts, many counties restrict or ban high-volume pool fills from domestic wells, making 6,500-gallon bulk water trucks ($385 average) the safer legal option.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Rural American backyard with an in-ground swimming pool in late afternoon light, a steel wellhead casing with pressure gauge visible near a treeline in the background, and a heavy-duty garden hose with a smart timer feeding clear water into the pool, realistic photography, no text or logos.",
+    "alt": "Rural backyard swimming pool with garden hose and residential wellhead visible near treeline"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Are Private Wells Exempt from Municipal Drought Bans?"
+    },
+    {
+      "type": "p",
+      "text": "City water ordinances only govern customers connected to the municipal distribution main—which leads many rural and semi-rural pool owners to assume they can pump 20,000 gallons freely during a Stage 3 drought. In reality, groundwater is regulated at the state, basin, or county Groundwater Conservation District (GCD) level, especially in California, Texas, Arizona, Florida, and the Midwest."
+    },
+    {
+      "type": "p",
+      "text": "While most domestic wells fall under 'exempt' household-use permits (typically capped at 1,500 to 5,000 gallons per day depending on the state), severe drought declarations allow water management districts to prohibit non-essential outdoor uses—including initial pool fills and full drain-and-refills—regardless of whether your water comes from a city meter or a private borehole."
+    },
+    {
+      "type": "h2",
+      "text": "Well Pump Hydraulics, Rest Cycles, and Electricity Math"
+    },
+    {
+      "type": "p",
+      "text": "Even when groundwater rules permit a pool fill, your well's recovery rate (gallons per minute entering the borehole from the aquifer) dictates how fast you can pump. A typical residential submersible well pump draws roughly 1.45 kWh per 1,000 gallons lifted—equal to just $0.25 per 1,000 gallons at the US average $0.17/kWh electricity rate. However, pumping a 5 GPM well at 12 GPM continuously will draw the water column down to the pump intake, causing cavitation, overheating, and a $1,800+ well-pump replacement."
+    },
+    {
+      "type": "table",
+      "caption": "Private Well Pool Fill Time, Rest Cycles & Electricity Cost (at 9.0 GPM Net Avg)",
+      "headers": [
+        "Pool Fill Volume",
+        "Active Pump + Rest Cycle Time",
+        "Electricity Used (1.45 kWh/kgal)",
+        "Power Cost ($0.17/kWh)",
+        "Water Truck Alternative (6,500-gal loads)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Above-Ground)",
+          "18.5 hours",
+          "14.5 kWh",
+          "$2.47",
+          "1.5 loads (~$578 avg)"
+        ],
+        [
+          "15,000 gal (16x32 In-Ground)",
+          "27.8 hours",
+          "21.8 kWh",
+          "$3.70",
+          "2.3 loads (~$886 avg)"
+        ],
+        [
+          "20,000 gal (18x36 In-Ground)",
+          "37.0 hours",
+          "29.0 kWh",
+          "$4.93",
+          "3.1 loads (~$1,194 avg)"
+        ],
+        [
+          "28,000 gal (20x40 In-Ground)",
+          "51.9 hours",
+          "40.6 kWh",
+          "$6.90",
+          "4.3 loads (~$1,656 avg)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Follow the 45-Minute Run / 25-Minute Recovery Rest Cycle",
+      "text": "Never run a residential well pump nonstop for 24+ hours to fill a swimming pool. Program a 45-minute run followed by a 25-minute recovery rest cycle so the aquifer static water level can rebound and keep the motor submerged for cooling."
+    },
+    {
+      "type": "h2",
+      "text": "Automating Safe Duty Cycles and Tracking Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Manually turning a spigot on and off every 45 minutes for two days is impractical. Using an app-controlled 3/4-inch GHT smart hose timer lets you automate 45-minute fill intervals with 25-minute rest windows, protecting both your well motor and your pool deck from overflows. Pair the timer with a 3/4-inch GHT brass water flow meter (+/- 5% accuracy across 0.3 to 12 GPM) so you know exactly how many gallons you have drawn per day—critical if your county water district caps daily domestic pumping."
+    },
+    {
+      "type": "h2",
+      "text": "Water Quality & Groundwater Chemistry Risks"
+    },
+    {
+      "type": "p",
+      "text": "Beyond pumping limits, well water during a summer drought often carries higher concentrations of dissolved iron, manganese, and calcium hardness as the water table drops. When chlorine hits dissolved iron or copper, pool water turns emerald green or rusty brown within minutes. Before dumping 15,000 gallons of raw well water into your pool, consider these safeguards:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pre-filter at the hose: Attach a garden-hose sediment and carbon pre-filter to trap rust particles before they reach the pool shell.",
+        "Test metals before shocking: Never add a heavy chlorine shock until you test for iron and copper; use a metal sequestrant first if metals are present.",
+        "Keep a solar cover on: A solar cover cuts summer evaporation by 78%, reducing weekly well top-offs from 1,000+ gallons down to ~220 gallons.",
+        "Use a 1/3 HP utility drain pump (1,745 GPH / ~29 GPM) with a 1.5-inch lay-flat discharge hose if you must lower water levels for CYA dilution—and spread the refill across 3 to 4 days."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Ordering a Bulk Water Truck Beats Well Pumping"
+    },
+    {
+      "type": "p",
+      "text": "If your well produces under 4 GPM, your local groundwater district has issued a Stage 2+ drought advisory, or your well water has severe iron staining, hauling water is the smartest move. A 6,500-gallon bulk water truck costs $295 to $525 per load ($385 average), unloads in 45 minutes, and delivers balanced municipal-grade potable water with zero stress on your well pump or aquifer."
+    },
+    {
+      "type": "cta",
+      "text": "Unsure whether your private well can handle a full refill or if hauling a 6,500-gallon water truck is safer? Compare fill hours and total cost in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost in electricity to fill a 15,000-gallon pool from a private well?",
+      "a": "At an average draw of 1.45 kWh per 1,000 gallons and $0.17/kWh, pumping 15,000 gallons uses roughly 21.75 kWh and costs about $3.70 in electricity ($0.25 per 1,000 gallons)."
+    },
+    {
+      "q": "Can I run my well pump continuously until my 20,000-gallon pool is full?",
+      "a": "No. Continuous pumping risks drawing the well down to the pump intake, overheating the motor, and collapsing silty aquifer walls. Stick to a 45-minute run / 25-minute recovery rest cycle, averaging roughly 9.0 GPM net."
+    },
+    {
+      "q": "Do county drought rules apply to private residential wells?",
+      "a": "Yes, in many states. While domestic wells are often exempt from day-to-day metering, Groundwater Conservation Districts and state water boards can restrict high-volume non-essential fills during severe drought declarations."
+    },
+    {
+      "q": "Why does well water turn my pool green or brown when I add chlorine?",
+      "a": "Well water frequently contains dissolved iron or manganese, especially when summer aquifers drop. Chlorine oxidizes those metals instantly. Always test source water, use a hose pre-filter, and add a metal sequestrant before chlorinating."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+    "/utility-sewer-credits-and-drought-rules/negotiating-a-one-time-courtesy-tier-waiver-after-repair/",
+    "/utility-sewer-credits-and-drought-rules/apartment-and-hoa-shared-pool-commercial-water-tier-rates/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

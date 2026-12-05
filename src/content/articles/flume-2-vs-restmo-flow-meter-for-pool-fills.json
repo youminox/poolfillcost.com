@@ -1,0 +1,174 @@
+{
+  "slug": "flume-2-vs-restmo-flow-meter-for-pool-fills",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/flume-2-vs-restmo-flow-meter-for-pool-fills/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "flume 2 vs hose flow meter pool fill tracking",
+  "title": "Flume 2 Meter Strap vs. RESTMO Hose-End Flow Meter for Pool Fill Tracking",
+  "seoTitle": "Flume 2 vs. RESTMO Flow Meter: Pool Fill Tracking Showdown",
+  "metaDescription": "Flume 2 vs. RESTMO 3/4\" GHT flow meter: compare 0.01 GPM whole-home meter straps against +/-5% hose-end LCDs for 15,000-gal fills and sewer credits.",
+  "excerpt": "Decide between a whole-home Flume 2 meter strap and a dedicated 3/4-inch GHT RESTMO hose-end flow meter for tracking pool fills, evaporation top-offs, and utility sewer credits. See how accuracy, GPM limits, and billing documentation compare.",
+  "quickAnswer": "A RESTMO 3/4\" GHT hose-end flow meter (+/- 5% accuracy across 0.3–12 GPM) isolates the exact gallons leaving your outdoor spigot for sewer-credit proof and chemical dosing, while the Flume 2 straps onto your municipal meter with 0.01 gal/min sensitivity to track total property flow and catch 24/7 leaks. For a 15,000-gallon fill at 8.5 GPM (29.4 hours), RESTMO gives you a clean single-session gallon readout on the spigot, whereas Flume 2 logs the entire property's 20.05 CCF spike alongside indoor usage.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a solid brass digital water flow meter attached to an exterior US residential brick wall hose bibb with a heavy-duty garden hose running toward a sunlit backyard swimming pool, crisp natural daylight, shallow depth of field, 50mm lens, zero text or watermarks",
+    "alt": "Brass digital water flow meter threaded onto a residential outdoor spigot feeding a pool fill hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Whole-Home Meter Strap vs. Spigot-Mounted Hose Meter"
+    },
+    {
+      "type": "p",
+      "text": "When US pool owners start tracking fill water, they quickly discover two different measurement goals: knowing exactly how many gallons went into the pool shell, and knowing whether the pool or household plumbing is leaking overnight. Flume 2 and RESTMO hose-end meters solve those problems from opposite sides of the property."
+    },
+    {
+      "type": "p",
+      "text": "Flume 2 wraps around your municipal water meter at the street or basement and reads magnetic pulses with 0.01 gal/min sensitivity. RESTMO's brass and O-Flow digital meters thread directly onto any standard 3/4-inch GHT (Garden Hose Thread) outdoor spigot, counting only the water passing through that specific hose."
+    },
+    {
+      "type": "table",
+      "caption": "Flume 2 vs. RESTMO Hose-End Meters for Pool Fill Tracking",
+      "headers": [
+        "Comparison Metric",
+        "Flume 2 Smart Monitor",
+        "RESTMO Brass / Wi-Fi Meter",
+        "RESTMO O-Flow Flip Screen"
+      ],
+      "rows": [
+        [
+          "Mounting Point",
+          "Municipal water meter (magnetic strap)",
+          "3/4\" GHT outdoor spigot",
+          "3/4\" GHT outdoor spigot"
+        ],
+        [
+          "Flow Range & Accuracy",
+          "0.01 gal/min resolution",
+          "+/- 5% (0.3 to 12 GPM)",
+          "+/- 5% (0.5 to 10.5 GPM)"
+        ],
+        [
+          "Power & Connectivity",
+          "Battery + Wi-Fi bridge",
+          "CR2032 (or 2.4GHz Wi-Fi hub)",
+          "Coin cell LCD (180-deg flip)"
+        ],
+        [
+          "Isolates Pool Hose Only?",
+          "No (includes indoor fixtures)",
+          "Yes (100% dedicated to hose)",
+          "Yes (100% dedicated to hose)"
+        ],
+        [
+          "Detects Underground Autofill Leak?",
+          "Yes (24/7 whole-property flow)",
+          "No (only measures hose bibb)",
+          "No (only measures hose bibb)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Flow Rate Ceilings: Single 5/8\" Hose vs. Dual-Spigot Fills"
+    },
+    {
+      "type": "p",
+      "text": "Your hose diameter and household static water pressure determine whether a hose-end meter operates inside its calibrated sweet spot. At 45 PSI, a standard 5/8-inch garden hose delivers roughly 8.5 GPM, which sits comfortably inside the RESTMO Brass meter's 0.3–12 GPM window and the RESTMO O-Flow's 0.5–10.5 GPM window. Filling a 12,000-gallon pool at 8.5 GPM takes 23.5 hours."
+    },
+    {
+      "type": "p",
+      "text": "However, if you upgrade to a 3/4-inch high-flow contractor hose averaging 14.5 GPM—or combine two spigots into a Y-manifold for 20.0 GPM—a standard 12 GPM hose meter will experience higher friction loss and potential turbine overspin. In contrast, Flume 2 imposes zero mechanical restriction on the pipe because it sits outside the utility meter, tracking 14.5 GPM or 20.0 GPM fills effortlessly."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Sewer Credit Documentation: Why Utilities Prefer Dedicated Hose Readings",
+      "text": "Many US water utilities offer a one-time annual sewer-charge adjustment when you fill a pool, because fill water evaporates rather than entering the sanitary sewer. Submitting a photo of a resettable RESTMO Brass meter showing 15,000 gallons (20.05 CCF) alongside your fill date provides clean, indisputable proof without indoor shower or laundry overlap."
+    },
+    {
+      "type": "h2",
+      "text": "Monitoring Unattended Multi-Hour Fills Without Overflowing"
+    },
+    {
+      "type": "p",
+      "text": "Leaving a hose running for 18 to 30 hours creates real overflow risk if you lose track of time. A standard non-connected LCD meter like the RESTMO Brass or RESTMO O-Flow requires you to walk outside to read cumulative gallons. By comparison, both the Flume 2 and the RESTMO Wi-Fi Smart Water Flow Meter stream live GPM and total gallons to your smartphone."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Set a gallon target alert: If you need 3,500 gallons to raise a 16x32-foot pool by 11 inches, set an app notification at 3,200 gallons so you can check the skimmer throat before it floods the coping.",
+        "Verify private well rest cycles: On a private well averaging 9.0 GPM with a 45-minute run / 25-minute recovery rest cycle, app flow logs confirm your pump is cycling cleanly without running dry.",
+        "Check startup chemical math: Knowing exact fill gallons prevents overdosing cyanuric acid, calcium hardness, or pool salt (roughly 145 lb of salt per 5,000 gallons to reach 3,200 ppm)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Calibrating Your Hose Fill Against Your Utility Meter"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Record Baseline Meter and Spigot Readings",
+          "text": "Before turning on the water, reset your RESTMO Single-Mode counter to 0.0 gallons and note your Flume 2 daily total or utility pit meter dial."
+        },
+        {
+          "name": "Measure Actual Hose GPM",
+          "text": "Let the hose run for 60 seconds and check the live GPM readout. A 5/8-inch hose at 8.5 GPM delivers 510 gallons per hour; a long 100-foot 1/2-inch hose at 5.5 GPM delivers only 330 gallons per hour."
+        },
+        {
+          "name": "Log Final Fill Volume for Sewer Credits and Water Chemistry",
+          "text": "Shut the spigot when the waterline reaches mid-skimmer, photograph the RESTMO Total/Single LCD, and enter that exact gallon figure into your Taylor FAS-DPD chemical dosing calculation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which Meter Should You Buy First?"
+    },
+    {
+      "type": "p",
+      "text": "If you only top off evaporation weekly and want an inexpensive, thread-on gallon counter for sewer credits or startup chemical dosing, start with the RESTMO Brass Water Flow Meter or the RESTMO Wi-Fi Smart Water Flow Meter for app alerts. If you suspect a hidden underground autofill leak, want 24/7 whole-home protection, or fill above 12 GPM with a 3/4-inch contractor hose, Flume 2 is the stronger long-term investment."
+    },
+    {
+      "type": "cta",
+      "text": "Compare whether a 20-hour garden hose fill or a 6,500-gallon bulk water truck makes more financial sense for your city rates in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a RESTMO hose meter on a tight wall spigot close to brick siding?",
+      "a": "Yes, but check clearance first. The standard RESTMO Brass meter has a fixed-orientation LCD, whereas the RESTMO O-Flow Digital Water Meter features a 180-degree invertible flip screen and compact body designed specifically for low-clearance wall spigots."
+    },
+    {
+      "q": "How accurate is a +/- 5% hose meter on a 20,000-gallon pool fill?",
+      "a": "At +/- 5% tolerance, a 20,000-gallon fill will read between 19,000 and 21,000 gallons—more than accurate enough for municipal sewer-credit applications and pool chemical balancing, where target ranges allow a 10% margin."
+    },
+    {
+      "q": "Will Flume 2 tell me if my pool is leaking or just evaporating?",
+      "a": "Flume 2 does not separate pool evaporation from an autofill leak automatically, because both look like outdoor flow when the autofill opens. However, shutting off your autofill valve for 24 hours lets you see whether overnight 2:00 AM–4:00 AM flow drops to 0.00 GPM."
+    },
+    {
+      "q": "When does a bulk water truck beat a garden hose tracked with a flow meter?",
+      "a": "A 6,500-gallon water truck averages $385 per load ($295–$525) and unloads in about 45 minutes. If your municipal tiered water + sewer rate exceeds $12–$15 per 1,000 gallons without a sewer credit, or if you are on a low-yield private well, a water truck can save both time and pump wear."
+    }
+  ],
+  "amazonProductIds": [
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/gpi-tm075-vs-fill-rite-digital-turbine-meter/",
+    "/water-flow-meters-and-smart-monitors/gpi-tm075-vs-restmo-brass-flow-meter/",
+    "/water-flow-meters-and-smart-monitors/flume-2-vs-phyn-plus-smart-water-monitor/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

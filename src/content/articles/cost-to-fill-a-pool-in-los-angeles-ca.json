@@ -1,0 +1,187 @@
+{
+  "slug": "cost-to-fill-a-pool-in-los-angeles-ca",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-los-angeles-ca/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in los angeles ca",
+  "title": "Cost to Fill a Pool in Los Angeles, CA: LADWP CCF Rates & Credits",
+  "seoTitle": "Los Angeles, CA Pool Fill Cost: LADWP CCF Rates & Variance Math",
+  "metaDescription": "Los Angeles, CA pool fills run $171.00 after LADWP sewer credit or $294.00 full rate for 15,000 gal (20.05 CCF). Compare 8.5 GPM hose vs truck in calculator.",
+  "excerpt": "Filling a 15,000-gallon pool (20.05 CCF) in Los Angeles costs $171.00 under LADWP's winter-capped sewer rules or one-time pool variance, compared with $294.00 at full combined rates. Break down CCF billing, Tier 3/4 conservation traps, hose fill hours, and tanker delivery quotes.",
+  "quickAnswer": "A 15,000-gallon (20.05 CCF) pool fill in Los Angeles, CA costs $171.00 after LADWP sewer credits ($11.40 water per 1,000 gal) or $294.00 at combined rates ($19.60 per 1,000 gal). A 20,000-gallon (26.74 CCF) pool runs $228.00 with sewer relief ($392.00 combined), takes 23.0 hours at 14.5 GPM, and costs $1,980 via four 6,500-gallon water trucks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic golden-hour view of a Los Angeles hillside backyard rectangular plaster pool with palm silhouettes, smooth concrete coping, and a heavy-duty 3/4-inch contractor fill hose submerged on the second step under shimmering afternoon water reflections, crisp architectural lens, zero text or logos.",
+    "alt": "Los Angeles backyard swimming pool filling with a contractor hose at golden hour"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "LADWP CCF Rates, Sewer Caps & Pool Fill Variances"
+    },
+    {
+      "type": "p",
+      "text": "The Los Angeles Department of Water and Power (LADWP) bills residential customers in **CCF** (hundred cubic feet), where **1 CCF = 748.052 gallons**. Converting LADWP's volumetric blocks to per-thousand-gallon benchmarks gives **$11.40 per 1,000 gallons** (`$8.53/CCF`) for potable water and **$8.20 per 1,000 gallons** (`$6.13/CCF`) for sewer, totaling **$19.60 per 1,000 gallons** (`$14.66/CCF`) combined."
+    },
+    {
+      "type": "p",
+      "text": "Fortunately, LA homeowners rarely absorb full volumetric sewer charges on a pool fill if they time and document it properly (`sewerPoolCreditAvailable: true`). LADWP sewer charges are capped by your **winter dry-weather return**, and a **one-time pool fill variance** is available for qualifying refills. Applying sewer relief drops a **15,000-gallon (20.05 CCF)** fill from **$294.00** down to **$171.00**—saving **$123.00**. On a **20,000-gallon (26.74 CCF)** pool, sewer relief saves **$164.00** (`$228.00` vs. `$392.00`)."
+    },
+    {
+      "type": "table",
+      "caption": "Los Angeles Pool Fill Cost Matrix: LADWP Hose (Credit vs. Combined) vs. Water Truck",
+      "headers": [
+        "Pool Volume",
+        "LADWP Units (CCF)",
+        "With Sewer Credit ($11.40/1k)",
+        "Full Combined ($19.60/1k)",
+        "Water Truck (Avg $495/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$114.00", "$196.00", "$990.00 (2 loads)", "$534.90"],
+        ["15,000 gal", "20.05 CCF", "$171.00", "$294.00", "$1,485.00 (3 loads)", "$591.90"],
+        ["20,000 gal", "26.74 CCF", "$228.00", "$392.00", "$1,980.00 (4 loads)", "$648.90"],
+        ["25,000 gal", "33.42 CCF", "$285.00", "$490.00", "$1,980.00 (4 loads)", "$705.90"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "LADWP Tier 3/4 Conservation Rate Spike Warning",
+      "text": "LADWP Tier 3 and Tier 4 conservation blocks can exceed $15.00 per 1,000 gallons ($11.22+/CCF) for water alone during peak bi-monthly cycles. Because LADWP bills many residences bi-monthly, dumping 20 to 27 CCF into one billing period alongside summer landscaping can trigger Tier 3/4 penalties—split large fills across cycle boundaries whenever possible."
+    },
+    {
+      "type": "h2",
+      "text": "Calculating True Gallonage for LA Pool Geometries"
+    },
+    {
+      "type": "p",
+      "text": "From Mid-City mid-century rectangles to San Fernando Valley kidney pools and hillside infinity-edge shells, guessing pool volume by sight leads to expensive chemical over-dosing and unexpected CCF totals. Multiply interior dimensions in feet (`Length x Width x Avg Depth`) by the exact hydraulic multiplier:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-shape, or spa:** `Length x Width x Avg Depth x 7.48052` (a 15x30 ft pool averaging 4.45 ft water depth holds 15,000 gal or 20.05 CCF).",
+        "**Kidney or freeform hillside pool:** `Length x Width x Avg Depth x 6.73247`.",
+        "**Oval pool:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round pool or standalone spa:** `Diameter^2 x Avg Depth x 5.87519` (for cylindrical spas) or `Length x Width x Avg Depth x 7.48052` (rectangular spas)."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Include any attached raised spa overflow basin in your total cubic-foot measurement if both vessels share circulation water during startup."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Flow Rates and Bi-Monthly Timing in Los Angeles"
+    },
+    {
+      "type": "p",
+      "text": "Older LA neighborhoods with galvanized branch piping often test lower at the rear hose bibb than street pressure suggests. A **5/8-inch garden hose at 45 PSI (8.5 GPM)** fills 15,000 gallons in **29.4 hours** and 20,000 gallons in **39.2 hours**. Using a **3/4-inch high-flow contractor hose (14.5 GPM)** drops a 15,000-gallon fill to **17.2 hours**, and running dual spigots (**20.0 GPM**) finishes in **12.5 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Fill Hours by Hose Setup for Los Angeles Pools",
+      "headers": [
+        "Hose Configuration",
+        "Flow Rate (GPM)",
+        "Gallons / Hour",
+        "15,000-Gal Fill Time",
+        "20,000-Gal Fill Time"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "330 gph", "45.5 hrs", "60.6 hrs"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "510 gph", "29.4 hrs", "39.2 hrs"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "870 gph", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots Combined", "20.0 GPM", "1,200 gph", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "540 gph", "27.8 hrs elapsed", "37.0 hrs elapsed"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "LADWP Hose Water vs. Bulk Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Potable bulk water haulers in the Los Angeles metro average **$495 per 6,500-gallon load** (unloading in **45 minutes** per tanker). A 15,000-gallon pool requires three loads (**$1,485.00**), and a 20,000-gallon pool takes four loads (**$1,980.00**). Even against LADWP's highest combined rate (`$294.00` / `$392.00`), municipal hose water saves over **$1,190 to $1,588** on a full fill."
+    },
+    {
+      "type": "p",
+      "text": "Bulk trucks are still hired across the Hollywood Hills and Pacific Palisades when steep driveways or new PebbleTec/plaster warranties demand rapid, uninterrupted filling—or via a **hybrid fill** (`$591.90` for 15,000 gal), where one 6,500-gallon truck establishes deep-end coverage in 45 minutes and a garden hose finishes the upper walls."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "LA 9.5-Month Evaporation Loss & Solar Cover ROI",
+      "text": "Across Los Angeles's 9.5-month swim season, a 1.70 inches/week evaporation rate removes 477 gallons per week (19,617 gallons/season) from a 450 sq ft pool—costing $384.49 combined or $223.63 water-only each year. A solar cover cuts evaporation by 78%, saving 15,301 gallons ($299.90 combined) per season."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Guide to Metering and Balancing an LA Pool Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Review LADWP Winter Baseline & Variance Rules",
+          "text": "Check your LADWP bill for dry-weather sewer caps and call customer service prior to draining if you intend to claim a one-time pool fill variance."
+        },
+        {
+          "name": "Document Exact Gallons at the Hose Bibb",
+          "text": "Install a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) to log exact total gallons as supporting documentation and track real-time GPM."
+        },
+        {
+          "name": "Prevent Unattended Deck Overflows",
+          "text": "Thread an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) onto the faucet so multi-hour fills shut off automatically at target volume."
+        },
+        {
+          "name": "Separate Evaporation from Hillside Leaks",
+          "text": "Attach a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) to your street meter to prove exact fill CCF and catch silent autofill or plumbing leaks."
+        },
+        {
+          "name": "Dial In Startup Chemistry Immediately",
+          "text": "Once water reaches mid-skimmer, run a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) test to balance pH, alkalinity, calcium, and stabilizer (~$145 startup chemicals)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact LADWP fill cost in CCF, compare hose GPM against a 6,500-gallon tanker, or estimate annual LA evaporation savings with our free calculators."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does LADWP bill for filling a swimming pool in Los Angeles?",
+      "a": "LADWP bills in CCF (748.052 gallons per unit). At benchmark rates of $11.40 per 1,000 gallons for water and $8.20 for sewer, a 15,000-gallon pool (20.05 CCF) costs $171.00 for water alone or $294.00 if full sewer applies, though sewer is usually capped by your winter dry-weather baseline or eligible for a one-time pool fill variance."
+    },
+    {
+      "q": "Can filling a pool push an LA home into LADWP Tier 3 or Tier 4 water rates?",
+      "a": "Yes. LADWP uses tiered conservation blocks where Tier 3 and Tier 4 water rates can exceed $15.00 per 1,000 gallons. Splitting a 20,000-gallon fill across two bi-monthly billing cycles or limiting lawn watering during fill week helps keep total CCF inside lower tiers."
+    },
+    {
+      "q": "Is a water truck cheaper than LADWP tap water in Los Angeles?",
+      "a": "No. Potable water trucks in Los Angeles average $495 per 6,500-gallon load, meaning 15,000 gallons costs about $1,485 across three loads versus $171.00 to $294.00 by garden hose. Trucks are typically reserved for fast plaster startups or properties with severe access or pressure limits."
+    },
+    {
+      "q": "How much water does an LA pool lose to evaporation each year?",
+      "a": "Over a 9.5-month swim season at 1.70 inches of weekly evaporation, an uncovered 450 sq ft Los Angeles pool loses 477 gallons per week, or 19,617 gallons annually ($384.49 at combined rates). Adding a solar cover trims evaporation by 78%, saving 15,301 gallons per year."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-diego-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-san-jose-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-reno-nv/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "how-much-stabilizer-cya-to-add-to-fresh-filled-pool",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-much-stabilizer-cya-to-add-to-fresh-filled-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how much cya stabilizer to add to new pool",
+  "title": "How Much CYA Stabilizer to Add to a Freshly Filled Pool (By Gallons)",
+  "seoTitle": "How Much CYA Stabilizer for a New Pool? Exact Ounces by Gallons",
+  "metaDescription": "Calculate how much CYA stabilizer to add to a new pool (5.0 lbs for 15,000 gal at 40 ppm), avoid UV burn-off, and check our Fill Cost Calculator.",
+  "excerpt": "Fresh municipal tap water and bulk trucked water contain zero cyanuric acid, leaving your initial chlorine dose completely exposed to ultraviolet degradation. Here is the exact ounce-and-pound CYA dosing chart by pool volume, target ranges for chlorine versus saltwater pools, and the sock-dissolving method that protects your filter.",
+  "quickAnswer": "Municipal tap water has 0 ppm Cyanuric Acid (CYA). To reach a 40 ppm startup target in a 15,000-gallon pool (20.05 CCF, 29.4 hours at 8.5 GPM), add 5.0 lbs (80 oz) of 100% granular CYA stabilizer—roughly 13 ounces per 10,000 gallons for every 10 ppm increase. Traditional chlorine pools run best at 30–50 ppm CYA, while saltwater chlorine generator (SWG) pools require 60–80 ppm.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up photorealistic outdoor shot of a homeowner holding a white mesh skimmer sock filled with granular cyanuric acid stabilizer above a residential pool skimmer basket, clear turquoise water in background, bright natural afternoon sunlight, crisp focus, zero text or brand logos",
+    "alt": "Mesh skimmer sock filled with granular CYA stabilizer held over a residential pool skimmer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Fresh Tap Water Needs CYA Before Full Sun Hits"
+    },
+    {
+      "type": "p",
+      "text": "Whether you fill your pool with a 5/8-inch garden hose at 8.5 GPM, dual spigots at 20.0 GPM, or two 6,500-gallon water trucks ($385 average per load), the incoming potable water contains zero cyanuric acid. Without CYA, ultraviolet rays from direct sunlight break down hypochlorous acid rapidly—often destroying 75% to 90% of a 4 ppm Free Chlorine dose within two to three hours. That forces you to pour extra liquid chlorine daily, pushing your seasonal chemical spend well past the $68/month DIY average."
+    },
+    {
+      "type": "p",
+      "text": "CYA acts as a molecular sunscreen for chlorine, binding reversibly to free chlorine molecules so they stay in the water column ready to sanitize algae and bacteria. However, adding too much CYA is just as problematic as adding none: once CYA climbs past 80–100 ppm in a non-saltwater pool, chlorine becomes sluggish, forcing a partial drain and refill at municipal water rates."
+    },
+    {
+      "type": "h2",
+      "text": "The Exact CYA Formula and Target Ranges by Sanitizer Type"
+    },
+    {
+      "type": "p",
+      "text": "The industry-standard dosing formula for 100% pure granular cyanuric acid (such as Puri Tech 7 lb granular CYA, where one full 7-lb bag raises 20,000 gallons by approximately 42 ppm) is straightforward: 13 ounces by weight raises 10,000 gallons by 10 ppm. Always calculate your exact pool volume first using 7.48052 gallons per cubic foot for rectangular pools, 5.87519 for round pools, or 6.73247 for kidney pools, or verify the total with a 3/4-inch GHT brass water flow meter."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Liquid Chlorine / Bleach Pools: Target 30–50 ppm CYA (start at 35–40 ppm so you have headroom if you ever use dichlor shock).",
+        "Saltwater Chlorine Generator (SWG) Pools: Target 60–80 ppm CYA to prevent the salt cell from running excessive duty cycles under summer UV.",
+        "Indoor or Heavily Shaded Pools: Target 0–20 ppm CYA, because UV burn-off is minimal and lower CYA maximizes chlorine oxidation speed.",
+        "Dichlor or Trichlor Puck Users: Start at 20–30 ppm CYA maximum, since every 10 ppm of chlorine added by trichlor pucks also adds 6 ppm of CYA."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Granular CYA Dosing Chart by Pool Size (0 ppm Starting Water)"
+    },
+    {
+      "type": "table",
+      "caption": "Ounces and Pounds of 100% Granular CYA Needed from a 0 ppm Fresh Fill",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Target 30 ppm (Shade/Puck)",
+        "Target 40 ppm (Standard Chlorine)",
+        "Target 50 ppm (High-UV Sunbelt)",
+        "Target 70 ppm (Saltwater SWG)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "2.5 lbs (40 oz)",
+          "3.3 lbs (53 oz)",
+          "4.2 lbs (67 oz)",
+          "5.8 lbs (93 oz)"
+        ],
+        [
+          "12,500 gal",
+          "3.1 lbs (50 oz)",
+          "4.2 lbs (67 oz)",
+          "5.2 lbs (83 oz)",
+          "7.3 lbs (117 oz)"
+        ],
+        [
+          "15,000 gal",
+          "3.8 lbs (60 oz)",
+          "5.0 lbs (80 oz)",
+          "6.3 lbs (100 oz)",
+          "8.8 lbs (140 oz)"
+        ],
+        [
+          "20,000 gal",
+          "5.0 lbs (80 oz)",
+          "6.7 lbs (107 oz)",
+          "8.3 lbs (133 oz)",
+          "11.7 lbs (187 oz)"
+        ],
+        [
+          "25,000 gal",
+          "6.3 lbs (100 oz)",
+          "8.3 lbs (133 oz)",
+          "10.4 lbs (167 oz)",
+          "14.6 lbs (233 oz)"
+        ],
+        [
+          "30,000 gal",
+          "7.5 lbs (120 oz)",
+          "10.0 lbs (160 oz)",
+          "12.5 lbs (200 oz)",
+          "17.5 lbs (280 oz)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Pour Granular CYA Directly Into the Skimmer",
+      "text": "Pouring loose granular CYA straight down a skimmer throat can clump inside PVC elbows or settle on the filter media, where backwashing flushes your expensive stabilizer straight into the yard. Always use the sock-dissolving method and avoid backwashing for at least 48 hours after startup."
+    },
+    {
+      "type": "h2",
+      "text": "How to Dissolve CYA Safely Using the Skimmer Sock Method"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weigh the Exact Dose on a Kitchen Scale",
+          "text": "Measure by weight in ounces or pounds rather than by scoop volume, because granular densities vary across brands. For a 15,000-gallon pool targeting 40 ppm, weigh out 5.0 lbs (80 oz) and split it into two 2.5-lb batches if your skimmer basket is small."
+        },
+        {
+          "name": "Load Into a Fine Mesh Skimmer Sock or Nylon",
+          "text": "Pour the weighed granules into a clean skimmer sock or knee-high nylon stocking and tie the top securely. Leave enough slack so water flows freely around the sock inside the skimmer basket without starving the pump of suction."
+        },
+        {
+          "name": "Suspend in Skimmer or Tie in Front of a Return Jet",
+          "text": "Place the sock in the skimmer basket while the pump runs continuously, or tie it to a broom handle or ladder rail directly in front of a return jet. Squeezing the softened sock gently every few hours speeds dissolution."
+        },
+        {
+          "name": "Wait 24 Hours Before Testing Turbidity",
+          "text": "Wait a full 24 hours after the last granules disappear before running the Taylor K-2006C CYA turbidity tube test. Testing too early yields falsely low readings and tempts homeowners to overdose."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Liquid CYA vs. Granular CYA: Cost and Acid Impact"
+    },
+    {
+      "type": "p",
+      "text": "Liquid cyanuric acid (monosodium cyanurate) disperses immediately and is pH-neutral, making it convenient for rapid commercial startups, though it costs roughly 2.5 to 3 times more per ppm than granular CYA. Granular CYA is mildly acidic—every 10 ppm of CYA added lowers pH by roughly 0.15 to 0.2 units—so always re-check your pH and Total Alkalinity 24 hours after the sock finishes dissolving. Pairing CYA stabilization with a solar cover that cuts evaporation by 78% keeps both your water level and your stabilizer concentration steady all season."
+    },
+    {
+      "type": "cta",
+      "text": "Check your exact pool gallonage and compare hose fill times against water truck delivery costs in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What happens if I accidentally add too much CYA stabilizer to my new pool?",
+      "a": "Unlike chlorine, CYA does not evaporate or break down under sunlight. If you overshoot your target—say hitting 90 ppm instead of 40 ppm—the only reliable way to lower it is a partial drain and fresh-water refill. Draining 50% of a 15,000-gallon pool means re-buying 7,500 gallons (10.03 CCF) and waiting another 14.7 hours on an 8.5 GPM hose, so always under-dose slightly on day one and top up after 48 hours."
+    },
+    {
+      "q": "Can I add CYA stabilizer on day one of a brand-new plaster pool startup?",
+      "a": "Under National Plasterers Council (NPC) traditional startup guidelines, technicians often wait until Day 3 or Day 4—after initial plaster dust brushing and pH/alkalinity stabilization—before hanging granular CYA in a skimmer sock. Always confirm your plaster applicator's written warranty schedule before adding any acidic chemical."
+    },
+    {
+      "q": "Why does my CYA test still read zero 6 hours after hanging the sock?",
+      "a": "Granular cyanuric acid dissolves slowly, and even after the sock feels empty, microscopic particles take 12 to 24 hours of pump circulation to fully hydrate and register on a melamine turbidity test. Wait 24 hours with the pump running before assuming you need more stabilizer."
+    },
+    {
+      "q": "How do I know my exact gallon count if my pool is kidney-shaped or L-shaped?",
+      "a": "Use the geometric volume multipliers: 6.73247 gallons per cubic foot for kidney pools (Length x Average Width x Average Depth x 6.73247) or split L-shaped pools into two rectangles multiplied by 7.48052. Better yet, thread a 3/4-inch GHT brass water flow meter onto your fill spigot so you know the exact gallon total to within +/- 5%."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-salt-to-add-to-new-saltwater-pool-fill/",
+    "/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/",
+    "/fresh-fill-water-chemistry-and-startup/fresh-fill-pool-startup-order-of-chemicals/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

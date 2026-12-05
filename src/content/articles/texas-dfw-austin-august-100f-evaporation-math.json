@@ -1,0 +1,187 @@
+{
+  "slug": "texas-dfw-austin-august-100f-evaporation-math",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "pillarName": "Pool Evaporation & Refill Costs",
+  "path": "/pool-evaporation-and-refill-cost-guides/texas-dfw-austin-august-100f-evaporation-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "texas august 100 degree pool evaporation",
+  "title": "Texas 100°F August Evaporation: Weekly Gallons & Solar Cover Payback",
+  "seoTitle": "Texas 100°F August Pool Evaporation: Weekly Gallons & Cover Math",
+  "metaDescription": "Calculate Texas 100°F August pool evaporation in DFW & Austin: 670–1,000+ gal/week, Tier-3 water rates & solar cover ROI. Try our Fill Cost Calculator.",
+  "excerpt": "When Dallas-Fort Worth and Austin hit consecutive 100°F+ August afternoons with hot southerly winds, backyard pools lose water fast enough to drop below skimmer throats in five days. Here is the exact weekly gallon math, Tier-3 water cost, and solar cover payback.",
+  "quickAnswer": "During a 100°F Texas August week with 28% afternoon humidity and 10–14 mph wind, an uncovered 16x32 ft (512 sq ft) pool loses 0.30 to 0.40 inches per day—equal to 670 to 894 gallons per week (2,870 to 3,830 gallons per month). On a larger 18x36 ft Texas pool, weekly loss tops 1,100 gallons. At Tier-3 municipal rates of $7.50 to $12.00 per 1,000 gallons, a 12-mil solar cover cutting evaporation by 78% saves 2,200 to 3,300 gallons per month.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic bright late-afternoon view of a Texas backyard swimming pool with limestone coping, shimmering 88-degree blue water, a blue 12-mil solar cover partially rolled over the surface, and a brass garden hose flow meter connected at the patio spigot under harsh August sun, zero text or watermarks.",
+    "alt": "Texas backyard swimming pool with limestone coping and solar cover under bright August sun"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of a 102°F DFW or Austin August Afternoon"
+    },
+    {
+      "type": "p",
+      "text": "Texas pool owners often assume evaporation peaks solely because air temperature hits 100°F–105°F. In reality, three variables stack together in August across Dallas-Fort Worth, Austin, and San Antonio: 88°F–92°F pool water temperature, 25%–35% afternoon relative humidity, and steady 10–14 mph southerly winds that strip the thin layer of humid air sitting just above the water surface."
+    },
+    {
+      "type": "p",
+      "text": "Because water molecules escape faster as water temperature rises, an 89°F pool in 102°F dry wind evaporates nearly twice as fast as a 78°F pool in June. In practical terms, you can expect 0.30 to 0.40 inches of vertical water loss every 24 hours—and up to 0.45 inches on exposed hilltops in West Austin or Frisco."
+    },
+    {
+      "type": "h2",
+      "text": "Weekly & Monthly Gallon Loss by Texas Pool Size"
+    },
+    {
+      "type": "p",
+      "text": "Every 1 inch of water over 1 square foot of pool surface equals 0.6234 US gallons (1/12 ft × 7.48052 gal/ft³). Use the table below to benchmark uncovered August evaporation against standard Texas municipal Tier-3/Tier-4 water rates ($8.50 per 1,000 gallons average across DFW/Austin upper tiers)."
+    },
+    {
+      "type": "table",
+      "caption": "August Evaporation Math in 100°F Texas Heat (0.35 in/day Benchmark = 2.45 in/week)",
+      "headers": [
+        "Pool Size & Shape",
+        "Surface Area",
+        "Gallons per Inch",
+        "Weekly Loss (2.45 in)",
+        "Monthly Loss (30 Days)",
+        "Est. Monthly Water Cost (@ $8.50/1k gal)"
+      ],
+      "rows": [
+        [
+          "14x28 ft Rectangular",
+          "392 sq ft",
+          "244 gal",
+          "599 gal/wk",
+          "2,566 gal",
+          "$21.81"
+        ],
+        [
+          "15x30 ft Rectangular",
+          "450 sq ft",
+          "281 gal",
+          "687 gal/wk",
+          "2,946 gal",
+          "$25.04"
+        ],
+        [
+          "16x32 ft Rectangular",
+          "512 sq ft",
+          "319 gal",
+          "782 gal/wk",
+          "3,352 gal",
+          "$28.49"
+        ],
+        [
+          "18x36 ft Rectangular",
+          "648 sq ft",
+          "404 gal",
+          "990 gal/wk",
+          "4,242 gal",
+          "$36.06"
+        ],
+        [
+          "20x40 ft Rectangular",
+          "800 sq ft",
+          "499 gal",
+          "1,222 gal/wk",
+          "5,237 gal",
+          "$44.51"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Drought-Restriction & Skimmer-Dry Risk",
+      "text": "In a 16x32 ft pool losing 0.35 in/day, five days without topping off drops the water level by 1.75 inches—often enough to drop below the center of the skimmer plate and starve your main circulation pump. During Stage 1 or Stage 2 municipal drought restrictions, verify whether your city exempts hand-held hose top-offs for pool equipment protection."
+    },
+    {
+      "type": "h2",
+      "text": "Why Refilling Evaporated Water Raises Calcium Hardness & TDS"
+    },
+    {
+      "type": "p",
+      "text": "Pure H2O evaporates; dissolved minerals stay behind. In North and Central Texas, municipal tap water sourced from limestone aquifers and reservoirs commonly carries 120 to 250 ppm of calcium hardness and 300+ ppm of Total Dissolved Solids (TDS). When you replace 3,350 gallons of evaporated water every month during summer, you are concentrating minerals in the basin while adding fresh calcium with every hose fill—accelerating white scale along waterline tile and inside salt chlorine generator cells."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Every 3,350 gallons evaporated leaves behind the equivalent mineral load of 20% of a 16,500-gallon pool's volume.",
+        "Higher pH and calcium saturation index (CSI) in 90°F water causes scale to precipitate on heater heat exchangers and salt plates.",
+        "Cutting evaporation with a cover slows calcium buildup, stretching the interval between costly partial drain-and-refills."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Solar Cover Payback Math in Texas August Heat"
+    },
+    {
+      "type": "p",
+      "text": "Using a 12-mil Sun2Solar cover reduces evaporation by an average of 78%. On a 16x32 ft pool losing 3,352 gallons in August, that saves 2,615 gallons in a single month—and roughly 8,000+ gallons across a June–September swim season. At $8.50–$12.00 per 1,000 gallons, water savings alone hit $68 to $96 per summer, before counting reduced chlorine UV burn-off (which can save another $35–$50/month in liquid chlorine or trichlor)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Watch Water Temperature Under the Cover",
+          "text": "In 100°F Texas weather, a dark or clear solar blanket left on 24/7 can push pool water from 88°F to 94°F+. Pull the cover off overnight or run a fountain/aerator at night to shed heat while still blocking peak daytime wind evaporation."
+        },
+        {
+          "name": "Pair Autofill With a Flow Guard",
+          "text": "If you use a deck-mounted Pool Sentry M-3000 float leveler during August vacations, pair your meter with a Flume 2 monitor or inline RESTMO brass flow meter so a hidden leak cannot silently run up a $400 utility bill."
+        },
+        {
+          "name": "Verify Refill GPM Before Leaving",
+          "text": "A standard 5/8\" hose (8.5 GPM) takes 92 minutes to replace 782 gallons of weekly loss on a 16x32 ft pool; a 3/4\" contractor hose (14.5 GPM) finishes in 54 minutes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Distinguish August Evaporation From a Texas Slab or Plumbing Leak"
+    },
+    {
+      "type": "p",
+      "text": "Expansive clay soils in DFW and rocky Hill Country terrain around Austin put seasonal stress on underground PVC return lines and skimmer throats. Anytime your daily loss exceeds 0.45 inches per day—or if you are topping off more than 1,000 gallons per week on a 16x32 ft pool—perform a 24-hour bucket test with the pump running and again with the pump off to isolate suction/return leaks."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact August gallon loss, hose refill hours, and Tier-3 water bill impact with the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is losing 2 inches of water a week normal in Dallas or Austin in August?",
+      "a": "Yes. Two inches per week equals 0.285 inches per day, which is right in the normal 0.25–0.40 in/day range for uncovered Texas pools during 100°F weather with afternoon wind. On a 16x32 ft pool, 2 inches equals 638 gallons per week."
+    },
+    {
+      "q": "Will a solar cover make my Texas pool too hot in August?",
+      "a": "It can raise water temperature by 4°F–8°F if left on during peak afternoon sun. Many Texas owners deploy the cover during windy afternoons to block evaporation and remove it after sunset for evaporative night cooling, or use a lighter translucent cover."
+    },
+    {
+      "q": "How does Austin or DFW sewer averaging affect pool refill bills?",
+      "a": "Most Texas cities set your residential wastewater cap using your lowest winter months (typically November–February), so summer pool top-offs are billed only for water consumption—not sewer. Still, Tier-3 and Tier-4 conservation water rates can exceed $8 to $12 per 1,000 gallons."
+    },
+    {
+      "q": "How long does it take to top off 1 inch of evaporation with a garden hose?",
+      "a": "On a 16x32 ft pool (319 gallons per inch), a standard 5/8-inch garden hose at 8.5 GPM takes 37.5 minutes. A 3/4-inch high-flow hose at 14.5 GPM takes 22 minutes."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/colorado-altitude-dry-air-pool-evaporation-guide/",
+    "/pool-evaporation-and-refill-cost-guides/how-to-install-a-deck-mounted-pool-sentry-autofill/",
+    "/pool-evaporation-and-refill-cost-guides/california-san-diego-bay-area-coastal-evaporation-rates/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

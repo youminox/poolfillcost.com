@@ -1,0 +1,57 @@
+{
+  "slug": "camco-tastepure-vs-clear2o-inline-hose-filter",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/camco-tastepure-vs-clear2o-inline-hose-filter/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "camco tastepure vs clear2o hose filter",
+  "title": "Camco TastePURE vs. Clear2O Inline KDF Filter for Top-Offs",
+  "seoTitle": "Camco TastePURE vs Clear2O Hose Filter: Pool Top-Off Test",
+  "metaDescription": "Camco TastePURE (GAC + KDF) vs Clear2O 20-micron KDF hose filter: flow loss, capacity per 1,000 gal, and top-off cost. Try our fill calculator.",
+  "excerpt": "Camco's TastePURE and the Clear2O DirtGARD both thread onto a 3/4-inch hose, but they filter different things. This guide matches each cartridge to rust, chlorine taste, and metals on a typical weekly top-off.",
+  "quickAnswer": "The Camco TastePURE uses GAC plus KDF and suits clean municipal top-offs of spas, plunge pools, and above-ground pools. The Clear2O DirtGARD adds a 20-micron sediment cartridge plus KDF and suits older homes with rust flakes. Neither is sized for a full 20,000-gallon fill, where you should move up to a 40,000-gallon-rated cartridge.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of two inline garden hose filters threaded onto a hose bib beside a small above-ground pool, water droplets on brass threads, one cartridge showing a clear housing with tan sediment, shallow depth of field, soft morning sun, no text, no logos, no watermarks",
+    "alt": "Two inline garden hose filters threaded to an outdoor spigot next to an above-ground pool during a top-off"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Top-offs are different from full fills" },
+    { "type": "p", "text": "Most pools lose 1/4 to 1/2 inch of water per day to evaporation in summer. On a 15x30 rectangular pool, one inch of water is 15 x 30 x 7.48 / 12 = 281 gallons, so a typical weekly top-off is 400 to 1,000 gallons. That is low enough that a small inline filter, not a 40,000-gallon cartridge, can be adequate, and it is low enough that sediment from an old galvanized line is more of a problem than chlorine in the source water." },
+    { "type": "p", "text": "The two filters in this comparison are the Camco TastePURE two-pack, a 3/4-inch GHT filter with a GAC and KDF media blend and a hose protector, and the Clear2O DirtGARD, a 3/4-inch GHT cartridge system with a 20-micron sediment element plus KDF in a polypropylene shell." },
+    { "type": "callout", "variant": "benchmark", "title": "What a top-off looks like", "text": "A 600-gallon top-off through a 5/8-inch hose at 8.5 GPM takes 70.6 minutes. Add a restrictive filter and it can stretch past 90 minutes. At $5.00 per 1,000 gallons, the water is $3.00." },
+    { "type": "h2", "text": "How each filter works" },
+    { "type": "p", "text": "GAC is granular activated carbon. It adsorbs chlorine, chloramine to a lesser degree, and organic taste and odor compounds. KDF is a copper-zinc alloy that converts free chlorine through a redox reaction and reduces some dissolved iron, lead, and hydrogen sulfide. Together they handle taste, some chlorine, and some metals. Neither is a particle filter by design, and neither has a sediment rating in the Camco's published specs." },
+    { "type": "p", "text": "The Clear2O DirtGARD adds a 20-micron sediment element. That is coarse compared with a 5-micron drinking-water filter, but it catches rust flakes, pipe scale, and sand that a carbon block lets through, while KDF handles dissolved iron and chlorine." },
+    { "type": "table", "caption": "Filter feature comparison", "headers": ["Feature", "Camco TastePURE (2-pack)", "Clear2O DirtGARD"], "rows": [["Thread", "3/4-inch GHT", "3/4-inch GHT"], ["Media", "GAC + KDF", "20-micron sediment + KDF"], ["Shell", "Plastic with hose protector", "Polypropylene"], ["Best use", "Spas, stock tanks, top-offs", "Older homes with rusty pipes"], ["Sediment rating", "Not specified", "20 microns"], ["Typical capacity", "Seasonal top-offs", "Seasonal top-offs"]] },
+    { "type": "h2", "text": "Flow loss and the time penalty" },
+    { "type": "p", "text": "Any cartridge slows the hose. With a 5/8-inch hose at 45 PSI delivering 8.5 GPM, a small inline filter commonly drops flow to 5 to 7 GPM. At 6 GPM, a 600-gallon top-off takes 100 minutes instead of 70.6 minutes, which is an extra half hour per top-off. Over a 20-week summer, that is an added 10 hours of garden hose time, but also a clear outdoor-water saving only if you avoid overfilling during the extra time." },
+    { "type": "p", "text": "If you use the 3/4-inch contractor hose at 14.5 GPM, a small filter will constrain flow more heavily, because it was built for typical RV flows of 4 to 6 GPM. In that case, the filter is the bottleneck and the hose upgrade is wasted." },
+    { "type": "table", "caption": "600-gallon top-off time with and without a filter", "headers": ["Setup", "Flow", "Minutes", "Water cost at $5.00 per 1,000 gal"], "rows": [["5/8-inch hose, no filter", "8.5 GPM", "70.6", "$3.00"], ["Filter at 6 GPM", "6.0 GPM", "100.0", "$3.00"], ["Filter at 5 GPM", "5.0 GPM", "120.0", "$3.00"], ["Dual spigot, no filter", "20 GPM", "30.0", "$3.00"]] },
+    { "type": "h2", "text": "Matching each filter to your water" },
+    { "type": "ul", "items": ["City water with chlorine taste, and a pool or spa you also wade into: the Camco TastePURE is the closer match, since GAC plus KDF reduces chlorine and odor.", "Older home with galvanized lines that shed orange flakes: the Clear2O DirtGARD's 20-micron element catches the particles.", "Well water with dissolved iron above about 0.3 ppm: neither is ideal, and a metal-binding resin like the CuLator, rated for up to 20,000 gallons, or the Pleatco PureStart, rated for up to 40,000, is the safer choice.", "Fill a pool from empty: skip both and use a 40,000-gallon-rated cartridge."] },
+    { "type": "callout", "variant": "tip", "title": "Remember that carbon removes chlorine", "text": "A GAC filter strips free chlorine from the top-off water. That is harmless for 600 gallons into a 20,000-gallon pool, where the dilution is 3 percent, but for a spa with only 400 gallons, the filter removes much of the sanitizer you will need to re-add. Test with a Taylor FAS-DPD kit after the top-off." },
+    { "type": "h2", "text": "Cost per gallon filtered" },
+    { "type": "p", "text": "If a cartridge is good for roughly 3,000 to 5,000 gallons in dirty-water conditions, you can compare it against a 40,000-gallon-rated Pleatco. Without quoting a price, the logic is straightforward. Filtering 40,000 gallons with a small cartridge requires 8 to 13 replacements, while a single 40,000-gallon-rated cartridge handles the same volume once. For a pool that takes 600 gallons per week for 26 weeks, annual top-off volume is 15,600 gallons, so two or three small cartridges cover the season." },
+    { "type": "p", "text": "That annual volume is 20.9 CCF at 748 gallons per CCF. At $5.00 per 1,000 gallons, it costs $78 of water per year, so a filter that prevents even one iron stain removal treatment is easily worth carrying." },
+    { "type": "h2", "text": "Using the filters correctly" },
+    { "type": "steps", "items": [{ "name": "Flush the line first", "text": "Run the hose for 30 seconds without the filter to clear rust and sand from the spigot so you do not clog the cartridge on day one." }, { "name": "Install in the right direction", "text": "Follow the arrow on the housing. Backward installation can bypass media or blow out the cartridge." }, { "name": "Drain after each use", "text": "Disconnect and drain the housing in freezing weather, since trapped water cracks the shell." }, { "name": "Replace on schedule", "text": "Swap the cartridge when flow drops by about a third from the baseline you timed with a bucket and stopwatch." }] },
+    { "type": "cta", "text": "Run your weekly evaporation top-off through the Seasonal Maintenance Estimator to see how many gallons and how much filter media you need for the season." }
+  ],
+  "faqs": [
+    { "q": "Do hose filters remove chlorine from municipal water?", "a": "GAC and KDF media reduce free chlorine. For a pool top-off, that is not a problem because the water is diluted into a chlorinated pool. For a small spa, the filter can strip a measurable portion of free chlorine, so re-test with a Taylor FAS-DPD kit afterward." },
+    { "q": "Will either filter handle a full 20,000-gallon fill?", "a": "No. These cartridges are for seasonal top-offs. A 20,000-gallon fill is 26.74 CCF, and at 8.5 GPM takes 39 hours. A cartridge rated up to 40,000 gallons, such as the Pleatco PureStart, is the appropriate match." },
+    { "q": "How much will a filter slow my hose?", "a": "Expect 5 to 7 GPM from a hose that normally delivers 8.5 GPM. A 600-gallon top-off then takes 86 to 120 minutes instead of 70.6. Time your own flow with a 5-gallon bucket." },
+    { "q": "Can I use these on well water with iron?", "a": "KDF reduces some dissolved iron, but heavy iron above about 0.3 ppm quickly exhausts these small cartridges. A metal-binding resin filter such as the CuLator is better suited, and well pump rest cycles of about 45 minutes on and 25 minutes off apply to long fills." }
+  ],
+  "amazonProductIds": ["camco-tastepure-2pack-filter", "rv-inline-water-filter-kdf", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/continental-rubber-hose-vs-zero-g-pro-3-4/",
+    "/hose-pre-filters-hoses-and-draining-pumps/lay-flat-1-5-backwash-hose-vs-garden-hose-draining/",
+    "/hose-pre-filters-hoses-and-draining-pumps/1-hp-drain-pump-vs-1-3-hp-pump-20000-gallon-drain/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

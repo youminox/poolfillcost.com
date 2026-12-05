@@ -1,0 +1,166 @@
+{
+  "slug": "variable-speed-vs-single-speed-pool-pump-electricity-cost",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/variable-speed-vs-single-speed-pool-pump-electricity-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "variable speed vs single speed pool pump kwh cost",
+  "title": "Variable-Speed vs. Single-Speed Pool Pump: Monthly kWh Savings",
+  "seoTitle": "Variable-Speed vs. Single-Speed Pool Pump: 2026 kWh & Payback Math",
+  "metaDescription": "Variable-speed pool pumps use 135 kWh/mo ($23) vs. 420 kWh/mo ($71.40) for single-speed at $0.17/kWh. See affinity-law math and utility payback.",
+  "excerpt": "A single-speed pool pump is often the second-largest electricity consumer in a US home after central air conditioning. Switching to a variable-speed pump cuts monthly draw from 420 kWh to 135 kWh—saving $48.45 per month at $0.17/kWh.",
+  "quickAnswer": "At the US average rate of $0.17/kWh, a single-speed pool pump consuming 420 kWh/month costs $71.40/month ($428 over a 6-month season, $857 year-round). A variable-speed pump running at low RPM consumes 135 kWh/month, costing $22.95/month—saving $291 per 6-month season or $581 annually in Sunbelt states.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a modern variable-speed residential pool pump and sand filter plumbing pad with PVC unions beside a backyard swimming pool, digital control screen facing away, clean concrete pad, natural daylight, no text or logos",
+    "alt": "Modern variable-speed residential pool pump and PVC plumbing pad beside a backyard pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Pump Affinity Law: Why Half Speed Uses One-Eighth the Power"
+    },
+    {
+      "type": "p",
+      "text": "Pool pump energy savings are not linear—they follow fluid dynamics' Pump Affinity Law. Flow rate scales proportionally with motor speed (RPM), head pressure scales with the square of speed, and electrical power (watts) scales with the cube of speed. That means cutting your pump's RPM in half reduces water flow by 50%, but slashes electrical wattage by roughly 87.5%."
+    },
+    {
+      "type": "p",
+      "text": "A legacy 1.5 HP single-speed induction motor runs locked at 3,450 RPM, drawing roughly 1,750 watts continuously. Running it 8 hours a day burns 14 kWh/day, or 420 kWh/month. A permanent-magnet variable-speed (VS) pump programmed to run 2 hours at 2,400 RPM (for skimming) and 8 hours at 1,400 RPM (for filtration) moves the same 18,000-gallon turnover while drawing just 135 kWh/month."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly & Annual kWh Cost Comparison Across US Electric Rates"
+    },
+    {
+      "type": "p",
+      "text": "Your payback timeline depends heavily on your local utility tariff and swim season length. The table below compares 420 kWh/month (single-speed) vs. 135 kWh/month (variable-speed) across three real-world US electricity tiers."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Pool Pump Electricity Cost: Single-Speed (420 kWh/mo) vs. Variable-Speed (135 kWh/mo)",
+      "headers": [
+        "US Electric Rate Tier",
+        "Single-Speed / Mo",
+        "Variable-Speed / Mo",
+        "Monthly Savings",
+        "Annual Savings (6-Mo / 12-Mo)"
+      ],
+      "rows": [
+        [
+          "Low-Cost Grid ($0.12/kWh — TX/WA)",
+          "$50.40",
+          "$16.20",
+          "$34.20",
+          "$205 (6-mo) / $410 (12-mo)"
+        ],
+        [
+          "US Average ($0.17/kWh)",
+          "$71.40",
+          "$22.95",
+          "$48.45",
+          "$291 (6-mo) / $581 (12-mo)"
+        ],
+        [
+          "High-Cost Grid ($0.32/kWh — CA/NE)",
+          "$134.40",
+          "$43.20",
+          "$91.20",
+          "$547 (6-mo) / $1,094 (12-mo)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "DOE Federal Pump Efficiency Rules & Utility Rebates",
+      "text": "Since July 2021, US Department of Energy (DOE) regulations have phased out most dedicated-purpose single-speed pool pump motors above 0.711 THP for replacement and new builds. Many electric utilities in California, Arizona, Florida, and the Northeast offer $150 to $400 rebates for ENERGY STAR-certified variable-speed upgrades."
+    },
+    {
+      "type": "h2",
+      "text": "Secondary Savings: Better Filtration and Less Backwash Water"
+    },
+    {
+      "type": "p",
+      "text": "Lower flow velocity does more than trim your electric bill—it improves water clarity and reduces water waste. Pushing water slowly through a sand or cartridge filter allows finer micron particles to trap in the media instead of channeling straight through."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Reduced Backwash Gallons: Slower, gentler filtration prevents sand-bed compaction, cutting backwash frequency by 25% to 35% (saving 1,500–2,500 gallons of municipal refill water per season).",
+        "Quieter Backyard Operation: Dropping from 3,450 RPM to 1,400 RPM lowers motor noise from ~70 dBA (lawnmower-level hum) to ~45 dBA (quiet conversation).",
+        "Heater & Salt Cell Compatibility: You still need minimum flow (typically 20–30 GPM) to close the pressure switch on a gas heater, heat pump, or saltwater chlorine generator—easily achieved around 1,600–1,900 RPM."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Dial In Your Variable-Speed Schedule"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Calculate One Full Basin Turnover",
+          "text": "Determine your exact pool volume (length × width × avg depth × 7.48052 for rectangles). An 18,000-gallon pool needs 18,000 gallons moved every 24 hours."
+        },
+        {
+          "name": "Step 2: Set a 2-Hour High-Speed Skim Window",
+          "text": "Program 2,400–2,600 RPM for 2 hours in the morning or late afternoon so surface skimmers pull floating leaves and sunscreen oils."
+        },
+        {
+          "name": "Step 3: Program 8–10 Hours of Low-Speed Filtration",
+          "text": "Run 1,300–1,600 RPM (~22–28 GPM) for 8 to 10 hours to complete your turnover at minimal wattage, verifying your salt cell or heater flow switch stays satisfied."
+        },
+        {
+          "name": "Step 4: Pair with Proper Chemistry & Evaporation Control",
+          "text": "Maintain Free Chlorine with a Taylor K-2006C FAS-DPD kit and cover the pool with a 12-mil solar blanket so lower-speed skimming handles a cleaner, covered surface."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Payback Period: Is Upgrading Before Your Old Pump Dies Worth It?"
+    },
+    {
+      "type": "p",
+      "text": "If a variable-speed pump costs $1,100 to $1,500 installed (net of a $200 utility rebate), your payback is roughly 1.8 to 2.4 years in a 12-month Sunbelt market at $0.17/kWh, and under 14 months in high-rate states like California or Massachusetts ($0.32/kWh). In a 4-month Northern season at $0.12/kWh, payback stretches to 5+ years, meaning it is smarter to run your existing pump on a shorter timer until its bearings fail, then upgrade."
+    },
+    {
+      "type": "cta",
+      "text": "Want to see how variable-speed savings combine with your chemical and water-refill budget? Run your numbers in our Pool Volume & Fill Cost Calculator and Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many hours a day should I run a variable-speed pool pump?",
+      "a": "Most 15,000-to-20,000-gallon pools perform best on a 10-to-12-hour split schedule: 2 hours at medium-high speed (2,400 RPM) for skimming and vacuuming, plus 8 to 10 hours at low speed (1,300–1,600 RPM) for ultra-efficient filtration."
+    },
+    {
+      "q": "Does a variable-speed pump save water as well as electricity?",
+      "a": "Indirectly, yes. Lower flow rates reduce pressure spikes and channeling inside sand and DE filters, cutting backwash frequency and saving 1,500 to 2,500 gallons of makeup water per season."
+    },
+    {
+      "q": "Can I just put a variable-speed motor on my existing single-speed wet end?",
+      "a": "Yes. If your pump housing and impeller are in good condition, replacing only the motor with a variable-speed replacement motor costs $500 to $750 instead of $1,300+ for a complete pump swap, cutting payback time nearly in half."
+    },
+    {
+      "q": "Will a variable-speed pump work with my saltwater chlorine generator?",
+      "a": "Yes, as long as your low-speed RPM generates enough GPM (usually 20–25 GPM) to trigger the salt cell's internal flow switch. Most 18,000-gallon setups achieve this around 1,500 to 1,800 RPM."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/saltwater-vs-chlorine-pool-5-year-total-ownership-cost/",
+    "/seasonal-pool-maintenance-costs/diy-pool-maintenance-vs-hiring-weekly-pool-service/",
+    "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

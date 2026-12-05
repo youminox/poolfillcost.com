@@ -1,0 +1,75 @@
+{
+  "slug": "best-replacement-float-valves-for-inground-autofill-pots",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best replacement valve pool autofill canister",
+  "title": "Best Replacement Diaphragm Valves for Pool Autofill Canisters",
+  "seoTitle": "Autofill Canister Valve Replacement Plus a Timer Backstop",
+  "metaDescription": "Replace a failing autofill canister valve and cap the damage: a stuck valve leaks 12,240 gal/day, about $61. Add a timer backstop and use our calculator.",
+  "excerpt": "A failed autofill valve can run unnoticed for weeks and add hundreds of dollars to a water bill. Learn how to diagnose the valve, what to replace, and how a smart timer upstream limits the worst case.",
+  "quickAnswer": "A stuck autofill valve on a 45 PSI line can pass 8.5 GPM, or 12,240 gallons per day, costing about $61 per day at $5 per 1,000 gallons. Replace worn diaphragms and seats, then put a volume-capped timer such as the LinkTap G2S or an Orbit B-hyve XD upstream so the valve cannot pass more than your daily limit.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead view of an open in-ground pool autofill canister in a deck-side concrete collar with its lid removed, showing a plastic float arm and a water supply line, a hand holding a small screwdriver, leaves nearby, pool coping and water in the background, overcast daylight, no text, no words, no logos, no watermarks",
+    "alt": "Open in-ground pool autofill canister with float arm and supply line being inspected on a pool deck"
+  },
+  "blocks": [
+    { "type": "h2", "text": "How an autofill canister valve works and why it fails" },
+    { "type": "p", "text": "An autofill canister is a small buried chamber connected to the pool by an equalizer line, so the water level inside matches the pool. A float rides that level. When the pool drops, the float falls and opens a diaphragm or poppet valve on the pressurized supply line. When the level returns, the float rises and presses the valve shut." },
+    { "type": "p", "text": "The valve fails slowly. Mineral scale roughens the seat, sand lifts the diaphragm, and rubber hardens over a few seasons. A weeping valve leaks a small amount into the pool, which you may never notice because the pool simply overflows through the skimmer or the equalizer. A fully stuck-open valve is the expensive case, because the supply line is under full pressure and nothing stops it." },
+    { "type": "h2", "text": "The cost of a stuck valve in gallons and dollars" },
+    { "type": "p", "text": "Using the benchmark of 8.5 GPM on a standard 5/8-inch equivalent line, a stuck valve passes 510 gallons per hour, 12,240 gallons per day, or 85,680 gallons per week. At an illustrative $5.00 per 1,000 gallons, that is $61.20 per day. Most utilities send a high-usage alert only after the next billing cycle, and some bill sewer charges on the same metered volume, so a 30-day failure can exceed $1,800 in water alone." },
+    { "type": "table", "caption": "Cost of an undetected stuck valve at different flow rates and $5.00 per 1,000 gal", "headers": ["Line flow", "Gallons per day", "Cost per day", "Cost for 30 days"], "rows": [
+      ["Weeping, 0.5 GPM", "720", "$3.60", "$108"],
+      ["Partial, 3 GPM", "4,320", "$21.60", "$648"],
+      ["Full, 8.5 GPM", "12,240", "$61.20", "$1,836"],
+      ["High-flow line, 14.5 GPM", "20,880", "$104.40", "$3,132"]
+    ] },
+    { "type": "p", "text": "For reference, the 12,240 gallons lost in one day equals 16.4 CCF at 748 gallons per CCF. Compare that with the cost of a full 6,500-gallon truck delivery at an average $385: one stuck day wastes almost twice the volume of a truck load." },
+    { "type": "h2", "text": "Diagnose before you replace" },
+    { "type": "steps", "items": [
+      { "name": "Check the water meter", "text": "With everything in the house off, watch the meter's small leak indicator. Spinning means a leak somewhere; closing the autofill supply valve and seeing it stop proves the autofill is the cause." },
+      { "name": "Lift the canister lid", "text": "Look at the float height and compare the canister water level with the pool. They should match within about an inch." },
+      { "name": "Pour a cup of water at the float", "text": "Lift the float by hand and listen for supply flow, then release. Flow should stop firmly. A hiss after the float is up indicates a bad seat." },
+      { "name": "Inspect the diaphragm and seat", "text": "Shut the supply, unscrew the valve cap, and check the diaphragm for hardening, cracks, or grit. Check the seat for scale." },
+      { "name": "Replace the whole cartridge if the body is worn", "text": "A new diaphragm on a scored seat will leak again within months. Choose the cartridge that matches your canister brand and thread." }
+    ] },
+    { "type": "h2", "text": "Choosing a replacement valve" },
+    { "type": "ul", "items": [
+      "Match the canister maker and model, since valve stems, float arms, and inlet threads are not interchangeable across brands.",
+      "Confirm the inlet connection, commonly 1/2-inch or 3/4-inch NPT or a garden hose thread, and the rated working pressure compared with your measured PSI.",
+      "Prefer a diaphragm valve with a replaceable seat and a threaded adjustment for float height.",
+      "Replace the equalizer line screen at the same time to prevent debris from jamming the float.",
+      "Install a shutoff valve and a union upstream so the next replacement takes minutes, not an hour."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "A timer is a backstop, not a substitute", "text": "The timers in this guide cannot sense pool level. Use them upstream of the canister to cap daily gallons. If your canister is hard-plumbed to the house line, add an accessible shutoff and install a timer on a hose-bib branch, not a bypass that skips the canister." },
+    { "type": "h2", "text": "Using a smart timer upstream as a backstop" },
+    { "type": "p", "text": "Where the autofill line begins at an outdoor spigot or a hose-bib fitting, a volume-limited timer can cap the worst case. The LinkTap G2S Wireless Water Timer has a built-in flow meter with volume and time cutoff, and the LinkTap Q1 4-Zone Smart Hose Timer and Flow Sensor does the same per zone. The Orbit B-hyve XD Smart Hose Watering Timer offers cycles from 1 minute to 24 hours, so you can limit to a 20-minute window, and the 2-Zone model can control the autofill separately from yard watering." },
+    { "type": "p", "text": "If normal evaporation needs 80 gallons per day, set a cap of 150 gallons. A stuck valve then loses 150 gallons per day, about $0.75 at $5 per 1,000 gallons, instead of $61.20. Over 30 days the cap limits loss to $22.50 instead of $1,836. The cap should sit at roughly twice your daily need so it does not trigger on a hot, windy day." },
+    { "type": "table", "caption": "Daily volume cap versus no cap (16 x 32 ft pool, 80 gal/day normal use)", "headers": ["Setup", "Max gallons per day", "30-day worst case at $5/1,000 gal"], "rows": [
+      ["No cap, stuck valve at 8.5 GPM", "12,240", "$1,836"],
+      ["Time cap 30 min at 8.5 GPM", "255", "$38.25"],
+      ["Volume cap 150 gal", "150", "$22.50"],
+      ["Solar cover, volume cap 60 gal", "60", "$9.00"]
+    ] },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to see how evaporation top-offs and a leak-proof autofill fit into your yearly pool water budget." }
+  ],
+  "faqs": [
+    { "q": "How often should an autofill valve be replaced?", "a": "Inspect it each spring and plan on replacing the diaphragm every 3 to 5 years, sooner in hard-water areas where scale roughens the seat. If the pool overflows after rain or the meter creeps when the house is idle, replace it right away." },
+    { "q": "How do I know the autofill is leaking if the pool does not overflow?", "a": "Check the water meter's leak indicator with all fixtures off, then close the autofill supply and watch it stop. A pool at its skimmer limit with a running meter means excess is leaving through the overflow." },
+    { "q": "Will a smart timer replace my float valve?", "a": "No. The timer cannot sense level. It is a backstop that limits daily volume if the float valve sticks. Keep both: the float for accuracy, the timer for worst-case protection." },
+    { "q": "What does a stuck valve cost on a private well?", "a": "Water itself is not billed, but pumping 12,240 gallons costs about $3.06 at the $0.25 per 1,000 gallons benchmark, and the pump runs continuously against the 45 minute on, 25 minute rest guideline, risking burnout and a depleted well." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-hose-vacuum-breakers-for-submerged-pool-fills/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

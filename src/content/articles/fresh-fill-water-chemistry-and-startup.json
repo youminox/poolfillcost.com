@@ -1,0 +1,283 @@
+{
+  "slug": "fresh-fill-water-chemistry-and-startup",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "fresh fill pool water chemistry startup guide",
+  "title": "Fresh-Fill Pool Water Chemistry & Day-1 Startup Guide",
+  "seoTitle": "Fresh-Fill Pool Water Chemistry & Day-1 Startup Guide (US Math)",
+  "metaDescription": "Day-1 fresh-fill pool chemistry guide: exact CYA, salt bag, and chlorine dosing by gallon volume, $145 startup baseline, plus our Pool Fill Calculator.",
+  "excerpt": "Learn the exact Day-1 order of chemicals, CYA and 40-lb salt bag dosing by pool gallons, and tap-versus-well metal testing for a fresh pool fill. Grounded in US gallon math and surface curing rules so you never waste chemicals or stain new finishes.",
+  "quickAnswer": "A fresh 15,000-gallon US residential pool averages $145 in Day-1 startup chemicals, requiring 4.9 lb of granular cyanuric acid (CYA) for roughly 40 ppm stabilizer, 10 forty-pound bags of pool salt if converting to a saltwater generator, and initial chlorine after Total Alkalinity (80–120 ppm) and pH (7.2–7.6) are balanced. Before adding a single scoop, verify exact fill gallons at 7.48052 gal/ft³ (or via an inline 3/4-inch GHT brass flow meter) and test raw tap or well water for iron, copper, and calcium hardness.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot on a sunlit US residential pool deck beside clear newly filled turquoise pool water, open reagent drop-count water test kit comparator block, a 3/4-inch brass hose flow meter resting on travertine coping, and crisp morning sunlight with zero text, words, logos, or watermarks",
+    "alt": "US backyard swimming pool deck with fresh clear fill water, drop-count water test kit, and brass hose flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Exact Fill Gallons Dictate Day-1 Chemical Math"
+    },
+    {
+      "type": "p",
+      "text": "Fresh tap or well water enters a backyard pool with zero cyanuric acid (CYA) stabilizer, unpredictable Total Alkalinity (TA), and often high levels of dissolved metals or extreme Calcium Hardness (CH). Guessing your pool volume by even 3,000 gallons turns Day-1 chemical dosing into expensive trial and error: over-dosing CYA above 60 ppm forces a partial drain-and-refill to restore chlorine efficacy, while under-dosing calcium on fresh plaster invites aggressive water to etch calcium hydroxide straight out of the shell."
+    },
+    {
+      "type": "p",
+      "text": "Every chemical calculation begins with true US gallons rather than rough contractor estimates. A rectangular pool holds length times width times average depth times **7.48052 gal/ft³**, whereas round pools use **5.87519**, oval pools use **6.08**, and kidney pools use **6.73247**. For an existing shell where sloped floors, tanning ledges, or benches complicate tape-measure math, threading a **RESTMO Brass Water Flow Meter** (3/4-inch GHT Brass, +/- 5% accuracy across 0.3 to 12 GPM) directly onto your fill spigot logs actual delivered gallons as the pool fills. Once you know exact volume via our [Pool Volume and Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), every chemical dose scales linearly."
+    },
+    {
+      "type": "table",
+      "caption": "Fresh-Fill Day-1 Chemical Dosing and Hose Fill Benchmarks by US Pool Volume",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Granular CYA (~40 ppm)",
+        "40-lb Salt Bags (~3,200 ppm)",
+        "Metal Sequestrant Base",
+        "Fill Time (8.5 vs. 14.5 GPM)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "3.3 lb",
+          "6 bags (240 lb)",
+          "1 qt",
+          "19.6 hr / 11.5 hr"
+        ],
+        [
+          "15,000 gal",
+          "4.9 lb",
+          "10 bags (400 lb)",
+          "1.5 qt",
+          "29.4 hr / 17.2 hr"
+        ],
+        [
+          "20,000 gal",
+          "6.6 lb",
+          "13 bags (520 lb)",
+          "2 qt",
+          "39.2 hr / 23.0 hr"
+        ],
+        [
+          "25,000 gal",
+          "8.2 lb",
+          "16 bags (640 lb)",
+          "2.5 qt",
+          "49.0 hr / 28.7 hr"
+        ],
+        [
+          "30,000 gal",
+          "9.9 lb",
+          "20 bags (800 lb)",
+          "3 qt",
+          "58.8 hr / 34.5 hr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a typical **15,000-gallon** residential startup, baseline Day-1 chemicals—acid or sodium bicarbonate for TA and pH, granular CYA, liquid chlorine, and a metal sequestrant—average **$145** before adding specialty salt bags. Scaling up to a 25,000-gallon diving pool nearly doubles chemical consumption, making accurate pre-fill measurement your highest-return step."
+    },
+    {
+      "type": "h2",
+      "text": "Tap Water vs. Well Water Baseline Testing Before Startup"
+    },
+    {
+      "type": "p",
+      "text": "Most pool owners make the mistake of waiting until the pool is completely full before testing water chemistry. Testing a sample straight from the garden hose spigot or water truck manifold before filling reveals what your source water brings to the table. Municipal city water in places like Phoenix, Las Vegas, or Southern California frequently arrives with **140 to 200+ ppm Total Alkalinity** and high pH above 7.8, whereas Northeast and Pacific Northwest tap supplies often deliver soft water under **40 ppm Calcium Hardness** and low alkalinity that pulls pH downward."
+    },
+    {
+      "type": "p",
+      "text": "To capture an accurate baseline, skip five-way dip strips and run a drop-count titration kit such as the **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit**, which uses 2 oz large reagent bottles and measures Free Chlorine and Combined Chlorine down to **0.2 or 0.5 ppm** alongside pH, Total Alkalinity, Calcium Hardness, and CYA. If your fill water comes from a municipal supply treated with chloramines, expect an initial combined chlorine reading right off the tap. For a full walkthrough of tap testing, read [testing tap water pH, TA, and calcium before filling](/fresh-fill-water-chemistry-and-startup/testing-tap-water-ph-ta-calcium-before-filling-pool/)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Well-Water Metal Oxidation Trap",
+      "text": "Never pour liquid shock or granular trichlor into raw private well water before adding a phosphonic-acid metal sequestrant. Dissolved ferrous iron and copper instantly oxidize on contact with chlorine, turning a crystal-clear fill bright emerald green or rusty orange within 30 minutes. Add a sequestrant such as Jack's Magic The Purple Stuff (1 quart per 10,000+ gallons) while the pool is still filling and circulate for 4 to 6 hours before your first chlorine dose."
+    },
+    {
+      "type": "p",
+      "text": "If you rely on a private well (averaging **9.0 GPM** with a recommended **45 min run / 25 min recovery rest** pump cycle), dissolved iron, manganese, and copper are common even when water looks clear out of the hose. See our dedicated guide on [exact timing for metal sequestering agents on well-water fills](/fresh-fill-water-chemistry-and-startup/dosing-metal-sequestrant-when-filling-from-well/) before starting the main circulation pump."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Day-1 Fresh-Fill Chemical Startup Sequence"
+    },
+    {
+      "type": "p",
+      "text": "Chemical order matters because Total Alkalinity acts as the pH buffer, chlorine breaks down instantly in bright sunlight without CYA, and high pH combined with sudden calcium additions creates milky calcium carbonate clouding. Follow this exact sequence once water covers the mid-point of the skimmer throat and your circulation pump is primed."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log exact gallons and verify source chemistry",
+          "text": "Record your final fill volume in US gallons from your hose flow meter or pool dimension calculation, then test Total Alkalinity, pH, and Calcium Hardness with a FAS-DPD drop-count test kit before dosing."
+        },
+        {
+          "name": "Add metal sequestrant and start circulation",
+          "text": "Pour 1 quart per 10,000 gallons of a phosphonic-acid sequestrant such as Jack's Magic The Purple Stuff directly around the perimeter while the pump runs on medium-to-high speed for at least 4 hours."
+        },
+        {
+          "name": "Adjust Total Alkalinity first, then pH",
+          "text": "Bring Total Alkalinity into the 80–120 ppm range (using sodium bicarbonate to raise low TA, or muriatic acid aeration cycles to lower 160+ ppm hard municipal TA). Wait 4 to 6 hours, retest, and dial pH to 7.2–7.6. See our [exact chemical startup order guide](/fresh-fill-water-chemistry-and-startup/fresh-fill-pool-startup-order-of-chemicals/)."
+        },
+        {
+          "name": "Dissolve CYA stabilizer in a skimmer sock",
+          "text": "Measure granular stabilizer such as Puri Tech Cyanuric Acid (a 7 lb bag raises 20,000 gallons by roughly 42 ppm) into a fine-mesh skimmer sock or nylon stocking and suspend it in front of a return jet or inside the skimmer basket while the pump runs. Avoid pouring raw CYA granules directly onto plaster or vinyl."
+        },
+        {
+          "name": "Balance Calcium Hardness for surface protection",
+          "text": "If tap Calcium Hardness sits below 150 ppm, broadcast dissolved calcium chloride increaser in stages (no more than 10 lb per 10,000 gallons at a time, waited 4 hours apart) toward 200–350 ppm for gunite/plaster or 200–250 ppm for fiberglass."
+        },
+        {
+          "name": "Dose initial Free Chlorine and delay salt cell startup",
+          "text": "Once water is buffered and stabilizer is dissolving, add unscented liquid chlorine (sodium hypochlorite) to establish 2.0–4.0 ppm Free Chlorine. For saltwater pools, dissolve salt bags 24 hours after balancing—or wait the full 28-day curing period on new plaster—before turning on the salt chlorine generator."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Remember that unstabilized fresh tap water loses half its Free Chlorine in under **45 minutes** of direct afternoon UV exposure. That is why starting CYA dissolution simultaneously with your first evening chlorine dose saves significant bleach waste during Week 1. Check our [CYA stabilizer dosing chart by pool gallons](/fresh-fill-water-chemistry-and-startup/how-much-stabilizer-cya-to-add-to-fresh-filled-pool/) for exact ounce-by-ounce targets across 30 to 50 ppm."
+    },
+    {
+      "type": "h2",
+      "text": "Surface-Specific Targets: Plaster, Fiberglass, and Vinyl Pools"
+    },
+    {
+      "type": "p",
+      "text": "A fresh fill inside a brand-new or replastered gunite pool behaves completely differently from a refill in an existing vinyl-liner or fiberglass shell. Uncured Portland cement in new plaster, quartz, or pebble finishes releases alkaline calcium hydroxide into the water for its first month, driving pH above 8.0 every 24 to 48 hours and shedding fine plaster dust."
+    },
+    {
+      "type": "p",
+      "text": "Under National Plasterers Council (NPC) startup standards, plaster owners brush walls and floors twice daily, hold pH strictly between **7.2 and 7.6** with small daily muriatic acid additions, and keep salt out of the pool for **28 full days** so osmotic pressure and high salinity do not etch or discolor curing cement. Read the complete [NPC 28-day startup guide for new plaster pools](/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/) if your shell is newly finished."
+    },
+    {
+      "type": "table",
+      "caption": "Target Fresh-Fill Water Chemistry Ranges by Pool Interior Finish",
+      "headers": [
+        "Chemistry Parameter",
+        "Vinyl Liner (Existing/New)",
+        "Fiberglass Gelcoat",
+        "Curing New Plaster / Pebble (Days 1–28)"
+      ],
+      "rows": [
+        [
+          "Free Chlorine (FC)",
+          "2.0–4.0 ppm",
+          "2.0–4.0 ppm",
+          "1.5–3.0 ppm (after Day 2)"
+        ],
+        [
+          "pH",
+          "7.4–7.6",
+          "7.4–7.6",
+          "7.2–7.6 (test daily)"
+        ],
+        [
+          "Total Alkalinity (TA)",
+          "80–120 ppm",
+          "80–120 ppm",
+          "80–100 ppm"
+        ],
+        [
+          "Calcium Hardness (CH)",
+          "150–250 ppm",
+          "200–300 ppm",
+          "200–400 ppm (gradual ramp)"
+        ],
+        [
+          "Cyanuric Acid (CYA)",
+          "30–50 ppm (70 ppm SWG)",
+          "30–50 ppm (70 ppm SWG)",
+          "30–50 ppm (add after Day 4)"
+        ],
+        [
+          "Salt (SWG Only)",
+          "2,700–3,400 ppm",
+          "2,700–3,400 ppm",
+          "0 ppm until Day 28"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even though vinyl and fiberglass do not dissolve like cement plaster, low calcium still harms equipment and surfaces. Fiberglass manufacturers typically specify **200+ ppm Calcium Hardness** to prevent osmotic blistering and cobalt staining on gelcoat, while heaters and salt cells in vinyl pools need balanced Langelier Saturation Index (LSI) water so heat exchangers do not corrode. Explore our [fiberglass calcium needs guide](/fresh-fill-water-chemistry-and-startup/startup-chemistry-for-fiberglass-pools-calcium-needs/) and [above-ground vinyl liner startup guide](/fresh-fill-water-chemistry-and-startup/startup-chemistry-for-above-ground-vinyl-liner-pools/) for finish-specific dosing."
+    },
+    {
+      "type": "h2",
+      "text": "Saltwater Startup Timing and Seasonal Cost Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Converting or restarting a saltwater chlorine generator (SWG) on a fresh fill requires patience between dumping salt bags and flipping the breaker. Undissolved salt crystals swept directly into a main drain pass through the electrolytic titanium plates as a concentrated brine slug, tripping high-amp fault protection and prematurely eroding ruthenium cell coatings. Always turn the SWG power supply off, broadcast 99.8% pure pool-grade salt across the shallow end, brush until every crystal dissolves, and circulate for a full **24 hours** before engaging chlorine generation. Review [exact salt wait-time rules after a fresh fill](/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/) and our [salt bag chart by pool gallons](/fresh-fill-water-chemistry-and-startup/how-much-salt-to-add-to-new-saltwater-pool-fill/)."
+    },
+    {
+      "type": "p",
+      "text": "From an operating budget standpoint, fresh-fill startup costs represent only month one. Across a typical US swim season, DIY liquid-chlorine maintenance averages **$68 per month**, whereas an amortized saltwater system averages **$48 per month** (factoring periodic cell replacement and muriatic acid to offset high-pH hydrogen gas outgassing), compared to **$215 per month** for professional weekly pool service. Running a variable-speed pump (**135 kWh/month**, or roughly $23 at $0.17/kWh) instead of a single-speed pump (**420 kWh/month**, or $71.40) saves far more than your entire chemical budget. Compare those numbers in our [Seasonal Pool Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Retain Day-1 Chemicals With a Solar Cover",
+      "text": "Unprotected outdoor pools in dry Southwest states lose 1.8 to 2.45 inches of water per week to evaporation—shedding heat and concentrating calcium while forcing constant tap top-offs that dilute salt and CYA. Using a solar blanket achieves a 78% evaporation reduction benchmark (0.78 factor), keeping fresh-fill water chemistry stable and lowering water-bill make-up costs."
+    },
+    {
+      "type": "h2",
+      "text": "Day-1 Startup Testing & Chemical Hardware Checklist"
+    },
+    {
+      "type": "p",
+      "text": "Having calibrated measurement hardware on hand before turning on the spigot prevents double-dosing and surface staining. These four core items cover volume logging, source testing, metal lockup, and UV stabilization:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Taylor K-2006C Complete FAS-DPD Pool Water Test Kit**: Uses drop-count titration with 2 oz large reagent bottles to measure Free Chlorine and Combined Chlorine at 0.2 or 0.5 ppm resolution alongside pH, Total Alkalinity, Calcium Hardness, and CYA.",
+        "**Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)**: Granular 100% cyanuric acid in a resealable bag; 7 lb raises a 20,000-gallon fresh fill by approximately 42 ppm to shield Free Chlorine from daytime UV degradation.",
+        "**Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)**: Phosphonic-acid blend designed for saltwater startups and high-TDS or private-well fresh fills, treating 10,000+ gallons per quart to lock dissolved iron, copper, and calcium before chlorination.",
+        "**RESTMO Brass Water Flow Meter (3/4-inch GHT)**: IPX6-rated solid brass swivel flow meter powered by a CR2032 cell, measuring 0.3 to 12 GPM at +/- 5% accuracy across four display modes so you log exact delivered gallons before calculating chemical doses."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to dial in exact pool gallons, hose fill hours, Day-1 chemical quantities, and annual operating costs? Plug your dimensions and local water rates into our Pool Volume & Fill Cost Calculator or Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the correct order to add chemicals to a freshly filled pool?",
+      "a": "Start by logging total gallons and adding a metal sequestrant while the pool circulates, especially on well water or high-mineral municipal fills. Next, adjust Total Alkalinity to 80–120 ppm, then dial pH to 7.2–7.6, dissolve Cyanuric Acid (CYA) in a skimmer sock to reach 30–50 ppm, adjust Calcium Hardness to 150–400 ppm depending on pool surface, and finally dose liquid chlorine to 2.0–4.0 ppm Free Chlorine."
+    },
+    {
+      "q": "How much CYA stabilizer and pool salt do I need for a 15,000 vs. 20,000-gallon fresh fill?",
+      "a": "To reach roughly 40 ppm CYA on a fresh fill with zero stabilizer, a 15,000-gallon pool requires 4.9 lb of granular cyanuric acid, while a 20,000-gallon pool requires 6.6 lb (nearly one full 7 lb bag). To reach approximately 3,200 ppm salinity for a saltwater chlorine generator, a 15,000-gallon pool takes 10 forty-pound bags (400 lb) and a 20,000-gallon pool takes 13 forty-pound bags (520 lb)."
+    },
+    {
+      "q": "Why did my fresh well-water pool turn clear green or rusty brown right after adding chlorine?",
+      "a": "Well water frequently holds invisible dissolved copper and ferrous iron. When chlorine hits unsequestered metals, it oxidizes copper into a clear emerald-green tint and iron into suspended rust-brown particles. Treating fresh fill water with a phosphonic-acid metal sequestrant (such as 1 quart per 10,000+ gallons) and circulating for several hours before chlorinating prevents oxidation."
+    },
+    {
+      "q": "When can I turn on my saltwater chlorine generator after filling a pool?",
+      "a": "On an existing vinyl-liner or fiberglass pool, wait at least 24 hours after broadcasting pool salt so every crystal dissolves completely and high-salinity brine slugs cannot trip or damage titanium cell plates. On brand-new plaster, quartz, or pebble finishes, keep salt out of the pool and the salt cell off for the full 28-day NPC curing period to protect fresh cement."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/fresh-fill-pool-startup-order-of-chemicals/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-stabilizer-cya-to-add-to-fresh-filled-pool/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-salt-to-add-to-new-saltwater-pool-fill/",
+    "/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/",
+    "/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/"
+  ]
+}

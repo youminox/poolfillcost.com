@@ -1,0 +1,69 @@
+{
+  "slug": "linktap-q1-4zone-vs-orbit-bhyve-2zone",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-vs-orbit-bhyve-2zone/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "linktap q1 4 zone vs orbit bhyve 2 zone",
+  "title": "LinkTap Q1 4-Zone vs. Orbit B-hyve 2-Zone: Multi-Outlet Control for Pool Fill, Spa, and Yard",
+  "seoTitle": "LinkTap Q1 4-Zone vs Orbit B-hyve 2-Zone Pool Fill Controller",
+  "metaDescription": "LinkTap Q1 4-zone vs Orbit B-hyve 2-zone for pool fill, spa and yard: per-zone volume cutoff, one-spigot flow split and gallon costs. Use our calculator.",
+  "excerpt": "Four outlets with per-zone volume cutoff against two outlets with a mainstream app: which one works when a single spigot has to feed a pool, spa, and yard? Real flow-split math shows the limit that matters.",
+  "quickAnswer": "The LinkTap Q1 offers four 3/4-inch GHT zones with flow monitoring and volume cutoff per zone, while the Orbit B-hyve 2-Zone gives two independent outlets for a pool fill line and lawn. Because one spigot supplies a fixed flow of about 8.5 GPM, the zones share it, so running a 17,233-gallon pool fill and a yard zone together stretches the fill to 50 hours or more.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle backyard scene of a multi-outlet smart hose valve manifold on a single faucet with several color-coded hoses fanning out toward a swimming pool, a small spa and a garden bed, bright late-morning sun, no text, no words, no logos, no watermarks",
+    "alt": "Multi-outlet smart hose valve on one faucet with hoses fanning out to a swimming pool, spa, and garden bed"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Outlet Count Is Not Flow Capacity" },
+    { "type": "p", "text": "The LinkTap Q1 4-Zone, as listed, is a multi-zone 3/4-inch GHT controller with gateway control, a lithium power source, flow monitoring, and volume cutoff per zone, aimed at pool fill, spa, and yard. The Orbit B-hyve 2-Zone is a 3/4-inch GHT dual-valve timer with a Wi-Fi bridge and AA power, with independent control of two outlets from one faucet. More outlets sound like more capacity, but a single spigot at about 45 PSI supplies roughly 8.5 GPM through a 5/8-inch hose, and every open zone shares that." },
+    { "type": "p", "text": "That means a pool fill and a lawn zone running together split the flow. If the lawn takes 4 GPM, the pool gets about 4.5 GPM, and a 17,233-gallon fill grows from 33.8 hours to 63.8 hours. The sensible rule is to schedule zones sequentially, not simultaneously." },
+    { "type": "h2", "text": "Sequencing and Flow Split in Numbers" },
+    { "type": "table", "caption": "Fill time for a 17,233-gallon 16x32 pool as a yard zone shares one spigot, plus a 1,500-gallon spa top-off", "headers": ["Scenario", "Pool flow", "Pool fill hours", "Notes"], "rows": [
+      ["Pool zone alone", "8.5 GPM", "33.8", "Baseline, $86.17 at $5/kgal"],
+      ["Pool plus 2 GPM drip bed", "6.5 GPM", "44.2", "Same gallons, same cost, 10 hours longer"],
+      ["Pool plus 4 GPM lawn zone", "4.5 GPM", "63.8", "Not recommended overnight"],
+      ["Pool on dual spigots, 20 GPM total", "20.0 GPM", "14.4", "Needs two hoses and two timers"],
+      ["Spa 1,500 gal at 8.5 GPM", "8.5 GPM", "2.9", "$7.50 at $5/kgal"],
+      ["Pool top-off 638 gal at 8.5 GPM", "8.5 GPM", "1.25", "$3.19 at $5/kgal"]
+    ] },
+    { "type": "p", "text": "Cost does not change with flow rate. The gallons are what the utility bills, so an inefficient flow split costs time and risk, not money. At 23.0 CCF (748 gallons per CCF) for the 17,233-gallon fill, the bill is the same whether it takes 14 hours or 64 hours." },
+    { "type": "h2", "text": "Per-Zone Volume Cutoff vs. Time-Only Control" },
+    { "type": "p", "text": "The Q1's major advantage is the volume setting per zone. If you assign Zone 1 to the pool at 638 gallons and Zone 2 to the spa at 1,500 gallons, then each zone closes when its gallons are reached, even when flow drops because another zone opened. A time-only timer like the B-hyve 2-Zone cannot do that. If the lawn starts early and pool flow falls from 8.5 to 4.5 GPM, a 75-minute pool run delivers 338 gallons, not 638, leaving the pool about 0.9 inch short." },
+    { "type": "callout", "variant": "benchmark", "title": "Benchmark: 5/8-inch hose at 45 PSI is 8.5 GPM", "text": "Dual spigots and two hoses can reach about 20 GPM, a 3/4-inch contractor hose about 14.5 GPM, and a long 100-foot run only about 5.5 GPM. Measure your actual flow with a 5-gallon bucket before programming any zone." },
+    { "type": "h2", "text": "Who Should Buy Which" },
+    { "type": "p", "text": "Buy the LinkTap Q1 when you want accurate gallon control across a pool, a spa, and a yard from one hub, and when you want per-zone flow numbers to spot a leak. Buy the B-hyve 2-Zone when you want a simple pool-and-yard split on one faucet, with a widely used app, and you accept time-only control. If you need only a single pool hose with long cycles, the Orbit B-hyve XD with its 1-minute to 24-hour range is a more economical fit, and LinkTap G2S is the single-outlet volume-cutoff option." },
+    { "type": "ul", "items": [
+      "LinkTap Q1 4-Zone: four outlets, per-zone volume cutoff and flow monitoring, gateway plus lithium power.",
+      "Orbit B-hyve 2-Zone: two outlets, Wi-Fi bridge, AA power, time-based control.",
+      "Run zones in sequence, since all outlets share one spigot's roughly 8.5 GPM.",
+      "Keep a hose-bib vacuum breaker upstream of the manifold where local code requires it."
+    ] },
+    { "type": "h2", "text": "Setup Procedure for a Shared Spigot" },
+    { "type": "steps", "items": [
+      { "name": "Measure total flow", "text": "Time a 5-gallon bucket at the spigot with all other water off. 35 seconds is about 8.6 GPM." },
+      { "name": "List each zone's gallons", "text": "Pool top-off 638 gallons, spa 1,500 gallons, lawn by your own schedule." },
+      { "name": "Stagger start times", "text": "Pool at 5:00 AM, spa at 6:30 AM, lawn at 7:00 AM so none overlap." },
+      { "name": "Set a time backstop", "text": "Even on volume-cutoff zones, cap time at 2 hours to bound a stuck-meter event to 1,020 gallons." },
+      { "name": "Review the flow log", "text": "After a week, compare per-zone gallons to the utility meter. A mismatch of more than 10 percent calls for recalibration." }
+    ] },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to see how long a one-spigot fill takes against a 6,500-gallon truck delivery for your pool." }
+  ],
+  "faqs": [
+    { "q": "Can four zones fill a pool faster than one?", "a": "No. All zones share one spigot's flow, about 8.5 GPM on a 5/8-inch hose. Faster fills require a bigger supply, such as dual spigots at about 20 GPM or a 3/4-inch hose at about 14.5 GPM. A 17,233-gallon pool takes 33.8 hours at 8.5 GPM." },
+    { "q": "Is a water truck faster than a smart timer fill?", "a": "Yes. A 6,500-gallon load takes about 45 minutes to unload, so three loads fill 17,233 gallons in roughly 2.3 hours. At an average $385 per load that is about $1,155, versus about $86 from the tap at $5 per 1,000 gallons." },
+    { "q": "Does the spa's water count toward sewer charges?", "a": "Usually it is billed by metered volume, so a 1,500-gallon spa fill is 2.0 CCF at 748 gallons per CCF. Sewer rates apply unless your utility offers a credit or an irrigation meter. A discharged spa may also face local drainage rules." },
+    { "q": "Should I worry about well pump cycling with four zones?", "a": "Yes. A well does not care how many zones are open, only that total flow exceeds recovery. Follow a 45-minute run and 25-minute rest pattern and keep zones sequential. Electricity is about $0.25 per 1,000 gallons, so a 17,233-gallon fill adds about $4.31." }
+  ],
+  "amazonProductIds": ["linktap-q1-4zone-smart-timer", "orbit-bhyve-2zone-timer", "orbit-bhyve-xd-smart-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rainpoint-2zone-wifi-vs-diivoo-2zone-wifi/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-smart-hose-timers-for-filling-a-pool-safely/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-mechanical-timer-vs-digital-hose-timer/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

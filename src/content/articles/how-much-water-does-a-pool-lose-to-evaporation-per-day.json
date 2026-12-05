@@ -1,0 +1,201 @@
+{
+  "slug": "how-much-water-does-a-pool-lose-to-evaporation-per-day",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/how-much-water-does-a-pool-lose-to-evaporation-per-day/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how much water pool loses evaporation per day",
+  "title": "How Much Water Does a Pool Lose to Evaporation Per Day?",
+  "seoTitle": "Daily Pool Evaporation Loss: Gallons, Inches & Cost Benchmarks",
+  "metaDescription": "Daily pool evaporation averages 1/8 to 1/4 inch—40 to 125 gallons per day. Compare pool sizes, municipal CCF refill costs, and use our calculator.",
+  "excerpt": "A standard US residential swimming pool loses between 1/8 inch and 1/4 inch of water per day to natural evaporation, translating to 40 to 125 gallons depending on surface area and local humidity. Learn how to convert surface drop into exact municipal CCF billing units, garden hose refill minutes, and annual utility costs.",
+  "quickAnswer": "Most uncovered residential pools in the United States lose 1/8 inch to 1/4 inch of depth per day during peak swim season, which equals 40 to 80 gallons daily on a 16x32 ft (512 sq ft) pool and 62 to 125 gallons on a 20x40 ft (800 sq ft) pool. At a typical combined municipal water and sewer rate of $11.00 per 1,000 gallons ($8.23 per CCF), that daily loss costs $0.44 to $1.38 per day—or $13 to $41 per month—and requires 5 to 15 minutes of makeup water from an 8.5 GPM 5/8-inch garden hose.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard rectangular inground swimming pool in suburban America at late afternoon golden hour, slight steam rising off calm clear blue water, stainless steel ruler resting vertically on top step tile measuring water line, travertine coping, lush green lawn, natural sunlight, wide-angle eye-level shot, zero text, zero logos, zero watermarks",
+    "alt": "Suburban inground swimming pool at golden hour showing calm water surface and travertine coping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Normal Daily Evaporation Rates in Inches and Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Pool evaporation is driven by surface area, not pool depth or total gallon capacity. Whether your backyard pool holds 12,000 gallons or 30,000 gallons, every square foot of exposed water surface loses the exact same vertical depth under identical weather conditions. Because 1 cubic foot of water equals 7.48052 US gallons, a 1-inch drop across 1 square foot equals 0.62338 gallons."
+    },
+    {
+      "type": "p",
+      "text": "Across most continental US climates during June through August, an uncovered pool loses 0.125 inches (1/8\") to 0.25 inches (1/4\") of water every 24 hours. In arid Southwestern markets or during dry, windy cold fronts—when warm 82°F pool water meets 55°F night air—daily evaporation regularly spikes to 0.375 inches (3/8\") or 0.50 inches (1/2\"). Any sustained loss above 1/2 inch per day without high wind or low relative humidity points toward a structural or plumbing leak rather than atmospheric evaporation."
+    },
+    {
+      "type": "table",
+      "caption": "Daily Evaporation Volume & Hose Refill Time by Pool Surface Area",
+      "headers": [
+        "Pool Dimensions",
+        "Surface Area (sq ft)",
+        "1/8\" Drop (gal/day)",
+        "1/4\" Drop (gal/day)",
+        "3/8\" Drop (gal/day)",
+        "5/8\" Hose Time at 8.5 GPM (1/4\" Drop)"
+      ],
+      "rows": [
+        [
+          "12x24 ft Rectangular",
+          "288",
+          "22 gal",
+          "45 gal",
+          "67 gal",
+          "5.3 min"
+        ],
+        [
+          "24 ft Round",
+          "452",
+          "35 gal",
+          "71 gal",
+          "106 gal",
+          "8.4 min"
+        ],
+        [
+          "16x32 ft Rectangular",
+          "512",
+          "40 gal",
+          "80 gal",
+          "120 gal",
+          "9.4 min"
+        ],
+        [
+          "18x36 ft Rectangular",
+          "648",
+          "51 gal",
+          "101 gal",
+          "152 gal",
+          "11.9 min"
+        ],
+        [
+          "20x40 ft Rectangular",
+          "800",
+          "62 gal",
+          "125 gal",
+          "187 gal",
+          "14.7 min"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Four Physics Drivers Behind Pool Water Loss"
+    },
+    {
+      "type": "p",
+      "text": "Evaporation happens when vapor pressure at the water surface exceeds the vapor pressure of the air immediately above it. Four variables control how fast your pool's surface molecules escape into the atmosphere:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Water-to-Air Temperature Differential: A heated pool held at 84°F on a crisp 60°F night creates a 24°F thermal gradient, doubling or tripling overnight evaporation compared to an unheated 76°F pool on a warm evening.",
+        "Relative Humidity: Air at 25% relative humidity absorbs moisture aggressively. In contrast, a humid 80% Gulf Coast afternoon slows evaporation even when air temperatures exceed 92°F.",
+        "Wind Speed Across the Deck: A 10 mph breeze strips away the thin, saturated boundary layer hovering over the pool surface, accelerating evaporation by 2x to 3x compared to a walled or privacy-fenced yard.",
+        "Water Features & Splash-Out: Spillover spas, sheer descents, deck jets, and active swimmers atomize water into fine droplets and throw water onto hot concrete decking, adding 15 to 40 gallons of daily loss on top of baseline evaporation."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Quick Surface-Area Formula for Any Pool Shape",
+      "text": "Multiply your pool's surface area in square feet by 0.62338 to find gallons per inch of depth. Divide by 4 for a 1/4-inch daily drop. Example: A 512 sq ft pool (16x32 ft) loses 512 × 0.62338 = 319.2 gallons per inch, or 79.8 gallons per 1/4-inch day."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Cost & Utility Billing Math (CCF vs. 1,000 Gallons)"
+    },
+    {
+      "type": "p",
+      "text": "US municipal water utilities bill either per 1,000 gallons or per CCF (100 cubic feet, equal to 748.052 gallons). Because most residential meters do not separate outdoor irrigation or pool top-offs from indoor household usage, every gallon of makeup water often triggers both a water supply charge and a wastewater (sewer) surcharge—unless your utility offers a seasonal pool-fill sewer credit or you install a dedicated sub-meter."
+    },
+    {
+      "type": "p",
+      "text": "On a 16x32 ft pool losing 80 gallons per day (2,400 gallons per 30-day month), a low-cost municipal tier at $6.50 per 1,000 gallons adds $15.60 per month. In a high-tier drought or coastal market at $16.50 per 1,000 gallons combined ($12.34 per CCF), that same 2,400 gallons costs $39.60 per month—or roughly $200 over a five-month swim season. Private well owners pay far less in direct utility cost: at 1.45 kWh per 1,000 gallons and $0.17/kWh, well pumping costs roughly $0.25 per 1,000 gallons, though running a submersible pump daily without respecting a 45-minute run / 25-minute recovery rest cycle during extended refills risks overheating the motor."
+    },
+    {
+      "type": "h2",
+      "text": "How to Track Exact Makeup Gallons & Spot Hidden Leaks"
+    },
+    {
+      "type": "p",
+      "text": "Estimating refill time by watching a garden hose is notoriously inaccurate because residential static pressure varies from 35 PSI to 75 PSI. A standard 5/8-inch garden hose at 45 PSI delivers about 8.5 GPM (510 gallons per hour), whereas a 100-foot 1/2-inch hose drops to 5.5 GPM (330 GPH), and a 3/4-inch contractor hose pushes 14.5 GPM (870 GPH). If you top off your pool for 20 minutes every other day, you could be adding anywhere from 110 gallons to 290 gallons per session."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure Your Baseline Drop",
+          "text": "Place a piece of painter's tape at the exact waterline on the skimmer throat and record the drop after 24 hours with zero splash-out and all water features turned off."
+        },
+        {
+          "name": "Meter Every Refill Session",
+          "text": "Thread a 3/4-inch GHT brass flow meter such as the RESTMO Brass Water Flow Meter onto your hose bibb to log exact gallons added, or clamp a Flume 2 Smart Home Water Monitor onto your main municipal meter for 0.01 gal/min continuous leak detection."
+        },
+        {
+          "name": "Verify Against the Bucket Test",
+          "text": "If daily loss exceeds 1/4 inch on a calm, humid day, run a 24-hour bucket test to separate natural evaporation from a skimmer, main drain, or vinyl liner leak."
+        },
+        {
+          "name": "Automate or Cover to Cut Losses",
+          "text": "If you travel or live in an arid zone, pair a deck-mounted Pool Sentry M-3000 float-valve leveler (3/4-inch GHT) with a trimmable Sun2Solar 12-Mil Clear/Blue solar blanket, which reduces evaporation by 75% to 90% (78% average benchmark)."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Let Water Drop Below the Skimmer Throat",
+      "text": "If evaporation drops the water level below the midpoint of your skimmer opening, the pump will suck air, lose prime, and risk burning out the mechanical shaft seal or warping PVC suction plumbing within minutes."
+    },
+    {
+      "type": "h2",
+      "text": "Slashing Daily Evaporation by 78% Without Losing Heat"
+    },
+    {
+      "type": "p",
+      "text": "For most US homeowners, the fastest payback on pool water conservation is a 12-mil UV-stabilized bubble solar cover. Acting as a physical vapor barrier, a properly trimmed blanket cuts daily evaporation by roughly 78% on average. On a 16x32 ft pool losing 80 gallons per day, a solar cover saves 62.4 gallons daily—or 1,872 gallons per month—while also retaining overnight heat and reducing chlorine UV degradation."
+    },
+    {
+      "type": "cta",
+      "text": "Want exact numbers for your pool dimensions and local water utility rate? Run your surface area and CCF or per-1,000-gallon tariff through our Pool Volume & Fill Cost Calculator to benchmark your daily, monthly, and seasonal refill bill."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is losing 1/4 inch of pool water per day normal?",
+      "a": "Yes. Across most of the United States during summer, losing 1/8 inch to 1/4 inch per day is completely normal evaporation. On a 16x32 ft (512 sq ft) pool, 1/4 inch equals roughly 80 gallons per day. If your pool loses more than 1/4 inch on a cool, humid, windless day—or more than 1/2 inch in dry weather—perform a 24-hour bucket test to rule out a plumbing or shell leak."
+    },
+    {
+      "q": "How many gallons is 1 inch of evaporation in a 16x32 pool?",
+      "a": "A 16x32 ft rectangular pool has 512 square feet of surface area. Using the standard hydraulic conversion of 7.48052 gallons per cubic foot (0.62338 gallons per square foot per inch), 1 inch of water across a 16x32 pool equals 319.2 US gallons. At 8.5 GPM from a standard 5/8-inch garden hose, replacing 1 full inch takes about 37.5 minutes."
+    },
+    {
+      "q": "Why does my pool lose more water at night than during the day?",
+      "a": "Evaporation accelerates when warm pool water meets cool, dry night air. If your pool water is 82°F and overnight air temperature drops to 58°F with low humidity, the 24°F temperature differential drives rapid vapor transfer—the same physics that produces visible morning steam over the water."
+    },
+    {
+      "q": "Can I get a sewer credit on my water bill for pool evaporation refills?",
+      "a": "Many US municipal utilities offer a seasonal pool-fill adjustment or sewer credit because evaporated pool water never enters the sanitary sewer system. However, most utilities require documented proof of gallons added—either via a dedicated irrigation sub-meter or logged readings from an inline 3/4-inch GHT flow meter—and some only grant credits for full drain-and-refill events rather than routine top-offs."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/weekly-pool-evaporation-cost-by-us-climate-zone/",
+    "/pool-evaporation-and-refill-cost-guides/how-to-do-the-pool-bucket-test-evaporation-vs-leak/",
+    "/pool-evaporation-and-refill-cost-guides/annual-evaporation-bill-for-unheated-vs-heated-pools/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "taylor-r0013-cya-refill-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-r0013-cya-refill-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor r-0013 cyanuric acid review",
+  "title": "Taylor R-0013 Cyanuric Acid Review: Is the 16 oz CYA Refill Worth It for a Fresh Fill?",
+  "seoTitle": "Taylor R-0013 Cyanuric Acid Review: 16 oz CYA Refill for Fresh Fills",
+  "metaDescription": "Taylor R-0013 cyanuric acid review: how 16 oz of CYA reagent guides a 15,000-gal refill, a 9,000-gal partial drain, and $50 water cost. Run your numbers.",
+  "excerpt": "The Taylor R-0013 is a 16 oz turbidity reagent that tells you how much stabilizer is in your water before you decide to drain, dilute, or dose. This review ties the reagent to real refill math: gallons drained, dollars of water, and hours at the hose.",
+  "quickAnswer": "The Taylor R-0013 16 oz CYA reagent covers a 30-100+ ppm turbidity test and is the cheapest insurance against paying to drain too much or too little water. On a 15,000-gallon pool with CYA at 100 ppm, a 40 ppm target means replacing 60%, or 9,000 gallons, which is about $50 of water at $5.50 per 1,000 gallons and roughly 17.6 hours at a 8.5 GPM garden hose.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a hand holding a clear plastic CYA turbidity test vial with a black dot visible at the bottom, next to an open 16 oz reagent bottle on a wet pool coping stone, blue backyard residential pool softly blurred behind, late morning natural sunlight, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Hand holding a cloudy cyanuric acid test vial with a black dot beside a reagent bottle at the edge of a backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the R-0013 actually is" },
+    { "type": "p", "text": "The Taylor R-0013 is a 16 oz bottle of cyanuric acid turbidity reagent. It is not a test kit on its own. It is the consumable that feeds the CYA vial found in Taylor kits such as the K-2006C and K-2006. You fill the vial to a marked line with pool water, add reagent to the second line, mix, and the sample turns cloudy in proportion to the stabilizer present. You then look down the vial at a black dot and read the scale at the point where the dot just disappears." },
+    { "type": "p", "text": "The listed range is 30-100+ ppm CYA. That is the useful window for a residential pool, because trichlor pucks and dichlor shock push stabilizer up silently and a fresh fill after a partial drain usually lands somewhere in that band. Readings are coarse, with steps of roughly 10 ppm at the low end and 20 ppm near the top, so treat the result as a decision tool, not a laboratory number." },
+    { "type": "h2", "text": "Why CYA testing belongs in a refill budget" },
+    { "type": "p", "text": "Cyanuric acid does not evaporate, filter out, or burn off. The only practical way to lower it is dilution: you remove water and replace it. That makes CYA the one chemistry parameter that converts directly into a water bill. Every 1,000 gallons you drain and refill costs whatever your utility charges per 1,000 gallons, plus sewer if the drained water goes down a billed drain, plus the hours your hose runs." },
+    { "type": "p", "text": "Without a trustworthy CYA number, owners guess. Guess high and you drain thousands of gallons you did not need to. Guess low and you leave chlorine suppressed for another season, which shows up as algae, extra liquid chlorine, and an eventual bigger drain. A 16 oz reagent bottle holds enough for dozens of tests, so the reagent cost per test is trivial next to even a 3,000-gallon drain." },
+    { "type": "h2", "text": "Partial drain math for a 15,000-gallon pool" },
+    { "type": "p", "text": "The formula is simple. Fraction to replace = 1 - (target CYA / current CYA). The table uses a 15,000-gallon pool, a target of 40 ppm, water at $5.50 per 1,000 gallons, and a standard 5/8 inch hose delivering 8.5 GPM. Sewer charges on drained water are excluded, so add them if your utility bills the drain." },
+    { "type": "table", "caption": "Partial drain and refill cost to reach 40 ppm CYA (15,000-gal pool, $5.50 per 1,000 gal, 8.5 GPM)", "headers": ["Current CYA", "Fraction replaced", "Gallons drained", "Water cost", "Hose fill hours"], "rows": [
+      ["60 ppm", "33%", "5,000 gal", "$27.50", "9.8 hrs"],
+      ["80 ppm", "50%", "7,500 gal", "$41.25", "14.7 hrs"],
+      ["100 ppm", "60%", "9,000 gal", "$49.50", "17.6 hrs"],
+      ["120 ppm", "67%", "10,000 gal", "$55.00", "19.6 hrs"],
+      ["150 ppm", "73%", "11,000 gal", "$60.50", "21.6 hrs"]
+    ] },
+    { "type": "p", "text": "Notice the diminishing return. Going from 100 to 150 ppm adds only 2,000 gallons to the drain, but it keeps you above the 80 ppm range where most owners notice chlorine demand. Because the reagent has a top end near 100 ppm, readings above that need a 50/50 dilution with tap water, with the result doubled." },
+    { "type": "callout", "variant": "benchmark", "title": "Refill logistics benchmark", "text": "If the pool is on a well, plan around the 9.0 GPM average with rest cycles, which is about 45 minutes of pump run followed by 25 minutes of recovery. Well electricity runs about $0.25 per 1,000 gallons, so a 9,000-gallon refill is roughly $2.25 in pump power. If you order bulk water instead, 9,000 gallons is two 6,500-gallon truck loads at $295 to $525 per load." },
+    { "type": "h2", "text": "How to run the CYA test accurately" },
+    { "type": "steps", "items": [
+      { "name": "Sample from elbow depth", "text": "Collect water 12 to 18 inches below the surface, away from returns and skimmers, and let it reach room temperature. Cold samples read slightly cloudy." },
+      { "name": "Fill to the first line", "text": "Use the vial from your Taylor kit and fill to the first mark with pool water. A drop either way changes the answer by a visible step." },
+      { "name": "Add reagent to the second line", "text": "Pour from the R-0013 bottle to the second mark. Cap, invert or shake for the time Taylor specifies, and let it rest for about 30 seconds." },
+      { "name": "Read over a white sheet", "text": "Hold the vial in shade over white paper, look straight down, and pour or pipette off sample until the black dot just vanishes. Read the scale at that level." },
+      { "name": "Dilute if the dot never appears", "text": "If the vial is full and the dot is still visible, dilute the sample 1:1 with tap water and double the result." }
+    ] },
+    { "type": "h2", "text": "Reagent life, storage, and what ruins a test" },
+    { "type": "p", "text": "Turbidity reagent is a suspension, so it settles. Shake the bottle before every use or the first tests of the season read low. Store it in a cool shaded cabinet, not a garage that reaches 110°F in July or freezes in January. If the bottle has clumped or the liquid looks separated beyond what shaking fixes, replace it before trusting a decision that costs 9,000 gallons." },
+    { "type": "p", "text": "The other common error is the dot itself. Scratched vials, a smudged black dot, or reading under bright direct sun move results by a full step. If you test monthly and each test uses a measured fill-line portion of the 16 oz bottle, a single bottle can cover multiple seasons for one pool, which is why the refill format suits startups and owners who also help neighbors." },
+    { "type": "h2", "text": "R-0013 versus the kits it fits" },
+    { "type": "p", "text": "Most owners should not buy the reagent alone as a first purchase. The better question is which kit gives you the CYA vial plus the chlorine and pH chemistry you will use weekly. The table compares the options in this batch by verified specifications only." },
+    { "type": "table", "caption": "Where the R-0013 fits among Taylor options", "headers": ["Product", "Method", "Reagent size", "Best use"], "rows": [
+      ["Taylor R-0013 CYA refill", "CYA turbidity reagent", "16 oz bottle", "Diagnosing CYA chlorine lock"],
+      ["Taylor K-2006C", "FAS-DPD drop titration", "2 oz bottles", "Fresh-fill startup and SLAM"],
+      ["Taylor K-2006", "FAS-DPD drop titration", "0.75 oz bottles", "Weekly and startup testing"],
+      ["Taylor K-2005", "DPD color comparator", "0.75 oz bottles", "Chlorine and bromine spas and pools"]
+    ] },
+    { "type": "ul", "items": [
+      "Buy the R-0013 refill if you already own a Taylor CYA vial and are running low or have been diluting reagent.",
+      "Choose the K-2006C if you want larger 2 oz reagent bottles for a first fill on a 20,000-gallon-plus pool.",
+      "Choose the K-2006 for a standard 10,000 to 18,000 gallon pool tested weekly.",
+      "Choose the K-2005 if you also run a bromine spa and prefer color matching."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not chase a number you cannot measure", "text": "Because the CYA scale steps at 10 to 20 ppm, a reading of 70 could be 60 to 80. Plan drains with a 10 ppm margin, retest after refilling, and avoid draining more than a third of an in-ground plaster pool at once in high groundwater areas to prevent hydrostatic damage." },
+    { "type": "cta", "text": "Plug your pool dimensions and your utility rate into the Pool Volume & Fill Cost Calculator to price a partial drain before you open the hose." }
+  ],
+  "faqs": [
+    { "q": "How many gallons do I replace to drop CYA from 100 ppm to 50 ppm?", "a": "Replace 50% of the volume. On a 15,000-gallon pool that is 7,500 gallons, about $41 of water at $5.50 per 1,000 gallons, and about 14.7 hours on a single 8.5 GPM garden hose." },
+    { "q": "Does the R-0013 read above 100 ppm?", "a": "Not directly. Dilute the sample 1:1 with tap water, run the test, and double the result. That is accurate enough to decide whether a 60% to 70% partial drain is warranted." },
+    { "q": "Should I test CYA after refilling from a well?", "a": "Yes. Well water starts at 0 ppm CYA, but you should verify after mixing, since the water you left in the pool still carries stabilizer. With a 9.0 GPM well average and rest cycles, a 9,000-gallon refill can take about 17 hours of clock time, so test the next morning, not mid-fill." },
+    { "q": "Is trichlor the reason my CYA climbs?", "a": "Usually. Trichlor pucks add stabilizer with every dose, so a pool using them all summer can climb 30 to 50 ppm. Switching to liquid chlorine or a salt cell stops the climb and saves future drain-and-refill cost." }
+  ],
+  "amazonProductIds": ["taylor-r0013-cya-refill", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/phosphate-test-kit-taylor-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-vs-taylor-k2006-which-size-to-buy/",
+    "/pool-water-test-kits-and-digital-testers/taylor-r0870-r0871-refill-pack-review-for-pool-startups/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

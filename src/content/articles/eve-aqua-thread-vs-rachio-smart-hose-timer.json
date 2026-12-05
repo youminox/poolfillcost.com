@@ -1,0 +1,72 @@
+{
+  "slug": "eve-aqua-thread-vs-rachio-smart-hose-timer",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/eve-aqua-thread-vs-rachio-smart-hose-timer/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "eve aqua vs rachio smart hose timer",
+  "title": "Eve Aqua (Matter/Thread) vs. Rachio Smart Hose Timer: Flow Tracking for Pool Top-Offs",
+  "seoTitle": "Eve Aqua vs Rachio Smart Hose Timer: Pool Top-Off Flow Tracking",
+  "metaDescription": "Eve Aqua vs Rachio smart hose timer for pool top-offs: Matter/Thread vs Wi-Fi hub, flow tracking, 12-hour runs and gallons per inch. Use our fill calculator.",
+  "excerpt": "Eve Aqua leans on Matter, Thread, and Apple Home, while Rachio pairs a Wi-Fi hub with flow detection. Here is how each handles a pool's weekly top-off, long refills, and verification that water actually flowed.",
+  "quickAnswer": "The Eve Aqua is a 3/4-inch GHT brass Matter/Thread valve with a flow volume estimate and no cloud lock-in, while the Rachio Smart Hose Timer uses a Wi-Fi hub, flow detection, and runs from 1 minute to 12 hours. For a 16x32 pool that needs 638 gallons weekly, either can close the loop, but only the Rachio's 12-hour cap would need two programs to complete a 17,233-gallon refill.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic early-evening scene of a compact brass-threaded smart water valve attached to a backyard hose bib beside a cedar deck, a lit patio and an inground swimming pool softly out of focus behind, golden hour light, low camera angle, no text, no words, no logos, no watermarks",
+    "alt": "Compact smart water valve on a backyard hose bib beside a deck with a swimming pool in the background"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two Ecosystems, One Job: Putting Back an Inch of Water" },
+    { "type": "p", "text": "The Eve Aqua, as listed, is a 3/4-inch GHT brass smart valve that speaks Matter over Thread, uses AA batteries, and reports a flow-based volume estimate. It controls through Apple Home and other Matter platforms without requiring a vendor cloud. The Rachio Smart Hose Timer, as listed, is a 3/4-inch GHT valve with a Wi-Fi hub, 2 AA batteries, runs from 1 minute to 12 hours, and uses flow detection to confirm the hose actually delivered water." },
+    { "type": "p", "text": "Both address the same pool task. A 16x32 pool with a 512 square foot surface needs 319 gallons for every inch, and evaporation commonly takes about 2 inches per week in summer, so about 638 gallons. At the standard 5/8-inch hose rate of 8.5 GPM, that is a 75-minute run." },
+    { "type": "h2", "text": "Flow Verification: Why It Matters for Pools" },
+    { "type": "p", "text": "A time-only timer cannot tell if the hose is kinked, if the pressure has dropped, or if the water has been shut off at the main. Flow detection solves two real pool problems. First, it flags a no-flow event, so you do not discover on Saturday that the pool has been dropping since Monday. Second, it catches abnormal long flow, a sign of a disconnected hose or a leak. For well owners, flow data also exposes the moment a pump begins to lose prime." },
+    { "type": "p", "text": "Volume estimates are not meter-grade. They are derived from flow sensing across the valve and carry error, especially at low pressure. Treat Eve's volume value as an indicator, and calibrate it by recording the run against your utility meter once. A 10 percent error on 638 gallons is 64 gallons, immaterial. On a 17,233-gallon refill it is 1,723 gallons, or about 5.4 inches." },
+    { "type": "table", "caption": "Spec comparison and cost impact for pool top-offs and a full 16x32 refill (17,233 gallons)", "headers": ["Attribute", "Eve Aqua", "Rachio Smart Hose Timer"], "rows": [
+      ["Hose thread", "3/4-inch GHT brass", "3/4-inch GHT"],
+      ["Connectivity", "Matter over Thread; Apple Home and other Matter platforms", "Wi-Fi hub"],
+      ["Power", "AA batteries", "2x AA batteries plus hub"],
+      ["Run range", "Per app and scene settings", "1 minute to 12 hours"],
+      ["Flow feedback", "Flow volume estimate", "Integrated flow detection"],
+      ["Weekly top-off, 638 gal at 8.5 GPM", "75 min, $3.19 at $5/kgal", "75 min, $3.19 at $5/kgal"],
+      ["Full refill at 8.5 GPM", "33.8 hr, $86.17", "33.8 hr as 3 runs of 12 hr, $86.17"]
+    ] },
+    { "type": "h2", "text": "Automation Style: Matter Scenes vs. Rachio Schedules" },
+    { "type": "p", "text": "If you already run an Apple Home, a Thread border router, and automations like turning off pool lights at midnight, the Eve Aqua fits naturally and keeps schedules local. Matter also lets you create conditions: skip the top-off if a rain sensor reports precipitation. The Rachio approach is more of a standalone watering app with schedules, rain skip, and the hub link, and it needs less home-automation setup. Pool owners with no smart-home gear will probably find it easier to configure." },
+    { "type": "callout", "variant": "tip", "title": "Calibrate once against your water meter", "text": "Run the valve for exactly 30 minutes, then read your meter. At 8.5 GPM you should see 255 gallons, or 0.34 CCF at 748 gallons per CCF. Record the difference and apply it to future run times." },
+    { "type": "h2", "text": "Overnight and Vacation Safety Settings" },
+    { "type": "p", "text": "The safest top-off schedule is early morning, when evaporation is lowest and you can observe the result. A 90-minute window at 8.5 GPM delivers up to 765 gallons, about 2.4 inches on this pool. If you travel, use a pool leveler or a smaller window, and enable app alerts for a no-flow event. On a private well, schedule 45-minute runs separated by 25-minute rests rather than one continuous run, averaging about 9 GPM and about $0.25 per 1,000 gallons in electricity." },
+    { "type": "ul", "items": [
+      "Eve Aqua: strong choice for existing Apple Home or Matter setups that want local control.",
+      "Rachio: simpler for owners who want a standalone app with flow detection and a 12-hour cap.",
+      "Both: calibrate volume once, cap runs at 2 hours for top-offs, and verify waterline with a tape.",
+      "Neither replaces a level-sensing leveler if you want a self-correcting waterline."
+    ] },
+    { "type": "h2", "text": "Which to Choose for Your Pool" },
+    { "type": "p", "text": "Choose the Eve Aqua when your home already uses Matter and Thread and you want to avoid a cloud account. Choose the Rachio when you want a focused watering app, a clear 12-hour limit, and flow confirmation with minimal setup. If neither meets your needs because you want exact-gallon shutoff, the LinkTap G2S is a better fit. If you want pool and lawn control from a single faucet, look at the Orbit B-hyve 2-Zone." },
+    { "type": "steps", "items": [
+      { "name": "Confirm your ecosystem", "text": "Check whether you have a Thread border router and a Matter-capable hub or only a Wi-Fi router." },
+      { "name": "Measure flow", "text": "Time a 5-gallon bucket: 35 seconds equals about 8.6 GPM." },
+      { "name": "Program a short top-off", "text": "Start with 75 minutes weekly for a 16x32 pool and adjust by measuring the waterline." },
+      { "name": "Compare the app total to the meter", "text": "After a week, compare reported volume to your utility meter and note any drift." },
+      { "name": "Set a no-flow alert", "text": "Enable notifications so a closed supply valve or a kinked hose does not go unnoticed." }
+    ] },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare a timed hose refill against a 6,500-gallon delivery for your pool." }
+  ],
+  "faqs": [
+    { "q": "Can either valve fill a pool completely?", "a": "Yes, in capped runs. A 17,233-gallon refill at 8.5 GPM needs about 33.8 hours. With a 12-hour limit, schedule three runs and check the level between them. Pressure changes can alter the delivered volume by 30 percent or more." },
+    { "q": "How accurate are volume estimates from flow sensing?", "a": "Treat them as indicators, not billing-grade data. Calibrate against a utility meter, where 1 CCF equals 748 gallons. A 30-minute run at 8.5 GPM should show about 255 gallons. A 10 percent drift across a 17,233-gallon fill is about 1,723 gallons." },
+    { "q": "Does a hose timer qualify me for sewer credit?", "a": "No. Credits depend on a utility's rules or a separate irrigation meter. Many utilities bill sewer on water volume, so a 17,233-gallon fill at $4 per CCF sewer could add about $92. Call your utility before filling." },
+    { "q": "What changes if my water comes from a well?", "a": "Run time must respect pump rest. Use about 45 minutes on, 25 minutes off, and expect about 9 GPM average. The electricity cost is roughly $0.25 per 1,000 gallons, so a full fill adds about $4.31 to your power bill." }
+  ],
+  "amazonProductIds": ["eve-aqua-thread-water-controller", "rachio-smart-hose-timer-kit", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/gardena-smart-water-control-vs-linktap-g2s/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-mechanical-timer-vs-digital-hose-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-vs-orbit-bhyve-xd/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

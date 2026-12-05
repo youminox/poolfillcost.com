@@ -1,0 +1,289 @@
+{
+  "slug": "cost-to-fill-a-pool-in-el-paso-tx",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-el-paso-tx/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in el paso tx",
+  "title": "Cost to Fill a Pool in El Paso, TX: Water & Sewer Rates",
+  "seoTitle": "El Paso, TX Pool Fill Cost: CCF Rates, Credits & Hose Time",
+  "metaDescription": "El Paso, TX pool fills cost $87.00–$168.00 for 15k gal at $5.80 water + $5.40 sewer/1,000 gal (CCF billing). Run desert evap & hose math in our tool.",
+  "excerpt": "Filling a swimming pool in El Paso, Texas runs $87.00 to $168.00 for 15,000 gallons depending on winter-average wastewater exemptions and desert conservation blocks. Understand how El Paso Water converts CCF (748 gallons) into utility charges, manages full-drain notices, and compares with bulk tankers.",
+  "quickAnswer": "In El Paso, TX, filling a 15,000-gallon pool (20.05 CCF) costs $87.00 for water alone ($5.80 per 1,000 gal, or $4.34 per CCF) and $168.00 when combined with sewer charges ($5.40 per 1,000 gal, or $4.04 per CCF). A 20,000-gallon pool (26.74 CCF) totals $116.00 water-only or $224.00 combined. A standard 8.5 GPM hose fills 15,000 gallons in 29.4 hours, compared with $1,185 for three 6,500-gallon bulk water truck loads.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic desert backyard swimming pool in El Paso Texas with Franklin Mountains in the soft sunlit distance, terracotta pavers, agave and desert xeriscaping, a heavy-duty garden hose connected to an exterior stucco spigot with a digital brass water flow meter filling the turquoise pool, natural afternoon sunlight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "El Paso Texas desert backyard pool filling from stucco wall hose spigot with flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "El Paso Water CCF Billing and Pool Fill Rates Explained"
+    },
+    {
+      "type": "p",
+      "text": "Unlike most Texas cities that bill in 1,000-gallon increments, **El Paso Water** meters residential accounts in **CCF (hundred cubic feet)**, where **1 CCF equals 748.052 US gallons**. Converting utility rates into both CCF and 1,000-gallon equivalents prevents surprises when your monthly statement arrives."
+    },
+    {
+      "type": "p",
+      "text": "At El Paso's benchmark rates, residential water averages **$5.80 per 1,000 gallons** (**$4.34 per CCF**) and sewer averages **$5.40 per 1,000 gallons** (**$4.04 per CCF**), for a combined rate of **$11.20 per 1,000 gallons** (**$8.38 per CCF**). Filling a 15,000-gallon rectangular pool (calculated as Length x Width x Average Depth x **7.48052**) consumes **20.05 CCF**, while a 20,000-gallon backyard pool consumes **26.74 CCF**."
+    },
+    {
+      "type": "table",
+      "caption": "El Paso, TX Pool Fill Cost by Volume & CCF ($5.80 Water / $5.40 Sewer per 1,000 Gal)",
+      "headers": [
+        "Pool Volume",
+        "Billed Units (CCF = 748 gal)",
+        "Water Cost ($4.34/CCF)",
+        "Sewer Portion ($4.04/CCF)",
+        "Combined Water + Sewer"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Compact Pool)",
+          "13.37 CCF",
+          "$58.00",
+          "$54.00",
+          "$112.00"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "20.05 CCF",
+          "$87.00",
+          "$81.00",
+          "$168.00"
+        ],
+        [
+          "20,000 gal (Large Inground)",
+          "26.74 CCF",
+          "$116.00",
+          "$108.00",
+          "$224.00"
+        ],
+        [
+          "25,000 gal (Deep-End Pool)",
+          "33.42 CCF",
+          "$145.00",
+          "$135.00",
+          "$280.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "El Paso Winter-Average Sewer Billing & Full-Drain Exception",
+      "text": "**El Paso Water** applies winter-average sewer billing to shield residential customers from paying wastewater fees on outdoor summer water use, and asks customers to **notify the utility ahead of full-drain pool refill exceptions**. Before opening the hose valve, document your before-and-after meter register or attach a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`) so your pool volume is verifiable."
+    },
+    {
+      "type": "h2",
+      "text": "Desert Conservation Tiers Above 150% AWC"
+    },
+    {
+      "type": "p",
+      "text": "El Paso Water enforces aggressive **Chihuahuan Desert conservation tiers** tied to your Average Winter Consumption (AWC). Once monthly consumption crosses **150% of your AWC**, unit rates climb sharply into high-use penalty blocks. Dumping 20 CCF to 27 CCF into a pool during the same billing month as heavy evaporative cooler operation or desert landscaping can push your bill substantially higher than the base $5.80 per 1,000-gallon estimate."
+    },
+    {
+      "type": "p",
+      "text": "If you are refilling an existing plaster or fiberglass shell after a TDS (total dissolved solids) or cyanuric acid dilution, schedule the drain-and-refill in two halves straddling your meter-read date or during early spring before swamp coolers run continuously. Using a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`) tracks live CCF progress against your household AWC ceiling."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "AWC Spike Risk During Winter Refills",
+      "text": "Never perform a full pool drain-and-refill during El Paso's winter AWC calculation months unless emergency structural repairs require it. Elevating your winter average artificially lowers the 150% AWC threshold protection and inflates your base wastewater charge for the following year."
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Flow Speeds, Fill Hours, and Private Well Energy Cost"
+    },
+    {
+      "type": "p",
+      "text": "El Paso's high elevation and long ranch-lot hose runs make hose diameter a major driver of fill duration. A 100-foot 1/2-inch hose loses substantial friction head and delivers only **5.5 GPM**, stretching a 15,000-gallon fill to nearly two full days (**45.5 hours**). Stepping up to a 3/4-inch contractor hose at **14.5 GPM** or pairing two exterior spigots (**20.0 GPM**) completes the same job inside a single day."
+    },
+    {
+      "type": "table",
+      "caption": "El Paso Pool Fill Duration by Hose Flow Rate & Well Pump Cycle",
+      "headers": [
+        "Water Source / Hose Setup",
+        "Flow Rate (GPM)",
+        "15,000-Gal Duration",
+        "20,000-Gal Duration",
+        "Hydraulic & Operational Impact"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose or 100 ft Long Run",
+          "5.5 GPM",
+          "45.5 hours",
+          "60.6 hours",
+          "Risk of plaster staining during multi-day fill"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hours",
+          "39.2 hours",
+          "Standard residential baseline"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hours",
+          "23.0 hours",
+          "Cuts fill duration by 41% vs. 5/8\" hose"
+        ],
+        [
+          "Dual Spigots (Two Hoses)",
+          "20.0 GPM",
+          "12.5 hours",
+          "16.7 hours",
+          "Recommended for summer plaster cures"
+        ],
+        [
+          "Private Well (45m run / 25m rest)",
+          "9.0 GPM avg",
+          "27.8 hours ($3.75 power)",
+          "37.0 hours ($5.00 power)",
+          "1.45 kWh/1,000 gal ($0.25/1k at $0.17/kWh)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Outlying El Paso County homes on private wells pay roughly **$0.25 per 1,000 gallons** in pump electricity (**$3.75** for 15,000 gallons; **$5.00** for 20,000 gallons), using a **45-minute run / 25-minute recovery rest** duty cycle. Always attach an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`) to automate shutoffs and prevent wasted desert water."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose vs. Bulk Water Tanker Delivery in El Paso"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water delivery across El Paso and the Upper Valley averages **$395 per 6,500-gallon tanker load**, with each truck unloading in about **45 minutes**. That places a full three-load tanker fill for a 15,000-gallon pool at **$1,185** and a four-load fill for a 20,000-gallon pool at **$1,580**—roughly 7x to 13x more expensive than metered city water."
+    },
+    {
+      "type": "table",
+      "caption": "El Paso Garden Hose vs. 6,500-Gallon Water Truck & Hybrid Fill Cost",
+      "headers": [
+        "Delivery Method",
+        "15,000-Gal Cost",
+        "20,000-Gal Cost",
+        "Elapsed Time (15k / 20k)",
+        "Practical Recommendation"
+      ],
+      "rows": [
+        [
+          "City Hose (Water Only / WQA Credit)",
+          "$87.00",
+          "$116.00",
+          "29.4 hr / 39.2 hr (8.5 GPM)",
+          "Best overall value for El Paso pools"
+        ],
+        [
+          "City Hose (Water + Sewer Combined)",
+          "$168.00",
+          "$224.00",
+          "17.2 hr / 23.0 hr (14.5 GPM)",
+          "Maximum tap estimate without exemption"
+        ],
+        [
+          "Hybrid (1 Tanker Load + Hose)",
+          "$444.30 (credit) / $490.20 (comb)",
+          "$473.30 (credit) / $546.20 (comb)",
+          "17.4 hr / 27.2 hr (at 8.5 GPM)",
+          "Keeps fill under 150% AWC tier cap"
+        ],
+        [
+          "Full Bulk Tanker (6,500 gal/load)",
+          "$1,185.00 (3 loads)",
+          "$1,580.00 (4 loads)",
+          "2.3 hr / 3.0 hr unload",
+          "Only when main pressure is unavailable"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice one clever desert-tier exception: a **hybrid fill** (1 truck load of 6,500 gallons for $395 plus hose top-off for the remaining 8,500 gallons) removes 8.69 CCF from your residential water meter. If your household is already near El Paso's 150% AWC conservation threshold, offloading 6,500 gallons to a single tanker can keep your remaining tap water inside lower-priced blocks while finishing in one afternoon."
+    },
+    {
+      "type": "h2",
+      "text": "Chihuahuan Desert Evaporation Losses and Solar Cover ROI"
+    },
+    {
+      "type": "p",
+      "text": "El Paso records one of the highest evaporation rates in the United States. Across a **9.0-month swim season**, low relative humidity and mountain-pass winds pull roughly **2.3 inches of water per week** from an uncovered pool. On a 450-square-foot (15x30 ft) surface, that equals **645 gallons per week**, **2,793 gallons per month** (**$16.20** water-only or **$31.28** combined), and **25,136 gallons per season**—more than 1.6 full pool volumes lost purely to dry air."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Solar cover savings:** Blocking UV and wind with a solar blanket cuts evaporation by **78%**, saving **19,606 gallons per season** (**$113.71** water-only or **$219.59** combined) while cutting weekly auto-fill scaling.",
+        "**Startup chemical budget:** Expect roughly **$145** in initial chemicals for a 15,000-gallon fill, plus **$68/month** DIY chlorine or **$48/month** amortized salt cell cost (**$215/month** for full weekly service).",
+        "**Variable-speed pump savings:** Dropping from a single-speed pump (**420 kWh/month**) to a variable-speed pump (**135 kWh/month**) saves **285 kWh** or about **$48.45/month** at $0.17/kWh.",
+        "**Desert hardness testing:** El Paso blends Rio Grande surface water with Hueco Bolson and Mesilla Bolson groundwater, creating elevated baseline Calcium Hardness and Total Alkalinity. Test all six parameters after filling using a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step El Paso Pool Fill and Tier-Protection Workflow"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Convert your pool gallons into CCF",
+          "text": "Divide your calculated pool volume by 748.052 to find exact CCF units (for example, 15,000 gal = 20.05 CCF) and compare that total against 150% of your winter AWC on your El Paso Water bill."
+        },
+        {
+          "name": "Notify El Paso Water before a full drain-and-refill",
+          "text": "Contact customer service to log a pool-fill exception and take timestamped photos of your street meter before and after filling."
+        },
+        {
+          "name": "Fill with a 3/4-inch hose and inline flow meter overnight",
+          "text": "Filling during cooler nighttime hours reduces immediate evaporation loss, maximizes municipal line pressure, and keeps total fill time near 17.2 hours for a 15,000-gallon basin."
+        },
+        {
+          "name": "Test Calcium Hardness and CYA immediately",
+          "text": "Use FAS-DPD titration and acid-demand drops to bring pH into the 7.4–7.6 range so high-mineral El Paso water does not precipitate scale onto fresh plaster or salt cells."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want exact CCF math for your backyard dimensions and AWC conservation block? Run your numbers in our [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/), test hybrid tanker economics in the [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/), or quantify desert evaporation savings in the [Seasonal Pool Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many CCF does it take to fill a 15,000-gallon pool in El Paso, TX?",
+      "a": "Because 1 CCF equals 748.052 gallons, a 15,000-gallon pool requires 20.05 CCF. At El Paso Water's benchmark rate of $5.80 per 1,000 gallons ($4.34 per CCF) for water and $5.40 per 1,000 gallons ($4.04 per CCF) for sewer, 20.05 CCF costs $87.00 for water alone or $168.00 combined before any high-tier AWC conservation surcharges."
+    },
+    {
+      "q": "How do I avoid high sewer bills when filling a pool in El Paso?",
+      "a": "El Paso Water bases residential wastewater charges on winter-average consumption and allows notifications for full-drain pool refill exceptions. Always contact El Paso Water prior to draining and filling, avoid winter refills during the AWC baseline months, and log your meter readings with photos or an inline 3/4-inch flow meter."
+    },
+    {
+      "q": "Why does El Paso lose so much pool water to evaporation?",
+      "a": "El Paso's dry Chihuahuan Desert air and afternoon winds pull an average of 2.3 inches of water per week across a 9.0-month season—roughly 645 gallons weekly or 25,136 gallons annually on a 15x30 ft pool. Installing a solar cover cuts that loss by 78%, saving nearly 19,606 gallons and up to $219.59 per season."
+    },
+    {
+      "q": "How long does it take to fill a pool in El Paso with a 5/8-inch vs. 3/4-inch hose?",
+      "a": "At 8.5 GPM through a standard 5/8-inch garden hose, a 15,000-gallon fill takes 29.4 hours and a 20,000-gallon fill takes 39.2 hours. Stepping up to a 3/4-inch high-flow contractor hose at 14.5 GPM cuts those fill times to 17.2 hours and 23.0 hours respectively."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-plano-tx/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-frisco-tx/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fort-worth-tx/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

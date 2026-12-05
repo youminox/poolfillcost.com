@@ -1,0 +1,51 @@
+{
+  "currency": "USD",
+  "volumeMultipliers": {
+    "rectangular": 7.48052,
+    "round": 5.87519,
+    "oval": 6.08,
+    "kidney": 6.73247,
+    "l-shape": 7.48052,
+    "spa": 7.48052
+  },
+  "billingConversions": {
+    "gallonsPerCcf": 748.052,
+    "gallonsPerThousand": 1000
+  },
+  "hoseFlowPresets": [
+    { "id": "standard-5-8", "label": "Standard 5/8\" Garden Hose (45 PSI)", "gpm": 8.5 },
+    { "id": "compact-1-2", "label": "Light 1/2\" Hose or Long 100ft Run", "gpm": 5.5 },
+    { "id": "highflow-3-4", "label": "High-Flow 3/4\" Contractor Hose", "gpm": 14.5 },
+    { "id": "dual-spigot", "label": "Dual Spigots / Two Hoses Combined", "gpm": 20.0 },
+    { "id": "private-well", "label": "Private Well (with Rest Cycles Avg)", "gpm": 9.0 }
+  ],
+  "wellPump": {
+    "kwhPer1000Gal": 1.45,
+    "avgElectricityRate": 0.17,
+    "costPer1000Gal": 0.25,
+    "recommendedCycle": "45 min run / 25 min recovery rest"
+  },
+  "waterTruckBenchmarks": {
+    "typicalLoadGallons": 6500,
+    "lowEndPerLoadUsd": 295,
+    "avgPerLoadUsd": 385,
+    "highEndPerLoadUsd": 525,
+    "unloadMinutesPerLoad": 45
+  },
+  "evaporationZones": [
+    { "id": "sunbelt-arid", "label": "Arid Sunbelt (AZ, NV, SoCal, West TX)", "inchesPerWeek": 2.25, "months": 10 },
+    { "id": "humid-south", "label": "Humid South / Coastal (FL, Gulf TX, LA, GA)", "inchesPerWeek": 1.65, "months": 9 },
+    { "id": "mid-atlantic", "label": "Mid-Atlantic & Carolinas (NC, VA, TN, MD)", "inchesPerWeek": 1.35, "months": 6 },
+    { "id": "midwest-northeast", "label": "Midwest & Northeast (IL, OH, NY, PA, MI)", "inchesPerWeek": 1.15, "months": 4.5 }
+  ],
+  "seasonalBenchmarks": {
+    "solarCoverEvapReduction": 0.78,
+    "singleSpeedPumpMonthlyKwh": 420,
+    "variableSpeedPumpMonthlyKwh": 135,
+    "avgKwhRate": 0.17,
+    "diyMonthlyChemicalsAvg": 68,
+    "saltCellAmortizedMonthly": 48,
+    "proWeeklyServiceMonthly": 215,
+    "startupChemicalsBase15k": 145
+  }
+}

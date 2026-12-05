@@ -1,0 +1,84 @@
+{
+  "slug": "cost-to-fill-a-pool-in-salt-lake-city-ut",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-salt-lake-city-ut/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in salt lake city ut",
+  "title": "Cost to Fill a Pool in Salt Lake City, UT: Water & Sewer Rates",
+  "seoTitle": "Salt Lake City Pool Fill Cost: $147 for 15,000 Gal, Tier Risk",
+  "metaDescription": "Salt Lake City pool fill cost: $147 for 15,000 gal with sewer, $69.75 with credit, plus the 18 CCF tier trap at 8.5 GPM. Use our fill calculator.",
+  "excerpt": "This guide prices 15,000- and 20,000-gallon fills in Salt Lake City at $4.65 water and $5.15 sewer per 1,000 gallons. It also shows why the 18 CCF summer tier threshold should shape when and how you fill.",
+  "quickAnswer": "A 15,000-gallon pool in Salt Lake City costs about $147.00 to fill at $4.65 water plus $5.15 sewer per 1,000 gallons, or $69.75 if sewer is excluded; a 20,000-gallon pool costs $196.00, or $93.00 with credit. Because 15,000 gallons is 20.05 CCF, it passes the 18 CCF point where Tier 3 and 4 summer rates begin. A 5/8-inch hose at 8.5 GPM takes 29.4 hours, and a tanker averages $395 per 6,500-gallon load.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic suburban Salt Lake City backyard at golden hour, a contractor-grade hose and inline meter filling a vinyl-liner pool, Wasatch Range snow-capped peaks in the background, cedar fence, low sun flare on the water surface, no text, no logos, no watermarks",
+    "alt": "Hose filling a backyard pool in Salt Lake City with the Wasatch mountains visible behind a cedar fence"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What a fill costs at SLC base rates" },
+    { "type": "p", "text": "The benchmark for Salt Lake City is $4.65 per 1,000 gallons for water and $5.15 per 1,000 gallons for sewer, a combined $9.80. Billing is in CCF (748 gallons). The totals below use the base rate for every gallon. They are the floor, not a guarantee, because a large fill can push you into higher usage tiers, which the next section covers." },
+    { "type": "table", "caption": "Salt Lake City pool fill cost at base rates", "headers": ["Pool volume", "CCF billed", "Water at $4.65", "Sewer at $5.15", "Total with sewer", "Total with credit"], "rows": [
+      ["10,000 gal (small plunge)", "13.37", "$46.50", "$51.50", "$98.00", "$46.50"],
+      ["15,000 gal", "20.05", "$69.75", "$77.25", "$147.00", "$69.75"],
+      ["20,000 gal", "26.74", "$93.00", "$103.00", "$196.00", "$93.00"]
+    ] },
+    { "type": "p", "text": "Volume is length × width × average depth × 7.48 gallons per cubic foot. A 15 × 30 ft pool averaging 4.5 ft deep holds 15,148 gallons, so most mid-size Salt Lake City pools land near the 15,000-gallon row. Round pools use a smaller multiplier, 5.875 × diameter² × average depth, which is why a 24-ft round at 4 ft holds only about 13,500 gallons." },
+    { "type": "h2", "text": "The Tier 3/4 trap past 18 CCF" },
+    { "type": "p", "text": "Salt Lake City Public Utilities uses tiered summer rates, and the tier threshold relevant to pool owners sits at 18 CCF. That is 13,465 gallons in a single billing period. A 15,000-gallon fill is 20.05 CCF, so even before your household's normal use it crosses the line; a 20,000-gallon fill is 26.74 CCF and spends about 8.7 CCF in the upper tiers on its own. The base-rate totals above would then understate the true bill." },
+    { "type": "callout", "variant": "warning", "title": "Split the fill across two billing cycles", "text": "Tier thresholds reset each cycle. If you add 9,000 gallons (12.0 CCF) just before your read date and the remaining 6,000 gallons just after it, each cycle stays well below 18 CCF even with normal household use. Check your read dates on the bill, and confirm current tier prices on the utility's rate schedule before you commit." },
+    { "type": "p", "text": "Splitting has a cost: a half-filled pool is a nuisance for two weeks, and a plaster surface should not sit partially filled for long. For a vinyl liner or fiberglass pool that is already built, it is a practical way to avoid paying premium tier rates on thousands of gallons." },
+    { "type": "h2", "text": "Sewer: winter average, then a credit conversation" },
+    { "type": "p", "text": "Salt Lake City Public Utilities calculates residential sewer from winter average water use. In theory, a household that fills a pool in June is billed sewer on the winter figure, not the summer spike. Treat that as a protection to verify, not an assumption. The sewer share of a 15,000-gallon fill is $77.25 and of a 20,000-gallon fill is $103.00, roughly 53% of the combined cost, so it is worth one phone call." },
+    { "type": "ul", "items": [
+      "Ask whether your sewer charge for the coming months is fixed at the winter average or recalculated monthly.",
+      "Ask when your meter-read dates fall, so you can time the fill relative to the cycle boundary.",
+      "Request a written note on the account if a pool variance exists.",
+      "Photograph the register before and after, and keep an inline hose meter log as a cross-check."
+    ] },
+    { "type": "h2", "text": "How long the hose runs in SLC" },
+    { "type": "p", "text": "At 45 PSI, a 5/8-inch hose moves about 8.5 GPM, so 15,000 gallons takes 29.4 hours. A private well with pump rest cycles averages around 9 GPM and costs about $0.25 per 1,000 gallons in electricity (1.45 kWh at $0.17), or about $3.75 for the whole 15,000-gallon pool, though the recommended cycle is 45 minutes of running and 25 minutes of recovery." },
+    { "type": "table", "caption": "Fill hours by flow rate", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal"], "rows": [
+      ["1/2-inch or 100 ft run", "5.5", "45.5 hrs", "60.6 hrs"],
+      ["Standard 5/8-inch", "8.5", "29.4 hrs", "39.2 hrs"],
+      ["Private well", "9.0", "27.8 hrs", "37.0 hrs"],
+      ["3/4-inch contractor hose", "14.5", "17.2 hrs", "23.0 hrs"],
+      ["Two hoses combined", "20.0", "12.5 hrs", "16.7 hrs"]
+    ] },
+    { "type": "p", "text": "Faster is not always better in Salt Lake City. A 12.5-hour dual-hose fill concentrates 20 CCF into a single day on your bill, which does nothing to avoid the tier line. If tiers are your main risk, a slow single-hose fill spread over a billing boundary is the cheaper path." },
+    { "type": "h2", "text": "Water tanker comparison" },
+    { "type": "p", "text": "Tankers in the Salt Lake City area average $395 for a 6,500-gallon load, about $60.77 per 1,000 gallons, with roughly 45 minutes to unload each. Even if the tap bill includes sewer and some upper-tier pricing, the municipal route is several times cheaper." },
+    { "type": "table", "caption": "Tap versus tanker, 15,000 and 20,000 gallons", "headers": ["Method", "15,000 gal", "20,000 gal", "Notes"], "rows": [
+      ["Tap at base rates, sewer credit", "$69.75", "$93.00", "Cheapest; 29-39 hrs"],
+      ["Tap at base rates, with sewer", "$147.00", "$196.00", "Add tier surcharge past 18 CCF"],
+      ["Tanker, pro-rated at $395/load", "$911.54", "$1,215.38", "Pro-rated per gallon"],
+      ["Tanker, 3 or 4 full loads", "$1,185", "$1,580", "2.25-3 hrs unloading"]
+    ] },
+    { "type": "h2", "text": "Evaporation and the short swim season" },
+    { "type": "p", "text": "Salt Lake City evaporates about 1.85 inches per week over a 5-month season, roughly 21.6 weeks. On a 448 sq ft pool that is 517 gallons per week and 11,187 gallons for the season, about $52.02 in water alone or $109.63 with sewer. A solar cover with 78% evaporation reduction keeps about 8,726 gallons in the pool, saving $40.57 on water or $85.51 if top-offs are billed with sewer." },
+    { "type": "callout", "variant": "benchmark", "title": "Keep top-offs below tier territory", "text": "Weekly top-offs of 517 gallons are only 0.69 CCF, nowhere near 18 CCF. Evaporation is a cost issue, not a tier issue; the initial fill is where the tier risk lives. Use a timer to avoid accidental overfills that push a single cycle toward the threshold." },
+    { "type": "steps", "items": [
+      { "name": "Check your read date", "text": "Find the next meter-read date on your bill and decide whether to split the fill across it." },
+      { "name": "Meter the first leg", "text": "Run the hose through an inline meter and stop at 9,000 gallons, which is 12.0 CCF." },
+      { "name": "Resume after the read", "text": "Add the remaining volume once the new cycle starts, using a timer so you do not overshoot mid-skimmer." },
+      { "name": "Test with FAS-DPD", "text": "Measure free chlorine, combined chlorine, pH, alkalinity, calcium hardness, and CYA with a drop-count kit before adding a full startup dose." }
+    ] },
+    { "type": "cta", "text": "Model a split fill, a single-hose fill, and a tanker delivery side by side in the Pool Volume & Fill Cost Calculator and the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How many CCF is a 15,000-gallon pool in Salt Lake City?", "a": "It is 20.05 CCF, because one CCF equals 748.052 gallons. That already exceeds the 18 CCF Tier 3/4 summer threshold, before counting normal household use in the same billing period, so confirm the tier prices on the current rate schedule." },
+    { "q": "Does Salt Lake City charge sewer on pool fill water?", "a": "Sewer is calculated from the winter average, which generally protects summer pool water from sewer charges. The benchmark sewer share would be $77.25 on 15,000 gallons if it applied, so verify with the utility and keep meter records." },
+    { "q": "How can I avoid the highest summer tiers when filling?", "a": "Split the fill across two billing cycles. Adding about 9,000 gallons (12 CCF) before the read date and the rest after it keeps each cycle below 18 CCF in most households. Check your read dates and avoid a single-day dual-hose fill." },
+    { "q": "How much does a solar cover save in Salt Lake City?", "a": "With 1.85 inches of weekly evaporation over about 21.6 swim weeks, a 448 sq ft pool loses about 11,187 gallons. A cover that cuts evaporation 78% saves about 8,726 gallons, worth about $40.57 at the water rate and $85.51 if sewer is billed on top-offs." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-boise-id/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-seattle-wa/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-albuquerque-nm/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

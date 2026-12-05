@@ -1,0 +1,180 @@
+{
+  "slug": "average-annual-cost-to-maintain-above-ground-pool",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-above-ground-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "annual cost to maintain above ground pool",
+  "title": "How Much Does an Above-Ground Pool Cost Per Summer Season?",
+  "seoTitle": "Above-Ground Pool Annual Cost: 2026 Summer Water, Power & Chem Math",
+  "metaDescription": "Above-ground pool upkeep runs $480–$980 per summer for a 7,500–13,500 gal basin. Compare kWh, refill GPM, and DIY chemical budgets in our calculator.",
+  "excerpt": "Maintaining a typical US above-ground pool costs $480 to $980 per summer season, roughly half the operating expense of an inground basin. This guide breaks down volume-adjusted chemical dosing, 1-HP pump electricity, and spring fill water math for round and oval frames.",
+  "quickAnswer": "A standard 24-foot round above-ground pool (13,500 gallons) costs $560 to $890 per 4-to-5-month summer season when maintained DIY. Expect $175–$260 for pump electricity at $0.17/kWh, $240–$340 for sanitizer and balance chemicals, $75–$130 for spring fill or top-off water, and $70–$160 for opening/closing supplies.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic 24-foot round steel-wall above-ground swimming pool in a sunlit US backyard lawn, sand filter and hose equipment neatly placed beside the wall, clear sparkling water, wide shot natural afternoon light, no text or logos",
+    "alt": "24-foot round above-ground swimming pool with sand filter in a sunlit US backyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Above-Ground Pools Cost Less—Except on One Line Item"
+    },
+    {
+      "type": "p",
+      "text": "Above-ground pools hold far less water than inground pools, which scales down chemical demand, startup shock, and initial fill costs. Using the US pool hydraulic constants—5.87519 gallons per cubic foot (diameter² × depth × 5.87519) for round pools and 6.08 for ovals—an 18-foot round pool at 4 feet deep holds just 7,614 gallons, while a popular 24-foot round pool at 4 feet deep holds 13,536 gallons."
+    },
+    {
+      "type": "p",
+      "text": "The one area where above-ground owners often overspend is electricity. Many starter packages ship with an oversized, single-speed 1.0 HP or 1.5 HP pump running 10 to 12 hours daily. At $0.17/kWh, a single-speed pump drawing 1.1 kW for 10 hours burns 330 kWh per month ($56.10/month)—nearly wiping out the chemical savings of a smaller basin."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Season Cost Table by Above-Ground Pool Size"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a 4.5-month US swim season (mid-May through late September) using $0.17/kWh electricity, $8.50 per 1,000 gallons municipal water/sewer ($6.36/CCF), and DIY chemical maintenance."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Seasonal Operating Cost for Popular US Above-Ground Pools (4.5-Month Season)",
+      "headers": [
+        "Cost Component",
+        "18' Round (7,600 gal)",
+        "24' Round (13,500 gal)",
+        "15'×30' Oval (11,000 gal)"
+      ],
+      "rows": [
+        [
+          "Spring Top-Off / Partial Fill",
+          "$26 (3,000 gal)",
+          "$43 (5,000 gal)",
+          "$34 (4,000 gal)"
+        ],
+        [
+          "Summer Evaporation Makeup",
+          "$22 (2,600 gal)",
+          "$39 (4,600 gal)",
+          "$31 (3,700 gal)"
+        ],
+        [
+          "Pump Electricity ($0.17/kWh)",
+          "$155 (8 hrs/day)",
+          "$235 (10 hrs/day)",
+          "$195 (9 hrs/day)"
+        ],
+        [
+          "Routine Sanitizer & pH/TA",
+          "$195 (~$43/mo)",
+          "$295 (~$65/mo)",
+          "$250 (~$55/mo)"
+        ],
+        [
+          "Opening & Winterizing Kits",
+          "$95",
+          "$135",
+          "$120"
+        ],
+        [
+          "Total 4.5-Month Season Cost",
+          "$493",
+          "$747",
+          "$630"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for Full Drain-and-Refill CYA Traps",
+      "text": "Because above-ground pools hold smaller volumes, stabilized trichlor pucks spike Cyanuric Acid (CYA) above 80 ppm in a single summer. Never drain an above-ground vinyl-liner pool completely to fix CYA—the liner can shrink and pull off the bead. Drain only 30% to 50% with a submersible utility pump and refill."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Fill Time, Well Pump Limits, and Water Truck Math"
+    },
+    {
+      "type": "p",
+      "text": "Filling a brand-new 24-foot round pool (13,500 gallons) from empty takes 26.5 hours on a standard 5/8-inch garden hose delivering 8.5 GPM, or 15.5 hours on a high-flow 3/4-inch contractor hose at 14.5 GPM. If you are on a private well, running a continuous 26-hour fill risks overheating the submersible motor or drawing down the aquifer."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Private Well Duty Cycle: Run your well pump 45 minutes on, 25 minutes off (averaging ~9.0 GPM effective flow) and budget 1.45 kWh per 1,000 gallons ($0.25 per 1,000 gal at $0.17/kWh).",
+        "Bulk Water Truck Option: A 6,500-gallon tanker load averages $385 ($295–$525 range) and unloads in 45 minutes. Two loads (13,000 gallons) cost ~$770, which is mainly worthwhile if your well cannot handle high-volume demand.",
+        "Sewer Credit Documentation: A 3/4-inch GHT brass water flow meter logs exact gallons put into the basin so you can apply for municipal wastewater fee waivers on spring fills."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four Ways to Trim Above-Ground Operating Costs by 30%"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Put Your Pump on a Mechanical Timer",
+          "text": "Most 13,500-gallon pools only need 1 to 1.5 turnovers per day (6 to 8 hours), not 24/7 circulation. Cutting runtime from 12 hours to 7 hours saves ~$22/month in electricity."
+        },
+        {
+          "name": "Step 2: Use a 12-Mil Solar Cover",
+          "text": "Above-ground walls lose heat rapidly to wind. A trimmable 12-mil solar blanket cuts evaporation by 78% and keeps water 6°F to 10°F warmer without a heater."
+        },
+        {
+          "name": "Step 3: Dose with Liquid Chlorine + FAS-DPD Testing",
+          "text": "Switch from pricey stabilized puck buckets to generic 10%–12.5% liquid chlorine guided by a Taylor K-2006C FAS-DPD kit to avoid mid-summer CYA lock."
+        },
+        {
+          "name": "Step 4: Keep an Automatic Cover/Utility Pump Ready",
+          "text": "Use a 1,745 GPH (~29 GPM) submersible pump to clear rainwater off your winter cover and handle controlled 30% partial drains without risking liner shift."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Replacement Reserves: Liners, Covers, and Filters"
+    },
+    {
+      "type": "p",
+      "text": "Beyond annual operating cash flow, above-ground owners should budget ~$150 to $220 per year in amortized gear replacement. Overlap vinyl liners last 6 to 9 years ($450–$900 DIY, or $1,200–$1,800 installed), winter tarps last 2 to 3 winters ($90–$160), and sand filter media needs replacement every 5 years ($60–$90)."
+    },
+    {
+      "type": "cta",
+      "text": "Want exact gallon, hose-hour, and seasonal chemical numbers for your round or oval pool? Run your dimensions through our Garden Hose vs. Water Truck Calculator and Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 24-foot above-ground pool with a garden hose?",
+      "a": "A 24-foot round pool (4 ft deep) holds roughly 13,536 gallons (18.1 CCF). At an average US combined water and sewer rate of $8.50 per 1,000 gallons, a full fill costs $115 and takes 26.5 hours at 8.5 GPM (5/8-inch hose) or 15.5 hours at 14.5 GPM (3/4-inch hose)."
+    },
+    {
+      "q": "Is it cheaper to run an above-ground pool on a timer or 24/7?",
+      "a": "Running on a timer for 6 to 8 hours per day is roughly 65% cheaper than running 24/7. Cutting a 1.0 HP single-speed pump from 24 hours to 8 hours daily saves ~$75 to $90 per month at $0.17/kWh with no loss in water clarity."
+    },
+    {
+      "q": "Can I use a bulk water truck for an above-ground pool?",
+      "a": "Yes, especially if you are on a low-yield private well. A standard 6,500-gallon tanker costs $295 to $525 ($385 average) and unloads in 45 minutes, though you should have a garden hose ready to seat the vinyl liner wrinkles in the first 2 inches before the truck arrives."
+    },
+    {
+      "q": "How much water does an above-ground pool lose to evaporation?",
+      "a": "An uncovered 24-foot round pool (452 sq ft) loses roughly 1.5 inches per week in warm summer weather—about 420 gallons every seven days, or ~7,500 gallons over an 18-week season. A 12-mil solar cover cuts that loss by 78%."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+    "/seasonal-pool-maintenance-costs/variable-speed-vs-single-speed-pool-pump-electricity-cost/",
+    "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-an-inground-pool-us/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

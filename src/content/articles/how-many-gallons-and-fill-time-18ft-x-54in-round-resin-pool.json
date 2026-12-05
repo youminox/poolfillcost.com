@@ -1,0 +1,96 @@
+{
+  "slug": "how-many-gallons-and-fill-time-18ft-x-54in-round-resin-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-54in-round-resin-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 18 ft x 54 in round resin above-ground",
+  "title": "18 ft x 54 in Round Resin Above-Ground: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "18 ft x 54 in Resin Pool: 7,614 Gallons, 14.9 Hr Hose Fill",
+  "metaDescription": "18 ft x 54 in round resin above-ground pool holds 7,614 gallons: 14.9 hr at 8.5 GPM, 8.8 hr at 14.5 GPM, $27-$76 in water. Check your fill cost now.",
+  "excerpt": "A 54 in resin-wall pool at 18 ft across holds about 7,614 gallons at a 4.0 ft water line, the deepest water of the 18 ft family. You get the volume math, fill hours for every hose, the cost range, and how resin construction changes the way you fill.",
+  "quickAnswer": "An 18 ft x 54 in round resin above-ground pool filled to a 4.0 ft water depth holds about 7,614 US gallons (1,017.9 ft³). At 8.5 GPM on a 5/8-inch hose the fill takes about 14.9 hours, at 14.5 GPM on a 3/4-inch hose about 8.8 hours, and the water costs roughly $27 to $76 at $3.50 to $10.00 per 1,000 gallons (10.18 CCF). A 6,500-gallon truck leaves 1,114 gallons for the hose.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard photo of an 18 foot round resin above-ground pool with taupe resin top rail and uprights, 54 inch walls, a clear garden hose pouring water over the inner wall into the pool, a hand-held digital test kit and a brass flow meter on a nearby wooden stool, soft overcast daylight, eye-level camera angle, no text, no logos, no watermarks",
+    "alt": "Resin-wall 18 foot round above-ground pool being filled by a garden hose with test equipment resting on a stool nearby"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Resin pool volume: 7,614 gallons at 4.0 ft of water" },
+    { "type": "p", "text": "Resin and steel-hybrid above-ground pools use molded resin top rails and uprights bolted to a steel or resin wall, but the geometry that sets the gallons is the same cylinder as any round pool. An 18 ft diameter circle has a floor area of 254.5 square feet. A 54 in wall carries about 4.0 ft (48 in) of water, with a 6 in freeboard to the top rail. Volume is 254.5 x 4.0 = 1,017.9 ft³, and 1,017.9 x 7.48052 equals 7,614 gallons." },
+    { "type": "p", "text": "Confirm with the round-pool shortcut: 5.87519 x 18² x 4.0 = 7,614. Every inch of depth holds 159 gallons, so the 54 in wall adds 190 gallons over the 52 in pool (3.9 ft) and 952 gallons over the 48 in pool (3.5 ft)." },
+    { "type": "table", "caption": "18 ft x 54 in resin pool: volume and weight", "headers": ["Quantity", "Value", "Derivation"], "rows": [
+      ["Diameter / radius", "18 ft / 9 ft", "Measured at the wall base"],
+      ["Water depth", "4.0 ft (48 in)", "54 in wall minus 6 in freeboard"],
+      ["Volume in cubic feet", "1,017.9 ft³", "3.1416 x 9² x 4.0"],
+      ["Volume in US gallons", "7,614 gal", "1,017.9 x 7.48052"],
+      ["Utility meter units", "10.18 CCF", "7,614 / 748.052"],
+      ["Gallons per inch of depth", "159 gal", "7,614 / 48 in"],
+      ["Water weight", "about 63,500 lb", "7,614 x 8.34 lb/gal"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Resin does not change the math, but it changes the margin", "text": "Resin top rails will not rust, which makes them a good fit for salt pools, but the wall still sets the water line. Four feet of water exerts about 1.7 PSI at the base of the wall, so keep the water below the manufacturer's fill line and never push beyond the bottom edge of the top rail." },
+    { "type": "h2", "text": "How long a hose fill takes for 7,614 gallons" },
+    { "type": "p", "text": "Divide gallons by flow and by 60. A 54 in pool is the first in the 18 ft family where a standard 5/8-inch hose pushes you into the 15-hour range, which usually means a start before 6 AM or a second day. A true 3/4-inch ID hose at 14.5 GPM cuts the fill to 8.8 hours, short enough to monitor it in one daytime shift." },
+    { "type": "table", "caption": "Fill hours for 7,614 gallons", "headers": ["Water source", "Flow (GPM)", "Fill hours", "Practical timing"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "23.1 hr", "Overnight plus a full day"],
+      ["Standard 5/8-inch hose at 45 PSI", "8.5", "14.9 hr", "Start 6 AM, finish after 8 PM"],
+      ["Private well with rest cycles (average)", "9.0", "14.1 hr", "Pump rests 25 min per 45 min run"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "8.8 hr", "A single daytime fill"],
+      ["Two hoses on two spigots", "20.0", "6.3 hr", "Best for tight installs"]
+    ] },
+    { "type": "p", "text": "A small way to save time on a resin pool: fill the first 2 to 3 in at the lowest flow while you smooth the liner, then open the valve fully. Wrinkles trapped under 6 in of water are far harder to remove than those at 3 in." },
+    { "type": "h2", "text": "Water cost at $3.50, $6.00 and $10.00 per 1,000 gallons" },
+    { "type": "p", "text": "At 10.18 CCF, billing at $4.50 per CCF produces a $46 fill. For utilities that quote per 1,000 gallons, multiply 7.614 by the published rate and add sewer if it applies to outdoor use. The table also includes an electricity-only well figure for reference." },
+    { "type": "table", "caption": "Cost of one 7,614-gallon fill", "headers": ["Billing situation", "Rate per 1,000 gal", "Fill cost", "Where you see it"], "rows": [
+      ["Low rate, sewer-credit meter", "$3.50", "$27", "Small utilities and irrigation meters"],
+      ["Mid-range, partial sewer", "$6.00", "$46", "Typical suburban rates"],
+      ["Water plus sewer billed together", "$10.00", "$76", "Large metro with no outdoor credit"],
+      ["Private well electricity", "$0.25", "$1.90", "11.0 kWh at $0.17 per kWh"]
+    ] },
+    { "type": "p", "text": "The difference between the first and third rows is $49 for one fill, and it repeats with every top-off after rain evaporates or splash-out. A 10-inch loss (1,590 gallons) over a summer adds $10 to $16 on a combined rate." },
+    { "type": "h2", "text": "Water truck or hose for a resin 54 in pool" },
+    { "type": "p", "text": "The pool needs 1.17 loads of a 6,500-gallon tanker. At $295 low, $385 average and $525 high per load, plus about 45 minutes of unloading, you get the first 6,500 gallons quickly. The remaining 1,114 gallons come from the hose in 2.2 hours at 8.5 GPM or 1.3 hours at 14.5 GPM." },
+    { "type": "p", "text": "Compare totals. Hose only: $27 to $76 and 8.8 to 14.9 hours. Truck plus top-off: $295 to $525 plus $4 to $11 of water, and about 4 hours including unload. The truck is worth considering only if your spigot flows below 6 GPM or your well runs dry in under 8 hours. Otherwise, rent a second hose and finish within a day." },
+    { "type": "callout", "variant": "compliance", "title": "Check local rules for bulk water and discharge", "text": "Some municipalities restrict bulk hauling to licensed haulers, and others require a backflow preventer on any hydrant connection. If you later drain the pool, send it to the sanitary sewer or lawn according to local code, not into the storm drain, and dechlorinate first." },
+    { "type": "h2", "text": "Startup chemistry for 7,614 gallons" },
+    { "type": "p", "text": "A saltwater setup usually runs a cell at 3,000 to 3,200 ppm. Five 40 lb bags equal 200 lb of salt, about 3,150 ppm in this volume, which lands in range. For stabilizer, 2.5 lb of CYA brings fresh water to roughly 40 ppm. Add the CYA through the skimmer sock and wait 24 to 48 hours before retesting, since granular CYA dissolves slowly." },
+    { "type": "p", "text": "A drop-count FAS-DPD kit reads free chlorine to 0.2 or 0.5 ppm, reads combined chlorine separately, and includes CYA, pH, alkalinity, and hardness reagents. That is the minimum toolkit to catch a startup problem within the first few days." },
+    { "type": "ul", "items": [
+      "CYA: 2.5 lb for about 40 ppm",
+      "Salt: 5 bags of 40 lb for about 3,150 ppm",
+      "Free chlorine: 3 to 5 ppm at 40 ppm CYA",
+      "Alkalinity: 70 to 90 ppm before the cell runs",
+      "Calcium hardness: 150 to 250 ppm for vinyl-lined walls"
+    ] },
+    { "type": "h2", "text": "A fill checklist built for resin pools" },
+    { "type": "steps", "items": [
+      { "name": "Confirm the water line", "text": "Mark 6 in below the top rail or mid-skimmer. At that level you hold 4.0 ft and 7,614 gallons." },
+      { "name": "Measure flow", "text": "Attach a flow meter and read steady GPM, then calculate 7,614 / GPM / 60." },
+      { "name": "Stage the fill", "text": "Run at low flow for the first 3 in while you smooth the liner, then open the valve." },
+      { "name": "Automate the stop", "text": "Schedule a smart hose timer slightly short of your calculated time and finish by hand." },
+      { "name": "Test and dose", "text": "After the skimmer is covered, run the pump, add CYA, add salt, and test with FAS-DPD." }
+    ] },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to price the 1,114-gallon top-off plan against hose-only, and compare it with your local rate." }
+  ],
+  "faqs": [
+    { "q": "How many gallons are in a 18 ft x 54 in resin round pool?", "a": "About 7,614 gallons at a 4.0 ft water depth (1,017.9 ft³ x 7.48052). If you fill to only 3.8 ft, the volume drops to about 7,233 gallons. Always base the number on actual water depth rather than wall height." },
+    { "q": "Does resin construction change the fill time?", "a": "No. Fill time depends on gallons and GPM only. The advantage of resin is corrosion resistance, so it is popular on salt pools, but a 7,614-gallon fill still takes 14.9 hours at 8.5 GPM or 8.8 hours at 14.5 GPM." },
+    { "q": "How many truck loads do I need?", "a": "One 6,500-gallon load covers 85 percent of the volume, and the remaining 1,114 gallons finish from the hose in 1.3 to 2.2 hours. A second truck would cost $295 to $525 for 1,114 gallons, which is about 10 to 19 times the hose cost." },
+    { "q": "How much salt do I add for the first fill?", "a": "Five 40 lb bags raise 7,614 gallons to about 3,150 ppm, which fits the 3,000 to 3,200 ppm window of most salt cells. Add four bags first, test with your cell's meter or strips, then top up so you do not overshoot." }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20ft-x-48in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-21ft-x-52in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-52in-round-above-ground/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

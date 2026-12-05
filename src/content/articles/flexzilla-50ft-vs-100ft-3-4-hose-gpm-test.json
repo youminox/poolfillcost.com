@@ -1,0 +1,56 @@
+{
+  "slug": "flexzilla-50ft-vs-100ft-3-4-hose-gpm-test",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-50ft-vs-100ft-3-4-hose-gpm-test/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "flexzilla 50ft vs 100ft 3/4 hose gpm",
+  "title": "Flexzilla 50-Ft vs. 100-Ft 3/4\" Hose: Real GPM and the Reach Trade-Off",
+  "seoTitle": "Flexzilla 50ft vs 100ft 3/4\" Hose GPM: Friction Loss & Fill Time",
+  "metaDescription": "Flexzilla 3/4\" 50 ft vs 100 ft GPM: friction loss math, 14.5 vs ~12.5 GPM, 20,000-gal fill hours versus a 5/8\" hose. Run your fill numbers in the calculator.",
+  "excerpt": "Doubling hose length from 50 to 100 feet roughly doubles friction loss, but a 3/4\" bore keeps flow far ahead of a 5/8\" hose. This article models the GPM cost of reach and shows when the extra 50 feet is worth it.",
+  "quickAnswer": "A Flexzilla 3/4\" x 50 ft hose is a 14.5 GPM planning figure, while a 100 ft run is modeled at roughly 12.5 GPM because friction loss doubles with length, stretching a 20,000-gallon fill from 23.0 hours to about 26.7 hours. That is still far better than a long 5/8\" or 1/2\" run at 5.5 GPM, which would need about 60.6 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic aerial-angle view of a long green 3/4 inch garden hose stretched across a suburban backyard lawn from a house spigot to an in-ground swimming pool, a second shorter coiled hose in the foreground, measuring tape and 5-gallon bucket on the grass, golden morning light, no text, no logos, no watermarks",
+    "alt": "Long green garden hose stretching across a backyard lawn from a house spigot to a swimming pool with a bucket and tape measure nearby"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The reach question: when 50 feet is not enough" },
+    { "type": "p", "text": "Many backyards put the spigot at the side of the house, 60 to 90 feet of walking path from the far end of the pool. A 50-foot hose forces you to move water into a bucket or to attach a second hose, adding a coupling and a potential leak. A 100-foot hose reaches the pool from nearly any spigot, but longer hose means more friction." },
+    { "type": "p", "text": "Friction loss in a smooth hose follows the Hazen-Williams relationship: loss rises roughly in proportion to length and to flow raised to the 1.85 power. Doubling the length at the same flow doubles the pressure drop. For a 3/4\" hose at 14.5 GPM, an estimate with a smooth-hose coefficient of 140 gives about 14 PSI of loss per 50 feet, or about 28 PSI per 100 feet. Velocity in the hose at that flow is about 10.5 feet per second." },
+    { "type": "p", "text": "Start with 45 PSI at the spigot. With 50 feet of hose you retain around 31 PSI at the outlet. With 100 feet, flow adjusts downward until the pressure drop balances the available head, which is why a longer hose delivers fewer GPM rather than simply less pressure. These are modeled numbers, not lab measurements, so verify with a bucket test." },
+    { "type": "table", "caption": "Modeled flow and 20,000-gal fill time by hose length (45 PSI spigot, 3/4\" ID)", "headers": ["Setup", "Planning GPM", "Gallons per hour", "20,000-gal fill hours"], "rows": [["Flexzilla 3/4\" x 50 ft", "14.5", "870", "23.0 hr"], ["Flexzilla 3/4\" x 100 ft", "about 12.5", "750", "26.7 hr"], ["Two 3/4\" x 50 ft hoses on two spigots", "about 20.0", "1,200", "16.7 hr"], ["Standard 5/8\" hose", "8.5", "510", "39.2 hr"], ["Light 1/2\" or long 100 ft thin run", "5.5", "330", "60.6 hr"]] },
+    { "type": "callout", "variant": "benchmark", "title": "The 100-ft penalty in hours", "text": "Going from 14.5 to about 12.5 GPM adds 3.7 hours to a 20,000-gallon fill. Going from a 3/4\" to a thin 100-ft run at 5.5 GPM adds 37.6 hours." },
+    { "type": "h2", "text": "What the extra 50 feet costs and saves" },
+    { "type": "p", "text": "Water costs are tied to gallons, so a longer hose does not raise your bill. At an illustrative $5.00 per 1,000 gallons, a 20,000-gallon fill is $100 whether you run 50 feet or 100. The 100-foot hose adds 3.7 hours of runtime and the associated exposure to kinks, unattended leaks, and evaporation. It saves a trip with a second hose and a coupling that might leak." },
+    { "type": "p", "text": "There is also a hidden energy factor for well users. A well pump delivering 9 GPM with rest cycles costs about $0.25 per 1,000 gallons in electricity, so a 20,000-gallon fill is $5.00 in power. A long hose adds a small increase in pump head, which has a trivial effect on cost but can push the pump closer to its cutoff pressure." },
+    { "type": "table", "caption": "Cost of a missed shutoff by hose setup (illustrative $5.00 per 1,000 gal)", "headers": ["Setup", "Gallons in 8 hours", "Cost", "CCF"], "rows": [["100 ft at 12.5 GPM", "6,000 gal", "$30.00", "8.0 CCF"], ["50 ft at 14.5 GPM", "6,960 gal", "$34.80", "9.3 CCF"], ["Dual hoses at 20 GPM", "9,600 gal", "$48.00", "12.8 CCF"]] },
+    { "type": "h2", "text": "How to test your own GPM" },
+    { "type": "p", "text": "Your spigot, your pipe size, and your static pressure matter as much as the hose. A home with 3/4\" copper supply and 70 PSI will outperform a home with 1/2\" galvanized pipe and 40 PSI. The most reliable way to know is to time a 5-gallon bucket." },
+    { "type": "steps", "items": [{ "name": "Open the spigot fully", "text": "Run the spigot without a hose for 30 seconds and fill a 5-gallon bucket, noting the time. 20 seconds equals 15 GPM." }, { "name": "Attach the 50-ft hose", "text": "Repeat the test with the hose stretched in a straight line. Record the time." }, { "name": "Attach the 100-ft hose", "text": "Repeat with the longer hose, again with minimal bends." }, { "name": "Compute GPM", "text": "GPM equals 5 divided by seconds, multiplied by 60. For example, 24 seconds is 12.5 GPM." }, { "name": "Estimate fill hours", "text": "Divide your pool gallons by GPM, then by 60." }] },
+    { "type": "h2", "text": "When to buy the 100-foot hose and when to skip it" },
+    { "type": "ul", "items": ["Buy the 100 ft if your spigot-to-pool run exceeds 55 feet and you want one continuous line without couplings.", "Buy the 50 ft if the run is under 45 feet; you save about 2 GPM and a few hours of fill time.", "Consider two 50 ft hoses on two spigots if the pool is 25,000 gallons or more; the combined 20 GPM beats any single hose.", "Use a shutoff and a pre-filter like the Pleatco PureStart or the CuLator, but expect a loss of 1 to 2 GPM from each accessory.", "In freezing climates, drain a 100-ft hose carefully; longer hoses hold more trapped water."] },
+    { "type": "p", "text": "A pre-filter at the end of a 100-foot hose will probably push you below 12 GPM, so the sum of friction in the hose and the cartridge matters. At 11 GPM, a 20,000-gallon fill takes 30.3 hours. If that is too slow, consider dual spigots or a water truck." },
+    { "type": "callout", "variant": "tip", "title": "Water truck threshold", "text": "A 6,500-gallon truck load averages about $385 and unloads in around 45 minutes. A 20,000-gallon pool needs three loads, about $1,155. The hose fill is a fraction of that cost, so only choose a truck when time or source water quality dominates." },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "The 100-foot Flexzilla is the right tool when reach, not speed, is the constraint. You give up roughly 2 GPM versus the 50-foot version, about 3.7 hours on a 20,000-gallon fill, but you gain a continuous line from almost any spigot. If your spigot is within 50 feet, the shorter hose is faster. If it is not, the 100-foot hose still beats a thin hose by more than 30 hours." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator and Pool Volume & Fill Cost Calculator to plan hose runtime, top-offs, and water cost for the year." }
+  ],
+  "faqs": [
+    { "q": "How much GPM do I lose going from 50 to 100 feet of 3/4\" hose?", "a": "Our planning model shows about 14.5 GPM at 50 feet and about 12.5 GPM at 100 feet at 45 PSI static pressure, a loss of roughly 2 GPM. Friction doubles with length, but flow falls less than half because the pressure drop self-limits flow. Confirm with a bucket test." },
+    { "q": "Is a 100-ft 3/4\" hose better than a 50-ft 5/8\" hose?", "a": "Yes, by a wide margin. About 12.5 GPM versus 8.5 GPM or less means a 20,000-gallon fill takes 26.7 hours instead of 39.2 or more. The 5/8\" hose is also shorter, so the gap is larger when you need reach." },
+    { "q": "Can I join two 50-ft hoses instead of buying a 100-ft hose?", "a": "You can, and the flow is similar, but every coupling adds a small restriction and a leak point. Use brass or heavy-duty couplings with fresh washers, and consider the single 100-ft hose for fewer failure points." },
+    { "q": "Does a longer hose change the water bill?", "a": "No. Utilities bill by gallons or CCF, which equals 748 gallons. A 20,000-gallon fill is about 26.7 CCF regardless of hose length, which means you pay in time and convenience rather than dollars." }
+  ],
+  "amazonProductIds": ["flexzilla-3-4-garden-hose-50ft", "flexzilla-3-4-garden-hose-100ft", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-vs-wayne-wapc250-pump/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91250-vs-91330-pool-drain/",
+    "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-3-4-vs-zero-g-pro-3-4-hose/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 12 ft x 36 in round above-ground pool",
+  "title": "How Many Gallons in a 12 ft x 36 in Round Above-Ground Pool? Fill & Cost",
+  "seoTitle": "12 ft x 36 in Above-Ground Pool: 2,115 Gallons, Fill Hours & Cost",
+  "metaDescription": "12 ft x 36 in round above-ground pool = about 2,115 gallons, 4.1 hours on a 5/8-inch hose, $8.46 to $25.38 in water. Calculate your exact fill cost here.",
+  "excerpt": "A 12 ft x 36 in round above-ground pool holds about 2,115 US gallons at a 30-inch water depth. This article covers the volume math, fill hours at every hose size, the water bill, and where to set the water line against the skimmer.",
+  "quickAnswer": "A 12 ft x 36 in round above-ground pool filled to a 2.5 ft water depth holds about 2,115 US gallons (2.83 CCF). A standard 5/8-inch hose at 8.5 GPM takes about 4.1 hours and a 3/4-inch high-flow hose at 14.5 GPM about 2.4 hours. City water costs $8.46 at $4 per 1,000 gallons, $16.92 at $8, and $25.38 at $12.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-angle photo of a 12 foot round above-ground pool with a resin-topped steel wall, a deck ladder and a skimmer visible, water level halfway up the skimmer opening, garden hose hanging over the wall, warm midday light in a fenced American backyard, no text, no logos, no watermarks",
+    "alt": "12 foot round above-ground pool with the water level near the middle of the skimmer opening and a hose over the wall"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The 2,115-gallon calculation" },
+    { "type": "p", "text": "A 36-inch above-ground pool has a rigid wall, usually steel or resin-topped steel, so its water depth is set by the skimmer rather than a printed fill line. For a 12 ft diameter pool the usual operating level is about 30 inches, or 2.5 ft, leaving 6 inches of freeboard. The footprint is pi x 6 x 6 = 113.10 square feet, so the water column is 282.7 cubic feet and 282.7 x 7.48052 = 2,115 US gallons." },
+    { "type": "p", "text": "That volume is 19% larger than the 12 ft x 30 in frame pool at 1,777 gallons, purely from four extra inches of water. The pool is also noticeably heavier: 2,115 gallons x 8.34 lb is about 17,600 lb, roughly 8.8 tons, which is why base preparation matters on any rigid-wall pool." },
+    { "type": "table", "caption": "12 ft x 36 in volume derivation", "headers": ["Item", "Calculation", "Result"], "rows": [
+      ["Wall height", "36 in", "3.0 ft"],
+      ["Operating water depth", "30 in", "2.5 ft"],
+      ["Surface area", "3.1416 x 6 x 6", "113.10 sq ft"],
+      ["Volume", "113.10 x 2.5", "282.7 cu ft"],
+      ["US gallons", "282.7 x 7.48052", "2,115 gal"],
+      ["Billing units", "2,115 / 748.052", "2.83 CCF"],
+      ["Gallons per inch", "113.10 x 7.48052 / 12", "about 70.5 gal/in"],
+      ["Water weight", "2,115 x 8.34 lb", "about 17,600 lb"]
+    ] },
+    { "type": "h2", "text": "Setting the water line against the skimmer" },
+    { "type": "p", "text": "The numbers above assume 30 inches of water, but the real stopping point is the skimmer. Standard above-ground skimmers work best when the water is between one-third and two-thirds of the way up the mouth, and for most 36-inch walls that lands at 28 to 31 inches. Each inch above or below shifts the volume by about 70.5 gallons, so a pool run 3 inches low is about 210 gallons short of 2,115." },
+    { "type": "p", "text": "This is a hydraulic issue as well as a volume issue. A skimmer starved of water draws air and can make the pump lose prime, while a pool filled above the mouth stops skimming and lets surface debris sit. Fill to mid-mouth, then let the first day of circulation settle the level before you trim it." },
+    { "type": "h2", "text": "Hose fill hours for 2,115 gallons" },
+    { "type": "table", "caption": "Fill time for 2,115 gallons by supply", "headers": ["Supply", "Flow (GPM)", "Hours to fill"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "6.4"],
+      ["Standard 5/8-inch hose at 45 PSI", "8.5", "4.1"],
+      ["Private well with rest cycles", "9.0", "3.9"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "2.4"],
+      ["Dual spigots / two hoses", "20.0", "1.8"]
+    ] },
+    { "type": "p", "text": "At 8.5 GPM the pool rises about 1 inch every 8.3 minutes, so you can estimate where you are by the clock. Most owners start the fill after breakfast and have the pool at the skimmer by early afternoon. With a 1/2-inch hose or a 100 ft reel run the same job takes six-plus hours, and many homeowners then split it into two sessions across a day." },
+    { "type": "h2", "text": "What the water costs" },
+    { "type": "table", "caption": "City water cost to fill 2,115 gallons (2.83 CCF)", "headers": ["Scenario", "Rate per 1,000 gal", "Rate per CCF", "Fill cost"], "rows": [
+      ["Low (water only)", "$4", "$2.99", "$8.46"],
+      ["Mid (water + sewer)", "$8", "$5.98", "$16.92"],
+      ["High (water + sewer)", "$12", "$8.98", "$25.38"]
+    ] },
+    { "type": "p", "text": "Sewer is the part to chase. A summer fill that is billed at combined water-plus-sewer rates costs twice as much as the same gallons billed water-only, and the gap is $8 to $17 for this pool. Some utilities will credit sewer on documented outdoor use; a brass inline meter that reads total gallons gives you the paperwork to ask." },
+    { "type": "ul", "items": [
+      "One tanker covers the pool with room to spare: 2,115 gallons is 33% of a 6,500-gallon load, but the $295 to $525 per-load price still works out to $140 to $248 per 1,000 gallons of what you actually use.",
+      "A private well pump adds about 1.45 kWh per 1,000 gallons, or roughly $0.53 for the full fill at $0.17 per kWh.",
+      "Well users should run in 45-minute blocks with 25-minute recovery rests, particularly if the well is shallow or the pump is also feeding a house.",
+      "Fill early in your billing period so the extra 2.83 CCF does not push usage into a higher tier."
+    ] },
+    { "type": "h2", "text": "Chemistry and weight considerations at startup" },
+    { "type": "p", "text": "At 2,115 gallons, 40 ppm of cyanuric acid takes about 0.7 lb of stabilizer. For salt, reaching 2,700 ppm needs about 48 lb, so one 40-lb bag leaves you around 2,300 ppm and a half-bag finishes the job; most users simply buy two bags and add to the target after a reading. Start chlorine only after the water has circulated for a few hours and your first test shows no combined chlorine problem from the fill water." },
+    { "type": "callout", "variant": "warning", "title": "Rigid-wall pools need a flat base", "text": "At 17,600 lb of water, a 12 ft x 36 in pool settles unevenly if the ground is not compacted and level to within one inch around the ring. A slightly low side pushes the water line to the skimmer unevenly and can lead to wall buckling. Check level before you start, not after the pool is full." },
+    { "type": "callout", "variant": "benchmark", "title": "12 ft x 36 in snapshot", "text": "2,115 gallons, 2.83 CCF, 70.5 gallons per inch, 4.1 hours at 8.5 GPM, 2.4 hours at 14.5 GPM, and $16.92 on a mid-range combined rate. One tanker load covers it at 33% of capacity." },
+    { "type": "h2", "text": "Fill checklist" },
+    { "type": "steps", "items": [
+      { "name": "Check the ring level", "text": "Use a long straight board and a level across the diameter in at least four directions." },
+      { "name": "Lay and seat the liner", "text": "Fill with the first 1 to 2 inches while smoothing wrinkles and checking that the cove is seated against the wall." },
+      { "name": "Program the shutoff", "text": "Set a timer for about 3.8 hours at 8.5 GPM, then check the level against the skimmer mouth." },
+      { "name": "Trim the level", "text": "After circulation starts, top off to mid-skimmer in 10-minute bursts, since each inch is about 70 gallons." },
+      { "name": "Balance and sanitize", "text": "Test pH, alkalinity, calcium, free chlorine, and CYA, then dose in that order." }
+    ] },
+    { "type": "cta", "text": "Run the exact numbers for your hose and rate in the Pool Volume & Fill Cost Calculator, or estimate a full season of upkeep in the Seasonal Maintenance Estimator." }
+  ],
+  "faqs": [
+    { "q": "Is a 12 ft x 36 in pool really 2,115 gallons?", "a": "At a 30-inch water depth, yes: 113.10 sq ft x 2.5 ft x 7.48052. Manufacturers often print a larger number based on the full wall height, which would be about 2,538 gallons at 3 ft, but you cannot fill an above-ground pool to the top rail in practice." },
+    { "q": "How fast can I fill it with a standard hose?", "a": "At 8.5 GPM, about 4.1 hours. A 5/8-inch hose at the end of a 100 ft run may only give 5.5 GPM, which pushes the time to 6.4 hours. Measure with a 5-gallon bucket before you plan the day." },
+    { "q": "Does the pool need a water truck?", "a": "Almost never. A 6,500-gallon truck costs $295 to $525 per load and holds three times what the pool needs. Unless you have no municipal water and a weak well, a hose is the better choice and costs under $30 in water." },
+    { "q": "How much water do I lose to evaporation?", "a": "Evaporation of about 0.25 inch per day in warm, dry weather costs about 18 gallons daily from this pool. A solar cover reduces that by roughly 78%, so over a 90-day summer a cover saves about 1,260 gallons of top-off water." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "flexzilla-3-4-garden-hose-50ft", "taylor-k2006c-fas-dpd-kit", "orbit-bhyve-xd-smart-timer"],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-42in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-36in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

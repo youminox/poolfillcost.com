@@ -1,0 +1,284 @@
+{
+  "slug": "utility-sewer-credits-and-drought-rules",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "pool fill sewer credit utility rules us",
+  "title": "US Utility Pool-Fill Sewer Credits, CCF Math & Drought Rules",
+  "seoTitle": "US Pool-Fill Sewer Credits, CCF Math & Drought Rules (2026 Guide)",
+  "metaDescription": "Pool-fill sewer credit guide: convert CCF (748 gal) rates, save $73–$357 on city wastewater fees, dodge drought tiers, and run our Pool Fill Calculator.",
+  "excerpt": "Understand how 111 of 120 tracked US water utilities waive wastewater sewer charges on pool fills, saving homeowners $73 to $357 per fill. Learn how to convert CCF (748 gal) bills, document hose flow meter proof, and navigate state drought tiers and legal drain rules.",
+  "quickAnswer": "Across 120 tracked US municipalities, 111 offer pool-fill wastewater relief through one-time sewer credits, winter-quarter sewer averaging, or dedicated deduct submeters—cutting the bill on a 20,000-gallon fill by $98 in Phoenix up to $357 in Seattle. Because 69 of those utilities bill in CCF or HCF (1 CCF = 748.052 gallons), converting your rate per 1,000 gallons and logging meter readings before and after filling prevents double-paying for sewer water that never enters the wastewater main.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic daytime scene beside a residential US concrete pool deck showing a brass garden hose flow meter connected to an exterior home spigot and a blue 1.5-inch lay-flat drain hose coiled neatly near a concrete pad, crisp sunlight, shallow depth of field, zero text, words, logos, or watermarks",
+    "alt": "Exterior residential water spigot fitted with a brass flow meter and coiled pool drain hose beside a US backyard pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Municipal Sewer Credits Work (and Why Wastewater Doubles Your Bill)"
+    },
+    {
+      "type": "p",
+      "text": "When you run a garden hose into a swimming pool, your municipal curb water meter spins forward—and in most US cities, your sanitary sewer charge is billed automatically as a direct multiplier of metered water consumption. Because wastewater treatment costs frequently equal or exceed clean potable water rates, sewer charges routinely account for **50% to 67%** of an unadjusted pool-fill invoice. Across 120 tracked US municipalities, combined water-plus-sewer rates span from **$9.00 per 1,000 gallons** in Gilbert, Arizona up to **$26.80 per 1,000 gallons** in Seattle, Washington (where sewer alone runs **$17.85 per 1,000 gallons**)."
+    },
+    {
+      "type": "p",
+      "text": "Fortunately, **111 of 120 tracked US cities** recognize that swimming pool water evaporates rather than flowing down household drains. Utilities deliver sewer relief through three distinct billing mechanisms: a **one-time pool-fill adjustment credit** (submitted with meter readings or receipts after filling), **winter-quarter sewer averaging** (where summer usage above your December–March indoor baseline is capped automatically), or a **permanent deduct submeter** plumbed onto an exterior irrigation/pool line. Explore our [step-by-step US pool-fill sewer credit application guide](/utility-sewer-credits-and-drought-rules/how-to-apply-for-a-pool-fill-sewer-credit-in-us-cities/) and [deduct submeter cost-vs-payback breakdown](/utility-sewer-credits-and-drought-rules/installing-a-second-irrigation-or-pool-deduct-submeter/) to see which path fits your district."
+    },
+    {
+      "type": "table",
+      "caption": "Verified US Municipal Pool-Fill Water vs. Sewer Costs and Credit Savings (15k & 20k Gal)",
+      "headers": [
+        "US City",
+        "Billing Unit",
+        "Water / Sewer / Combined (per 1k Gal)",
+        "15,000-Gal Fill (With Sewer -> With Credit)",
+        "20,000-Gal Fill (With Sewer -> With Credit)"
+      ],
+      "rows": [
+        [
+          "Seattle, WA",
+          "CCF (748 gal)",
+          "$8.95 / $17.85 / $26.80",
+          "$402.00 -> $134.25 (saves $267.75)",
+          "$536.00 -> $179.00 (saves $357.00)"
+        ],
+        [
+          "Portland, OR",
+          "CCF (748 gal)",
+          "$8.15 / $15.60 / $23.75",
+          "$356.25 -> $122.25 (saves $234.00)",
+          "$475.00 -> $163.00 (saves $312.00)"
+        ],
+        [
+          "Atlanta, GA",
+          "CCF (748 gal)",
+          "$7.85 / $14.90 / $22.75",
+          "$341.25 -> $117.75 (saves $223.50)",
+          "$455.00 -> $157.00 (saves $298.00)"
+        ],
+        [
+          "Boston, MA",
+          "CCF (748 gal)",
+          "$9.65 / $12.80 / $22.45",
+          "$336.75 -> $144.75 (saves $192.00)",
+          "$449.00 -> $193.00 (saves $256.00)"
+        ],
+        [
+          "San Diego, CA",
+          "CCF (748 gal)",
+          "$12.15 / $8.65 / $20.80",
+          "$312.00 -> $182.25 (saves $129.75)",
+          "$416.00 -> $243.00 (saves $173.00)"
+        ],
+        [
+          "Austin, TX",
+          "1,000 gal",
+          "$8.85 / $10.40 / $19.25",
+          "$288.75 -> $132.75 (saves $156.00)",
+          "$385.00 -> $177.00 (saves $208.00)"
+        ],
+        [
+          "Phoenix, AZ",
+          "CCF (748 gal)",
+          "$5.85 / $4.90 / $10.75",
+          "$161.25 -> $87.75 (saves $73.50)",
+          "$215.00 -> $117.00 (saves $98.00)"
+        ],
+        [
+          "Las Vegas, NV",
+          "1,000 gal",
+          "$5.45 / $4.10 / $9.55",
+          "$143.25 (flat sewer; no credit)",
+          "$191.00 (flat sewer; no credit)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice that a small group of major cities—including Las Vegas, Henderson, Gilbert, Chicago, San Jose, Sacramento, Fresno, Bakersfield, and Irvine—do not issue individual pool-fill sewer credits either because sewer is already billed as a flat annual fee or because metered utility accounts bundle charges. In those districts, avoiding steep Tier 3 and Tier 4 water surcharges matters even more than sewer relief."
+    },
+    {
+      "type": "h2",
+      "text": "Converting CCF / HCF Water Bills to Gallons and Dollars per 1,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Among the 120 major US cities tracked on PoolFillCost.com, **69 utilities** bill residential water in **CCF** (centum cubic feet) or **HCF** (hundred cubic feet) rather than increments of 1,000 gallons. One CCF equals exactly 100 cubic feet of water, which converts to **748.052 US gallons** (commonly rounded to 748 gallons). Conversely, **1,000 US gallons equals 1.3368 CCF**."
+    },
+    {
+      "type": "p",
+      "text": "To translate a CCF rate on your monthly statement into a true rate per 1,000 gallons, divide the dollar price per CCF by **0.748052**. For example, if your water utility lists a Tier 2 commodity charge of $6.70 per CCF and a wastewater rate of $7.48 per CCF, your true clean water rate is **$8.96 per 1,000 gallons** and your sewer rate is **$10.00 per 1,000 gallons** ($18.96 combined). A 20,000-gallon fill consumes **26.74 CCF**, meaning an unadjusted bill totals **$379.20** versus **$179.20** with a sewer adjustment. See our dedicated explainers on [what CCF and HCF mean on a US water bill](/utility-sewer-credits-and-drought-rules/what-is-a-ccf-or-hcf-on-a-us-water-bill/) and [converting CCF rates to dollars per 1,000 gallons](/utility-sewer-credits-and-drought-rules/ccf-vs-1000-gallons-converting-city-water-rates/), or compare municipal tiers directly against bulk tanker delivery in our [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Winter Sewer Averaging Calendar Rule",
+      "text": "Cities such as Dallas (December–March), Denver, Austin, and Phoenix calculate your annual wastewater cap from your lowest winter water bills, when lawn irrigation is off. Never drain and refill a 15,000- to 25,000-gallon pool during winter-averaging months unless you confirm an exception in writing first—otherwise, a single 26.74 CCF winter pool fill can artificially raise your sewer bill every month for the next 12 billing cycles."
+    },
+    {
+      "type": "p",
+      "text": "Understanding your city's exact sewer-averaging window saves hundreds over a single year. Read our breakdown of [winter quarter averaging rules for pool owners](/utility-sewer-credits-and-drought-rules/winter-quarter-averaging-explained-for-pool-owners/) before scheduling off-season liner replacements or plaster refinishing."
+    },
+    {
+      "type": "h2",
+      "text": "How to Document Your Fill and File for a Sewer Credit"
+    },
+    {
+      "type": "p",
+      "text": "Utility billing clerks reject pool-fill credit requests for one primary reason: missing proof of exact non-sewered gallons. Most municipalities enforce a **5,000-gallon minimum fill threshold** and require claim submission within 30 to 60 days (for example, Miami-Dade WASD mandates requests within 60 days, while San Diego grants one Pool Fill Sewer Credit every three years with permit or receipt verification). Follow these steps before turning on the hose:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify pre-notification rules and minimum gallons",
+          "text": "Call or check your water department portal for minimum volume thresholds (typically 5,000+ gallons) and pre-fill notice rules—cities like Tucson Water require notifying customer service before draining and refilling."
+        },
+        {
+          "name": "Flag Smart AMI continuous-flow alerts",
+          "text": "Modern Advanced Metering Infrastructure (AMI) smart curb meters trigger automated high-usage or continuous-flow leak alarms after 24 hours of uninterrupted 8.5 GPM hose flow. Alerting your utility ahead of a 30- to 50-hour fill prevents unnecessary leak shutoffs. See our [Smart AMI water meter alert guide](/utility-sewer-credits-and-drought-rules/smart-ami-water-meter-alerts-preventing-false-leak-shutoffs/)."
+        },
+        {
+          "name": "Photograph the curb meter before and after filling",
+          "text": "Open the street meter box and take timestamped smartphone photos of the dial or digital register immediately before starting and immediately after shutting off the spigot. Learn how to read cubic-foot and gallon dials in our [outdoor water meter reading guide](/utility-sewer-credits-and-drought-rules/how-to-read-your-outdoor-water-meter-before-and-after-fill/)."
+        },
+        {
+          "name": "Log hose volume with an inline 3/4-inch GHT meter",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4-inch GHT brass swivel, +/- 5% across 0.3 to 12 GPM) onto your outdoor spigot and photograph the Total Gallons screen alongside your curb meter—utility adjusters accept inline totalizer proof when household water runs concurrently. See [why timestamped hose meter photos win sewer adjustments](/utility-sewer-credits-and-drought-rules/why-photo-proof-of-hose-flow-meter-wins-sewer-adjustments/)."
+        },
+        {
+          "name": "Split 20,000+ gallon fills across billing cycles if needed",
+          "text": "If your utility enforces aggressive Tier 3 or Tier 4 conservation blocks above 15 CCF or 12,000 gallons, pausing half-full near your meter-read date and finishing on day one of the next billing cycle can keep both halves inside lower residential tiers. Read our guide on [splitting a 20,000-gallon fill across billing cycles](/utility-sewer-credits-and-drought-rules/tiered-water-billing-how-splitting-fills-across-cycles-saves/)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "State Drought Tiers, Excessive-Use Surcharges & When Bulk Water Trucks Win"
+    },
+    {
+      "type": "p",
+      "text": "Even when sewer credits eliminate wastewater charges, Western and Sunbelt drought tiers can push clean water past **$12 to $18 per 1,000 gallons**—or trigger flat excessive-use fines. Under Southern Nevada Water Authority (SNWA) rules in Las Vegas and Henderson, surcharges kick in sharply above a **14,000-gallon** monthly household threshold. In California Stage 2 and Stage 3 drought emergencies, local water agencies often restrict draining and refilling existing pools except for structural repair, while Texas Stage 2 restrictions frequently grant written exemptions for new liner installations or plaster protection. Review regional rules in our guides on [California Stage 2 and 3 drought pool rules](/utility-sewer-credits-and-drought-rules/california-stage-2-and-stage-3-drought-pool-fill-rules/), [Arizona and Nevada excessive-use surcharges](/utility-sewer-credits-and-drought-rules/arizona-and-nevada-drought-excessive-use-surcharges/), and [Texas Stage 2 watering exemptions](/utility-sewer-credits-and-drought-rules/texas-stage-2-watering-restrictions-pool-exemptions/)."
+    },
+    {
+      "type": "p",
+      "text": "When municipal Tier 4 water plus uncredited sewer exceeds $20 per 1,000 gallons, or when drought penalties block high-volume curb meter spikes, bulk potable water delivery becomes competitive—or wins outright on speed. A standard US water truck hauls **6,500 gallons** per load, averaging **$385 per load** (ranging **$295 low-end to $525 high-end** depending on haul distance) and unloading in roughly **45 minutes**. A hybrid approach—one 6,500-gallon tanker load to stabilize a vinyl liner or fresh plaster bowl rapidly, topped off by garden hose—keeps you under monthly drought tier caps."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Volume Conversion Reference: US Gallons to CCF, 1,000-Gal Units & 6,500-Gal Water Trucks",
+      "headers": [
+        "Fill Volume (US Gal)",
+        "CCF / HCF Units (748.052 gal)",
+        "1,000-Gallon Billing Units",
+        "6,500-Gal Tanker Loads Needed",
+        "Avg Tanker Cost ($385/load)"
+      ],
+      "rows": [
+        [
+          "5,000 gal (typical credit min)",
+          "6.68 CCF",
+          "5.0 units",
+          "1 load (partial)",
+          "$385 (or $295–$525 min)"
+        ],
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "10.0 units",
+          "2 loads (13,000 gal cap)",
+          "$770"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "15.0 units",
+          "3 loads (19,500 gal cap)",
+          "$1,155"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "20.0 units",
+          "4 loads (26,000 gal cap)",
+          "$1,540"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "25.0 units",
+          "4 loads (26,000 gal cap)",
+          "$1,540"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Legal Pool Draining & Dechlorination Compliance",
+      "text": "Under federal Clean Water Act NPDES stormwater permits and local municipal codes, discharging chlorinated, algaecide-treated, or saltwater pool water into curb gutters and street storm drains is illegal in most US jurisdictions because storm drains empty directly into local creeks without treatment. For partial CYA dilutions, use a submersible pump such as the Little Giant APCP-1700 (1,745 GPH / ~29 GPM) and a reinforced 1.5-inch lay-flat discharge hose routed into your home's sanitary sewer cleanout—and confirm local saltwater limits first."
+    },
+    {
+      "type": "p",
+      "text": "Before lowering water levels for chemistry resets or winterization, review [whether it is legal to drain chlorinated pool water to the street](/utility-sewer-credits-and-drought-rules/is-it-legal-to-drain-chlorinated-pool-water-to-the-street/) and [sanitary sewer vs. storm drain rules for saltwater pools](/utility-sewer-credits-and-drought-rules/draining-a-saltwater-pool-city-sewer-vs-storm-drain-rules/)."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware for Metering Fills, Timed Shutoffs & Compliant Partial Drains"
+    },
+    {
+      "type": "p",
+      "text": "Pair utility paperwork with reliable metering, automated shutoff protection, and high-GPM drainage gear built for US residential spigots and cleanouts:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter (3/4-inch GHT)**: IPX6 solid brass swivel meter powered by a CR2032 battery with four modes (Flow, Single, Avg, Total Gallons) accurate within +/- 5% from 0.3 to 12 GPM for indisputable sewer-credit documentation.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub**: Brass-swivel smart valve timer supporting 1-minute to 24-hour programmable run cycles over 2x AA batteries and Wi-Fi hub, preventing costly overflows during overnight pool fills.",
+        "**Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump**: 1/3 HP thermoplastic submersible pump with 1-inch NPT discharge, 3/4-inch adapter, integrated float switch, and 1,745 GPH (~29 GPM) output for controlled 30% to 50% CYA dilution drains.",
+        "**Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose**: Reinforced blue PVC discharge hose rated to 90 PSI burst pressure with clamps to route submersible pump or filter backwash water cleanly to a sanitary cleanout."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact pool gallons, municipal CCF or 1,000-gallon water and sewer rates, expected sewer-credit savings, and bulk tanker break-even in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I convert a CCF or HCF water rate into dollars per 1,000 gallons?",
+      "a": "One CCF (or HCF) equals 100 cubic feet, or 748.052 US gallons. Divide your utility's dollar charge per CCF by 0.748052 to find the equivalent rate per 1,000 gallons. For example, a $7.48 per CCF rate equals $10.00 per 1,000 gallons, and a 15,000-gallon pool fill equals 20.05 CCF."
+    },
+    {
+      "q": "What proof do US water utilities require for a pool-fill sewer credit?",
+      "a": "Most municipal water departments require a completed adjustment application submitted within 30 to 60 days of filling, timestamped photos of your curb water meter before and after the fill, and either an inline hose flow meter totalizer reading or a bulk water truck delivery receipt showing at least 5,000 gallons added."
+    },
+    {
+      "q": "Why does filling a pool during winter sewer averaging months cost more all year?",
+      "a": "Many US cities (such as Dallas, Phoenix, Austin, and Denver) set your monthly wastewater rate for the entire upcoming year based on average metered water consumption between December and March. Adding 20+ CCF to refill a pool during that winter baseline window inflates your sewer cap for 12 straight months unless your utility grants a pre-approved variance."
+    },
+    {
+      "q": "Do partial drains for high CYA qualify for sewer credits, and where can I drain pool water?",
+      "a": "Many utilities enforce a 5,000-gallon minimum for sewer adjustments, so draining and refilling 50% of a 15,000-gallon pool (7,500 gallons) often qualifies while small 1,500-gallon top-offs do not. Always drain chlorinated or saltwater pools into a residential sanitary sewer cleanout—never into street storm drains—unless your city permits dechlorinated fresh-water lawn dispersion."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/how-to-apply-for-a-pool-fill-sewer-credit-in-us-cities/",
+    "/utility-sewer-credits-and-drought-rules/what-is-a-ccf-or-hcf-on-a-us-water-bill/",
+    "/utility-sewer-credits-and-drought-rules/ccf-vs-1000-gallons-converting-city-water-rates/",
+    "/utility-sewer-credits-and-drought-rules/winter-quarter-averaging-explained-for-pool-owners/",
+    "/utility-sewer-credits-and-drought-rules/installing-a-second-irrigation-or-pool-deduct-submeter/"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "liquid-chlorine-evaporation-vs-uv-degradation",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "pillarName": "Pool Evaporation & Refill Costs",
+  "path": "/pool-evaporation-and-refill-cost-guides/liquid-chlorine-evaporation-vs-uv-degradation/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "sunlight chlorine burn off vs water evaporation",
+  "title": "UV Chlorine Burn-Off vs. Water Evaporation: Double Cover Benefits",
+  "seoTitle": "UV Chlorine Burn-Off vs. Evaporation: Solar Cover Savings",
+  "metaDescription": "Sunlight destroys 2–3 ppm/day of chlorine ($60+/mo) while heat evaporates 2,100 gal/mo. See how a solar cover cuts both costs and check our calculator.",
+  "excerpt": "Liquid chlorine does not evaporate out of your pool with rising water vapor—ultraviolet sunlight breaks it down at the molecular level. Compare daily UV chlorine burn-off against water evaporation and see how a single 12-mil solar cover slashes both bills simultaneously.",
+  "quickAnswer": "Chlorine does not evaporate with pool water vapor; instead, solar ultraviolet (UV) rays destroy unstabilized free chlorine by 75%–90% in just 2 to 3 hours, and still burn off 1.5 to 3.0 ppm per sunny day even with 40 ppm of cyanuric acid (CYA) stabilizer. In a 15,000-gallon pool, a 2.5 ppm daily UV loss consumes 0.375 gallons of 10% liquid chlorine daily—roughly $62 to $73 per month alongside $21/month in evaporation water refills. A 12-mil solar cover cuts water evaporation by 78% and daytime UV chlorine loss by 50%–70%, saving $45 to $65 every month.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard swimming pool in bright midday summer sun with a translucent blue 12-mil solar bubble cover covering half the pool and a Taylor FAS-DPD chlorine drop test kit vial resting on the stone coping, crisp water reflections, no text or brand logos",
+    "alt": "Translucent blue solar bubble cover on a residential pool with a chlorine test vial on the coping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Chlorine Burn-Off Is Photolysis, Not Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "Pool owners routinely say their chlorine 'evaporated in the heat,' but water evaporation and chlorine loss are two completely separate physical processes. Water leaves your pool as vapor driven by air-to-water temperature difference, low humidity, and wind. Free chlorine (hypochlorous acid and hypochlorite ion) stays dissolved in the water—until solar ultraviolet (UV) photons strike it and break the molecule apart into harmless chloride ions and oxygen gas."
+    },
+    {
+      "type": "p",
+      "text": "Without cyanuric acid (CYA) stabilizer, direct midday summer sunlight destroys 75% to 90% of your free chlorine in 2 to 3 hours (a half-life of roughly 35 minutes). Even with an optimal 30 to 50 ppm of CYA shielding the chlorine molecule, an uncovered pool in Texas, Florida, or California still loses 1.5 to 3.0 ppm of free chlorine every sunny afternoon—before a single swimmer enters the water."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Cost Comparison: Uncovered vs. Solar-Covered 15x30 Pool"
+    },
+    {
+      "type": "p",
+      "text": "In a 15,000-gallon pool (such as a 15x30 pool with a 4.4-foot average depth), raising free chlorine by 1.0 ppm requires approximately 19.2 fluid ounces (0.15 gallons) of 10% liquid chlorine. At $6.00 per gallon for fresh 10% sodium hypochlorite, losing 2.5 ppm daily to UV photolysis burns 11.25 gallons of liquid chlorine per month ($67.50/month), right in line with the $68/month US DIY chemical average."
+    },
+    {
+      "type": "table",
+      "caption": "30-Day Water Evaporation + Liquid Chlorine Cost (15,000-Gal / 15x30 ft Pool)",
+      "headers": [
+        "Pool Cover Status",
+        "Monthly Water Loss (Gal / CCF)",
+        "Water Cost ($10/1,000 Gal)",
+        "Daily UV Chlorine Loss",
+        "10% Liquid Chlorine / Mo ($6/Gal)",
+        "Combined Monthly Cost"
+      ],
+      "rows": [
+        [
+          "Uncovered (40 ppm CYA)",
+          "2,104 gal (2.81 CCF)",
+          "$21.04",
+          "2.5 ppm / day",
+          "11.25 gal ($67.50)",
+          "$88.54 / mo"
+        ],
+        [
+          "Solar Cover 12 Hours/Day",
+          "1,283 gal (1.72 CCF)",
+          "$12.83",
+          "1.6 ppm / day",
+          "7.20 gal ($43.20)",
+          "$56.03 / mo"
+        ],
+        [
+          "Solar Cover 20+ Hours/Day",
+          "463 gal (0.62 CCF)",
+          "$4.63",
+          "0.85 ppm / day",
+          "3.83 gal ($22.98)",
+          "$27.61 / mo"
+        ],
+        [
+          "Net Monthly Savings (Full Cover)",
+          "1,641 gal saved",
+          "$16.41 saved",
+          "-1.65 ppm / day",
+          "7.42 gal ($44.52) saved",
+          "$60.93 / mo saved"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Blue & Opaque Covers Beat Clear Covers for Chlorine"
+    },
+    {
+      "type": "p",
+      "text": "While clear solar covers maximize daytime solar heating by letting infrared and visible light pass straight through to the pool floor, they also allow more UV rays to reach your chlorine. Translucent blue or silver-backed 12-mil bubble covers block a much higher percentage of UV-A and UV-B wavelengths—cutting daytime chlorine burn-off by 50% to 70% while still delivering the full 78% reduction in surface water evaporation."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Test Free Chlorine With Taylor FAS-DPD, Not Test Strips",
+      "text": "To measure exact daily UV chlorine loss to 0.2 ppm or 0.5 ppm precision, use a Taylor FAS-DPD drop test kit (K-2006) rather than color-matching strips. Test at dusk and again at dusk the next day after a sunny afternoon with zero swimmers to see your true UV burn-off rate."
+    },
+    {
+      "type": "h2",
+      "text": "How Evaporation Indirectly Raises Chemical Costs Too"
+    },
+    {
+      "type": "p",
+      "text": "Even though chlorine doesn't evaporate, heavy evaporation still complicates water chemistry. As water evaporates, total alkalinity, calcium hardness, and salt concentrate upward—and when you top off with hard municipal tap water (often 150–300 ppm calcium and pH 7.8–8.2), you introduce fresh alkalinity and calcium that drive pH up and require extra muriatic acid to keep chlorine active."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Sun2Solar Clear/Blue 12-Mil 16x32 ft Solar Pool Cover: Cuts daily evaporation by 75%–90% while shielding water from daytime UV chlorine degradation.",
+        "Pool Sentry M-3000 Automatic Pool Water Leveler: Maintains exact skimmer height via 3/4\" GHT float valve when the pool is uncovered during heat waves.",
+        "RESTMO Brass Water Flow Meter (3/4\" GHT): Tracks exact hose refill gallons so you can correlate water top-offs with pH and calcium drift.",
+        "Flume 2 Smart Home Water Monitor: Detects unexpected overnight water flow on your main meter so you never confuse a leak with hot-weather evaporation."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Best Dosing Timing to Beat UV Degradation"
+    },
+    {
+      "type": "p",
+      "text": "If you dose liquid chlorine at 10:00 AM into an uncovered pool, sunlight immediately attacks the fresh chlorine before it has time to circulate and oxidize overnight organics. Always add liquid chlorine after sunset—when UV index is zero—so it can sanitize all night at 100% strength, and pull your solar cover over the pool before 9:00 AM on non-swim days to lock in both your water and your sanitizer."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to see how a solar cover, hose refill rate, and DIY chemical plan impact your total summer budget? Run your pool specs in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does liquid chlorine evaporate faster when the pool water is hot?",
+      "a": "Chlorine does not evaporate with water vapor, but warmer water (above 85°F) speeds up algae and bacterial growth, which consumes free chlorine faster. Meanwhile, bright UV sunlight is what actually burns off 1.5 to 3.0 ppm per day."
+    },
+    {
+      "q": "How much liquid chlorine does 15,000 gallons need to replace 2 ppm of UV loss?",
+      "a": "In a 15,000-gallon pool, raising free chlorine by 2.0 ppm requires about 38.4 fluid ounces (0.30 gallons) of 10% liquid chlorine, or roughly 31 fluid ounces of 12.5% pool shock."
+    },
+    {
+      "q": "Should I run my pool pump during the day or at night to save chlorine and water?",
+      "a": "Running your variable-speed pump during daytime hours keeps the surface moving (which slightly increases evaporation by ~5%–10% if uncovered) but helps distribute chlorine. The biggest savings come from dosing liquid chlorine after sunset and keeping a solar cover on during peak UV hours when nobody is swimming."
+    },
+    {
+      "q": "Can too much cyanuric acid (CYA) stop chlorine burn-off completely?",
+      "a": "No. Above 50–60 ppm CYA, additional stabilizer provides minimal extra UV protection while sharply reducing chlorine's killing power against algae—requiring much higher free chlorine targets (7.5% of CYA) and eventually forcing a costly partial drain and refill."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "restmo-brass-water-flow-meter",
+    "flume-2-smart-water-monitor"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/windbreak-hedges-and-fences-to-cut-pool-evaporation/",
+    "/pool-evaporation-and-refill-cost-guides/automatic-safety-cover-water-and-heating-savings/",
+    "/pool-evaporation-and-refill-cost-guides/saltwater-pool-evaporation-do-you-lose-salt/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

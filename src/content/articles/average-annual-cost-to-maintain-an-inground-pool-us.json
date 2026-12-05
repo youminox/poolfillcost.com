@@ -1,0 +1,197 @@
+{
+  "slug": "average-annual-cost-to-maintain-an-inground-pool-us",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-an-inground-pool-us/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "average annual cost to maintain inground pool us",
+  "title": "Average Annual Cost to Maintain an Inground Pool in the US (2026)",
+  "seoTitle": "Inground Pool Annual Maintenance Cost US: 2026 Math & Utility Breakdown",
+  "metaDescription": "Inground pool maintenance averages $1,420–$3,850/yr across a 15,000–24,000 gal US pool. See kWh, chemical, and refill math, then run our estimator.",
+  "excerpt": "Owning a US residential inground pool costs $1,420 to $3,850 per year depending on pump speed, climate zone, and whether you handle water chemistry yourself. This breakdown isolates electricity, chemicals, evaporation refill water, and seasonal labor using standard utility benchmarks.",
+  "quickAnswer": "A typical 18,000-gallon US inground pool costs $1,420 to $2,150 per year to maintain DIY with a variable-speed pump, or $2,950 to $3,850+ annually with a single-speed pump and weekly pool service. At $0.17/kWh, pump electricity runs $23/month (135 kWh) for variable-speed vs. $71.40/month (420 kWh) for single-speed, while DIY chemicals average $68/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view of a clean 16x32 rectangular inground swimming pool in a suburban US yard, variable-speed pool pump equipment pad visible near a wooden fence, morning sunlight on clear blue water, wide-angle architectural photo, no text or logos",
+    "alt": "Clean US residential 16x32 inground swimming pool with clear water and equipment pad in morning sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Four Cost Pillars of US Inground Pool Ownership"
+    },
+    {
+      "type": "p",
+      "text": "Most online estimates lump every pool expense into a single vague range, which hides the actual levers you control. When you audit a residential inground pool—typically holding 15,000 to 24,000 US gallons (calculated at 7.48052 gallons per cubic foot for rectangular basins)—annual operating costs break cleanly into four measurable buckets: circulation electricity, sanitizer and balance chemicals, makeup water for evaporation and backwashing, and seasonal labor or service contracts."
+    },
+    {
+      "type": "p",
+      "text": "A 16x32-foot rectangular pool with a 5-foot average depth holds 19,150 gallons (2,560 cubic feet × 7.48052). Over a 6-month active swim season in the Midwest or Mid-Atlantic, that basin requires roughly 24,000 to 30,000 gallons of annual water additions—including spring top-offs and summer evaporation—plus 810 to 2,520 kWh of pump electricity depending on motor efficiency."
+    },
+    {
+      "type": "h2",
+      "text": "Annual Cost Breakdown: DIY vs. Pro Service (6-Month vs. 12-Month)"
+    },
+    {
+      "type": "p",
+      "text": "The table below models an 18,000-gallon inground pool using US national utility benchmarks: $0.17/kWh electricity, $68/month average DIY chemicals, $215/month weekly pool service, and $8.50 per 1,000 gallons combined municipal water and sewer rate ($6.36 per CCF of 748.052 gallons)."
+    },
+    {
+      "type": "table",
+      "caption": "2026 Annual Inground Pool Maintenance Cost (18,000-Gallon Basin)",
+      "headers": [
+        "Expense Category",
+        "DIY + VS Pump (6-Mo Season)",
+        "DIY + Single-Speed (6-Mo Season)",
+        "Pro Weekly + VS Pump (12-Mo Sunbelt)"
+      ],
+      "rows": [
+        [
+          "Pump Electricity ($0.17/kWh)",
+          "$138 (135 kWh/mo × 6)",
+          "$428 (420 kWh/mo × 6)",
+          "$275 (135 kWh/mo × 12)"
+        ],
+        [
+          "Routine Sanitizer & Balance",
+          "$408 ($68/mo × 6)",
+          "$408 ($68/mo × 6)",
+          "Included in service"
+        ],
+        [
+          "Spring Startup / Opening",
+          "$145 (DIY chemicals)",
+          "$145 (DIY chemicals)",
+          "$180 (Spring algae/filter tune)"
+        ],
+        [
+          "Fall Winterization / Closing",
+          "$110 (DIY kit + antifreeze)",
+          "$110 (DIY kit + antifreeze)",
+          "$0 (Year-round open)"
+        ],
+        [
+          "Makeup Water (Evap + Backwash)",
+          "$145 (~17,000 gal)",
+          "$145 (~17,000 gal)",
+          "$290 (~34,000 gal)"
+        ],
+        [
+          "Weekly Pool Service ($215/mo)",
+          "$0 (DIY)",
+          "$0 (DIY)",
+          "$2,580 ($215/mo × 12)"
+        ],
+        [
+          "Annualized Gear & Filter Media",
+          "$175 (Cartridge/DE/test kits)",
+          "$175 (Cartridge/DE/test kits)",
+          "$225 (Media + salt cell wear)"
+        ],
+        [
+          "Total Annual Operating Cost",
+          "$1,121 (Plus ~$300 repairs)",
+          "$1,411 (Plus ~$300 repairs)",
+          "$3,550 (Plus ~$300 repairs)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Pump Speed and Service Contracts Drive 75% of Variance",
+      "text": "Switching from a legacy single-speed pump (420 kWh/month) to a DOE-compliant variable-speed pump (135 kWh/month) cuts electrical draw by 68%, saving $48.45 per month at $0.17/kWh. Meanwhile, handling your own 20-minute weekly brushing and Taylor FAS-DPD testing saves $147/month compared to a $215/month service route."
+    },
+    {
+      "type": "h2",
+      "text": "Evaporation, Water Billing, and Sewer Credit Math"
+    },
+    {
+      "type": "p",
+      "text": "Water is rarely the largest line item on a pool budget, yet municipal billing structures can surprise homeowners in tiered-rate cities. An uncovered 16x32 pool (512 square feet of surface area) loses 1.5 to 2.0 inches of water per week in peak summer heat—roughly 480 to 640 gallons every seven days. Over a 24-week season, evaporation alone consumes 11,500 to 15,300 gallons, before counting sand or DE filter backwashing."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "12-Mil Solar Cover Impact: Covering the pool when idle cuts evaporation by 78% (and up to 90% in windy yards), reducing seasonal makeup water from ~15,000 gallons down to ~3,300 gallons.",
+        "Hose Refill Timing: Topping off 1,000 gallons takes 118 minutes on a standard 5/8-inch garden hose at 8.5 GPM, or just 69 minutes on a high-flow 3/4-inch contractor hose at 14.5 GPM.",
+        "Sewer Credit Proof: Many US utilities charge both water supply ($4.50–$6.50/1,000 gal) and wastewater ($5.00–$9.00/1,000 gal). Logging fill gallons with an inline 3/4-inch GHT brass water flow meter provides documented proof for annual pool-fill sewer exemptions.",
+        "Private Well Economics: On a private well, pumping 1,000 gallons draws 1.45 kWh ($0.25 at $0.17/kWh), provided you respect a 45-minute run / 25-minute recovery rest cycle to protect the submersible motor."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Capital & Repair Reserves You Must Budget"
+    },
+    {
+      "type": "p",
+      "text": "Operating budgets exclude lumpy capital replacements that hit every 5 to 12 years. Financial analysts recommend setting aside $350 to $600 per year in a sinking fund so a single equipment failure does not wreck your household cash flow. Vinyl liners last 8 to 12 years ($4,500–$6,500), fiberglass gelcoat requires minimal upkeep, and plaster/gunite surfaces need acid washing or resurfacing every 10 to 15 years ($8,000–$14,000)."
+    },
+    {
+      "type": "p",
+      "text": "In addition, high cyanuric acid (CYA) buildup from stabilized trichlor pucks forces partial drain-and-refill cycles every 2 to 3 years. Using a 1/3 HP utility pump rated at 1,745 GPH (~29 GPM) drains 50% of an 18,000-gallon pool (9,000 gallons) in roughly 5.2 hours, after which a 6,500-gallon bulk water truck ($385 average, 45-minute unload) or dual garden hoses (20.0 GPM) can restore the basin quickly."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Your Annual Inground Pool Bill by $600+"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Calibrate Pump RPMs",
+          "text": "Run your variable-speed pump at low RPMs (1,200–1,600 RPM) for 8 to 10 hours instead of 3,450 RPM; affinity laws cut wattage by roughly 75% to 85%."
+        },
+        {
+          "name": "Step 2: Switch to FAS-DPD Drop Testing",
+          "text": "Replace imprecise test strips with a Taylor K-2006C FAS-DPD kit (0.2 or 0.5 ppm resolution) so you only dose exact quantities of liquid chlorine, muriatic acid, and baking soda."
+        },
+        {
+          "name": "Step 3: Deploy a 12-Mil Solar Blanket",
+          "text": "Install a trimmable 16x32 ft 12-mil UV-stabilized solar cover to retain overnight heat and block 78% of evaporative water and chemical loss."
+        },
+        {
+          "name": "Step 4: Claim Municipal Sewer Credits",
+          "text": "Attach a 3/4-inch GHT brass flow meter to your fill spigot during spring startup and major top-offs to document non-sewered gallons for your water utility."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to model your exact basin dimensions, local kWh rate, and water utility tier? Run your numbers in our Seasonal Maintenance Estimator and Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons of water does an inground pool lose to evaporation each year?",
+      "a": "An uncovered 16x32-foot inground pool (512 sq ft) in a moderate US climate loses roughly 11,500 to 15,300 gallons over a 24-week season, and up to 30,000+ gallons in dry Sunbelt states like Arizona or Nevada. Using a 12-mil solar cover cuts evaporative loss by about 78%."
+    },
+    {
+      "q": "What is the biggest single expense in maintaining an inground pool?",
+      "a": "Hiring a weekly pool service ($180–$260/month, averaging $215/month) is the largest optional expense, totaling $1,290 for a 6-month season or $2,580 year-round. For DIY owners, routine chemicals ($68/month) and single-speed pump electricity ($71.40/month at $0.17/kWh) tie as the top costs."
+    },
+    {
+      "q": "How much does it cost to refill an inground pool after a partial drain?",
+      "a": "At $8.50 per 1,000 gallons ($6.36 per CCF of 748 gallons), refilling 9,000 gallons costs $76.50 on municipal water and takes 10.6 hours with one 5/8-inch hose (8.5 GPM). A 6,500-gallon bulk water truck averages $385 and unloads in 45 minutes."
+    },
+    {
+      "q": "Does a Taylor FAS-DPD test kit really save money over pool store testing?",
+      "a": "Yes. Pool stores often sell high-margin algaecides, phosphate removers, and flocculants based on strip or spin-disc readings. A FAS-DPD drop-titration kit measures Free Chlorine to 0.2 or 0.5 ppm and exact CYA levels, letting you buy generic liquid chlorine and baking soda for ~$68/month."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-above-ground-pool/",
+    "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+    "/seasonal-pool-maintenance-costs/selling-a-home-with-a-pool-pre-listing-water-prep-cost/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

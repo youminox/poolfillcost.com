@@ -1,0 +1,178 @@
+{
+  "slug": "testing-salt-ppm-with-drop-kit-vs-salt-cell-display",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/testing-salt-ppm-with-drop-kit-vs-salt-cell-display/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "taylor k1766 vs salt cell ppm reading difference",
+  "title": "Why Your Salt Cell Display Disagrees With Your K-1766 Drop Test",
+  "seoTitle": "Taylor K-1766 vs Salt Cell Display: Why ppm Readings Disagree",
+  "metaDescription": "Taylor K-1766 vs salt cell ppm reading difference explained: conductivity drift, 60°F temp bias & true salt dosing for 15,000-gal pools. Try our calculator.",
+  "excerpt": "Saltwater pool owners frequently see a 400 to 900 ppm gap between a Taylor K-1766 silver nitrate drop test and their salt chlorine generator display. Understanding why conductivity sensors drift prevents dangerous salt over-dosing and protects your cell.",
+  "quickAnswer": "A Taylor K-1766 drop test measures actual chloride ions (+/- 200 ppm accuracy), whereas your salt cell display estimates salinity indirectly by measuring electrical conductivity across titanium plates. Cold water below 65°F, calcium scale on the cell blades, or a wearing cell coating commonly make the control board read 400 to 900 ppm lower than reality—so always trust the K-1766 drop kit before dumping another 40-pound bag of salt.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential pool equipment pad showing a saltwater chlorine generator cell and digital control box beside a drop-count salt test vial and swirling sample on a concrete pad, natural outdoor daylight, crisp detail, zero text or logos",
+    "alt": "Saltwater chlorine generator cell and drop-titration sample vial on pool equipment pad"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Direct Chloride Titration vs. Electrical Conductivity Estimation"
+    },
+    {
+      "type": "p",
+      "text": "The biggest misconception in saltwater pool care is assuming the digital readout on a Hayward AquaRite, Pentair IntelliChlor, or Jandy AquaPure panel is a direct salt meter. In reality, salt cells do not measure sodium chloride directly. They measure electrical current (amps) flowing between energized titanium plates at a known voltage and water temperature, then apply an internal lookup table to guess the salt ppm."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, the Taylor K-1766 drop test uses Mohr titration: potassium chromate indicator reacts with silver nitrate drops to precipitate white silver chloride until every chloride ion is bound, turning the sample brick-red. Each drop equals exactly 200 ppm of actual NaCl salinity—immune to dirty cell blades, cold-water conductivity drops, or aging ruthenium-oxide plate coatings."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Add Salt Based Solely on a 'Low Salt' Cell Warning",
+      "text": "If your K-1766 drop test reads 3,400 ppm while your cell display says 2,500 ppm 'Low Salt', adding four more 40-lb bags of salt will push true salinity past 4,600 ppm—tripping 'High Salt' shutdowns and forcing a partial drain-and-refill."
+    },
+    {
+      "type": "h2",
+      "text": "Five Reasons Your Salt Cell Display Drifts From Your Drop Kit"
+    },
+    {
+      "type": "p",
+      "text": "Even a brand-new salt cell calibrated at the factory can diverge from a K-1766 titration by 300 to 900 ppm under normal residential conditions. Knowing which factor is causing the gap tells you whether to clean the cell, wait for warmer water, or budget for a cell replacement."
+    },
+    {
+      "type": "table",
+      "caption": "Why Salt Cell Displays Disagree With Taylor K-1766 Drop Tests",
+      "headers": [
+        "Cause of Discrepancy",
+        "Typical Display Error",
+        "Why It Happens",
+        "Corrective Action"
+      ],
+      "rows": [
+        [
+          "Cold Water (<65°F)",
+          "-400 to -800 ppm",
+          "Ion mobility drops in cold water; board under-compensates",
+          "Wait until water warms >70°F; do not add salt"
+        ],
+        [
+          "Calcium Scale on Plates",
+          "-500 to -1,000 ppm",
+          "Insulating scale blocks electrical current",
+          "Inspect cell; clean with 4:1 water-to-muriatic acid"
+        ],
+        [
+          "Failing / Aged Salt Cell",
+          "-600 to -1,200 ppm",
+          "Depleted titanium coating reduces amperage",
+          "Verify cell hours; budget for replacement cell"
+        ],
+        [
+          "High Non-Salt TDS / Borates",
+          "+200 to +500 ppm",
+          "Extra dissolved ions boost conductivity",
+          "Trust K-1766 true chloride reading"
+        ],
+        [
+          "Stratified Unmixed Salt",
+          "+/- 1,000+ ppm",
+          "Heavy salt brine sits in deep end after dosing",
+          "Brush floor & run pump 24 hrs before testing"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fresh-Fill Salt Dosing Math: Avoiding the Startup Overshoot"
+    },
+    {
+      "type": "p",
+      "text": "When starting up a fresh fill, tap water already contains 30 to 150 ppm of background chloride—and calcium chloride added for hardness contributes additional chloride ions. If you guess your pool holds 18,000 gallons when it actually holds 14,500 gallons, dumping nine 40-pound bags (360 lb) overshoots 3,200 ppm by nearly 700 ppm."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Meter Exact Fill Gallons With a Flow Meter",
+          "text": "Use a 3/4-inch GHT brass flow meter during your fill (or calculate exact volume using 7.48052 gal/ft³ for rectangular pools) so your poundage math is exact."
+        },
+        {
+          "name": "2. Test Tap Water Background Salt First",
+          "text": "Run a K-1766 drop test on the balanced fresh fill before opening a single bag of salt. Many municipal supplies in Texas, Florida, and California start at 150–300 ppm NaCl."
+        },
+        {
+          "name": "3. Dose to 80% of Target First",
+          "text": "For a 15,000-gallon pool targeting 3,200 ppm from 200 ppm baseline (375 lb total), add 300 lb (7.5 bags) first, brush thoroughly, and run the pump 24 hours with the salt cell OFF."
+        },
+        {
+          "name": "4. Re-Test With K-1766 and Top Up",
+          "text": "After 24 hours of circulation, test again with the K-1766 kit and add the final 1 to 2 bags needed to land cleanly at 3,000–3,200 ppm before energizing the salt cell."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Saltwater Dilution and Replacement Actually Cost"
+    },
+    {
+      "type": "p",
+      "text": "Over-salting a pool is an expensive mistake because salt never evaporates—only splash-out, backwashing, and intentional draining remove it. Lowering a 15,000-gallon pool from 4,500 ppm down to 3,200 ppm requires draining and refilling roughly 29% of the pool (4,350 gallons, or 5.8 CCF). At $6.50 per 1,000 gallons plus sewer fees, that refill costs $28 to $55 in water and takes 8.5 hours on a 5/8-inch garden hose (8.5 GPM) or 5 hours on a 3/4-inch contractor hose (14.5 GPM)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Amortized salt cell replacement averages $48 per month across a cell's 3-to-5-year lifespan; keeping LSI balanced prevents unnecessary acid washings that strip precious metal coatings.",
+        "Always check your salt cell's instant-salinity diagnostic menu (if supported) rather than the 24-hour rolling average when troubleshooting after a rainstorm or partial refill.",
+        "Using a solar cover reduces summer evaporation by 78%, keeping both your salt concentration and fill water costs steady."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to Trust the Cell vs. the Drop Kit"
+    },
+    {
+      "type": "p",
+      "text": "Use the Taylor K-1766 drop test as your absolute source of truth for adding salt, and use the salt cell display strictly as a diagnostic indicator of cell health and plate cleanliness. If the cell stays satisfied and generates chlorine normally at a true 3,000–3,200 ppm K-1766 reading, ignore a minor 300 ppm display offset. Only when a clean cell in 75°F+ water reads more than 800 ppm below your K-1766 test is it time to bench-test the cell for end-of-life replacement."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your pool's exact gallon volume, partial drain-and-refill cost, and salt cell operating budget in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Taylor K-1766 salt test kit go bad or give false highs?",
+      "a": "Reagents stored in cool, dark indoor cabinets last 1 to 2 years, though silver nitrate (R-0718) degrades if exposed to intense sunlight or heat above 90°F. Also, ensure your sample cylinder is rinsed with pool water and wiped dry—any residual tap water or bleach drops can skew the count by 200 ppm."
+    },
+    {
+      "q": "Why does my salt cell say 'Check Salt' only in March and April?",
+      "a": "Electrical conductivity drops roughly 1% to 1.5% per degree Fahrenheit as water cools. Below 60°F–65°F, most salt cells automatically shut down or display artificially low salinity readings. Do not add salt until water reaches at least 70°F and you confirm with a K-1766 test."
+    },
+    {
+      "q": "Does adding cyanuric acid (CYA) or calcium chloride affect the K-1766 test?",
+      "a": "CYA does not affect the K-1766 test at all. Calcium chloride does contribute chloride ions, which the K-1766 accurately measures as part of total salinity (roughly 64% of calcium chloride's weight is chloride)—one more reason to add calcium before finalizing your salt dose."
+    },
+    {
+      "q": "How many 40-lb bags of salt raise 15,000 gallons by 1,000 ppm?",
+      "a": "Raising 15,000 US gallons by 1,000 ppm requires approximately 125 pounds of 99%+ pure pool salt—just over three 40-pound bags."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/how-long-to-run-pump-after-adding-fresh-fill-chemicals/",
+    "/fresh-fill-water-chemistry-and-startup/can-you-add-salt-and-stabilizer-at-the-same-time/",
+    "/fresh-fill-water-chemistry-and-startup/how-to-neutralize-excess-chlorine-before-draining-pool/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

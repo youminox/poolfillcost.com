@@ -1,0 +1,172 @@
+{
+  "slug": "tiered-water-billing-how-splitting-fills-across-cycles-saves",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/tiered-water-billing-how-splitting-fills-across-cycles-saves/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "split pool fill across two water billing cycles",
+  "title": "Splitting a 20,000-Gal Fill Across Two Billing Cycles to Dodge Tier 4",
+  "seoTitle": "Split a 20,000-Gal Pool Fill Across 2 Billing Cycles to Save",
+  "metaDescription": "Dodge punitive Tier 3 & Tier 4 water rates by splitting a 20,000-gal fill across two billing cycles. Save $75–$180+ and model your tiers in our calculator.",
+  "excerpt": "Inclining-block water rates punish single-month usage spikes, often doubling or tripling the price per 1,000 gallons once you cross 15,000 gallons in one billing period. By starting a 20,000-gallon fill three days before your meter-read date and finishing after the cycle resets, you keep thousands of gallons in lower Tiers 2 and 3.",
+  "quickAnswer": "Splitting a 20,000-gallon (26.74 CCF) pool fill across two consecutive meter-read cycles keeps roughly half the volume out of punitive Tier 3 and Tier 4 water blocks. On a typical 4-tier municipal schedule ($4 / $6 / $10 / $16 per 1,000 gal), splitting 10,000 gallons into Cycle A and 10,000 gallons into Cycle B saves $70 to $140+ in water supply charges alone.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic American backyard swimming pool partially filled to half depth with clear blue water, a black 3/4-inch garden hose draped over concrete coping with a Wi-Fi smart hose timer and brass flow meter attached to an exterior wall spigot, late afternoon golden hour sunlight, 35mm photography, zero text or watermarks.",
+    "alt": "Partially filled backyard swimming pool using a smart hose timer to split water across billing cycles"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Inclining-Block Tiered Water Billing Punishes Single-Month Fills"
+    },
+    {
+      "type": "p",
+      "text": "Most US municipal water utilities use inclining-block (tiered) rate structures designed to penalize high monthly consumption. Under this model, the first 4,000 to 6,000 gallons (5 to 8 CCF) cover indoor essentials at a subsidized Tier 1 rate, while usage above 15,000 to 20,000 gallons triggers steep conservation Tiers 3 and 4."
+    },
+    {
+      "type": "p",
+      "text": "When you fill a 20,000-gallon (26.74 CCF) pool inside a single 30-day billing cycle—on top of 6,000 gallons of normal household showers, laundry, and cooking—your meter hits 26,000 gallons. That pushes the final 10,000+ gallons straight into Tier 3 and Tier 4, where water supply alone can jump from $4.50 to $16.00 per 1,000 gallons."
+    },
+    {
+      "type": "table",
+      "caption": "20,000-Gallon Fill Cost: Single Billing Cycle vs. Split Across Two Cycles (6,000-Gal Household Baseline)",
+      "headers": [
+        "Billing Tier Bracket (Monthly)",
+        "Tier Rate ($/1,000 gal)",
+        "Single-Cycle Fill (26,000 gal total)",
+        "Split Cycle A (16,000 gal total)",
+        "Split Cycle B (16,000 gal total)"
+      ],
+      "rows": [
+        [
+          "Tier 1: 0 – 5,000 gal",
+          "$4.00 / 1,000 gal",
+          "5,000 gal ($20.00)",
+          "5,000 gal ($20.00)",
+          "5,000 gal ($20.00)"
+        ],
+        [
+          "Tier 2: 5,001 – 12,000 gal",
+          "$6.50 / 1,000 gal",
+          "7,000 gal ($45.50)",
+          "7,000 gal ($45.50)",
+          "7,000 gal ($45.50)"
+        ],
+        [
+          "Tier 3: 12,001 – 18,000 gal",
+          "$10.50 / 1,000 gal",
+          "6,000 gal ($63.00)",
+          "4,000 gal ($42.00)",
+          "4,000 gal ($42.00)"
+        ],
+        [
+          "Tier 4: 18,001+ gal",
+          "$16.50 / 1,000 gal",
+          "8,000 gal ($132.00)",
+          "0 gal ($0.00)",
+          "0 gal ($0.00)"
+        ],
+        [
+          "Total Water Supply Bill (2 Cycles Combined)",
+          "—",
+          "$260.50 + $65.50 (normal Mo 2) = $326.00",
+          "$107.50",
+          "$107.50 ($215.00 total; $111.00 saved)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Splitting a Fill Works—and When It Backfires"
+    },
+    {
+      "type": "p",
+      "text": "Timing a split fill requires knowing two critical rules about your pool surface and your utility's sewer credit policy. While vinyl-liner and fiberglass pools handle a two-part fill effortlessly, newly plastered concrete/gunite pools cannot be paused mid-fill."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Never Pause on Fresh Plaster or Pebble Finish: Stopping water halfway up a newly plastered wall leaves a permanent horizontal 'bathtub ring' hydration line. Always fill new plaster continuously.",
+        "Ideal for Vinyl, Fiberglass, and Partial CYA Dilutions: Existing vinyl-liner and fiberglass pools—or partial drain-and-refill dilutions where you only drain 50% (10,000 gallons) in late April and 50% in early May—are perfect candidates for cycle splitting.",
+        "Check Sewer Credit Minimums: If your city requires a single 5,000-to-10,000-gallon spike in one billing cycle to qualify for a sewer adjustment, make sure each half of your split fill still clears the minimum threshold—or verify that your city uses Winter Quarter Averaging."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Verify Your Exact Meter-Read Date First",
+      "text": "Your utility's billing cycle rarely aligns with the 1st and 30th of the month. Check the 'Service Period' dates on your last three bills (for example, April 14 to May 13) or call customer service to confirm the exact day the meter reader or AMI radio logs the monthly close."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Executing a Split-Cycle Pool Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Map Your Tier Breakpoints in Gallons and CCF",
+          "text": "If your utility bills in CCF (748.052 gallons per CCF), multiply each tier's CCF ceiling by 748.052 to find the exact gallon limit before Tier 3 or Tier 4 kicks in."
+        },
+        {
+          "name": "Meter Part 1 Just Before Cycle Close",
+          "text": "Two days before your meter-read date, attach a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% across 0.3 to 12 GPM) and an Orbit B-hyve XD Smart Hose Watering Timer (3/4\" GHT with Wi-Fi hub). Run 10,000 gallons (about 19.6 hours at 8.5 GPM or 11.5 hours at 14.5 GPM) and shut off."
+        },
+        {
+          "name": "Confirm the Meter-Read Reset",
+          "text": "Verify in your utility's online portal or by checking your street meter dial that the monthly billing read has posted before opening the spigot for Part 2."
+        },
+        {
+          "name": "Complete Part 2 in the New Cycle",
+          "text": "Run the remaining 10,000 gallons to bring water to mid-skimmer height, then immediately balance chlorine, pH, alkalinity, and CYA using a Taylor FAS-DPD test kit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two-Stage CYA Dilution: The Smartest Way to Split"
+    },
+    {
+      "type": "p",
+      "text": "If you are draining and refilling to lower high cyanuric acid (CYA) or calcium hardness, you don't even have to leave your pool half-empty between billing cycles. Drain 40% (8,000 gallons) on the 12th of the month using a 1/3 HP Little Giant APCP-1700 pump (~29 GPM) and 1.5-inch lay-flat hose (4.6 hours) and refill 8,000 gallons before the 14th. Then drain and refill another 40% after the cycle resets. You keep full circulation running in between and dodge Tier 4 rates in both months."
+    },
+    {
+      "type": "cta",
+      "text": "Want to model your utility's tiered water rates and see how much splitting a fill across two cycles saves? Enter your pool dimensions and tier prices in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I split a pool fill across billing cycles if I am on a private well?",
+      "a": "Private wells do not have tiered municipal water rates—your only cost is electricity at roughly $0.25 per 1,000 gallons (1.45 kWh at $0.17/kWh). Instead of splitting across months, pace your well pump using a 45-minute run / 25-minute recovery rest cycle."
+    },
+    {
+      "q": "Does splitting a fill hurt my chances of getting a city sewer credit?",
+      "a": "It can if your city has a high minimum threshold (such as 10,000 gallons in one bill) or limits accounts to one sewer adjustment per year. If each split half is at least 8,000 to 10,000 gallons and your city only grants one credit annually, check whether Tier 4 savings outweigh the second half's sewer fee."
+    },
+    {
+      "q": "How does a 6,500-gallon water truck compare to dodging Tier 4?",
+      "a": "A 6,500-gallon water truck averages $385 ($59.23 per 1,000 gallons). Even Tier 4 municipal water ($12 to $18 per 1,000 gallons) is usually much cheaper than a truck unless Stage 3 drought surcharges push city rates past $45 per 1,000 gallons."
+    },
+    {
+      "q": "How do I prevent evaporation from pushing me back into Tier 3 all summer?",
+      "a": "Cover your pool with a solar blanket whenever it is not in use. A solar cover cuts evaporation by 78%, saving thousands of top-off gallons every month."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/minimum-gallon-threshold-for-city-pool-sewer-credits/",
+    "/utility-sewer-credits-and-drought-rules/california-stage-2-and-stage-3-drought-pool-fill-rules/",
+    "/utility-sewer-credits-and-drought-rules/why-photo-proof-of-hose-flow-meter-wins-sewer-adjustments/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

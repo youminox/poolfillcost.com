@@ -1,0 +1,75 @@
+{
+  "slug": "best-calcium-hardness-test-kits-for-gunite-and-vinyl",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-calcium-hardness-test-kits-for-gunite-and-vinyl/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best calcium hardness pool test kit",
+  "title": "Best Calcium Hardness Drop Kits for Plaster & Fiberglass Pools",
+  "seoTitle": "Calcium Hardness Test Kit for Gunite, Vinyl & Fiberglass Pools",
+  "metaDescription": "Calcium hardness test kit guide for gunite, vinyl, and fiberglass pools, with dilution math for a 18,000-gal refill near $99. Open the fill calculator.",
+  "excerpt": "Calcium hardness protects plaster from etching and keeps vinyl and fiberglass from staining, but the right target differs by surface. This guide explains how drop titration works and how to use readings to decide between calcium chloride and a partial refill.",
+  "quickAnswer": "Use a EDTA drop-titration calcium test such as the one in the Taylor K-2006C, aiming for 200 to 275 ppm on plaster and gunite and 175 to 225 ppm on vinyl and fiberglass. If a fill-water or evaporation buildup puts an 18,000-gallon pool at 600 ppm, diluting to 300 ppm takes a 50 percent swap of 9,000 gallons, about $49.50 of water at $5.50 per 1,000 gallons and 17.6 hours through a 5/8-inch hose.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a gunite pool edge with a vinyl-lined pool visible beyond a fence, a drop test case open on a patio table with a clear titration vial showing a color change from red to blue, bright late-morning sun, shot at table height, no text, no logos, no watermarks",
+    "alt": "Titration vial turning from red to blue on a patio table beside a backyard swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why calcium hardness targets depend on your surface" },
+    { "type": "p", "text": "Calcium hardness measures dissolved calcium in parts per million. Plaster and gunite are calcium-based, so soft water pulls calcium from the surface, leaving rough spots and etching. Vinyl and fiberglass do not dissolve, but hard water leaves scale on waterline tile, heaters, and salt cells. The industry targets are roughly 200 to 275 ppm for plaster and gunite, and 175 to 225 ppm for vinyl and fiberglass. Many US municipal supplies already deliver 150 to 400 ppm, and western utilities with Colorado River water can exceed 300 ppm before you add a gram of chemical." },
+    { "type": "p", "text": "That matters for fill cost because evaporation removes pure water and leaves calcium behind. A pool that loses 3 inches of water to evaporation and is topped off with 300 ppm tap water slowly climbs. In a 20 by 40 foot pool, 3 inches is about 1,497 gallons, and the calcium concentration rises with every top-off cycle." },
+    { "type": "h2", "text": "How an EDTA drop test reads calcium" },
+    { "type": "p", "text": "The calcium test in a Taylor kit uses a sample of pool water, a hardness buffer, an indicator that turns red in the presence of calcium, and a titrant, usually EDTA, added drop by drop until the sample turns blue. Each drop counts for a fixed number of ppm, often 10 ppm per drop with a 25 mL sample. Accuracy depends on counting every drop, holding the dropper vertical, and swirling the vial. The test is less sensitive to lighting than a color comparator, but the endpoint color change can be subtle in cloudy water." },
+    { "type": "table", "caption": "Listed Taylor kits and their calcium capabilities", "headers": ["Kit", "Method", "Reagents", "Calcium relevance"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD and drop titration, 2 oz bottles", "Large size", "Best for pools that need many hardness tests per season"],
+      ["Taylor K-2006", "FAS-DPD and drop titration, 0.75 oz", "Standard size", "Enough for monthly hardness checks on one pool"],
+      ["Taylor K-2005", "DPD color comparator, nine parameters", "0.75 oz", "Covers calcium hardness on pools and spas"],
+      ["Taylor K-1766", "Silver nitrate titration", "30+ tests", "Salt only, does not measure calcium"]
+    ] },
+    { "type": "h2", "text": "Dilution math when hardness runs too high" },
+    { "type": "p", "text": "If calcium is too high, replacement water is the only fix. Drain fraction equals 1 minus target divided by current, assuming your fill water is at or near zero. When tap water carries 150 ppm, use the more general formula: fraction equals (current minus target) divided by (current minus fill water ppm). For an 18,000-gallon pool at 600 ppm with a 300 ppm target and 150 ppm tap, the fraction is 300 divided by 450, or 67 percent, which is 12,000 gallons." },
+    { "type": "table", "caption": "Dilution of an 18,000-gallon pool from 600 ppm to 300 ppm", "headers": ["Fill water calcium", "Drain fraction", "Gallons replaced", "Water at $5.50 per 1,000 gal", "Hours at 8.5 GPM"], "rows": [
+      ["0 ppm (soft or RO water)", "50%", "9,000", "$49.50", "17.6"],
+      ["100 ppm", "60%", "10,800", "$59.40", "21.2"],
+      ["150 ppm", "67%", "12,000", "$66.00", "23.5"],
+      ["250 ppm", "86%", "15,429", "$84.86", "30.2"]
+    ] },
+    { "type": "p", "text": "At 250 ppm tap water the dilution becomes almost a full change, and even then you only reach 300 ppm. That is the signal to use a scale inhibitor or soften the fill rather than keep refilling. Delivered water by truck is no help here: a 6,500-gallon load at an average of $385 usually contains the same municipal supply." },
+    { "type": "callout", "variant": "benchmark", "title": "Do the cost check first", "text": "A 12,000-gallon refill costs about $66 in water at $5.50 per 1,000 gallons, which is about 16 CCF. A bag-based calcium increaser for a low reading costs more per 10 ppm than the water. Raising an 18,000-gallon pool by 10 ppm takes roughly 1.5 pounds of calcium chloride flake, so know your direction before buying anything." },
+    { "type": "h2", "text": "Surface-by-surface testing guidance" },
+    { "type": "ul", "items": [
+      "Gunite and plaster: test calcium monthly and after every refill. Keep it at 200 to 275 ppm, and never let it drop below 150 ppm for long.",
+      "Vinyl liner: calcium is mostly a scale issue. Test quarterly, and use a stain and scale inhibitor if it exceeds 400 ppm.",
+      "Fiberglass: gelcoat resists etching, but calcium above 300 ppm can leave white scale at the waterline.",
+      "Salt pools: calcium scale forms on the salt cell plates, so test before every cell cleaning."
+    ] },
+    { "type": "h2", "text": "How to run a clean calcium test" },
+    { "type": "steps", "items": [
+      { "name": "Collect the sample", "text": "Rinse the vial with pool water, then collect from elbow depth, away from returns and skimmers." },
+      { "name": "Add buffer and indicator", "text": "Add the hardness buffer and indicator in the order shown in the kit instructions. The sample should turn red." },
+      { "name": "Add titrant drop by drop", "text": "Count each drop while swirling. Hold the dropper vertical so the drop size stays constant." },
+      { "name": "Stop at blue", "text": "The endpoint is a true blue with no purple tint. Multiply drops by the ppm per drop in the kit." },
+      { "name": "Repeat once", "text": "Run a second test and average. Replace reagents that are discolored or older than the date on the label." }
+    ] },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to enter your pool size and water rate, then price a partial refill before you decide between draining and dosing." },
+    { "type": "h2", "text": "Common calcium testing errors" },
+    { "type": "p", "text": "The most common mistake is not rinsing the vial, which carries over acid or chlorine from another test and shifts the endpoint. The second is using expired titrant, which gives an artificially high reading and prompts needless dilution. A third is testing immediately after adding calcium chloride before the pump has circulated for at least 8 hours, which produces a localized high reading. Cloudy water, common in newly plastered pools, makes the color change hard to see, so test against a white card." }
+  ],
+  "faqs": [
+    { "q": "What calcium hardness should a vinyl pool have?", "a": "Vinyl pools do well at 175 to 225 ppm. Anything above 400 ppm starts to scale on tile and equipment, but the liner itself is not harmed by low calcium." },
+    { "q": "How much does it cost to dilute high calcium?", "a": "For an 18,000-gallon pool at 600 ppm with soft fill water, a 50 percent swap of 9,000 gallons costs about $49.50 at $5.50 per 1,000 gallons, roughly 12 CCF. If your tap water is already 250 ppm, you need 86 percent of the pool replaced, which is about $85." },
+    { "q": "Can I test calcium with a DPD kit?", "a": "The Taylor K-2005 provides a color comparator for calcium hardness and the K-2006 and K-2006C include drop titration. Drop titration reports in finer steps, so it is better for plaster pools with a narrow target range." },
+    { "q": "Should I use a water truck to dilute calcium?", "a": "Only if your fill flow is too slow. A 6,500-gallon truck costs about $295 to $525 per load, while the same water from a hose costs about $36. Trucks also deliver the same municipal water in many cities, so check the hardness of the truck supply first." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-taylor-reagent-refill-packs-for-spring-opening/",
+    "/pool-water-test-kits-and-digital-testers/best-magnetic-stirrers-and-accessories-for-drop-kits/",
+    "/pool-water-test-kits-and-digital-testers/best-pool-test-strips-for-quick-mid-week-checks/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

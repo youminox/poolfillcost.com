@@ -1,0 +1,176 @@
+{
+  "slug": "smart-ami-water-meter-alerts-preventing-false-leak-shutoffs",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/smart-ami-water-meter-alerts-preventing-false-leak-shutoffs/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ami smart water meter leak alert during pool fill",
+  "title": "Smart AMI Water Meters: Notifying Your Utility Before 24h Pool Fills",
+  "seoTitle": "Smart AMI Water Meter Leak Alerts: Avoiding Pool Fill Shutoffs",
+  "metaDescription": "Avoid AMI smart meter leak alerts and shutoffs during a 29-hour 15,000-gallon pool fill at 8.5 GPM. Check fill hours in our Pool Volume & Fill Cost Calculator.",
+  "excerpt": "Understand how municipal Advanced Metering Infrastructure (AMI) flags continuous 24-hour pool fills as burst-pipe leaks. Learn how to whitelist your fill window, split high-flow runs, and prevent automated shutoffs or high-bill disputes.",
+  "quickAnswer": "Municipal AMI smart meters sample flow every 15 to 60 minutes and trigger automated leak alerts—or remote valve shutoffs on newer ultrasonic meters—after 24 consecutive hours of non-zero flow. Because a 15,000-gallon pool fill on an 8.5 GPM hose runs 29.4 continuous hours, notify your utility portal beforehand or split the fill using a 3/4-inch 14.5 GPM hose or a smart timer pause.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US suburban backyard at dusk with a blue garden hose filling an inground concrete swimming pool, homeowner checking a smartphone water usage alert on a patio table beside a brass inline hose timer, soft warm porch light and clear pool water, zero text or logos",
+    "alt": "Backyard pool filling at dusk while homeowner monitors smart water meter usage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How AMI Smart Water Meters Detect Continuous Flow Leaks"
+    },
+    {
+      "type": "p",
+      "text": "Across major US water districts, older drive-by AMR (Automated Meter Reading) registers have been replaced by fixed-network AMI (Advanced Metering Infrastructure) endpoints. Unlike legacy meters read once a month, AMI endpoints transmit hourly—and sometimes 15-minute—interval consumption data over cellular or RF mesh networks to your utility's customer portal."
+    },
+    {
+      "type": "p",
+      "text": "Utility leak-detection algorithms look for one specific pattern: zero-hour absence. Under normal residential use, even a busy household has at least one or two hours overnight with zero gallons recorded. When an AMI meter logs continuous positive flow for 24 straight intervals, the software flags a suspected slab leak, ruptured irrigation main, or stuck toilet flapper—and sends automated emails, SMS warnings, or, in districts with remote-disconnect ultrasonic meters, dispatches a field tech to shut off the curb stop."
+    },
+    {
+      "type": "h2",
+      "text": "Why Pool Fills Trigger False Leak Alarms at 24+ Hours"
+    },
+    {
+      "type": "p",
+      "text": "Hydraulic math explains why pool owners constantly trip AMI alarms. A standard 5/8-inch garden hose at 45 PSI delivers about 8.5 GPM (510 gallons per hour). Even a modest 12,500-gallon pool requires 24.5 hours of continuous flow, pushing straight past the 24-hour continuous-flow threshold. Larger 20,000-gallon pools stay on the hose for 39.2 hours."
+    },
+    {
+      "type": "table",
+      "caption": "AMI Continuous-Flow Alert Risk by Pool Size & Hose Flow Rate",
+      "headers": [
+        "Hose Setup",
+        "Flow Rate (GPM)",
+        "12,000-Gal Fill Hours",
+        "15,000-Gal Fill Hours",
+        "20,000-Gal Fill Hours",
+        "24-Hr AMI Alert Risk"
+      ],
+      "rows": [
+        [
+          "Compact 1/2\" or 100-ft Hose",
+          "5.5 GPM",
+          "36.4 hrs",
+          "45.5 hrs",
+          "60.6 hrs",
+          "Very High (2+ days continuous)"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "23.5 hrs",
+          "29.4 hrs",
+          "39.2 hrs",
+          "High (crosses 24-hr threshold)"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "13.8 hrs",
+          "17.2 hrs",
+          "23.0 hrs",
+          "Low (finishes under 24 hrs)"
+        ],
+        [
+          "Dual Spigots (Two Hoses)",
+          "20.0 GPM",
+          "10.0 hrs",
+          "12.5 hrs",
+          "16.7 hrs",
+          "Very Low (single-day fill)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pre-Fill Steps to Whitelist Your Account and Avoid Shutoffs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log into your utility's AMI portal (WaterSmart, EyeOnWater, or Dropcountr)",
+          "text": "Verify your contact phone number and email, and check your current alert thresholds—some portals let you temporarily snooze continuous-flow notifications for 48 to 72 hours."
+        },
+        {
+          "name": "Submit a Pool Fill Notice 48 hours ahead",
+          "text": "Call customer service or file an online ticket noting your exact fill window, estimated gallonage (using 7.48052 gal/ft³), and whether you are also applying for a sewer credit."
+        },
+        {
+          "name": "Insert a 65-minute zero-flow break every 18 hours",
+          "text": "If you must use a single 8.5 GPM hose for a 15,000- to 24,000-gallon fill, program an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub to shut off for at least one full clock hour (e.g., 2:00 AM to 3:05 AM) while indoor water is off so the AMI meter logs a clean zero-gallon interval."
+        },
+        {
+          "name": "Log exact gallons with a brass inline flow meter",
+          "text": "Mount a RESTMO Brass Water Flow Meter (3/4\" GHT) at the spigot so you have an independent gallon totalizer in case the AMI interval graph spikes due to indoor household usage."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for Whole-Home Smart Shutoff Valves Too",
+      "text": "If you installed a private ultrasonic shutoff valve on your main line (such as Flo by Moen or Phyn Plus), its default plumbing-protection profile will automatically close your main house valve after 30 to 90 minutes of continuous 8+ GPM flow. Always enable 'Pool Fill' or 'Irrigation Override' mode in the device app before starting the hose."
+    },
+    {
+      "type": "h2",
+      "text": "Using Dual Spigots or a Water Truck to Beat AMI & Tiered Spikes"
+    },
+    {
+      "type": "p",
+      "text": "Boosting your delivery rate is the cleanest engineering fix. Switching from a 5/8-inch hose (8.5 GPM) to a 3/4-inch contractor hose (14.5 GPM) or running two separate spigots fed by different branch lines (20.0 GPM combined) keeps a 15,000-gallon fill to 12.5–17.2 hours—finishing inside a single daylight window while you are awake to monitor the skimmer."
+    },
+    {
+      "type": "p",
+      "text": "Alternatively, ordering a bulk water truck completely bypasses your AMI meter. A standard 6,500-gallon tanker load unloads in roughly 45 minutes and typically costs $295 to $525 (averaging $385 per load). For a 20,000-gallon fill in a utility district with aggressive drought penalties or strict AMI shutoff enforcement, two or three tanker loads avoid both meter alerts and top-tier volumetric surcharges."
+    },
+    {
+      "type": "h2",
+      "text": "What to Do If You Receive a Leak Alert Mid-Fill"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Respond immediately to the SMS or portal prompt—many AMI platforms include a one-tap 'Intentional Use / Pool Fill' confirmation button that cancels field-tech dispatch.",
+        "If a field technician arrives at the curb, show them the active backyard hose and your RESTMO flow meter reading so they do not lock the curb stop.",
+        "Download the hourly AMI CSV log after the fill finishes; utilities that grant sewer credits often accept their own hourly AMI spike graph as proof of non-sewer pool consumption."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to know whether your fill will cross the 24-hour AMI threshold? Calculate your exact fill hours and hose vs. tanker costs in the Seasonal Pool Maintenance Estimator or Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long can a hose run before an AMI smart water meter triggers a leak alert?",
+      "a": "Most US municipal AMI systems trigger a continuous-flow leak alert after 24 consecutive hourly intervals of non-zero water usage. At 8.5 GPM, any fill over 12,240 gallons crosses that 24-hour mark unless you pause flow for one full clock hour."
+    },
+    {
+      "q": "Can a city shut off my water remotely during a pool fill?",
+      "a": "Yes, in municipalities that have deployed remote-disconnect AMI meters or if you have a smart main-line shutoff valve installed indoors. Notifying the utility in advance and pausing flow for 65 minutes overnight prevents automated disconnects."
+    },
+    {
+      "q": "Does an AMI meter tell the utility how many gallons went into my pool vs. my house?",
+      "a": "No—an AMI curb meter measures total property flow only. Using a 3/4-inch GHT inline flow meter on your outdoor spigot isolates the exact pool gallons from indoor usage, and comparing hourly AMI baseline usage (e.g., 10–15 GPH overnight) against the 510+ GPH fill spike further validates your sewer credit claim."
+    },
+    {
+      "q": "Is a bulk water truck cheaper than triggering AMI drought-tier alerts?",
+      "a": "It depends on your utility's top volumetric tier. A 6,500-gallon water truck averages $385 ($295–$525 range) and unloads in 45 minutes with zero meter impact, which can beat municipal water if your utility charges $25+ per CCF in drought-penalty tiers or refuses sewer credits."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/utility-rebates-for-variable-speed-pool-pumps-and-covers/",
+    "/utility-sewer-credits-and-drought-rules/property-tax-and-water-district-surcharges-in-municipal-bills/",
+    "/utility-sewer-credits-and-drought-rules/how-to-read-your-outdoor-water-meter-before-and-after-fill/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

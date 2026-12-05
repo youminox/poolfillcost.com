@@ -1,0 +1,191 @@
+{
+  "slug": "ccf-vs-1000-gallons-converting-city-water-rates",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/ccf-vs-1000-gallons-converting-city-water-rates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "convert ccf rate to cost per 1000 gallons",
+  "title": "Converting $/CCF Water Rates to $/1,000 Gallons for Pool Math",
+  "seoTitle": "Convert $/CCF to $/1,000 Gallons: Exact US Pool Rate Formula",
+  "metaDescription": "Convert $/CCF water rates to $/1,000 gallons by multiplying by 1.3368. Avoid underestimating a 15,000-gal fill by 34% and check our calculator.",
+  "excerpt": "Mistaking a $/CCF rate for a $/1,000-gallon rate causes homeowners to underestimate their pool fill bill by 33.7%. Multiply any $/CCF water or sewer rate by 1.3368 to get the true cost per 1,000 gallons, or divide $/1,000 gallons by 1.3368 to convert back to CCF.",
+  "quickAnswer": "To convert a $/CCF (or $/HCF) water rate to $/1,000 gallons, multiply the CCF rate by 1.3368 (since 1,000 / 748.052 = 1.3368). For example, a combined water-plus-sewer rate of $9.00 per CCF equals $12.03 per 1,000 gallons, meaning a 15,000-gallon pool fill costs $180.47 rather than $135.00.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead angle of a residential backyard concrete pool deck in the United States, a brass hose flow meter and a waterproof digital calculator resting beside a coiled 3/4-inch black contractor water hose near the pool coping, clear afternoon sunlight, crisp shadows, zero text or watermarks.",
+    "alt": "Brass hose flow meter beside a coiled 3/4-inch contractor hose on a residential pool deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 1.3368 Multiplier: Why CCF Rates Look Cheaper Than They Are"
+    },
+    {
+      "type": "p",
+      "text": "Municipal water rate sheets often look deceptively affordable when published in dollars per CCF ($/CCF) because one CCF only holds 748.052 US gallons—roughly three-quarters of 1,000 gallons. When pool owners plug a $6.00/CCF rate into a calculator expecting $6.00 per 1,000 gallons, they miss a 33.68% cost jump."
+    },
+    {
+      "type": "p",
+      "text": "The exact conversion factor comes from dividing 1,000 gallons by 748.052 gallons per CCF, which equals 1.336805. Multiplying any $/CCF water supply, sewer, or drought surcharge rate by 1.3368 instantly gives the equivalent $/1,000-gallon rate. Conversely, if you want to convert a $/1,000-gallon benchmark (such as a bulk water truck's effective rate) into $/CCF, multiply by 0.748052."
+    },
+    {
+      "type": "table",
+      "caption": "Quick Reference: $/CCF Rates Converted to $/1,000 Gallons and Pool Fill Totals",
+      "headers": [
+        "Combined Utility Rate ($/CCF)",
+        "Equivalent Rate ($/1,000 gal)",
+        "10,000-Gal Fill Cost (13.37 CCF)",
+        "15,000-Gal Fill Cost (20.05 CCF)",
+        "20,000-Gal Fill Cost (26.74 CCF)"
+      ],
+      "rows": [
+        [
+          "$4.00 / CCF",
+          "$5.35 / 1,000 gal",
+          "$53.47",
+          "$80.21",
+          "$106.94"
+        ],
+        [
+          "$6.00 / CCF",
+          "$8.02 / 1,000 gal",
+          "$80.21",
+          "$120.31",
+          "$160.42"
+        ],
+        [
+          "$8.00 / CCF",
+          "$10.70 / 1,000 gal",
+          "$106.94",
+          "$160.42",
+          "$213.89"
+        ],
+        [
+          "$10.00 / CCF",
+          "$13.37 / 1,000 gal",
+          "$133.68",
+          "$200.52",
+          "$267.36"
+        ],
+        [
+          "$12.50 / CCF",
+          "$16.71 / 1,000 gal",
+          "$167.10",
+          "$250.65",
+          "$334.20"
+        ],
+        [
+          "$15.00 / CCF",
+          "$20.05 / 1,000 gal",
+          "$200.52",
+          "$300.78",
+          "$401.04"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Splitting Water Supply and Sewer Rates Before Converting"
+    },
+    {
+      "type": "p",
+      "text": "Most US utilities list two separate volumetric rates on your bill: potable water supply and wastewater sewer collection. Some cities even bill water in 1,000-gallon increments while billing sewer in CCF—or vice versa—which makes a side-by-side conversion essential before you start a multi-day fill."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Convert Each Line Item Separately: If your water supply is $4.20/CCF ($5.61 per 1,000 gal) and your sewer rate is $7.80/CCF ($10.43 per 1,000 gal), your combined rate is $16.04 per 1,000 gallons.",
+        "Subtract Waived Sewer Charges: If you qualify for a pool-fill sewer credit or your city uses Winter Quarter Averaging, convert only the water supply rate ($5.61 per 1,000 gal), dropping a 15,000-gallon fill from $240.60 down to $84.15.",
+        "Include Tiered Step-Ups: In inclining-block cities, your first 6 to 10 CCF may cost $4.50/CCF ($6.02/1,000 gal), while CCF 11 through 25 jump to $11.00/CCF ($14.70/1,000 gal)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The 4/3 Mental Shortcut for Quick Estimates",
+      "text": "When scanning a municipal rate table at your kitchen table, multiply any $/CCF price by 4 and divide by 3 (1.333x). It is within 0.3% of the exact 1.3368 multiplier and immediately tells you whether a garden hose fill beats a $385 bulk water truck."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Converted City Rates Against Bulk Water Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Once you convert your city's top-tier $/CCF water-plus-sewer rate into $/1,000 gallons, you can run an apples-to-apples comparison against bulk water hauling. Across the US, a standard 6,500-gallon water truck load runs $295 on the low end, $385 on average, and $525 on the high end, unloading in 45 minutes."
+    },
+    {
+      "type": "p",
+      "text": "Dividing $385 by 6.5 (thousands of gallons) yields $59.23 per 1,000 gallons—or $44.31 per CCF. That means for routine municipal rates below $15/CCF ($20.05/1,000 gal), a garden hose is still dramatically cheaper. However, when a utility imposes Stage 3 drought penalties of $35 to $50 per CCF ($46.79 to $66.84 per 1,000 gal) or charges steep new-meter tap fees, bulk truck delivery becomes financially competitive."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Auditing Your Fill With an Inline Flow Meter"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate Your Marginal CCF Tier",
+          "text": "Check last month's water bill to see how many CCF your household already uses for showers, laundry, and irrigation. Any pool fill gallons sit on top of that baseline."
+        },
+        {
+          "name": "Convert Every Tier to $/1,000 Gallons",
+          "text": "Multiply each tier's $/CCF water and sewer rate by 1.3368 so you know your exact cost per 1,000 gallons as the fill progresses."
+        },
+        {
+          "name": "Measure Flow in Real Time",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% across 0.3 to 12 GPM) onto your spigot. Because the LCD reads directly in US gallons and GPM, you never have to guess when you cross a CCF tier boundary."
+        },
+        {
+          "name": "Automate Shutoffs Between Billing Cycles",
+          "text": "If you are splitting a 20,000-gallon fill across two billing months to avoid Tier 4, use an Orbit B-hyve XD Smart Hose Watering Timer (3/4\" GHT with Wi-Fi hub) to pause the fill at your exact target gallon mark."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Accounting for Startup Chemicals and Evaporation After Refill"
+    },
+    {
+      "type": "p",
+      "text": "Utility water cost is only part of the refill budget. For a 15,000-gallon fresh fill, budget roughly $145 for startup balancing chemicals (stabilizer/CYA, liquid chlorine, muriatic acid, and calcium hardness increaser) and test your fill water with a Taylor FAS-DPD kit. Once balanced, covering the pool with a solar blanket cuts evaporation losses by 78%, protecting you from paying top-tier $/CCF rates for weekly summer top-offs."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your utility's $/CCF or $/1,000-gallon rate directly into our Pool Volume & Fill Cost Calculator or Seasonal Maintenance Estimator to see your exact fill cost, tier impact, and annual evaporation budget."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do I multiply $/CCF by 1.3368 to get $/1,000 gallons?",
+      "a": "Because 1 CCF holds 748.052 US gallons, it takes 1.3368 CCF (1,000 / 748.052) to equal 1,000 gallons. Multiplying the CCF price by 1.3368 scales the rate up to a full 1,000-gallon unit."
+    },
+    {
+      "q": "How do I convert $/1,000 gallons back into $/CCF?",
+      "a": "Multiply your $/1,000-gallon rate by 0.748052 (or divide by 1.3368). For example, $10.00 per 1,000 gallons equals $7.48 per CCF."
+    },
+    {
+      "q": "Does a 3/4-inch hose change my CCF water cost?",
+      "a": "No—water is billed strictly by total volume (CCF or gallons), not flow rate. However, upgrading from a 5/8-inch hose (8.5 GPM) to a 3/4-inch contractor hose (14.5 GPM) cuts a 15,000-gallon fill from 29.4 hours down to 17.2 hours, reducing overnight supervision risk."
+    },
+    {
+      "q": "How much does partial draining cost if I need to lower high CYA first?",
+      "a": "Draining 50% of a 15,000-gallon pool (7,500 gallons or 10.03 CCF) with a 1/3 HP Little Giant APCP-1700 pump (~29 GPM) and a 1.5-inch lay-flat hose takes about 4.3 hours and uses negligible electricity, leaving your main cost on the 10.03 CCF refill."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/winter-quarter-averaging-explained-for-pool-owners/",
+    "/utility-sewer-credits-and-drought-rules/installing-a-second-irrigation-or-pool-deduct-submeter/",
+    "/utility-sewer-credits-and-drought-rules/what-is-a-ccf-or-hcf-on-a-us-water-bill/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

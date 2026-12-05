@@ -1,0 +1,72 @@
+{
+  "slug": "best-total-dissolved-solids-and-salt-combo-meters",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-total-dissolved-solids-and-salt-combo-meters/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best tds and salt meter for pool water",
+  "title": "Best TDS & Salinity Meters to Judge Full Drain-and-Refill Timing",
+  "seoTitle": "TDS and Salt Meter for Pool Water: Drain-and-Refill Timing",
+  "metaDescription": "Choose a TDS and salt meter for pool water to time a partial drain. Includes 15,000-gal dilution math, hose GPM hours, and a fill cost calculator link.",
+  "excerpt": "Total dissolved solids climb every time you add chemicals and top off evaporated water, and no filter removes them. This guide shows how to read TDS and salt, which Taylor kits help, and when the math says to drain.",
+  "quickAnswer": "TDS is removed only by replacing water, so the decision is arithmetic: a pool at 4,500 ppm TDS that you want at 1,800 ppm, with 500 ppm tap water, needs a 67.5 percent replacement, or about 10,125 gallons in a 15,000-gallon pool. On a 5/8\" hose at 8.5 GPM that is 19.9 hours of fill. For salt pools, the Taylor K-1766 titration kit separates the chloride you want from the total solids you do not.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead angle of a salt-water pool test setup on a teak side table, a small titration kit with bottles and a glass sample cup, salt cell plumbing and a clear pool visible in soft afternoon light, no text, no logos, no watermarks",
+    "alt": "Salt test kit and glass sample cup on a wooden table beside a saltwater backyard pool in afternoon light"
+  },
+  "blocks": [
+    { "type": "h2", "text": "TDS, salt, and why they are not the same number" },
+    { "type": "p", "text": "Total dissolved solids is the sum of everything dissolved in the water: sodium chloride, calcium, bicarbonate, sulfates from dry acid and some shock products, cyanuric acid, and metals. A handheld TDS meter measures electrical conductivity and converts it to ppm. It cannot tell you which solid is responsible. In a salt-chlorine pool, 3,200 ppm of the reading may be intended salt, and the rest is the real problem." },
+    { "type": "p", "text": "A salinity-specific titration, like the silver nitrate method in the Taylor K-1766, measures chloride only. Subtract the salt from the conductivity TDS and you have a rough figure for everything else. Pool pros often call this the non-salt TDS. When it passes about 1,500 to 2,000 ppm above your fill-water baseline, calcium scale, cloudy water, and chlorine inefficiency begin to show up." },
+    { "type": "p", "text": "A caution about the product mix: the four kits on this page are drop-count titration kits, not electronic meters. They cannot replace a conductivity TDS pen for total solids. They do cover the salt side exactly, and they cover the alkalinity, hardness, and CYA tests that explain most of the non-salt rise. Pair a low-cost TDS pen with one of these kits if you want both numbers." },
+    { "type": "h2", "text": "How fast TDS builds in a typical pool" },
+    { "type": "p", "text": "Your fill water starts with its own TDS, often 300 to 800 ppm on municipal supplies and 800 to 1,500 ppm in hard-water regions. Evaporation then leaves dissolved solids behind. A 15,000-gallon pool in a hot climate can lose about 1 inch per week, which on a 16 by 32 foot surface is roughly 320 gallons. Top it off and the mineral load stays while fresh minerals come in with the new water." },
+    { "type": "p", "text": "Chemicals add on top of that. Liquid chlorine at 10 to 12.5 percent adds sodium chloride as it works; trichlor tablets add cyanuric acid and calcium; muriatic acid adds chloride. A typical chlorine-pool owner who never drains sees TDS rise 600 to 1,000 ppm per year. Salt pools start higher but add less, since the cell recycles the same chloride." },
+    { "type": "table", "caption": "Replacement water needed to reach a target TDS in a 15,000-gallon pool (fill-water TDS assumed 500 ppm)", "headers": ["Current TDS", "Target TDS", "Fraction to replace", "Gallons to drain/refill", "Fill hours at 8.5 GPM"], "rows": [
+      ["3,000 ppm", "1,500 ppm", "60%", "9,000", "17.6"],
+      ["4,000 ppm", "2,000 ppm", "57%", "8,570", "16.8"],
+      ["4,500 ppm", "1,800 ppm", "67.5%", "10,125", "19.9"],
+      ["5,500 ppm", "2,000 ppm", "70%", "10,500", "20.6"],
+      ["6,500 ppm", "2,000 ppm", "75%", "11,250", "22.1"]
+    ] },
+    { "type": "p", "text": "The formula is fraction = (current minus target) divided by (current minus fill-water TDS). For 4,500 to 1,800 with a 500 ppm fill, that is 2,700 divided by 4,000, or 67.5 percent, which is 10,125 gallons. Always run it with your own measured values; the tap baseline matters more than most owners expect." },
+    { "type": "h2", "text": "Salt pools: do not dilute away the salt you paid for" },
+    { "type": "p", "text": "A salt cell wants about 3,200 ppm, with a typical range of 2,700 to 3,400 depending on the manufacturer. Reaching 3,200 ppm in 15,000 gallons takes about 400 pounds of salt (15,000 gal times 8.34 lb per gal times 0.0032). Draining 9,000 gallons throws away around 240 pounds of that salt. You will rebuy it, and you should test the new level before bags go in." },
+    { "type": "p", "text": "The K-1766 reads in 200 ppm steps, which is finer than most owners need for a salt cell but coarse for trace dosing. Count drops until the color flips, multiply, and add salt in increments of 50 pounds, retesting after circulating for 24 hours. Pouring too little costs nothing but time. Pouring too much means diluting with fresh water, which is the same cost you were trying to avoid." },
+    { "type": "callout", "variant": "benchmark", "title": "Water cost to dilute 9,000 gallons", "text": "At an example rate of $5.50 per 1,000 gallons, 9,000 gallons costs $49.50 on the meter. A 6,500-gallon water truck averages $385 per load, so two loads ($770) cover that volume with 4,000 gallons to spare. A private well at 1.45 kWh per 1,000 gallons and $0.17 per kWh costs about $0.25 per 1,000 gallons, or $2.25 for the same volume." },
+    { "type": "h2", "text": "Which kits support the drain decision" },
+    { "type": "ul", "items": [
+      "Taylor K-1766 (silver nitrate titration, plus or minus 200 ppm salt, 30+ tests): the direct salinity reading and the only kit here that isolates chloride.",
+      "Taylor K-2006C (FAS-DPD, 2 oz reagents): covers alkalinity, calcium, and CYA, the three non-salt solids you can quantify before draining.",
+      "Taylor K-2006 (0.75 oz reagents): same chemistry in smaller bottles for owners who test only before the drain decision.",
+      "Taylor K-2005 (DPD color comparator, 9 parameters): a broad snapshot for chlorine or bromine pools, with less resolution on titrated parameters."
+    ] },
+    { "type": "p", "text": "For a pool where CYA is the main concern, do not skip the stabilizer test. Cyanuric acid above 80 to 100 ppm is itself a large block of the TDS and makes chlorine less effective. In many pools, CYA and calcium explain more than half of the non-salt solids, and dilution is the only fix for either." },
+    { "type": "h2", "text": "A decision routine before you open the drain valve" },
+    { "type": "steps", "items": [
+      { "name": "Test your fill water", "text": "Measure tap TDS and calcium hardness from a hose bib after running it 30 seconds. This is your floor; you cannot dilute below it." },
+      { "name": "Measure the pool", "text": "Use the TDS pen for total solids and the K-1766 for salt, then run alkalinity, calcium, and CYA with a K-2006C or K-2006." },
+      { "name": "Find the limiting parameter", "text": "If only CYA is high, a targeted partial drain is enough. If calcium and TDS are both high, plan on a larger replacement." },
+      { "name": "Compute the fraction and gallons", "text": "Apply the dilution formula, then check hose hours and cost in the fill calculator before scheduling." },
+      { "name": "Refill, then retest", "text": "Test salt, CYA, and alkalinity 24 hours after circulation and correct from the new baseline." }
+    ] },
+    { "type": "cta", "text": "Plug your pool dimensions and local water rate into the Pool Volume & Fill Cost Calculator to price a 6,000 to 11,000 gallon partial drain, or compare hose and truck delivery in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "Can a drop-count kit replace a TDS meter?", "a": "No. Drop-count kits like the Taylor K-1766 measure specific ions, in this case chloride, not total conductivity. For total solids you need a conductivity TDS pen. The titration kits are the right tool for confirming salt and for the alkalinity, calcium, and CYA that make up much of the non-salt load." },
+    { "q": "How much water does 50 percent dilution take in a 15,000-gallon pool?", "a": "Replacing 7,500 gallons takes 14.7 hours on a 5/8\" hose at 8.5 GPM or 8.6 hours on a 14.5 GPM 3/4\" hose. At $5.50 per 1,000 gallons, that is $41.25, plus sewer charges if the drained water is billed through the sewer meter." },
+    { "q": "Does salt count toward the TDS limit that triggers draining?", "a": "Yes in the meter reading, but salt is intentional in a salt pool. Pool pros usually judge the pool by non-salt TDS, which is total TDS minus the chloride-based salt reading. Draining because of 3,200 ppm salt alone wastes both water and roughly 400 pounds of salt." },
+    { "q": "Is a private well a cheaper way to refill after dilution?", "a": "Usually, at about $0.25 per 1,000 gallons in pump electricity using 1.45 kWh at $0.17 per kWh. The catch is duty cycle: follow a 45-minute run and 25-minute rest pattern, which averages about 9 GPM and stretches a 9,000-gallon refill to roughly 16.7 hours. Test well water for TDS first, since some wells start above 1,000 ppm." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-easy-drop-count-kits-for-first-time-pool-owners/",
+    "/pool-water-test-kits-and-digital-testers/best-reagent-kits-with-long-shelf-life-and-2oz-bottles/",
+    "/pool-water-test-kits-and-digital-testers/best-chlorine-and-ph-testers-that-ignore-high-sanitizer/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

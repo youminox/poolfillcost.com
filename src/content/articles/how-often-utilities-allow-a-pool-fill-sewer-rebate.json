@@ -1,0 +1,163 @@
+{
+  "slug": "how-often-utilities-allow-a-pool-fill-sewer-rebate",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/how-often-utilities-allow-a-pool-fill-sewer-rebate/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "once a year vs every 3 years pool sewer credit",
+  "title": "Annual vs. Once-Every-3-Years Sewer Credit Limits by City Type",
+  "seoTitle": "Annual vs. 3-Year Pool Sewer Credit Frequency Limits by US City",
+  "metaDescription": "Compare annual vs. once-every-3-years pool sewer credit limits on a 15,000-gallon (20.05 CCF) fill. Calculate your fill savings in our Fill Cost Calculator.",
+  "excerpt": "Most US water utilities cap how often you can claim a pool-fill sewer rebate—ranging from once per calendar year to once every three to five years. Learn how city frequency rules work and how to time major refills so you never waste a credit.",
+  "quickAnswer": "US municipal utilities typically cap pool-fill sewer rebates at either once per calendar year (common in humid Midwest, Northeast, and Southeast cities) or once every 3 to 5 years (common in drought-conscious Sunbelt and Western utilities). On a 15,000-gallon fill (20.05 CCF), timing your credit properly saves $100 to $250 in volumetric sewer charges.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US suburban backyard with a crystal-clear rectangular inground swimming pool in bright morning sunlight, a brass inline water flow meter attached to a hose bib on the brick exterior wall, calendar and notebook on a patio chair nearby, zero text or logos",
+    "alt": "Backyard inground pool with a brass flow meter on the exterior hose bib"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Cities Limit How Often You Can Claim a Pool Sewer Rebate"
+    },
+    {
+      "type": "p",
+      "text": "Municipal sewer utilities design pool-fill credit policies to balance fairness with administrative overhead and water conservation. If a city granted unlimited sewer adjustments for every 1,000-gallon summer top-off, billing clerks would drown in paperwork, and homeowners would have less incentive to cover pools or fix slow vinyl-liner leaks."
+    },
+    {
+      "type": "p",
+      "text": "Instead, most US utilities adopt one of four frequency models: Winter Quarter Averaging (no adjustment needed), once per calendar year, once every 3 to 5 years, or a one-time-only new-construction/liner-replacement credit. Knowing which bucket your city uses prevents you from burning a 3-year credit on a small 5,000-gallon partial drain right before you need a full 20,000-gallon plaster resurfacing refill."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Pool Sewer Credit Frequency Policies Across US City Types"
+    },
+    {
+      "type": "table",
+      "caption": "US Utility Pool-Fill Sewer Credit Frequency & Dollar Impact (15,000-Gal / 20.05-CCF Fill)",
+      "headers": [
+        "Utility Policy Model",
+        "Common US Regions",
+        "Allowed Frequency",
+        "Typical Credit Value (15k Gal)",
+        "Best Strategy for Pool Owners"
+      ],
+      "rows": [
+        [
+          "Once Per Calendar Year",
+          "Midwest, Mid-Atlantic, Southeast",
+          "1 adjustment per 12 months",
+          "$110 – $220 saved",
+          "Ideal for annual spring openings or CYA dilutions"
+        ],
+        [
+          "Once Every 3 to 5 Years",
+          "Southwest, Mountain West, Suburban Growth Cities",
+          "1 adjustment per 36–60 months",
+          "$120 – $260 saved",
+          "Save for full 100% drain/resurface fills, not minor top-offs"
+        ],
+        [
+          "One-Time New Pool / Major Repair Only",
+          "Drought-Restricted California & Nevada Districts",
+          "1 per property or permit event",
+          "$150 – $300 saved",
+          "Requires building permit or liner invoice"
+        ],
+        [
+          "Winter Quarter Averaging (WQA)",
+          "Texas, parts of Florida & Sunbelt",
+          "Automatic every summer",
+          "$0 extra sewer billed",
+          "No application needed; keep winter indoor use low"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Multi-Year Trap: Don't Burn a 3-Year Credit on a Small Refill"
+    },
+    {
+      "type": "p",
+      "text": "Consider a homeowner with an 18,000-gallon inground pool in a municipality that allows one sewer credit every 36 months. If they drain 4,500 gallons (25%) in Year 1 to lower calcium hardness and claim a $35 sewer credit, they lock themselves out of a rebate for the next three years. When they replaster or replace a vinyl liner in Year 2 and refill all 18,000 gallons (24.06 CCF), they pay full volumetric sewer—potentially $180 to $240 out of pocket."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Whether Your Utility Counts Billing Cycles or Calendar Years",
+      "text": "In 'once per calendar year' cities, filling a pool on December 28 and refilling after a spring liner change on April 15 counts as two separate calendar years—and both may qualify. Always ask whether the 12-month clock is rolling (365 days from last credit) or calendar-year based."
+    },
+    {
+      "type": "h2",
+      "text": "How to Stretch Intervals Between Drains So You Rarely Need a Credit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cut evaporation by 78% with a solar cover",
+          "text": "Less evaporation means fewer top-offs with hard municipal tap water, slowing calcium and TDS buildup."
+        },
+        {
+          "name": "Avoid stabilized trichlor tablets as your primary sanitizer",
+          "text": "Switching to liquid chlorine or a salt system prevents runaway CYA, eliminating annual 50% drain-and-refill cycles."
+        },
+        {
+          "name": "Verify every fill with an inline flow meter",
+          "text": "Use a RESTMO Brass Water Flow Meter (3/4\" GHT) to log exact gallons when you do perform a major refill, and pair it with an Orbit B-hyve XD Smart Hose Watering Timer so you never waste credited gallons on an overflow."
+        },
+        {
+          "name": "Compare bulk water trucks during drought lockouts",
+          "text": "If you already used your 3-year sewer credit and face steep sewer + water tiers, price out a 6,500-gallon water truck load ($295–$525, averaging $385 in 45 minutes) to see if hauling bypasses sewer fees more cheaply."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Documentation Unlocks Repeat Credits in Strict Districts"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Itemized pool contractor invoice showing plastering, acid washing, or vinyl liner replacement.",
+        "Before-and-after curb meter photos showing the exact CCF (748.052 gal/CCF) or Kgal delta.",
+        "Written confirmation from the utility's engineering or stormwater desk if a municipal drain permit was issued prior to emptying."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to see how much a single sewer credit saves on your exact pool size? Run your CCF and volumetric sewer rate in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How often do most US cities allow a pool-fill sewer credit?",
+      "a": "Most US utilities that offer pool-fill sewer credits allow either one adjustment per calendar year or one adjustment every 3 to 5 years, though Winter Quarter Averaging cities automatically exclude summer pool fills from sewer billing."
+    },
+    {
+      "q": "Can I get a second sewer credit in the same year if my pool liner tore?",
+      "a": "Usually no under standard pool-fill rules, though many utilities have a separate 'underground/structural leak adjustment' policy that may grant a partial emergency credit if you submit a licensed repair invoice."
+    },
+    {
+      "q": "How much is a pool sewer credit worth on a 15,000-gallon fill?",
+      "a": "At typical US volumetric sewer rates of $6 to $12 per 1,000 gallons, a 15,000-gallon (20.05 CCF) sewer credit saves roughly $90 to $180—and over $220 in high-rate metro districts."
+    },
+    {
+      "q": "Do I need a special meter to prove my pool fill every time?",
+      "a": "Most cities accept before-and-after photos of your main curb meter, though pairing those photos with a 3/4-inch GHT inline brass flow meter provides exact hose-only gallonage that speeds up approval."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/municipal-permit-requirements-before-emptying-inground-pool/",
+    "/utility-sewer-credits-and-drought-rules/hydrostatic-pop-up-risk-high-water-table-drain-rules/",
+    "/utility-sewer-credits-and-drought-rules/sewer-credit-rules-for-partial-cya-drains-vs-full-fills/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

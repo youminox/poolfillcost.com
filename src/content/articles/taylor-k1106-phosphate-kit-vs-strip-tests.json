@@ -1,0 +1,76 @@
+{
+  "slug": "taylor-k1106-phosphate-kit-vs-strip-tests",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k1106-phosphate-kit-vs-strip-tests/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k1106 phosphate kit vs strips accuracy",
+  "title": "Taylor K-1106 Orthophosphate Kit vs. Phosphate Test Strips",
+  "seoTitle": "Taylor K-1106 Phosphate Kit vs Strips: Fresh-Fill Accuracy Test",
+  "metaDescription": "Taylor K-1106 phosphate kit vs strips accuracy for a 15,000-gal fill at $4.50/CCF: ppb ranges, dosing math, and when to test. Open the calculator.",
+  "excerpt": "Municipal water utilities often add orthophosphate corrosion inhibitors, so a fresh fill can start with phosphate already in it. This guide compares the K-1106 drop test with phosphate strips on resolution, cost of error, and timing.",
+  "quickAnswer": "The Taylor K-1106 is a colorimetric drop test covering roughly 0-1,000+ ppb, while strips give coarse color bands that blur near the 100-300 ppb decision zone. On a 15,000-gallon fill costing about $90 at $4.50/CCF, the kit is the better tool for deciding whether a phosphate remover is worth buying; strips are acceptable only for trend checks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a phosphate test kit with a small glass vial of pale blue sample water and dropper bottle beside a color comparison card, set on a patio table next to a garden hose filling a clear backyard swimming pool, bright afternoon light, no text, no logos, no watermarks",
+    "alt": "Phosphate test vial and dropper bottle on a patio table beside a backyard pool being filled with a garden hose"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Where phosphate in a fresh fill comes from" },
+    { "type": "p", "text": "Many US water systems dose orthophosphate at around 0.5 to 3 mg/L as phosphate to coat old lead and copper pipes and reduce corrosion. When you fill a pool from the hose, that phosphate comes with it. A utility dosing 1 mg/L equals 1,000 ppb, which is already at the top of the K-1106 range before a single leaf or fertilizer runoff has touched the pool." },
+    { "type": "p", "text": "Phosphate is not toxic to swimmers, and its role in algae is debated. It is nutrient for algae, but a well-maintained 30 ppm CYA-adjusted chlorine residual can handle moderate levels. The reason to test is decision support: if your fill arrives at 800 ppb and you plan to pay for a remover, you want to know that number honestly rather than guess from a faint strip color." },
+    { "type": "h2", "text": "How the two methods differ" },
+    { "type": "p", "text": "The K-1106 is a colorimetric drop test. You add a measured number of reagent drops to a sample, wait, and compare color to a reference scale or count steps. Strips dip a pad that changes color in the presence of orthophosphate, then you compare to a printed chart. Both are color-based, so neither is lab-grade, but the drop test uses a larger sample and a more controlled reaction time." },
+    { "type": "table", "caption": "Phosphate testing methods compared", "headers": ["Feature", "Taylor K-1106", "Phosphate strips"], "rows": [
+      ["Method", "Colorimetric drop test", "Pad color comparison"],
+      ["Range per spec", "0-1,000+ ppb", "Usually 0-1,000 ppb in 4-6 bands"],
+      ["Resolution near 100-300 ppb", "Finer steps by drop count", "Single band can span 100+ ppb"],
+      ["Tests per kit", "20-40 tests", "25-50 strips"],
+      ["Sensitivity to user timing", "Moderate", "High (dip time, shake)"],
+      ["Best use", "Fresh fill and pre-treatment decision", "Quick trend check"]
+    ] },
+    { "type": "h2", "text": "Dosing math: what a reading means in product and money" },
+    { "type": "p", "text": "Phosphate removers are typically lanthanum-based and dosed per 10,000 gallons per 1,000 ppb. Always follow the label, but the rough scale is useful: a pool at 15,000 gallons and 800 ppb needs treatment for 800 ppb across 1.5 units of 10,000 gallons. If a strip says the pool is between 500 and 1,000 ppb, you could be buying twice the product you need, or half of it." },
+    { "type": "p", "text": "Compare that with the water cost. A 15,000-gallon fill is 20.05 CCF, about $90 at $4.50 per CCF. If you test, find 150 ppb, and skip a remover, you save the product cost entirely. If your well pump supplies 9 GPM with rest cycles at $0.25 per 1,000 gallons, the fill costs only about $3.75 in electricity, so the phosphate remover may be the single biggest chemical expense of startup." },
+    { "type": "callout", "variant": "benchmark", "title": "Decision zone", "text": "Many pool pros treat under 200 ppb as acceptable, 200-500 ppb as watch-and-maintain with strong chlorine, and above 500 ppb as treat-or-risk-algae. Your target depends on CYA and sunlight, but the K-1106 resolution lets you place yourself honestly in these zones." },
+    { "type": "h2", "text": "When to test during a fresh fill" },
+    { "type": "ul", "items": [
+      "Before you start: collect a hose sample after letting the line run 30 seconds, to see what the utility delivers.",
+      "After the fill finishes and the pump has circulated for 24 hours, to get a mixed-pool reading.",
+      "After any rain event over 1 inch, since runoff can add phosphate.",
+      "After fertilizer season or heavy leaf fall, if you have trees nearby.",
+      "One week after a remover treatment, once the filter has cleared the precipitate."
+    ] },
+    { "type": "h2", "text": "Pairing the phosphate kit with a chlorine kit" },
+    { "type": "p", "text": "Phosphate testing alone does not protect against algae. Chlorine level relative to CYA is the main driver, so pair the K-1106 with a FAS-DPD test. The K-2006C with 2 oz bottles suits daily startup testing; the K-2006 standard kit with 0.75 oz reagents suits weekly use. At 30 ppm CYA, many pools target roughly 3 ppm free chlorine, and FAS-DPD at 0.2 ppm resolution lets you verify it." },
+    { "type": "p", "text": "The K-2005 DPD comparator adds bromine and extra parameters, which matters if the pool shares equipment with a spa. It relies on matching colors, so for startup decisions that hinge on small numbers, drop titration is more repeatable." },
+    { "type": "h2", "text": "A repeatable sampling procedure" },
+    { "type": "steps", "items": [
+      { "name": "Collect from elbow depth", "text": "Invert a clean sample bottle, submerge it to elbow depth, and turn it upright away from skimmers and returns." },
+      { "name": "Rinse the vial", "text": "Rinse the test vial twice with sample water so there is no residue from a previous test." },
+      { "name": "Add reagent as instructed", "text": "Add the exact count of drops and swirl for the prescribed time without shaking hard." },
+      { "name": "Read in shade", "text": "Hold the vial against a white background in open shade, not under direct sun or pool lights." },
+      { "name": "Log the result", "text": "Write down date, ppb, and pool gallons so you can measure the effect of any treatment." }
+    ] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "Choose the K-1106 if you are about to spend money on phosphate remover, if your utility is known to use orthophosphate, or if you are chasing algae that returns after correct chlorine levels. Keep strips as a cheap trend check once you have established a baseline. Do not treat a strip result alone as grounds to dose a lanthanum product." },
+    { "type": "callout", "variant": "tip", "title": "Test the source before blaming the pool", "text": "If a hose sample reads high, the phosphate is coming from the tap. Draining and refilling simply brings it back, so treat or tolerate rather than dump 15,000 gallons at $90 of water cost plus sewer charges." },
+    { "type": "cta", "text": "Before you buy testing gear, run the Pool Volume & Fill Cost Calculator to see exactly how many gallons your fill needs and what it costs at your local rate." }
+  ],
+  "faqs": [
+    { "q": "Does municipal water really contain phosphate?", "a": "Many US utilities dose orthophosphate to reduce lead and copper corrosion, commonly in the 0.5 to 3 mg/L range as phosphate. That is 500 to 3,000 ppb, so a fresh fill can start above the K-1106 scale. Always test a hose sample before assuming the pool created it." },
+    { "q": "Are phosphate strips accurate enough to dose a remover?", "a": "Usually not for dosing. Strip bands can span 100 ppb or more near the decision zone, which on a 15,000-gallon pool can swing product quantity by a factor of two. Use strips for trend checks and a drop test for decisions." },
+    { "q": "How much does a 15,000-gallon fill cost compared with a drain-and-refill to dilute phosphate?", "a": "A fill is 20.05 CCF, about $90 at $4.50 per CCF, plus sewer charges if drained water is billed. Because the tap water carries the phosphate, refilling does not remove it. Dilution only helps if the source water is lower, such as switching from municipal to well water." },
+    { "q": "Which chlorine test should I pair with the phosphate kit?", "a": "A FAS-DPD kit such as the K-2006 or K-2006C. At 30 ppm CYA, target roughly 3 ppm free chlorine and verify at 0.2 ppm resolution. Consistent chlorine relative to CYA controls algae more reliably than phosphate removal alone." }
+  ],
+  "amazonProductIds": ["phosphate-test-kit-taylor", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-pool-water-test-kits-for-fresh-fill-startups/",
+    "/pool-water-test-kits-and-digital-testers/best-digital-pool-water-testers-no-color-guessing/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006-plus-k1766-vs-saltwater-strips/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

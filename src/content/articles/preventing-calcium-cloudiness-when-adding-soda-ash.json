@@ -1,0 +1,173 @@
+{
+  "slug": "preventing-calcium-cloudiness-when-adding-soda-ash",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool turned milky white after adding soda ash",
+  "title": "Avoid Milky Calcium Clouding When Raising Fresh-Fill pH",
+  "seoTitle": "Preventing Milky Calcium Cloudiness When Adding Soda Ash to Fresh Fill",
+  "metaDescription": "Stop milky calcium carbonate clouding when raising pH with soda ash on fresh fills, plus 15,000-gal fill math at 8.5 GPM in our Pool Volume Calculator.",
+  "excerpt": "Discover why dumping dry soda ash (sodium carbonate) into hard fresh-fill water turns a crystal-clear pool milky white overnight. Learn exact pre-dilution math, baking soda vs. borax alternatives, and how to clear calcium clouding without draining.",
+  "quickAnswer": "A freshly filled pool turns milky white after adding soda ash (sodium carbonate) because localized pH spikes above 9.5–10.0 around the dissolving powder, forcing dissolved calcium and carbonate ions to precipitate as microscopic calcium carbonate (CaCO₃) snow. Always pre-dissolve soda ash in a 5-gallon bucket of pool water, limit doses to 6–8 ounces per 10,000 gallons at a time, or switch to baking soda (sodium bicarbonate) if your Total Alkalinity is also low.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential swimming pool in bright afternoon sun showing swirling milky white cloudiness diffusing through clear blue water near a deep-end return jet, pool brush leaning against the deck coping, natural shadows, zero text or watermarks",
+    "alt": "Milky white calcium clouding swirling near a swimming pool return jet"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Chemistry Behind Milky Soda Ash Clouding"
+    },
+    {
+      "type": "p",
+      "text": "After spending 29.4 hours filling a 15,000-gallon pool at 8.5 GPM through a 5/8\" garden hose—or $770+ on two 6,500-gallon water truck loads—watching your crystal-clear water turn opaque white within 10 minutes of adding pH Increaser is alarming. The good news is that milky water after adding soda ash is rarely algae or a broken filter; it is a textbook calcium carbonate (CaCO₃) precipitation event."
+    },
+    {
+      "type": "p",
+      "text": "Soda ash (100% sodium carbonate) has a very high pH of ~11.4 in solution. When you broadcast dry powder or pour a concentrated slurry into water that already has moderate-to-high Calcium Hardness (200+ ppm CH), the localized water pocket spikes above pH 9.5. At that pH, calcium can no longer stay dissolved and instantly precipitates into millions of microscopic white chalk particles that stay suspended for days."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Calcium Hardness Before Grabbing Soda Ash",
+      "text": "Always test Calcium Hardness and Total Alkalinity with a Taylor K-2006C FAS-DPD Kit before raising pH. If your fill water CH is above 250 ppm, use aeration or borax instead of soda ash whenever possible."
+    },
+    {
+      "type": "h2",
+      "text": "Soda Ash vs. Baking Soda vs. Borax: Fresh-Fill pH Comparison"
+    },
+    {
+      "type": "p",
+      "text": "Many pool owners use soda ash (sodium carbonate) and baking soda (sodium bicarbonate) interchangeably, even though they affect pH and Total Alkalinity very differently. Picking the right chemical for your exact fresh-fill test numbers prevents both clouding and runaway alkalinity."
+    },
+    {
+      "type": "table",
+      "caption": "Choosing the Right pH/Alkalinity Increaser per 10,000 Gallons of Fresh Fill Water",
+      "headers": [
+        "Chemical",
+        "Effect on pH (1 lb / 10k gal)",
+        "Effect on TA (1 lb / 10k gal)",
+        "Calcium Clouding Risk",
+        "Best Fresh-Fill Use Case"
+      ],
+      "rows": [
+        [
+          "Soda Ash (Sodium Carbonate)",
+          "Raises pH ~0.5 – 0.8 units",
+          "Raises TA ~11 ppm",
+          "High (if CH > 200 ppm)",
+          "Low pH + low TA in soft water"
+        ],
+        [
+          "Baking Soda (Sodium Bicarbonate)",
+          "Raises pH ~0.1 units (mild)",
+          "Raises TA ~7 ppm (1.5 lb = +10 ppm)",
+          "Very Low",
+          "Low TA (<60 ppm) with normal pH"
+        ],
+        [
+          "20 Mule Team Borax (Sodium Tetraborate)",
+          "Raises pH ~0.4 – 0.5 units",
+          "Raises TA ~3 ppm (minimal)",
+          "Low",
+          "Low pH with high TA or high CH"
+        ],
+        [
+          "Aeration (Pointing Jets Up)",
+          "Raises pH 0.2 – 0.4/day",
+          "0 ppm change",
+          "Zero",
+          "Free pH boost when TA is >80 ppm"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Add Soda Ash Without Clouding Your Fresh Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate Exact Dose from Metered Gallons",
+          "text": "Use your exact fill volume (measured with a RESTMO Brass Water Flow Meter at 3/4\" GHT) and limit soda ash additions to no more than 6 to 8 ounces per 10,000 gallons per application."
+        },
+        {
+          "name": "Pre-Dissolve Completely in a 5-Gallon Bucket",
+          "text": "Fill a 5-gallon bucket with pool water, sprinkle the measured soda ash slowly while stirring with a PVC pipe until no grit remains at the bottom. Never pour water onto dry soda ash, which forms rock-hard clumps."
+        },
+        {
+          "name": "Pour Slowly Across the Deep End with Pump on High",
+          "text": "Walk slowly around the deep end pouring the diluted solution in front of return jets while the pump runs at high RPM (2,800–3,200 RPM). Never dump it into the skimmer, which can scale up your heater core."
+        },
+        {
+          "name": "Wait 4 Hours Before Adding Calcium or Chlorine",
+          "text": "Never add soda ash and calcium chloride—or soda ash and liquid chlorine—at the same time. Stagger chemical additions by at least 4 hours to prevent localized precipitation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Clear a Pool That Already Turned Milky White"
+    },
+    {
+      "type": "p",
+      "text": "If your pool is already milky white after adding soda ash, do not drain it. Draining 15,000 gallons wastes $45 to $210 in municipal water and resets your $145 startup chemical clock. Instead, reverse the chemical equilibrium:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Test pH immediately with your Taylor K-2006C kit; it will likely read 7.8 to 8.2+. Dose muriatic acid (typically 14–20 fl oz of 31.45% acid per 10,000 gallons) to bring pH down to 7.2–7.4, which helps redissolve suspended calcium carbonate.",
+        "Add a phosphonic acid sequestering agent like Jack's Magic The Purple Stuff (1 quart treats 10,000+ gallons) to keep calcium ions from binding while water clarity recovers.",
+        "Run your filter continuously for 24 to 48 hours and clean or backwash only when pressure rises 8–10 PSI above your clean baseline."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Aeration Is Often Smarter Than Soda Ash on a Fresh Fill"
+    },
+    {
+      "type": "p",
+      "text": "If your fresh tap water comes out of the hose at pH 7.0 with Total Alkalinity at 90 ppm, you do not need to buy soda ash at all. Simply point your return eyeballs upward to ripple the surface, run your spa spillover, or attach a $15 PVC fountain to a return line. Outgassing CO₂ raises pH naturally with zero clouding risk and zero impact on your $68/month DIY chemical budget."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool volume in gallons and compare hose fill times against water truck costs in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it safe to swim in a pool that turned cloudy from soda ash?",
+      "a": "No—not until you verify pH and restore visibility to the main drain. Immediately after an overdose of soda ash, pH can exceed 8.2 (causing eye and skin irritation), and cloudy water obscures swimmers at the bottom of the deep end."
+    },
+    {
+      "q": "How long does it take for a DE or cartridge filter to clear soda ash cloudiness?",
+      "a": "Once you lower pH back to 7.2–7.4 with muriatic acid, a DE filter usually clears milky calcium clouding in 12–24 hours, a cartridge filter takes 24–48 hours, and a sand filter can take 48–72 hours of continuous circulation."
+    },
+    {
+      "q": "Can adding liquid chlorine right after soda ash cause milky water?",
+      "a": "Yes. Both soda ash (pH ~11.4) and liquid sodium hypochlorite (pH ~12.5) drive pH sharply upward. Adding them back-to-back in hard water almost guarantees localized calcium carbonate clouding."
+    },
+    {
+      "q": "How much water does a 15,000-gallon pool lose if I vacuum cloudy sediment to waste?",
+      "a": "Vacuuming to waste at 60 GPM for 15 minutes discharges 900 gallons—about 6% of a 15,000-gallon pool, or 1.8 hours of refilling on a 5/8\" garden hose at 8.5 GPM. Lowering pH to redissolve the calcium first avoids wasting any water."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+    "/fresh-fill-water-chemistry-and-startup/checking-pool-heater-copper-exchanger-after-low-ph-fill/",
+    "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

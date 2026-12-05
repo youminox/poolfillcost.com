@@ -1,0 +1,76 @@
+{
+  "slug": "lamotte-colorq-pro-7-vs-pro-9-plus",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/lamotte-colorq-pro-7-vs-pro-9-plus/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "lamotte colorq pro 7 vs pro 9 iron copper",
+  "title": "LaMotte ColorQ 2x PRO 7 vs. PRO 9-Plus: Do You Need Iron and Copper Testing?",
+  "seoTitle": "LaMotte ColorQ PRO 7 vs PRO 9-Plus: Iron and Copper for Well Fills",
+  "metaDescription": "LaMotte ColorQ PRO 7 vs PRO 9-Plus iron copper: when metals testing matters for well and truck fills of 15,000 gal. Plan your fill in our calculator.",
+  "excerpt": "The PRO 9-Plus adds copper and iron to the PRO 7's core tests. This guide shows which pool owners, mainly those filling from wells or trucks, actually benefit from the metals channels.",
+  "quickAnswer": "The LaMotte ColorQ 2x PRO 7 reads seven digital tests including chlorine, pH, alkalinity, hardness, and CYA, while the PRO 9-Plus adds iron and copper photometry for well and metal diagnostics. If you fill 15,000 gallons from a private well averaging 9.0 GPM with rest cycles, you will pump about 27.8 hours, and metals testing before chlorination can prevent staining that costs far more than the meter upgrade.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic view of a digital pool water analyzer in a protective case open on a tailgate beside a rural backyard pool being filled from a hose attached to a well spigot, faint rust tint at the waterline, morning light with trees in background, slightly high camera angle, no text, no words, no logos, no watermarks",
+    "alt": "Digital water analyzer in an open case beside a rural backyard pool being filled from a well hose"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the extra two channels do" },
+    { "type": "p", "text": "Both ColorQ models are dual-optic photometers with Bluetooth. The PRO 7 reads free chlorine, total chlorine, pH, total alkalinity, calcium hardness, and CYA among seven digital tests. The PRO 9-Plus keeps that core and adds copper and iron photometry, along with a case for field use. For a pool owner, the question is not accuracy of the core tests but whether metals are likely in the fill water or the plumbing." },
+    { "type": "h2", "text": "Why iron and copper matter on a fresh fill" },
+    { "type": "p", "text": "Dissolved iron in well water is invisible until chlorine oxidizes it. Then it precipitates as rust-brown or tan stains on plaster, vinyl, and steps. Iron at 0.3 ppm is enough to make a white plaster pool look dirty within days of shock. Copper, from corroded heat exchangers or algaecide misuse, causes blue-green staining and can turn blonde hair green at about 0.3 to 0.4 ppm." },
+    { "type": "p", "text": "Municipal water usually has trace metals well below staining levels. Well and bulk truck water, particularly from untreated sources, can carry iron at 0.5 to several ppm. A 15,000-gallon fill with 1 ppm iron adds about 57 grams of iron to the pool, and chlorination converts all of it to particles." },
+    { "type": "table", "caption": "ColorQ 2x PRO 7 vs PRO 9-Plus by verified specification", "headers": ["Spec", "ColorQ PRO 7", "ColorQ PRO 9-Plus"], "rows": [
+      ["Method", "Optical photometer", "Optical photometer"],
+      ["Tests", "7 digital tests", "9 tests including iron and copper"],
+      ["Power and kit", "Bluetooth plus AA", "Bluetooth plus case"],
+      ["Core pool tests", "FC, TC, pH, TA, CH, CYA", "Same core tests"],
+      ["Metals", "Not measured", "Iron and copper"],
+      ["Best use", "Zero color-matching guesswork", "Well water and metal diagnostics"]
+    ] },
+    { "type": "h2", "text": "Fill-source risk by water type" },
+    { "type": "table", "caption": "Metals risk and fill logistics for a 15,000-gallon pool", "headers": ["Fill source", "Typical flow", "Fill hours", "Fill cost", "Metals risk"], "rows": [
+      ["Municipal, 5/8 in hose", "8.5 GPM", "29.4 hrs", "$82.50 at $5.50 per 1,000 gal", "Low"],
+      ["Municipal, 3/4 in hose", "14.5 GPM", "17.2 hrs", "$82.50", "Low"],
+      ["Private well", "9.0 GPM avg", "27.8 hrs", "About $3.75 pump power", "Moderate to high"],
+      ["Water truck, 3 loads", "6,500 gal per load", "About 2.3 hrs unloading", "$885 to $1,575", "Source dependent"]
+    ] },
+    { "type": "p", "text": "The well line assumes $0.25 per 1,000 gallons of pump electricity, so 15,000 gallons is about $3.75, but the pump runs on a 45 minute run, 25 minute rest cycle, which stretches the clock time. The truck line assumes three loads at $295 to $525 each, since 15,000 gallons exceeds two 6,500-gallon loads." },
+    { "type": "callout", "variant": "benchmark", "title": "Test before you chlorinate", "text": "Measure iron and copper in the hose water before the first chlorine dose. If iron exceeds about 0.3 ppm, add a sequestrant or metal chelator before oxidizing, and do not shock until readings are controlled." },
+    { "type": "h2", "text": "Decision guide" },
+    { "type": "ul", "items": [
+      "Choose the PRO 7 if you fill from a city system and your pool has no copper heat exchanger corrosion history.",
+      "Choose the PRO 9-Plus if you fill from a private well, truck, or shared source with unknown metals.",
+      "Choose the PRO 9-Plus if you own a heat pump or gas heater with copper heat exchangers and have seen blue-green staining.",
+      "Keep a Taylor K-2006C or K-2006 drop kit as a reference for chlorine, especially during SLAM."
+    ] },
+    { "type": "h2", "text": "Metals workflow for a well-filled pool" },
+    { "type": "steps", "items": [
+      { "name": "Pre-fill hose test", "text": "Run the well hose for 2 minutes, then collect water in a clean bottle. Test iron and copper with the photometer before filling." },
+      { "name": "Treat the fill as it goes", "text": "At 25% depth, add sequestrant at label dose for your total volume, then recirculate." },
+      { "name": "Hold chlorine low initially", "text": "Keep free chlorine at 1 to 2 ppm for the first 24 hours so you do not oxidize all iron at once." },
+      { "name": "Retest at 48 hours", "text": "Recheck iron and copper. Filter backwash or cartridge cleaning removes captured particles." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Stains are not a test result", "text": "If a stain has already appeared, a metals reading will show lower dissolved metal than the problem implies, because the metal is on the surface. Treat with an ascorbic acid test patch before assuming the water is clean." },
+    { "type": "h2", "text": "Is the upgrade worth it?" },
+    { "type": "p", "text": "On a city-water fill, no. The PRO 7 covers everything you need and the money is better spent on reagents. On a well or truck fill, a single iron staining event on a plaster pool can require an acid wash or an expensive stain treatment, so the metals channels are cheap insurance. The PRO 9-Plus also pays off for owners who help neighbors with wells." },
+    { "type": "cta", "text": "Compare hose, well, and water truck costs for your pool in the Garden Hose vs. Water Truck Calculator before you decide which fill source needs metals testing." }
+  ],
+  "faqs": [
+    { "q": "Do I need iron testing if I use city water?", "a": "Rarely. Municipal systems typically keep iron far below 0.3 ppm. The extra channels matter most for wells, trucked water, and old plumbing with copper corrosion." },
+    { "q": "How much iron stains a pool?", "a": "Roughly 0.3 ppm or more can produce visible staining after oxidation with chlorine. A 15,000-gallon pool at 1 ppm contains about 57 grams of iron." },
+    { "q": "Is bulk truck water safer than a well?", "a": "Not automatically. A 6,500-gallon load at $295 to $525 can come from a municipal hydrant or a private source, so ask the hauler for a water report or test the first gallons yourself." },
+    { "q": "Do the PRO 7 and PRO 9-Plus measure the same chlorine?", "a": "Yes, their core pool tests are the same. The PRO 9-Plus only adds iron and copper, so chlorine accuracy does not improve with the upgrade." }
+  ],
+  "amazonProductIds": ["lamotte-colorq-2x-pro-7", "lamotte-colorq-2x-pro-9", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1766-vs-apera-salt20-digital-salt-meter/",
+    "/pool-water-test-kits-and-digital-testers/apera-ph20-vs-taylor-phenol-red-ph-test/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-vs-lamotte-colorq-2x-pro-7/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

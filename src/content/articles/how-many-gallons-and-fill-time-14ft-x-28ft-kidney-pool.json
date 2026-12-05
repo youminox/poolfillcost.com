@@ -1,0 +1,174 @@
+{
+  "slug": "how-many-gallons-and-fill-time-14ft-x-28ft-kidney-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-28ft-kidney-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 14x28 ft kidney-shaped pool",
+  "title": "14x28 ft Kidney-Shaped Pool: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "14x28 ft Kidney Pool: 12,536 Gallons, Fill Time & Cost",
+  "metaDescription": "A 14x28 ft kidney-shaped pool holds 12,536 US gallons. See 14.4–24.6 hr hose fill times, 1.9 tanker loads, and utility costs in our calculator.",
+  "excerpt": "A 14x28 ft kidney-shaped pool with a 3.5 to 6.0 ft depth profile holds 12,536 US gallons (16.8 CCF) after applying the 0.90 kidney shape factor. Filling it takes 14.4 to 24.6 hours by garden hose, costs $75 to $235 on typical US municipal rates, and needs 4.1 lbs of CYA at startup.",
+  "quickAnswer": "A 14x28 ft kidney-shaped pool (3.5 ft shallow to 6.0 ft deep, 4.75 ft average depth) holds 12,536 US gallons, or 16.8 CCF on a municipal water meter. A standard 5/8-inch garden hose at 8.5 GPM fills the basin in 24.6 hours, while a 3/4-inch high-flow hose at 14.5 GPM finishes in 14.4 hours. Municipal water fills typically cost $75 to $235, whereas 1.9 bulk water truck loads (billed as 2 loads of 6,500 gal) average $770.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic elevated backyard view of a 14x28 ft kidney-shaped residential swimming pool in the United States, natural flagstone coping, curved kidney contour with clear blue water, a green 3/4-inch garden hose resting in the shallow end, lush lawn and wooden privacy fence, bright morning sunlight, 28mm lens, zero text or logos.",
+    "alt": "14x28 ft kidney-shaped backyard swimming pool with flagstone coping being filled by a garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How the Kidney Shape Factor Sets 14x28 ft Pool Volume at 12,536 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Unlike a straight-walled rectangle, a kidney-shaped pool has an inward waist curve and rounded ends that trim roughly 10% off the footprint of a matching 14x28 ft rectangle. Pool hydraulic engineers account for that geometry by replacing the rectangular multiplier (7.48052 gal/ft³) with the kidney multiplier of 6.73247 (which equals 7.48052 × 0.90)."
+    },
+    {
+      "type": "p",
+      "text": "With a 3.5 ft shallow end and a 6.0 ft deep end, the average water depth is 4.75 ft. Multiplying 14 ft × 28 ft × 4.75 ft gives 1,862 nominal cubic feet, and 1,862 × 6.73247 equals 12,536 US gallons. If your 14x28 ft kidney shell has an extra-deep 6.5 ft hopper or a wide sun shelf, your true capacity can shift by plus or minus 500 gallons."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "14x28 ft Kidney Pool Hydraulic Summary",
+      "text": "Dimensions: 14 x 28 ft (3.5–6.0 ft) | Avg Depth: 4.75 ft | Volume: 12,536 US gal | Meter Units: 16.76 CCF | Startup CYA (30–40 ppm): 4.1 lbs | Salt Startup (3,200 ppm): 8 bags (40 lb each)."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Hours: 5/8-Inch vs. 3/4-Inch vs. Well Pump"
+    },
+    {
+      "type": "p",
+      "text": "At 12,536 gallons, a 14x28 ft kidney pool sits right in the sweet spot for an overnight-plus-daytime garden hose fill. On a standard 5/8-inch hose running at 8.5 GPM, expect 24.6 hours of continuous flow. Swapping to a 3/4-inch high-flow hose like the Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose boosts delivery to ~14.5 GPM and cuts the job down to 14.4 hours—easy to finish between sunrise and late evening."
+    },
+    {
+      "type": "table",
+      "caption": "14x28 ft Kidney Pool (12,536 Gal) Fill Time & Cost Matrix",
+      "headers": [
+        "Water Source / Setup",
+        "Flow Rate",
+        "Total Fill Time",
+        "Estimated Cost (USD)"
+      ],
+      "rows": [
+        [
+          "Compact 1/2\" Hose or 100-ft Run",
+          "5.5 GPM",
+          "38.0 hrs",
+          "$75–$235 (municipal)"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "24.6 hrs",
+          "$75–$235 (municipal)"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "14.4 hrs",
+          "$75–$235 (municipal)"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "10.4 hrs",
+          "$75–$235 (municipal)"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg",
+          "23.2 hrs",
+          "$3.13 electricity ($0.25/1k gal)"
+        ],
+        [
+          "Bulk Water Truck (1.9 loads @ 6,500 gal)",
+          "~144 GPM",
+          "~1.4 hrs unload",
+          "$590–$1,050 (2-load min)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Cost, CCF Tiers, and Sewer Credit Savings"
+    },
+    {
+      "type": "p",
+      "text": "At 12.54 thousand gallons (16.76 CCF), a 14x28 ft kidney pool rarely triggers the punitive commercial-level water tiers that hit 30,000-gallon pools, unless you fill during peak summer drought surcharges. Across most US municipalities, combined water and sewer charges of $6 to $18 per 1,000 gallons put the total bill between $75 and $235."
+    },
+    {
+      "type": "p",
+      "text": "Still, if your city charges a high wastewater rate per CCF, applying for a pool-fill sewer credit can trim $50 to $120 off the bill. Connect a RESTMO Brass Water Flow Meter (3/4\" GHT) inline at the spigot so you have a time-stamped, digital gallon totalizer reading to submit with your utility adjustment form."
+    },
+    {
+      "type": "h2",
+      "text": "Bulk Water Tanker vs. Hose: Does a Truck Make Sense Here?"
+    },
+    {
+      "type": "p",
+      "text": "One standard US bulk water tanker holds 6,500 gallons, so 12,536 gallons equals 1.93 loads. Virtually every hauler charges for two full loads, costing $590 at the low end ($295/load), $770 on average ($385/load), or up to $1,050 in high-cost metro areas ($525/load). Unloading takes roughly 90 minutes total."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Protect New Vinyl Liners and Gunite Plaster During Filling",
+      "text": "If your 14x28 ft kidney pool is a vinyl-liner build, keep the shop-vac running behind the wall until at least 6 to 12 inches of water sit in the shallow end so wrinkles cannot set. For fresh gunite or pebble plaster, never stop the hose mid-wall—stopping creates a permanent horizontal bathtub ring—so a 14.4-hour 3/4-inch hose or dual-spigot fill is ideal."
+    },
+    {
+      "type": "h2",
+      "text": "Startup Chemical Dosages and Automated Shutoff Tips"
+    },
+    {
+      "type": "p",
+      "text": "Because 12,536 gallons is roughly 84% of the standard 15,000-gallon chemical-label benchmark, scale down all startup dosages accordingly. After circulating the fresh fill for 2 hours, test pH, total alkalinity, calcium hardness, and free chlorine with a Taylor K-2006C Complete FAS-DPD Pool Water Test Kit before adding sanitizer."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Cyanuric Acid (CYA): Add 4.1 lbs of stabilizer to hit 30–40 ppm and shield chlorine from UV loss.",
+        "Saltwater Chlorinator Startup: Dissolve 8 bags (40 lb each, 320 lbs total) of pool salt to reach ~3,200 ppm.",
+        "Overflow Protection: Pair an Orbit B-hyve XD Smart Hose Watering Timer with your spigot to schedule timed fill blocks and prevent overnight skimmer overflows.",
+        "Evaporation Control: A fitted solar cover cuts daily evaporation by 78%, saving roughly 1,350 gallons per month on this 350 sq ft surface."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your local water utility rates against bulk tanker quotes in seconds using our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why isn't a 14x28 ft kidney pool calculated the same way as a 14x28 ft rectangle?",
+      "a": "A 14x28 ft rectangle at 4.75 ft average depth holds 13,929 gallons. Because a kidney shape curves inward along the waist and rounds all four corners, it holds roughly 90% of that volume—12,536 US gallons—using the 6.73247 hydraulic multiplier."
+    },
+    {
+      "q": "How long does it take to fill 12,536 gallons with two garden hoses?",
+      "a": "Running two hoses from separate exterior spigots typically yields around 20.0 GPM combined, filling a 14x28 ft kidney pool in 10.4 hours. That lets you start at 7:00 AM and reach mid-skimmer before dinner."
+    },
+    {
+      "q": "Will filling a 14x28 ft pool from a private well burn out my pump?",
+      "a": "Not if you respect duty/rest cycles. Running 45 minutes on and 25 minutes off gives an average effective flow of 9.0 GPM, completing the 12,536-gallon fill in 23.2 hours while using about 18.2 kWh ($3.13 at $0.17/kWh)."
+    },
+    {
+      "q": "How much does startup chemistry cost for a 12,536-gallon kidney pool?",
+      "a": "Scaling down from the $145 national average for a 15,000-gallon fresh fill, expect roughly $115 to $130 for initial alkalinity increaser, calcium hardness increaser, 4.1 lbs of CYA stabilizer, and liquid chlorine—plus around $65 to $80 extra if you are dosing 8 bags of salt."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-16ft-x-32ft-kidney-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-36ft-kidney-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-16ft-x-40ft-fiberglass-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

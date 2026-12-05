@@ -1,0 +1,170 @@
+{
+  "slug": "startup-water-chemistry-for-350-to-500-gallon-hot-tubs",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/startup-water-chemistry-for-350-to-500-gallon-hot-tubs/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fresh fill hot tub startup chemicals guide",
+  "title": "Fresh-Fill Startup Chemistry for 350–500 Gallon Hot Tubs & Spas",
+  "seoTitle": "350–500 Gal Hot Tub Fresh-Fill Startup Chemistry Guide",
+  "metaDescription": "350–500 gallon hot tub fresh-fill chemistry: exact oz/tsp dosing, 8.5 GPM 45-minute fill math, $2–$6 water cost, & run our Pool Volume & Fill Cost Calculator.",
+  "excerpt": "A 400-gallon hot tub holds less than 3% of a typical backyard pool, meaning a single misplaced tablespoon of acid or chlorine can swing water balance into corrosive or scaling territory. Follow this ounce-and-teaspoon startup sequence covering fill times, metal sequestration, dichlor-then-bleach sanitizing, and bather-safe pH locking.",
+  "quickAnswer": "Filling a 350 to 500 gallon hot tub takes just 41 to 59 minutes on a standard 5/8-inch garden hose at 8.5 GPM (or 24 to 34 minutes on a 3/4-inch high-flow hose at 14.5 GPM) and costs roughly $2 to $6 in municipal water (0.47 to 0.67 CCF). Startup chemistry must happen in strict order: sequester metals first if on well water, balance Total Alkalinity to 50–80 ppm using 0.75–1.5 oz of baking soda, set Calcium Hardness to 150–200 ppm to stop foaming, and shock with dichlor before heating to 100–104°F.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential backyard cedar deck with a modern 400-gallon acrylic hot tub being filled by a garden hose through a pre-filter into the filter well, crystal-clear water rising over stainless steel jets, soft afternoon sunlight, clean architectural photography, zero text or watermarks",
+    "alt": "Acrylic hot tub on residential cedar deck filling with a garden hose through a pre-filter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Fill Time, Volume, and Utility Cost for 350–500 Gallon Spas"
+    },
+    {
+      "type": "p",
+      "text": "Because spa drains and refills happen every 3 to 4 months due to Total Dissolved Solids (TDS) buildup, hot tub owners perform four times as many fresh-fill startups per year as inground pool owners. Fortunately, the water volume is small: a 7 ft × 7 ft spa with 32 inches of average water depth holds roughly 400 to 450 gallons, or just 0.53 to 0.60 CCF (at 748.052 gallons per CCF). Even in high-tier municipal water markets charging $8 to $12 per 1,000 gallons, a full drain-and-refill costs $3.20 to $5.40 on your water bill—or under $0.13 in electricity if you pump from a private well at 1.45 kWh per 1,000 gallons ($0.17/kWh)."
+    },
+    {
+      "type": "table",
+      "caption": "350–500 Gallon Hot Tub Fill Times & Dosing Multipliers",
+      "headers": [
+        "Spa Capacity",
+        "CCF Equivalent",
+        "5/8\" Hose (8.5 GPM)",
+        "3/4\" Hose (14.5 GPM)",
+        "Baking Soda (+10 ppm TA)",
+        "Dichlor Shock (+10 ppm FC)"
+      ],
+      "rows": [
+        [
+          "350 Gallons",
+          "0.47 CCF",
+          "41 minutes",
+          "24 minutes",
+          "0.84 oz (1.5 tbsp)",
+          "0.84 oz (~5 tsp)"
+        ],
+        [
+          "400 Gallons",
+          "0.53 CCF",
+          "47 minutes",
+          "28 minutes",
+          "0.96 oz (1.75 tbsp)",
+          "0.96 oz (~5.75 tsp)"
+        ],
+        [
+          "450 Gallons",
+          "0.60 CCF",
+          "53 minutes",
+          "31 minutes",
+          "1.08 oz (2 tbsp)",
+          "1.08 oz (~6.5 tsp)"
+        ],
+        [
+          "500 Gallons",
+          "0.67 CCF",
+          "59 minutes",
+          "34 minutes",
+          "1.20 oz (2.25 tbsp)",
+          "1.20 oz (~7.25 tsp)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Hot Tub Startup Targets Differ From Swimming Pools"
+    },
+    {
+      "type": "p",
+      "text": "Hot tubs operate at 100°F to 104°F with intense air-blower aeration, which changes carbonate chemistry dramatically compared to an 80°F swimming pool. Warm water outgasses carbon dioxide rapidly, driving pH upward every time you run the therapy jets. If you set Total Alkalinity to the classic 100–120 ppm pool target inside a 400-gallon spa, pH will rocket above 8.0 within 48 hours of jet use, causing cloudy water and scale crust on the titanium heater element."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Fill Through the Footwell Alone—Prime Through the Filter Well",
+      "text": "Push your garden hose nozzle directly down into the skimmer/filter standpipe when refilling a 350–500 gallon hot tub. Filling through the filter well forces water into the pump volute and heater manifold first, purging trapped air locks that otherwise trip 'FLO' or 'DRY' heater error codes on startup."
+    },
+    {
+      "type": "h2",
+      "text": "The 5-Step Fresh-Fill Chemical Sequence for Spas"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Pre-Filter Fill Water and Sequester Metals",
+          "text": "Attach a hose-end carbon/sediment pre-filter (or fill meter) before turning on the spigot. Once full, turn on circulation and add 1.5 to 2 oz of a metal sequestrant such as Jack's Magic The Purple Stuff per 400 gallons if you use well water or have copper plumbing."
+        },
+        {
+          "name": "Step 2: Set Total Alkalinity to 50–80 ppm First",
+          "text": "Test TA with a drop-count kit like the Taylor K-2006C. In a 400-gallon spa, 0.96 oz of baking soda raises TA by 10 ppm. If your tap water arrives at 140+ ppm TA, use small 0.5 oz increments of dry acid or muriatic acid with jets running to walk TA down to 60–70 ppm before expecting pH to stay stable."
+        },
+        {
+          "name": "Step 3: Bring Calcium Hardness to 150–200 ppm",
+          "text": "Soft tap water (<100 ppm CH) causes severe surface foaming as soon as high-velocity spa jets turn on. Add calcium chloride at ~0.55 oz per 400 gallons per 10 ppm CH needed. Do not exceed 250 ppm CH in a heated spa to protect the heater core from scale."
+        },
+        {
+          "name": "Step 4: Lock pH Between 7.4 and 7.6",
+          "text": "After TA and CH stabilize and water warms past 90°F, test pH. Keep pH at 7.4–7.6—never above 7.8—so sanitizer remains active and acrylic shell gaskets stay supple."
+        },
+        {
+          "name": "Step 5: Sanitize With Dichlor to Build 30 ppm CYA, Then Switch",
+          "text": "Use granular sodium dichlor (dichloroisocyanurate) for the first week of a fresh 400-gallon fill. Every 10 ppm of Free Chlorine added by dichlor also adds 9 ppm of Cyanuric Acid (CYA). Once you have added roughly 33 ppm cumulative FC via dichlor (putting CYA near 30 ppm), switch to unscented 6%–10% liquid bleach for daily sanitizing so CYA does not climb past 50 ppm and cause chlorine lock."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Avoiding Foam and Over-Stabilization in Small Water Volumes"
+    },
+    {
+      "type": "p",
+      "text": "A 400-gallon hot tub has a bather-to-water ratio roughly 30 times higher than a 15,000-gallon pool. Two adults soaking for 30 minutes introduce sweat, lotions, and detergents that demand roughly 3 to 5 ppm of Free Chlorine immediately afterward. Relying exclusively on dichlor granules for 90 days pushes CYA past 100 ppm, which slashes chlorine's sanitizing speed and forces an early drain-and-refill."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a dedicated kitchen scale (0.1 g resolution) or calibrated measuring spoons; never eyeball scoops meant for 10,000-gallon pools.",
+        "Measure exact fill gallons with a 3/4-inch GHT brass flow meter—even a 50-gallon error on a 400-gallon tub is a 12.5% dosing error.",
+        "Leave the thermal spa cover open for 20 minutes after adding shock so volatile chloramines off-gas instead of bleaching the underside of the vinyl cover."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact spa capacity in gallons and CCF, compare hose fill minutes, and estimate annual water-and-chemical costs using our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to fill a 450-gallon hot tub with a normal garden hose?",
+      "a": "On a standard 5/8-inch garden hose delivering 8.5 GPM at 45 PSI, a 450-gallon hot tub fills in 53 minutes. Upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts fill time to 31 minutes, while a long 100-foot 1/2-inch hose at 5.5 GPM takes 82 minutes."
+    },
+    {
+      "q": "Why shouldn't I use trichlor tablets in a 350–500 gallon hot tub?",
+      "a": "Trichlor pucks are formulated for large 10,000–30,000 gallon pools. They have an extremely acidic pH (~2.8), dissolve unpredictably in 104°F water, and rapidly corrode spa heater elements, pump seals, and cover pillows while voiding most spa manufacturer warranties."
+    },
+    {
+      "q": "Can I use my Taylor K-2006C pool test kit on a hot tub?",
+      "a": "Yes. The Taylor K-2006C FAS-DPD titration kit works identically on spas and pools, measuring Free Chlorine, Combined Chlorine, pH, TA, CH, and CYA down to 0.2 or 0.5 ppm precision. Allow hot tub water samples to cool slightly toward room temperature before running the CYA turbidity test for maximum accuracy."
+    },
+    {
+      "q": "How much does a fresh-fill hot tub drain and refill add to my utility bill?",
+      "a": "A 400-gallon refill equals 0.535 CCF (748.052 gallons per CCF). At typical US municipal water rates of $4 to $10 per 1,000 gallons, the water itself costs $1.60 to $4.00, while reheating 400 gallons from 60°F to 102°F takes roughly 41 kWh (~$7.00 at $0.17/kWh)."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/shocking-a-fresh-fill-with-bleach-vs-cal-hypo-vs-dichlor/",
+    "/fresh-fill-water-chemistry-and-startup/why-hard-fill-water-should-avoid-cal-hypo-shock/",
+    "/fresh-fill-water-chemistry-and-startup/baking-soda-vs-soda-ash-for-raising-ta-vs-ph/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

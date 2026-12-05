@@ -1,0 +1,183 @@
+{
+  "slug": "how-much-salt-to-add-to-new-saltwater-pool-fill",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/how-much-salt-to-add-to-new-saltwater-pool-fill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many bags of salt for fresh filled pool",
+  "title": "Salt Bag Chart: Exact 40-lb Bags Needed for a Fresh Pool Fill",
+  "seoTitle": "Pool Salt Bag Chart: Exact 40-lb Bags for a Fresh Fill",
+  "metaDescription": "See how many 40-lb bags of salt a fresh pool fill needs (10 bags for 15,000 gal at 3,200 ppm), plus 24-hr dissolve rules and our Maintenance Estimator.",
+  "excerpt": "Dumping too many 40-lb bags of pool salt into a fresh fill triggers high-salt shutoffs on your chlorine generator and forces an expensive partial drain. Use this exact gallon-by-gallon salt bag chart, target ppm table, and 24-hour circulation checklist to hit your salt cell's sweet spot on the first try.",
+  "quickAnswer": "To reach a standard 3,200 ppm salt target from 0 ppm fresh tap water, a 15,000-gallon pool (20.05 CCF) needs 400 lbs of pure pool salt—exactly 10 standard 40-lb bags. Always verify your exact fill gallons first, leave the salt cell turned off while brushing salt until dissolved, and circulate for 24 full hours (or wait 28 days on brand-new plaster) before energizing the generator.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view beside a residential inground swimming pool with neatly stacked 40-lb white pool salt bags on a concrete patio beside a pool brush and digital salt tester, clear blue water, natural late-morning sunlight, crisp depth of field, zero text or logos on bags",
+    "alt": "Stacked 40-lb pool salt bags beside a pool brush on a concrete patio next to a freshly filled residential pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Math Behind Pool Salt Dosing (Lbs per 10,000 Gallons)"
+    },
+    {
+      "type": "p",
+      "text": "Saltwater chlorine generators (SWGs) do not turn your pool into ocean water (35,000 ppm); most US residential cells operate between 2,700 and 3,400 ppm, with 3,000 to 3,200 ppm as the typical sweet spot. One pound of 99.8% pure pool salt raises 10,000 gallons of water by 12 ppm, which means one 40-lb bag raises 10,000 gallons by 480 ppm. In a 15,000-gallon pool, each 40-lb bag adds 320 ppm—making the math clean and predictable: 10 bags equals 3,200 ppm."
+    },
+    {
+      "type": "p",
+      "text": "Before buying a single pallet of salt, confirm two numbers: your true pool gallonage and your tap water's baseline Total Dissolved Solids (TDS) or chloride reading. If you tracked your fill with a 3/4-inch GHT brass water flow meter (+/- 5% accuracy across 0.3–12 GPM) or calculated cubic feet using 7.48052 gallons per cubic foot, you will avoid the classic 2,000-gallon estimation error that causes homeowners to overshoot 3,600 ppm."
+    },
+    {
+      "type": "h2",
+      "text": "40-lb Salt Bag Chart by Pool Volume and Target PPM"
+    },
+    {
+      "type": "table",
+      "caption": "Exact Number of 40-lb Pool Salt Bags Needed from 0 ppm Tap Water",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "2,800 ppm (Low-Salt Cell)",
+        "3,000 ppm (Standard Target)",
+        "3,200 ppm (Optimal Target)",
+        "3,400 ppm (High-End Target)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "5.8 bags (233 lbs)",
+          "6.3 bags (250 lbs)",
+          "6.7 bags (267 lbs)",
+          "7.1 bags (283 lbs)"
+        ],
+        [
+          "12,500 gal",
+          "7.3 bags (292 lbs)",
+          "7.8 bags (313 lbs)",
+          "8.3 bags (333 lbs)",
+          "8.9 bags (354 lbs)"
+        ],
+        [
+          "15,000 gal",
+          "8.8 bags (350 lbs)",
+          "9.4 bags (375 lbs)",
+          "10.0 bags (400 lbs)",
+          "10.6 bags (425 lbs)"
+        ],
+        [
+          "20,000 gal",
+          "11.7 bags (467 lbs)",
+          "12.5 bags (500 lbs)",
+          "13.3 bags (533 lbs)",
+          "14.2 bags (567 lbs)"
+        ],
+        [
+          "25,000 gal",
+          "14.6 bags (583 lbs)",
+          "15.6 bags (625 lbs)",
+          "16.7 bags (667 lbs)",
+          "17.7 bags (708 lbs)"
+        ],
+        [
+          "30,000 gal",
+          "17.5 bags (700 lbs)",
+          "18.8 bags (750 lbs)",
+          "20.0 bags (800 lbs)",
+          "21.3 bags (850 lbs)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Hold Back 10% of Your Salt Bags on Day One",
+      "text": "Always add 85% to 90% of your calculated bag count first, circulate for 24 hours, and test with an independent drop kit or calibrated salinity meter before adding the final bag. Municipal water in coastal or hard-water cities can already carry 100 to 300 ppm of background chlorides, which pushes a full-dose salt addition straight into a high-salt error."
+    },
+    {
+      "type": "h2",
+      "text": "How to Add Pool Salt Without Damaging Your Pump or Surface"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Turn Off the Saltwater Chlorine Generator First",
+          "text": "Switch the SWG control panel to OFF or 0% output before opening the first bag. If a slug of hyper-saline water hits an energized titanium cell plate, it can trip over-amperage sensors and shorten cell life."
+        },
+        {
+          "name": "Add Metal Sequesterant Before Salt on High-TDS Fills",
+          "text": "Saltwater pools run higher conductivity and are prone to scale and metal staining. Treat fresh fill water with Jack's Magic The Purple Stuff (1 quart per 10,000+ gallons) and balance TA, pH, and CYA before pouring salt."
+        },
+        {
+          "name": "Broadcast Evenly Across the Shallow End and Brush Immediately",
+          "text": "Walk the perimeter of the shallow end while pouring 99.8% pure pool salt slowly—never dump a 40-lb pile into one corner or directly into the skimmer. Use a nylon wall brush to sweep undissolved crystals off the floor until the water clears."
+        },
+        {
+          "name": "Circulate 24 Hours Before Energizing the Cell",
+          "text": "Keep the main pump running continuously for 24 hours (with the main drain open if equipped) so dense brine at the bottom mixes completely. Only after 24 hours should you test salinity and power on the SWG."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Type of Salt to Buy (and What to Avoid)"
+    },
+    {
+      "type": "p",
+      "text": "Choose solar-evaporated or mechanically evaporated pool salt labeled 99.8% pure sodium chloride with zero anti-caking agents (yellow prussiate of soda / YPS). Water softener pellets contain binders that dissolve slowly and can leave cloudy residue on vinyl liners, while rock salt contains insoluble grit and iron that stain fresh plaster within days."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Look for 'Fine Grade' or 'Ultra-Pure Pool Salt' in 40-lb bags; finer crystals dissolve in 10–15 minutes of brushing compared to coarse solar crystals.",
+        "Never add salt to a newly plastered or pebble-finish pool until Day 28 of the NPC startup cure window; use liquid chlorine during the first four weeks.",
+        "Factor salt cell replacement into your annual budget: an amortized salt cell adds roughly $48/month over its 3-to-5-year lifespan alongside reduced routine chlorine purchases."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fixing an Over-Salted Pool Without Wasting Your Entire Fill"
+    },
+    {
+      "type": "p",
+      "text": "Salt does not evaporate. If you accidentally push salinity to 4,200 ppm and your generator flashes a 'High Salt' shutdown, the only fix is dilution. Dropping 4,200 ppm down to 3,200 ppm requires draining and replacing roughly 24% of the pool—3,600 gallons (4.81 CCF) in a 15,000-gallon pool, or 7.1 hours of refilling on an 8.5 GPM garden hose. Using a solar cover cuts evaporation by 78% and keeps backwash losses low so your salt level stays locked all summer."
+    },
+    {
+      "type": "cta",
+      "text": "Compare salt cell amortization ($48/month avg), variable-speed pump kWh savings, and seasonal chemical costs in our Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I swim in the pool right after pouring 40-lb bags of salt?",
+      "a": "Wait until every visible salt crystal has been brushed and dissolved—typically 20 to 30 minutes with fine-grade pool salt—and confirm Free Chlorine and pH are in safe swimming range. Swimming over a pile of undissolved salt can irritate bare feet and stir dense brine before it mixes."
+    },
+    {
+      "q": "How long should I wait to add salt to a brand-new plaster pool?",
+      "a": "The National Plasterers Council (NPC) and nearly all major plaster and SWG manufacturers require waiting a full 28 days before adding salt to newly applied plaster, quartz, or pebble finishes. Early salt exposure weakens curing cement paste and voids surface warranties."
+    },
+    {
+      "q": "Why does my salt cell display a different ppm reading than my test strips?",
+      "a": "Most salt cells estimate salinity indirectly by measuring electrical conductivity and water temperature; cold water under 65°F or calcium scale on the titanium plates makes the controller read artificially low. Always verify true salinity with a Taylor drop-test kit or calibrated digital TDS/salt meter before adding another 40-lb bag."
+    },
+    {
+      "q": "Does filling with a 6,500-gallon water truck change how much salt I need?",
+      "a": "No, bulk water trucks haul potable municipal water with near-zero salt, so your 40-lb bag count stays the same. However, if you use two 6,500-gallon truck loads ($385 average per load, 45 minutes per unload) to fill a 13,000-gallon pool, you know your exact starting volume to within a few hundred gallons before opening a single bag."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/",
+    "/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-stabilizer-cya-to-add-to-fresh-filled-pool/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

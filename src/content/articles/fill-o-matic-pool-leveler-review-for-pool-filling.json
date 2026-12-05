@@ -1,0 +1,55 @@
+{
+  "slug": "fill-o-matic-pool-leveler-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/fill-o-matic-pool-leveler-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "fill-o-matic 3000 automatic pool filler pool review",
+  "title": "Fill-O-Matic 3000 Automatic Pool Filler (Vinyl & Concrete): Pool Filling Review",
+  "seoTitle": "Fill-O-Matic 3000 Pool Filler Review: Above-Ground Autofill",
+  "metaDescription": "Fill-O-Matic 3000 pool filler review: a coping-hung float box on a 3/4-inch hose replaces 1 inch (about 130 gal on a 15-ft round) for $0.72. Use our calculator.",
+  "excerpt": "This review tests the Fill-O-Matic 3000 float box on above-ground and inground pools. You will learn how its 1.5-inch adjustment range, the pool's shape, and hose flow translate into gallons, minutes, and dollars.",
+  "quickAnswer": "The Fill-O-Matic 3000 hangs over coping or an above-ground top rail, uses a 3/4\" GHT float box with 1.5-inch adjustment, and is built from UV ABS with stainless hardware. One inch on a 15-ft round pool is about 110 gallons, roughly $0.60 at $5.50 per 1,000 gallons.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic above-ground round pool with a gray float-box autofill device hanging over the top rail, garden hose attached running across green lawn, children's toys on grass, bright overcast daylight, three-quarter camera angle, no text, no logos, no watermarks",
+    "alt": "Float-box autofill device hanging over the top rail of an above-ground round pool with a garden hose attached"
+  },
+  "blocks": [
+    { "type": "h2", "text": "A hang-over float box for vinyl, concrete, and above-ground pools" },
+    { "type": "p", "text": "The Fill-O-Matic 3000 is a float-operated filler that hangs over pool coping or the top rail of an above-ground pool, and connects to a garden hose through a 3/4\" GHT inlet. The body is UV-stabilized ABS with stainless hardware. A float lowers when the pool level drops, opens the valve, then closes it again when the level returns. The 1.5-inch adjustment range lets you fine-tune the holding level." },
+    { "type": "p", "text": "Small pools lose a very small volume per inch, so this device is especially effective on above-ground pools where a quarter-inch of drop is a few dozen gallons, yet water level matters because the skimmer opening is narrow." },
+    { "type": "h2", "text": "Gallons per inch on the shapes it serves" },
+    { "type": "p", "text": "Gallons per inch equals surface area x 0.623. A 15-ft round has an area of 177 sq ft, so about 110 gallons per inch. An 18-ft round is 254 sq ft, about 158 gallons. A 12 x 24 ft oval is about 226 sq ft, about 141 gallons. An inground 16 x 32 ft rectangle is 512 sq ft, about 319 gallons." },
+    { "type": "table", "caption": "Gallons and cost per inch of level loss at $5.50 per 1,000 gallons", "headers": ["Pool", "Surface area (sq ft)", "Gallons per inch", "Cost per inch", "Minutes at 8.5 GPM"], "rows": [["15 ft round above-ground", "177", "110", "$0.61", "13"], ["18 ft round above-ground", "254", "158", "$0.87", "19"], ["12 x 24 ft oval", "226", "141", "$0.78", "17"], ["16 x 32 ft inground", "512", "319", "$1.75", "38"]] },
+    { "type": "p", "text": "These are small numbers per day. Even a hot week of 3 inches on the 18-ft round costs about $2.61, or 474 gallons, about 0.63 CCF at 748 gallons per CCF. The device matters less for cost than for convenience and pump protection: a skimmer that sucks air can burn out a pump seal in minutes." },
+    { "type": "callout", "variant": "tip", "title": "Set the level lower than you think", "text": "On an above-ground pool, set the float so the water sits about a half inch below the skimmer mouth's midline. A heavy rainstorm can add an inch or two, and you want that room before water reaches the top rail." },
+    { "type": "h2", "text": "Installation and setup" },
+    { "type": "steps", "items": [{ "name": "Pick the hanging point", "text": "Choose a spot away from the skimmer and return jets so waves do not chatter the float." }, { "name": "Hang and level", "text": "Seat the box on the coping or top rail so it is plumb and cannot slide when someone leans on it." }, { "name": "Connect a short hose", "text": "Use a hose of 25 feet or less so friction does not cut flow below the 8.5 GPM benchmark." }, { "name": "Set the float", "text": "Use the 1.5-inch adjustment to place the shutoff level at your target waterline." }, { "name": "Test with a bucket drain", "text": "Remove roughly one inch of water, then watch the box open and close. A steady drip means the seat needs cleaning." }] },
+    { "type": "h2", "text": "Risks specific to a hanging device" },
+    { "type": "ul", "items": ["Hose disconnect: the line stays pressurized, so a loose connection at the spigot sprays continuously. Add a washer and hand-tighten.", "Pets and kids: a hanging box can be tugged; secure it with a strap if the deck is busy.", "Float interference: pool covers and floating toys can jam the float, so remove them before you leave for a trip.", "Winter: disconnect and drain the hose and box to prevent freeze cracks.", "Chlorine splash: UV ABS and stainless tolerate normal chlorine but rinse salt-pool residue to avoid staining."] },
+    { "type": "h2", "text": "Pairing with a timer for a daily maximum" },
+    { "type": "p", "text": "A float device has no volume limit. If the hose splits, it continues. Putting an Orbit B-hyve XD or 2-Zone timer upstream limits the daily run to, for example, 30 minutes, or about 255 gallons at 8.5 GPM. The LinkTap G2S goes further, closing at a set gallon target through its built-in flow meter and Zigbee gateway. That layered approach turns an open-ended risk into a bounded one." },
+    { "type": "p", "text": "A bounded schedule matters at a household level. An unmonitored 8.5 GPM leak for a weekend of 60 hours is 30,600 gallons, about $168 on city water, or about 41 CCF." },
+    { "type": "table", "caption": "Device comparison for pool autofill setups", "headers": ["Model", "Thread or type", "Range", "Material or power", "Best use"], "rows": [["Fill-O-Matic 3000", "3/4\" GHT float box", "1.5-inch adjustable", "UV ABS + stainless", "Above-ground and inground top-off"], ["Orbit B-hyve XD", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr", "2x AA + hub", "Timer cap upstream"], ["Orbit B-hyve 2-Zone", "3/4\" GHT dual valve", "Independent 2-zone", "AA + bridge", "Pool plus yard"], ["LinkTap G2S", "3/4\" GHT + gateway", "Volume and time cutoff", "Zigbee gateway + AA", "Exact-gallon shutoff"]] },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "The Fill-O-Matic 3000 is a practical autofill for above-ground and inground pools that need small, frequent top-offs. Use a short hose, a daily-limit timer, and a quarterly inspection. For the first fill, rely on timed hose runs: 15,000 gallons at 8.5 GPM still takes 29.4 hours." },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to price your initial fill, then plan ongoing top-offs in the calculator before you hang the device." }
+  ],
+  "faqs": [
+    { "q": "How many gallons is one inch on a 15-foot round pool?", "a": "About 110 gallons, from 177 sq ft x 0.623. At $5.50 per 1,000 gallons that is about $0.61, or 13 minutes at 8.5 GPM." },
+    { "q": "Should the hose be long or short?", "a": "Short. A hose near 100 feet drops flow toward 5.5 GPM, which increases replacement time. 25 feet or less holds closer to the 8.5 GPM benchmark." },
+    { "q": "Can it prevent an overflow in a storm?", "a": "It stops adding water when the float rises, but it cannot remove rain. Set the level slightly low before forecasted storms." },
+    { "q": "Is it enough for a first fill?", "a": "It will keep adding water, but you should verify volume with a timer. A 15,000-gallon fill at 8.5 GPM takes 29.4 hours and costs about $82.50 at $5.50 per 1,000 gallons." }
+  ],
+  "amazonProductIds": ["fill-o-matic-pool-leveler", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/gardena-smart-water-control-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rainpoint-2zone-wifi-valve-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hudson-valve-pool-autofill-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

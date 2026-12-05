@@ -1,0 +1,70 @@
+{
+  "slug": "orbit-bhyve-xd-vs-diivoo-wifi-hose-timer",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-vs-diivoo-wifi-hose-timer/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "orbit bhyve xd vs diivoo wifi hose timer",
+  "title": "Orbit B-hyve XD vs. Diivoo Wi-Fi Hose Timer: App Control and Brass Build for Pool Fills",
+  "seoTitle": "Orbit B-hyve XD vs Diivoo Wi-Fi Hose Timer for Pool Fills",
+  "metaDescription": "Orbit B-hyve XD vs Diivoo Wi-Fi hose timer for pool fills: cycle limits, brass swivel, 8.5 GPM math and $/1,000 gal costs. Plan yours in our calculator.",
+  "excerpt": "Both timers wrap a 3/4-inch GHT valve in a Wi-Fi hub, but their run limits, outlet counts, and app features diverge. See which one best protects a pool from overflow during multi-hour fills.",
+  "quickAnswer": "The Orbit B-hyve XD runs cycles from 1 minute to 24 hours, long enough to cover a 33.8-hour 17,233-gallon refill in two runs, while the Diivoo is a 2-zone brass-inlet timer with rain delay aimed at budget top-offs. For a pool fill the deciding factor is maximum run time and how reliably each closes the valve if Wi-Fi drops.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-by-side scene of two smart hose timers mounted on adjacent outdoor spigots against a cedar fence, hoses curling toward a backyard swimming pool visible in the background, soft overcast light, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Two smart hose timers on backyard spigots with hoses running toward a residential swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The Core Difference: One Outlet with Long Runs vs. Two Outlets with Rain Delay" },
+    { "type": "p", "text": "The Orbit B-hyve XD, as listed, is a 3/4-inch GHT single-valve timer with a brass swivel, powered by 2 AA batteries and connected through a Wi-Fi hub, with cycles from 1 minute to 24 hours. The Diivoo Wi-Fi Sprinkler Timer is a 2-zone unit with a 3/4-inch GHT brass inlet, a 2.4 GHz hub, AA power, timed cycles, and a rain delay feature. Both are time-based valves, meaning neither measures gallons: you convert volume to minutes yourself." },
+    { "type": "p", "text": "That conversion is simple but easy to get wrong. A 16x32 pool with an average 4.5-foot depth holds 17,233 gallons. At the standard 5/8-inch hose benchmark of 8.5 GPM, the refill takes 2,027 minutes, or 33.8 hours. A 24-hour maximum means the B-hyve XD could cover about 12,240 gallons in one cycle, then finish with a second program. A timer with a shorter cap simply needs more scheduled cycles." },
+    { "type": "h2", "text": "Run-Time Planning for Real Pools" },
+    { "type": "table", "caption": "Hours to fill at 8.5 GPM, with cost at $5.00 per 1,000 gallons and $0.25 per 1,000 gallons for a private well", "headers": ["Pool", "Gallons", "Hours at 8.5 GPM", "City water cost", "Well electricity"], "rows": [
+      ["12x24 rectangular, 4 ft average", "8,614", "16.9 hr", "$43.07", "$2.15"],
+      ["16x32 rectangular, 4.5 ft average", "17,233", "33.8 hr", "$86.17", "$4.31"],
+      ["18x36 rectangular, 5 ft average", "24,236", "47.5 hr", "$121.18", "$6.06"],
+      ["Round 24 ft, 4 ft water", "13,537", "26.5 hr", "$67.69", "$3.38"],
+      ["Round 15 ft, 3.5 ft water", "4,627", "9.1 hr", "$23.14", "$1.16"]
+    ] },
+    { "type": "p", "text": "Use these figures to size the timer's job. If your biggest pool needs a 47.5-hour fill, either timer needs at least two runs on a single day or a program that continues across days. The point of the timer is not convenience; it is a bounded failure." },
+    { "type": "h2", "text": "App Behavior and Offline Safety" },
+    { "type": "p", "text": "Hub-based timers receive commands over a radio link and generally store the schedule locally. The safe test is to start a 10-minute run, unplug the hub, and verify the valve closes on time. Do this with both products. Beyond that, compare how each app handles a failed command. Does it notify you when a run starts, finishes, or fails? An overflow often happens when the timer closed late, not when it failed to open." },
+    { "type": "p", "text": "The Diivoo's rain delay is a helpful feature for top-offs: a wet week makes evaporation top-offs unnecessary, and a skipped run saves about 319 gallons per inch on a 16x32 pool. Rain delay is less relevant to a one-off full refill." },
+    { "type": "callout", "variant": "tip", "title": "Use a 2-hour cap for top-offs and a 12-hour cap for refills", "text": "For weekly top-offs, set a 90 to 120 minute window at 8.5 GPM, delivering 765 to 1,020 gallons maximum. For refills, cap at 12 hours so you inspect the pool at least twice a day: 8.5 GPM x 720 minutes is 6,120 gallons, or about 19 inches on this pool." },
+    { "type": "h2", "text": "Build Quality, Power, and Seasonal Use" },
+    { "type": "p", "text": "Brass swivel inlets on both products resist cross-threading and survive repeated attachment better than plastic. Both depend on AA batteries; plan to replace them before each season and at the midpoint of summer, because a dead battery may leave the valve closed, which is safe, or in some designs may leave it at its last state. Check the manual for failure state. Both products should be drained and brought inside in freezing weather, because trapped water splits housings." },
+    { "type": "ul", "items": [
+      "B-hyve XD: single outlet, 1 minute to 24 hours, hub-connected, brass swivel.",
+      "Diivoo 2-Zone: two outlets, rain delay, 2.4 GHz hub only, brass inlet.",
+      "Neither measures gallons; use LinkTap G2S if exact-volume cutoff is the priority.",
+      "For a pool plus a yard on one spigot, the B-hyve 2-Zone is the more natural fit."
+    ] },
+    { "type": "h2", "text": "Which One to Buy for Pool Filling" },
+    { "type": "p", "text": "Choose the B-hyve XD when you want long cycles and a well-known app ecosystem for a single fill hose. Choose the Diivoo when you want two independently scheduled outlets on a budget and you accept a more limited feature set. Neither is a substitute for walking out to look at the waterline. If you need a gallon-exact stop, look at the LinkTap G2S; if you want the same two-zone convenience with a bigger app ecosystem, consider the B-hyve 2-Zone." },
+    { "type": "steps", "items": [
+      { "name": "Check your 2.4 GHz coverage", "text": "Stand at the spigot with a phone and confirm the signal before choosing a hub location." },
+      { "name": "Measure GPM with a bucket", "text": "Time a 5-gallon fill, then divide: 35 seconds is about 8.6 GPM." },
+      { "name": "Compute the run", "text": "Divide target gallons by GPM. 8,000 gallons at 8.5 GPM is about 15.7 hours." },
+      { "name": "Split into capped cycles", "text": "Program two 8-hour runs rather than one 16-hour run so you can inspect between them." },
+      { "name": "Test the offline close", "text": "Disconnect the hub during a short run and verify the valve shuts on schedule." }
+    ] },
+    { "type": "cta", "text": "Open the Pool Volume & Fill Cost Calculator to convert your pool's gallons and local rate into exact timer cycles and a dollar total." }
+  ],
+  "faqs": [
+    { "q": "Can either timer run a 24-hour fill?", "a": "The B-hyve XD supports cycles up to 24 hours, delivering about 12,240 gallons at 8.5 GPM. For longer fills, chain cycles. Even with a 24-hour option, many owners prefer 8 to 12 hour cycles so they can check the waterline." },
+    { "q": "Does a 3/4-inch GHT inlet increase my fill rate?", "a": "No. The thread standard only matches the faucet. Flow depends on pressure and hose diameter: roughly 5.5 GPM for a long 1/2-inch run, 8.5 GPM for 5/8-inch, and 14.5 GPM for a 3/4-inch contractor hose." },
+    { "q": "How much will a full 17,233-gallon fill cost on my bill?", "a": "At $5.00 per 1,000 gallons it is $86.17, and at $4.50 per CCF of 748 gallons it is about $103.67 for 23.0 CCF. Sewer charges, if applied, can add as much again, so ask your utility about a credit." },
+    { "q": "What if I fill from a private well?", "a": "Use a 45-minute run and 25-minute rest schedule, averaging about 9 GPM. A timer with minute-level programming handles this. At 1.45 kWh per 1,000 gallons and $0.17 per kWh, a full fill costs roughly $4.31 in pump electricity." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "diivoo-wifi-dual-hose-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-vs-orbit-bhyve-xd/",
+    "/smart-hose-timers-and-auto-shutoff-valves/eve-aqua-thread-vs-rachio-smart-hose-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-vs-diivoo-wifi-2zone-timer/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

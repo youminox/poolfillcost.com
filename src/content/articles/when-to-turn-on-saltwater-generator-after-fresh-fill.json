@@ -1,0 +1,164 @@
+{
+  "slug": "when-to-turn-on-saltwater-generator-after-fresh-fill",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "when turn on salt cell after filling new pool",
+  "title": "Why You Must Wait 24 Hours (or 28 Days on Plaster) Before Salt Startup",
+  "seoTitle": "When to Turn On Salt Cell After Pool Fill: 24-Hr & 28-Day Rule",
+  "metaDescription": "Learn when to turn on a salt cell after filling a new pool (24 hrs on vinyl/fiberglass, 28 days on plaster, 15,000 gal = 10 bags) + Hose vs Truck Calculator.",
+  "excerpt": "Powering on a saltwater chlorine generator before salt fully dissolves—or before new plaster finishes its 28-day cure—can ruin titanium cell plates and void surface warranties. Here is the exact timeline for vinyl, fiberglass, and plaster pools, plus how to sanitize safely while your salt cell stays off.",
+  "quickAnswer": "Wait at least 24 full hours of continuous pump circulation after adding 40-lb salt bags before turning on your saltwater chlorine generator on an existing vinyl, fiberglass, or cured plaster pool. On a brand-new plaster, quartz, or pebble finish, keep the salt cell off and add zero salt for a full 28 days, sanitizing with liquid chlorine until Day 29.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a residential pool equipment pad showing a digital saltwater chlorine generator control box powered off beside a PVC-plumbed transparent salt cell, variable-speed pump, and copper manifold in afternoon sunlight, sharp focus, zero text or brand logos",
+    "alt": "Saltwater chlorine generator control panel and clear PVC salt cell on a residential pool equipment pad"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Happens If You Turn On the Salt Cell Too Soon?"
+    },
+    {
+      "type": "p",
+      "text": "When you pour 400 lbs of pool salt (ten 40-lb bags for a 15,000-gallon pool targeting 3,200 ppm) into fresh water, dense brine sinks immediately to the deepest point of the pool. If your main drain pulls that hyper-concentrated slug of 15,000+ ppm brine directly through an energized titanium salt cell, electrical amperage spikes sharply. That spike trips internal thermal fuses, blisters the ruthenium-iridium catalytic coating on the plates, or triggers a false 'High Salt / Check Cell' fault that locks out production."
+    },
+    {
+      "type": "p",
+      "text": "Even worse, powering on a salt cell before you have balanced Total Alkalinity, pH, Calcium Hardness, and Cyanuric Acid (CYA) forces the cell to run at 100% output just to fight UV chlorine burn-off. Since an amortized replacement salt cell already costs roughly $48/month over its useful lifespan, burning through plate hours on unstabilized Day-1 tap water wastes both electricity and cell life."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Two Non-Negotiable Wait Times: 24 Hours vs. 28 Days",
+      "text": "For vinyl liners, fiberglass shells, and cured plaster pools, circulate salt for 24 hours with the SWG switched OFF before powering the cell on. For newly plastered, quartz, or pebble pools, wait 28 full days before adding salt or energizing the cell."
+    },
+    {
+      "type": "h2",
+      "text": "Wait-Time Comparison by Pool Surface and Fill Method"
+    },
+    {
+      "type": "table",
+      "caption": "Salt Cell Startup Timeline by Pool Finish (15,000-Gallon Benchmark)",
+      "headers": [
+        "Pool Surface Type",
+        "Salt Addition Timing",
+        "SWG Power-On Delay",
+        "Interim Sanitizer & Notes"
+      ],
+      "rows": [
+        [
+          "Vinyl Liner (Fresh Fill)",
+          "After TA, pH, Calcium & CYA (Day 1–2)",
+          "24 hours after brushing all salt",
+          "Use 10% liquid chlorine (77 fl oz = 4 ppm) until SWG starts."
+        ],
+        [
+          "Fiberglass Shell (Fresh Fill)",
+          "After TA, pH, Calcium & CYA (Day 1–2)",
+          "24 hours after brushing all salt",
+          "Sequester metals first (Jack's Magic Purple Stuff) to stop gelcoat stains."
+        ],
+        [
+          "Existing Cured Plaster (Drain & Refill)",
+          "After TA, pH, Calcium & CYA (Day 1–2)",
+          "24 hours after brushing all salt",
+          "Verify exact gallons (20.05 CCF for 15k gal) before dosing salt."
+        ],
+        [
+          "Brand-New Plaster / Pebble / Quartz",
+          "Day 29 (after 28-day NPC cure)",
+          "Day 30 (24 hrs after Day-29 salt)",
+          "Use liquid chlorine only for Weeks 1–4; brush plaster dust 2x/day."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Sanitize Your Fresh Fill While the Salt Cell Stays Off"
+    },
+    {
+      "type": "p",
+      "text": "A salt cell is a chlorine generator, not a fast-acting shock system. Even after you turn it on, an average residential cell produces only 1.0 to 1.4 lbs of chlorine gas per 24 hours of continuous runtime—meaning it is designed to maintain an existing chlorine residual, not build one from 0 ppm on a fresh fill. During the 24-hour salt circulation window (or the 28-day new-plaster cure), dose with 10% or 12.5% unstabilized liquid chlorine."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Verify Volume and Sequester Metals",
+          "text": "Track fill gallons with a 3/4-inch GHT brass flow meter (or count 6,500-gallon water truck loads at $385 average per load) so your salt and chemical math are exact. Add a metal sequesterant before chlorinating."
+        },
+        {
+          "name": "Step 2: Balance TA, pH, Calcium, and CYA (60–80 ppm)",
+          "text": "Saltwater pools need higher CYA (60–80 ppm) than traditional chlorine pools so the cell doesn't overwork under summer UV. Dissolve granular CYA in a skimmer sock first."
+        },
+        {
+          "name": "Step 3: Dose Liquid Chlorine to 3–5 ppm",
+          "text": "Add liquid sodium hypochlorite to establish your baseline Free Chlorine residual. Check with a Taylor K-2006C FAS-DPD kit so you know your starting ppm."
+        },
+        {
+          "name": "Step 4: Add Salt, Brush, and Wait 24 Hours",
+          "text": "Broadcast 40-lb bags of 99.8% pure pool salt across the shallow end, brush until clear, and run the pump for 24 hours with the SWG switched OFF. Confirm salinity is 3,000–3,200 ppm before flipping the cell ON."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pre-Startup Checklist Before Flipping the SWG Switch"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Water temperature is above 60°F (most salt cells shut down below 52–60°F to prevent plate damage; cold spring fills must stay on liquid chlorine until water warms).",
+        "Independent salinity test reads between 2,800 and 3,400 ppm—never rely solely on the controller's 'instant salt' display during the first 24 hours.",
+        "pH is dialed to 7.4–7.5 and Total Alkalinity is 70–80 ppm, because active salt cells generate sodium hydroxide inside the cell chamber and naturally push pH upward."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Balancing Fill Time, Electricity, and Seasonal Salt Costs"
+    },
+    {
+      "type": "p",
+      "text": "Filling a 15,000-gallon saltwater pool takes 29.4 hours on a 5/8-inch hose at 8.5 GPM, 17.2 hours on a 3/4-inch contractor hose at 14.5 GPM, or under two hours with two 6,500-gallon water trucks plus hose top-off. Once your salt cell is running alongside a variable-speed pump (135 kWh/month vs. 420 kWh/month for single-speed pumps at $0.17/kWh) and a solar cover that cuts evaporation by 78%, your salt concentration remains stable all summer with minimal top-up bags."
+    },
+    {
+      "type": "cta",
+      "text": "Compare garden hose fill hours against bulk water truck delivery pricing for your pool size in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I turn on my salt cell while the pool is still filling if water covers the skimmers?",
+      "a": "No. Wait until the fill is completely finished, the pool has circulated, TA/pH/CYA are balanced, and your 40-lb salt bags have dissolved and circulated for 24 full hours with the pump running."
+    },
+    {
+      "q": "What if my freshly filled pool water is only 55°F in April or May?",
+      "a": "Most residential saltwater chlorine generators automatically enter 'Low Temp' standby below 55°F–60°F. You can still dissolve your salt after 24 hours of circulation, but keep the SWG off and sanitize with liquid chlorine until solar gain or a heater brings water above 62°F."
+    },
+    {
+      "q": "Why did my salt cell flash 'Low Salt' right after I added 10 bags to a 15,000-gallon pool?",
+      "a": "If you powered on the cell before 24 hours of circulation, dense salt water may still be sitting in the deep end while fresher water passes through the cell, or cold water under 65°F is depressing the conductivity sensor. Turn the cell off, brush the deep end, circulate 24 hours, and test salinity with a drop kit."
+    },
+    {
+      "q": "How much does it cost to refill if I accidentally double-dosed salt before turning on the cell?",
+      "a": "If you hit 6,000 ppm instead of 3,000 ppm on a 15,000-gallon pool, you must drain and replace 7,500 gallons (10.03 CCF). That takes 14.7 hours on an 8.5 GPM hose and incurs your local municipal water rate—or ~$1.88 in electricity if refilling from a private well at $0.25 per 1,000 gallons."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/adding-chlorine-to-fresh-fill-tap-water-first-day/",
+    "/fresh-fill-water-chemistry-and-startup/testing-tap-water-ph-ta-calcium-before-filling-pool/",
+    "/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

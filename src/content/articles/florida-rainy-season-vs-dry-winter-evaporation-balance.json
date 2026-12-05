@@ -1,0 +1,171 @@
+{
+  "slug": "florida-rainy-season-vs-dry-winter-evaporation-balance",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/florida-rainy-season-vs-dry-winter-evaporation-balance/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "florida pool evaporation rainy season vs winter",
+  "title": "Florida Pools: Why Dry Windy Winters Evaporate More Than Humid July",
+  "seoTitle": "Florida Pool Evaporation Rainy Season vs Winter Balance Math",
+  "metaDescription": "Florida pool evaporation rainy season vs winter flips expectations: dry 50% RH winters lose 65-100 gal/day while humid July gains rain surplus. See math.",
+  "excerpt": "Most Florida pool owners expect July to be their biggest refill month, yet municipal water bills tell the opposite story. Discover why dry, windy Florida winters drive higher net pool evaporation than muggy summer afternoons, and how to balance overflow versus refills.",
+  "quickAnswer": "In Florida, rainy-season July (88°F–92°F, 80% humidity, 7+ inches of rain) slows gross evaporation to 0.12–0.18 in/day while adding 2,200+ gallons of rain—creating a net surplus. By contrast, dry windy winters (65°F–75°F air, 45%–55% humidity, heated 84°F water) spike gross evaporation to 0.20–0.32 in/day (64–102 gal/day on a 16x32 ft pool) with minimal rain, making November–April your peak refill season.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Florida residential backyard swimming pool enclosed inside a screened lanai cage on a crisp sunny winter morning, faint warm mist rising off heated blue pool water into cool air, palm fronds outside screen, natural morning light, zero text or logos",
+    "alt": "Warm vapor rising off a heated Florida residential swimming pool inside a screened enclosure on a cool winter morning"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Humidity Paradox: Why Muggy July Barely Evaporates"
+    },
+    {
+      "type": "p",
+      "text": "Evaporation rate is governed by the difference in vapor pressure between the water surface and the air directly above it—not by air temperature alone. During a typical July or August afternoon in Tampa, Orlando, or Miami, air temperatures sit near 90°F with 75% to 85% relative humidity and a dew point hovering around 75°F. The air is already nearly saturated with water vapor, leaving very little room to absorb more moisture from your pool."
+    },
+    {
+      "type": "p",
+      "text": "As a result, gross evaporation on an uncovered Florida pool in July averages just 0.12 to 0.18 inches per day (38 to 57 gallons/day on a 16x32 ft pool), and even less inside a screened pool cage that cuts wind speed by 40% to 50%. Factor in 6.5 to 8.5 inches of monthly summer thunderstorms, and Florida rainy season vs winter water balance flips completely: in summer, you spend zero dollars on garden hose refills and instead pump excess rainwater out the overflow."
+    },
+    {
+      "type": "h2",
+      "text": "Why Dry, Windy Florida Winters Drain Your Hose Meter"
+    },
+    {
+      "type": "p",
+      "text": "From November through March, dry continental cold fronts sweep down the peninsula, dropping relative humidity to 40%–55% and dew points to 45°F–55°F while brisk 12–18 mph north/northeast winds blow across the water. If you run a heat pump or gas heater to keep pool water at 82°F–86°F while overnight air dips to 52°F–60°F, the 25°F–35°F water-to-air temperature gap drives rapid steaming evaporation."
+    },
+    {
+      "type": "table",
+      "caption": "Florida Rainy Summer vs. Dry Winter Water Balance (16x32 ft Pool, 319.2 Gal/Inch)",
+      "headers": [
+        "Monthly Metric",
+        "Rainy Season (July Avg)",
+        "Dry Winter / Unheated (Jan Avg)",
+        "Dry Winter / Heated 84°F (Jan Avg)"
+      ],
+      "rows": [
+        [
+          "Avg Daytime Temp / Dew Point",
+          "90°F / 75°F dew point",
+          "70°F / 50°F dew point",
+          "70°F / 50°F dew point"
+        ],
+        [
+          "Gross Evaporation Rate",
+          "0.14 in / day (4.3 in/mo)",
+          "0.18 in / day (5.6 in/mo)",
+          "0.28 in / day (8.7 in/mo)"
+        ],
+        [
+          "Gross Gallons Evaporated / Mo",
+          "1,373 gal",
+          "1,788 gal",
+          "2,777 gal"
+        ],
+        [
+          "Average Monthly Rainfall",
+          "7.5 in (+2,394 gal)",
+          "2.3 in (+734 gal)",
+          "2.3 in (+734 gal)"
+        ],
+        [
+          "Net Monthly Balance",
+          "+1,021 gal SURPLUS (drain)",
+          "-1,054 gal DEFICIT (refill)",
+          "-2,043 gal DEFICIT (refill)"
+        ],
+        [
+          "Hose Time (@ 8.5 GPM) & Water Cost*",
+          "0 hrs / $0.00",
+          "2.07 hrs / $8.96",
+          "4.01 hrs / $17.37"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Water cost modeled at $8.50 per 1,000 gallons ($6.36 per CCF), representative of Florida municipal tiered water + sewer rates without an irrigation submeter."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Screened Lanais Cut Wind—Until Fronts Blow Through",
+      "text": "Florida's signature screened pool enclosures reduce wind-driven evaporation by 30% to 45% year-round, saving roughly 4,000 to 6,000 gallons annually. However, screen mesh offers zero vapor barrier against low dew-point winter fronts—meaning heated winter pools inside lanais still lose 60 to 90 gallons per day unless covered."
+    },
+    {
+      "type": "h2",
+      "text": "Chemistry Swings: Summer Dilution vs. Winter Concentration"
+    },
+    {
+      "type": "p",
+      "text": "Because Florida pools flip from net rainwater gain in summer to net evaporation loss in winter, your water chemistry behaves differently every six months:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "June–September (Rain Dilution): Overflowing thunderstorms flush out 2,000+ gallons/month of salt, CYA, and calcium hardness. Saltwater pools often drop from 3,200 ppm to 2,400 ppm by September, requiring 2 to 4 bags of pool salt ($16–$32) to keep the chlorinator running.",
+        "November–April (Evaporation Concentration): Zero overflow plus steady tap refills concentrate existing CYA and add municipal calcium hardness—especially in South and Central Florida wells/utilities with 150–220 ppm tap hardness."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Managing Both Seasons Without Wasting Water or BTUs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cover Heated Pools Overnight in Winter",
+          "text": "Floating a Sun2Solar Clear/Blue 12-Mil 16x32 ft Solar Pool Cover from November to March cuts dry-winter evaporation by 75%–90% and prevents 70%+ of overnight heat loss—saving both refill gallons and heat-pump electricity."
+        },
+        {
+          "name": "Automate Winter Top-Ups Safely",
+          "text": "Set a Pool Sentry M-3000 Automatic Pool Water Leveler (3/4\" GHT float valve) during dry spring and winter months so heated pools never drop below the skimmer throat."
+        },
+        {
+          "name": "Track Winter Hose Gallons vs. Leaks",
+          "text": "Use a RESTMO Brass Water Flow Meter on your spigot or a Flume 2 Smart Home Water Monitor on your main meter so a 2,000-gallon January heated-pool evaporation month is not mistaken for a cracked return pipe."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your monthly heated-winter refill bill, hose runtime, and solar cover payback in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does my Florida pool lose more water in winter than in July?",
+      "a": "July's 75%–85% humidity and 75°F dew point slow evaporation while daily thunderstorms add 6 to 8 inches of rain. In winter, dry 45%–55% humidity fronts and heated pool water (82°F–86°F) create a steep vapor pressure gap, driving 0.20–0.32 inches of daily loss with minimal rain."
+    },
+    {
+      "q": "Does a screened pool enclosure stop evaporation in Florida?",
+      "a": "No. A screened lanai slows wind across the water surface, cutting evaporation by roughly 30% to 45%, but air humidity and temperature still pass freely through the screen mesh."
+    },
+    {
+      "q": "How much does heavy Florida summer rain dilute my pool salt and CYA?",
+      "a": "If a tropical downpour adds 4 inches of rain and pushes 4 inches (1,277 gallons on a 16x32 ft pool) out the overflow of a 15,000-gallon pool, you lose roughly 8.5% of your salt, CYA, and calcium hardness in a single storm."
+    },
+    {
+      "q": "Is a solar cover worth it in Florida if I only use it in winter?",
+      "a": "Yes—in fact, November through April is when a 12-mil solar cover delivers its biggest ROI in Florida, cutting dry-season refill gallons by ~78% and slashing heat-pump or gas-heater runtime by more than half."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/california-san-diego-bay-area-coastal-evaporation-rates/",
+    "/pool-evaporation-and-refill-cost-guides/texas-dfw-austin-august-100f-evaporation-math/",
+    "/pool-evaporation-and-refill-cost-guides/phoenix-and-las-vegas-annual-pool-evaporation-gallons/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

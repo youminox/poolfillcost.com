@@ -1,0 +1,58 @@
+{
+  "slug": "superior-pump-91250-vs-91330-pool-drain",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91250-vs-91330-pool-drain/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "superior pump 91250 vs 91330 pool draining",
+  "title": "Superior Pump 91250 (1/4 HP) vs. 91330 (1/3 HP) for Pool Drains",
+  "seoTitle": "Superior Pump 91250 vs 91330 Pool Draining: 30 vs 40 GPM Hours",
+  "metaDescription": "Superior 91250 (30 GPM) vs 91330 (40 GPM): hours to drain 15,000 gallons, power cost, and refill math. Check your totals in our fill calculator.",
+  "excerpt": "Superior Pump's 1/4 HP 91250 and 1/3 HP 91330 look nearly identical on a shelf, yet the extra 600 GPH changes your drain day. This guide turns the specs into hours, kilowatt-hours, and the refill cost that follows.",
+  "quickAnswer": "The Superior 91330 (2,400 GPH, about 40 GPM) drains 15,000 gallons in about 6.3 hours at rated flow, while the 91250 (1,800 GPH, about 30 GPM) needs about 8.3 hours. With typical lift and hose losses at 70 percent of rated flow, plan on roughly 8.9 hours versus 11.9 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a thermoplastic submersible utility pump sitting on the sloped floor of a shallow end in a half-drained residential swimming pool, a gray discharge hose rising over the tile line, soft overcast daylight, low angle, no text, no logos, no watermarks",
+    "alt": "Thermoplastic submersible utility pump resting in the shallow end of a partly drained backyard pool with a discharge hose over the tile"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Same family, different duty cycle" },
+    { "type": "p", "text": "The Superior Pump 91250 and 91330 share a thermoplastic housing, a 1-1/4-inch NPT outlet, and a 3/4-inch GHT hose adapter. The difference is the motor. The 91250 is a 1/4 HP unit rated at 1,800 GPH (about 30 GPM), and the 91330 is a 1/3 HP unit rated at 2,400 GPH (about 40 GPM). Both are manual-operation pumps, meaning you plug them in and unplug them; neither has a built-in sensor that shuts the pump off when the pool reaches your target level." },
+    { "type": "p", "text": "That matters for pool work. A manual pump gives you predictable behavior: it runs until you stop it. It also means a 12-hour drain needs someone nearby, or a plug-in timer rated for the motor's amps, so the pump cannot run dry and burn its seal." },
+    { "type": "callout", "variant": "benchmark", "title": "Quick conversion", "text": "1,800 GPH divided by 60 is 30 GPM. 2,400 GPH divided by 60 is 40 GPM. Either pump outruns a 5/8-inch garden hose fill at 8.5 GPM by a factor of 3.5 to 4.7." },
+    { "type": "h2", "text": "Hours to drain by pool size" },
+    { "type": "p", "text": "Rated flow is measured near zero lift. A pump in a pool with a discharge point 6 to 8 feet higher and a 50-foot hose usually delivers 65 to 75 percent. The table below applies 70 percent, which gives 21 GPM for the 91250 and 28 GPM for the 91330." },
+    { "type": "table", "caption": "Hours to drain at 70% of rated flow", "headers": ["Volume removed", "91250 (21 GPM)", "91330 (28 GPM)", "Time saved by 91330"], "rows": [["5,000 gal", "4.0 h", "3.0 h", "1.0 h"], ["10,000 gal", "7.9 h", "6.0 h", "1.9 h"], ["15,000 gal", "11.9 h", "8.9 h", "3.0 h"], ["20,000 gal", "15.9 h", "11.9 h", "4.0 h"], ["25,000 gal", "19.8 h", "14.9 h", "4.9 h"]] },
+    { "type": "p", "text": "Anything beyond 15,000 gallons on the 91250 means running into a second day. The pump itself can run continuously, but you will also want to inspect the hose, the cord, and the water level at intervals." },
+    { "type": "h2", "text": "Power cost and the refill bill" },
+    { "type": "p", "text": "Electricity is a rounding error. At roughly 0.5 kW for the 91250 and 0.65 kW for the 91330, a 15,000-gallon drain costs about 11.9 x 0.5 x 0.17 = $1.01 with the 91250 and 8.9 x 0.65 x 0.17 = $0.98 with the 91330. The faster pump costs about the same to run because it finishes sooner." },
+    { "type": "p", "text": "The refill is the real expense. 15,000 gallons is 20.05 CCF at 748 gallons per CCF. At an illustrative $5.00 per 1,000 gallons, that is $75, and at $9.00 per 1,000 gallons including sewer it is $135. Through a standard 8.5 GPM hose the refill takes 29.4 hours, through a 14.5 GPM 3/4-inch contractor hose it takes 17.2 hours, and a 6,500-gallon water truck can supply the same volume in three loads at the $385 average, about $1,155." },
+    { "type": "table", "caption": "15,000-gallon refill options", "headers": ["Method", "Flow", "Hours", "Cost"], "rows": [["5/8-inch hose", "8.5 GPM", "29.4", "$75 at $5.00 per 1,000 gal"], ["3/4-inch contractor hose", "14.5 GPM", "17.2", "$75 at $5.00 per 1,000 gal"], ["Dual spigots", "20 GPM", "12.5", "$75 at $5.00 per 1,000 gal"], ["Water truck, 3 loads", "6,500 gal per load", "About 2.3 h unloading", "$885 to $1,575"]] },
+    { "type": "h2", "text": "Build quality and the details that matter" },
+    { "type": "ul", "items": ["Both pumps use a thermoplastic body, which resists corrosion from chlorine, salt, and acidic dilution water better than a cast-iron sump pump.", "Both have a 1-1/4-inch NPT discharge. You can adapt to a 1-1/2-inch lay-flat hose with a barbed fitting, which helps the 91330 reach its rated flow.", "The 91250 uses a copper motor winding, which sheds heat well when submerged. Keep the pump fully covered to cool the motor.", "Neither pump has an automatic float, so a plug-in timer or a deliberate unplug schedule is your safety net."] },
+    { "type": "callout", "variant": "warning", "title": "Never run dry", "text": "A submersible pump in air heats up fast. Once the water level approaches the intake, stop the pump and finish with a wet-dry vacuum or by hand. Also never leave the pump unattended overnight beside an empty shell, because hydrostatic pressure from high groundwater can float a vinyl or fiberglass pool." },
+    { "type": "h2", "text": "When the 91250 is enough" },
+    { "type": "p", "text": "If you only need to lower the water 4 to 8 inches to make room for rain, or to dilute a 15,000-gallon pool by 20 percent (3,000 gallons), the 91250 does that in about 2.4 hours at 21 GPM. Spending extra for the 91330 would save about 0.6 hours, which is a poor return. Likewise, if the pump will be used once or twice a year, the cheaper model is the better value." },
+    { "type": "p", "text": "The 91330 earns its place if you do a full drain-and-acid-wash, or if your pool exceeds 20,000 gallons. Saving 4 hours on a 20,000-gallon drain is the difference between finishing before dark and starting a second day. It is also the safer choice for a long hose run, because its 1/3 HP motor has more head capacity than the 91250." },
+    { "type": "h2", "text": "Pairing the pump with a clean refill" },
+    { "type": "p", "text": "If your refill water comes from a well or an older house with galvanized or copper plumbing, an inline 3/4-inch GHT pre-filter reduces dissolved metals before they stain plaster. The Pleatco PureStart pairs carbon with KDF media and is rated up to 40,000 gallons, and the CuLator uses a metal-binding resin rated up to 20,000 gallons. For a 15,000-gallon refill, either cartridge is inside its rating." },
+    { "type": "steps", "items": [{ "name": "Calculate the volume", "text": "Length x width x average depth x 7.48 for a rectangular pool. Subtract what you plan to keep." }, { "name": "Apply the 70 percent rule", "text": "Multiply rated GPM by 0.7, then divide gallons by that number and by 60 to get hours." }, { "name": "Set up the pump", "text": "Place it on a flat surface, connect the discharge hose, secure the cord, and use a GFCI outlet." }, { "name": "Stop at your target", "text": "Unplug at the level you planned. Confirm free chlorine is zero before discharging to landscaping." }] },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare a hose refill against a 6,500-gallon truck for the exact volume you just drained." }
+  ],
+  "faqs": [
+    { "q": "Is the Superior 91330 really 33 percent faster than the 91250?", "a": "At rated flow, yes. 2,400 GPH versus 1,800 GPH is exactly 33 percent more water. In your yard, the difference stays near that figure as long as both pumps face the same lift and hose, so a 15,000-gallon drain drops from about 11.9 hours to about 8.9 hours." },
+    { "q": "Can either pump drain a pool completely?", "a": "No. A standard submersible leaves roughly an inch of water around the intake. To finish the last inch you need a wet-dry vacuum, a pump with a low-profile base, or a sponge. Do not run either pump with the intake exposed." },
+    { "q": "How many hours can a utility pump run continuously?", "a": "Submersible utility pumps are cooled by the surrounding water, so they can run for many hours while fully submerged. The constraint is the water level. If you plan more than eight hours, check the hose, cord, and intake every one to two hours." },
+    { "q": "Do I pay sewer charges on the water I pump out?", "a": "No, you are not billed for the discharge itself. You are billed for the refill gallons passing through your meter, and some utilities offer a sewer credit. 15,000 gallons is 20.05 CCF, so ask whether you can have the sewer portion waived or billed on a separate meter." }
+  ],
+  "amazonProductIds": ["superior-pump-91250-utility", "superior-pump-91330-heavy", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-vs-aquastrong-cover-pump/",
+    "/hose-pre-filters-hoses-and-draining-pumps/1-hp-drain-pump-vs-1-3-hp-pump-20000-gallon-drain/",
+    "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-vs-wayne-wapc250-pump/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

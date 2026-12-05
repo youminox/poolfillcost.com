@@ -1,0 +1,177 @@
+{
+  "slug": "stock-tank-pool-summer-maintenance-and-water-budget",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/stock-tank-pool-summer-maintenance-and-water-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "stock tank pool summer maintenance cost",
+  "title": "Stock Tank Pool Summer Maintenance & Water Budget (8ft & 10ft Tanks)",
+  "seoTitle": "Stock Tank Pool Maintenance Cost: 8ft & 10ft Water Swap vs. Filter",
+  "metaDescription": "Running an 8ft (700 gal) or 10ft (1,100 gal) stock tank pool costs $65-$195 per summer. Compare bi-weekly drain-and-fill vs mini-pump filter math.",
+  "excerpt": "An 8-foot (700-gallon) or 10-foot (1,100-gallon) galvanized stock tank pool delivers backyard cooling for under $200 a summer—if you pick the right maintenance strategy. Compare the true water, electricity, and chemical costs of bi-weekly dump-and-refill versus running a 1,500 GPH cartridge filter pump.",
+  "quickAnswer": "A 12-week stock tank pool summer maintenance budget averages $65 to $115 for an 8ft tank (700 gallons) and $95 to $195 for a 10ft tank (1,100 gallons) using a mini filter pump and liquid chlorine. Skipping filtration and swapping 100% of the water every 10 days uses 6,300 to 9,900 gallons per summer ($60-$135 in municipal water/sewer) and wastes hours of garden-hose fill time.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunlit US backyard wooden deck surrounding an 8-foot round galvanized steel stock tank pool filled with crystal clear blue water, a compact cartridge filter hose assembly and brass water flow meter on the spigot nearby, summer afternoon light, zero text or logos",
+    "alt": "8-foot galvanized stock tank pool on backyard wooden deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Exact Gallon Volumes for 6ft, 8ft, and 10ft Galvanized Stock Tanks"
+    },
+    {
+      "type": "p",
+      "text": "Before calculating chemical doses or water bills, you need the actual working volume of your tank—not its brim-full spec. Using the round cylinder formula (Diameter x Diameter x Depth x 5.87519), a standard 2-foot-deep galvanized stock tank filled to 21 inches (1.75 ft, leaving 3 inches of splash freeboard) holds significantly less than people assume."
+    },
+    {
+      "type": "p",
+      "text": "An 8-foot round tank filled to 21 inches holds 658 US gallons (rounded to ~700 gallons at 22.3 inches), while a 10-foot round tank filled to 21 inches holds 1,028 US gallons (~1,100 gallons at 22.5 inches). Because stock tanks hold 1/15th to 1/20th the water of a traditional 15,000-gallon inground pool, water temperature, bather load, and chlorine demand swing twice as fast on 95°F afternoons."
+    },
+    {
+      "type": "table",
+      "caption": "12-Week Summer Operating Budget: Filtered Stock Tank vs. Dump-and-Refill (at $9.50/1k gal & $0.17/kWh)",
+      "headers": [
+        "Budget Line Item (12-Week Summer)",
+        "8ft Tank (700 gal) Filtered",
+        "10ft Tank (1,100 gal) Filtered",
+        "8ft Tank Dump-and-Refill (Every 10 Days)"
+      ],
+      "rows": [
+        [
+          "Initial Fill + Evap Top-Offs (or 9 Swaps)",
+          "1,350 gal ($12.83)",
+          "2,100 gal ($19.95)",
+          "6,300 gal ($59.85)"
+        ],
+        [
+          "Filter Pump Electricity (120W x 6 hrs/day)",
+          "60.5 kWh ($10.28)",
+          "60.5 kWh ($10.28)",
+          "$0 (no pump)"
+        ],
+        [
+          "Liquid Chlorine, Balancers & Filter Cartridges",
+          "$54.00 (4 cartridges + bleach)",
+          "$76.00 (4 cartridges + bleach)",
+          "$18.00 (minimal shock)"
+        ],
+        [
+          "Hose Fill Time (5/8\" @ 8.5 GPM)",
+          "82 min initial fill",
+          "2.2 hrs initial fill",
+          "12.3 hrs total summer filling"
+        ],
+        [
+          "Galvanized Rust Risk / Liner Wear",
+          "Low (balanced pH 7.4)",
+          "Low (balanced pH 7.4)",
+          "Higher (constant oxygenated fresh fills)"
+        ],
+        [
+          "Total 12-Week Summer Operating Cost",
+          "$77.11 / summer",
+          "$106.23 / summer",
+          "$77.85 / summer (plus 12+ hrs labor)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Filtered Stock Tanks Beat Frequent Drain-and-Refill"
+    },
+    {
+      "type": "p",
+      "text": "At first glance, dumping and refilling an 8ft stock tank every 10 days looks roughly equal in raw dollar cost ($77.85 vs. $77.11) to running a small cartridge pump. In practice, dump-and-refill fails on three fronts: water temperature, municipal tier rates, and galvanized zinc corrosion."
+    },
+    {
+      "type": "p",
+      "text": "Tap water enters at 55°F to 68°F in most US states. Refilling 700 gallons every 10 days means your stock tank spends 2 to 3 days out of every 10 too cold for comfortable lounging. Furthermore, in high-rate water districts like Southern California ($18/1,000 gal) or Northeast towns with combined sewer fees ($20/1,000 gal), 6,300 gallons of summer swaps costs $113 to $126 in water alone—more than triple the filtered water budget."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Protect the Galvanized Zinc Coating From Trichlor Tablets",
+      "text": "Never drop 1-inch or 3-inch trichlor chlorine tablets directly onto the bottom of a galvanized stock tank—the acidic pH (~2.8) strips the zinc coating and causes rust blisters within weeks. Always dose diluted liquid chlorine (sodium hypochlorite) or use a floating dispenser tied away from the wall, and keep pH between 7.2 and 7.6 using a Taylor K-2006C drop kit."
+    },
+    {
+      "type": "h2",
+      "text": "Evaporation, Solar Covers & Flow Metering on Small Tanks"
+    },
+    {
+      "type": "p",
+      "text": "An uncovered 8ft stock tank (50.3 sq ft surface area) loses 8 to 12 gallons per day in hot, windy weather—about 600 to 900 gallons over a 12-week summer. A 10ft tank (78.5 sq ft) loses 12 to 18 gallons per day, or 1,000 to 1,500 gallons per summer. Trimming a 12-mil solar bubble cover to fit inside the tank rim cuts evaporation by 75% to 90% (78% benchmark), keeps leaves and mosquitoes out, and holds water at a steady 82°F–86°F."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Standard 5/8-inch hose (8.5 GPM): Fills an 8ft tank (700 gal) in 82 minutes and a 10ft tank (1,100 gal) in 2.2 hours.",
+        "High-flow 3/4-inch hose (14.5 GPM): Fills an 8ft tank in 48 minutes and a 10ft tank in 76 minutes.",
+        "Fast end-of-season drain: A 1,745 GPH (29 GPM) submersible utility pump empties a 700-gallon tank in 24 minutes and a 1,100-gallon tank in 38 minutes—much faster than the 1-inch factory drain plug.",
+        "Precision chemical dosing: Using a 3/4\" GHT brass flow meter (+/- 5% accuracy) confirms exact tank volume so you dose teaspoons—not cups—of liquid chlorine and acid."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Stock Tank Pool Startup & Summer Routine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter Your Initial Fill With a Brass Flow Meter",
+          "text": "Thread a 3/4\" GHT brass flow meter onto your spigot to record exact gallons (typically 650–720 gal for 8ft, 1,000–1,120 gal for 10ft) for accurate chemical dosing."
+        },
+        {
+          "name": "Run a 1,500 GPH Cartridge Pump 6 Hours Daily",
+          "text": "A 120-watt plug-in filter pump turns over an 8ft tank every 28 minutes and consumes only ~0.72 kWh/day ($3.67/month at $0.17/kWh)."
+        },
+        {
+          "name": "Test Free Chlorine & pH With Drop Titration",
+          "text": "Use a Taylor K-2006C FAS-DPD kit twice weekly to hold Free Chlorine at 2–4 ppm and pH at 7.2–7.6, protecting both skin and galvanized steel."
+        },
+        {
+          "name": "Trim a 12-Mil Solar Cover to Fit Inside the Rim",
+          "text": "Cut a 12-mil UV-stabilized bubble blanket into an 8ft or 10ft circle to slash evaporation by ~78% and block debris overnight."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to calculate exact gallons, fill minutes, and regional water cost for your 6ft, 8ft, or 10ft stock tank? Try our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons are in an 8ft and 10ft stock tank pool?",
+      "a": "Filled to a practical 21-inch swim depth (3 inches below the 24-inch rim), an 8ft round stock tank holds 658 gallons (~700 gal max), and a 10ft round stock tank holds 1,028 gallons (~1,100 gal max) using the 5.87519 round cylinder multiplier."
+    },
+    {
+      "q": "How much does it cost to fill a stock tank pool?",
+      "a": "At the US average of $7.50 to $11.00 per 1,000 gallons (including sewer), filling an 8ft (700-gal) stock tank costs $5.25 to $7.70, and filling a 10ft (1,100-gal) tank costs $8.25 to $12.10. Even in expensive Tier 3 California cities ($20/1,000 gal), a single fill is under $22."
+    },
+    {
+      "q": "How long does a stock tank pool take to fill with a garden hose?",
+      "a": "On a standard 5/8-inch garden hose at 8.5 GPM, an 8ft tank (700 gal) takes 82 minutes and a 10ft tank (1,100 gal) takes 2 hours 10 minutes. A 3/4-inch high-flow hose at 14.5 GPM fills them in 48 minutes and 76 minutes, respectively."
+    },
+    {
+      "q": "Should I use chlorine or bromine in a stock tank pool?",
+      "a": "Unstabilized liquid chlorine (bleach) plus a small initial dose of 20–30 ppm CYA stabilizer is cheapest ($15–$25/summer) and easiest to test with a Taylor K-2006C kit. Avoid tossing trichlor pucks directly onto the galvanized floor, as low pH causes rapid rusting."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/plunge-pool-and-spool-annual-operating-cost/",
+    "/seasonal-pool-maintenance-costs/mineral-cartridge-and-uv-ozone-sanitizers-real-cost/",
+    "/seasonal-pool-maintenance-costs/seasonal-hot-tub-and-swim-spa-water-change-cost/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

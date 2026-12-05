@@ -1,0 +1,187 @@
+{
+  "slug": "how-many-gallons-and-fill-time-10000-gallon-inground-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10000-gallon-inground-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 10,000-gallon standard pool benchmark",
+  "title": "10,000-Gallon Standard Pool Benchmark: Fill Time, Cost & Chemistry",
+  "seoTitle": "10,000-Gallon Pool Benchmark: Fill Time (11.5–19.6 Hrs) & Cost",
+  "metaDescription": "A 10,000-gallon pool (12x24 ft, 4.6 ft avg) takes 11.5–19.6 hours to fill by hose and costs $60–$150 in tap water. Compare 1.5 tanker loads and run our calculator.",
+  "excerpt": "A 10,000-gallon standard pool benchmark—roughly 12x24 ft with a 4.6 ft average depth—fills in under a day by garden hose and costs far less than bulk tanker delivery. Review exact GPM fill times, CCF utility math, well pump cycles, and startup chemical dosages.",
+  "quickAnswer": "A 10,000-gallon standard pool benchmark (approx. 12x24 ft, 3.5 to 5.7 ft depth, 4.6 ft average) equals 1,336.8 cubic feet or 13.37 CCF. Filling via a standard 5/8-inch hose at 8.5 GPM takes 19.6 hours, while a 3/4-inch high-flow hose at 14.5 GPM finishes in 11.5 hours; municipal water typically costs $60 to $150, compared to $450 to $790 for 1.5 bulk water truck loads (6,500 gal each).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic shot of a compact 12x24 ft 10,000-gallon rectangular inground swimming pool in a clean US courtyard backyard, travertine coping, 3/4-inch garden hose filling from a brass flow meter on a stucco wall, bright midday sun, crystal-clear blue water, no text or watermarks.",
+    "alt": "10,000-gallon 12x24 ft rectangular inground pool filling with a garden hose in a US courtyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dimensions & Hydraulic Math Behind a 10,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "In the US residential market, a 10,000-gallon inground pool—often called a spool, cocktail pool, or compact family plunge pool—typically measures roughly 12x24 ft with a 3.5 ft shallow end sloping to a 5.7 ft deep end (4.6 ft average depth). Multiplying 12 ft x 24 ft x 4.6 ft equals 1,324.8 cubic feet, which converts at 7.48052 gallons per cubic foot to 9,910 gallons; adding a minor 0.04 ft depth variance or bench recess brings the benchmark cleanly to 10,000 US gallons."
+    },
+    {
+      "type": "p",
+      "text": "Across a 288 sq ft surface footprint, every 1 vertical inch of water equals 179.5 US gallons. That compact footprint makes a 10,000-gallon pool the easiest inground size to drain, refill, and chemically balance within a single weekend."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "10,000-Gallon Billing Unit Shortcut",
+      "text": "10,000 US gallons equals exactly 13.37 CCF (where 1 CCF = 748.052 gallons) or 10.0 thousand-gallon billing units. Most residential pool chemical labels are also calibrated per 10,000 gallons, eliminating complex scaling math."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Hours Across Five Flow Rates"
+    },
+    {
+      "type": "p",
+      "text": "Because 10,000 gallons is a moderate volume, a single residential spigot handles the job comfortably. At 45 PSI, a standard 5/8-inch garden hose delivers 8.5 GPM (510 gal/hr) and completes the fill in 19.6 hours—ideal for starting on a Saturday morning and finishing early Sunday. Upgrading to a true 3/4-inch high-flow hose at 14.5 GPM (870 gal/hr) cuts fill time to 11.5 hours, easily finishing within a single daytime window."
+    },
+    {
+      "type": "table",
+      "caption": "Fill Time & Cost Benchmarks for a 10,000-Gallon Standard Pool",
+      "headers": [
+        "Fill Method / Hose Setup",
+        "Flow Rate",
+        "Total Fill Time",
+        "Estimated Cost (USD)"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "30.3 hrs (1.3 days)",
+          "$60 – $150 (Municipal)"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hrs (0.8 days)",
+          "$60 – $150 (Municipal)"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg",
+          "18.5 hrs (0.8 days)",
+          "$2.47 – $4.00 (Electricity)"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hrs (Same day)",
+          "$60 – $150 (Municipal)"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hrs (Same day)",
+          "$60 – $150 (Municipal)"
+        ],
+        [
+          "Bulk Water Truck (6,500-gal loads)",
+          "~144 GPM unload",
+          "1.5 loads (~1.1 hrs)",
+          "$443 – $788 (Delivered)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Utility Bills vs. Bulk Tanker Economics"
+    },
+    {
+      "type": "p",
+      "text": "At 10,000 gallons (13.37 CCF), municipal water is overwhelmingly more economical than bulk delivery. In cities charging $6.00 per 1,000 gallons combined water and sewer, a full fill adds $60.00 to your utility statement. Even in high-cost Western or coastal municipalities at $15.00 per 1,000 gallons, the fill totals $150.00—and applying for a one-time sewer credit can trim $30 to $85 off that bill."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a 6,500-gallon potable water truck averages $385 per load ($295 low-end, $525 high-end). Filling 10,000 gallons requires 1.5 loads (typically billed as two deliveries or a full load plus a partial-load minimum), costing roughly $450 to $790. Tankers only make financial sense for a 10,000-gallon pool if you are on a low-yield private well or under strict drought-stage municipal fill bans."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Private Well Duty Cycle for 10,000 Gallons",
+      "text": "Even on a 10,000-gallon fill, protect your submersible well pump with a 45-minute run / 25-minute recovery rest cycle. At 1.45 kWh per 1,000 gallons and $0.17/kWh, your electricity cost is just ~$2.47 total."
+    },
+    {
+      "type": "h2",
+      "text": "Startup Chemical Dosages & Recommended Fill Hardware"
+    },
+    {
+      "type": "p",
+      "text": "For a 10,000-gallon fresh fill, baseline stabilizer (Cyanuric Acid) to 40 ppm requires 3.3 lbs of granular CYA. If your pool uses a saltwater chlorine generator, six 40-lb bags of pool salt (240 lbs total) will bring salinity into the typical 2,900–3,200 ppm operating band. Pair your fill with reliable measurement and shutoff tools:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "RESTMO Brass Water Flow Meter: 3/4\" GHT solid brass swivel meter (+/- 5% accuracy, 0.3–12 GPM) with Total Gallons mode to verify the exact 10,000-gallon mark and document sewer credits.",
+        "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose: 3/4\" ID hybrid polymer hose rated at 150 PSI working pressure, cutting fill time from 19.6 hours down to 11.5 hours.",
+        "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit: Drop-count FAS-DPD titration (0.2 or 0.5 ppm FC) with 2 oz reagents for accurate fresh-fill pH, alkalinity, calcium, and CYA balancing.",
+        "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: App-controlled 3/4\" GHT valve with 1-minute to 24-hour timers so an 11.5-hour daytime fill shuts off automatically."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Zero your inline flow meter and set a timer",
+          "text": "Connect the RESTMO meter and Orbit B-hyve XD timer to your outdoor spigot, set a 10-hour initial shutoff window, and start the fill."
+        },
+        {
+          "name": "Submerge the hose end safely",
+          "text": "Place the hose nozzle in a bucket or wrapped in a towel on the deep-end floor so incoming pressure never disturbs fresh plaster or vinyl."
+        },
+        {
+          "name": "Top off the final 2 inches manually",
+          "text": "Since 1 inch equals 179.5 gallons, watch the water rise to mid-skimmer level during the final hour and shut off the bibb."
+        },
+        {
+          "name": "Balance water with 3.3 lbs CYA",
+          "text": "Run the pump, test tap baseline with the Taylor K-2006C kit, adjust pH/alkalinity, and dissolve 3.3 lbs of stabilizer."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Check your exact municipal rate or compare well vs. tanker scenarios in our Pool Volume & Fill Cost Calculator and Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to fill a 10,000-gallon pool with a garden hose?",
+      "a": "With a standard 5/8-inch garden hose at 8.5 GPM, filling 10,000 gallons takes 19.6 hours. Upgrading to a 3/4-inch high-flow hose at 14.5 GPM cuts the time to 11.5 hours, and using two hoses on separate lines (20.0 GPM) finishes in 8.3 hours."
+    },
+    {
+      "q": "How much does 10,000 gallons of municipal water cost?",
+      "a": "At typical US combined water and sewer rates of $6.00 to $15.00 per 1,000 gallons, 10,000 gallons (13.37 CCF) costs $60 to $150. Requesting a pool-fill sewer credit can lower that bill by 40% to 60%."
+    },
+    {
+      "q": "Is a water truck worth it for a 10,000-gallon pool?",
+      "a": "Usually no—1.5 loads from a 6,500-gallon tanker costs $450 to $790, which is 4x to 7x more than municipal tap water. Tankers are mainly worthwhile if your property relies on a low-yield private well."
+    },
+    {
+      "q": "How many bags of salt and lbs of CYA does a 10,000-gallon pool take?",
+      "a": "From a fresh 0 ppm fill, a 10,000-gallon pool needs 3.3 lbs of Cyanuric Acid to reach 40 ppm and six 40-lb bags of pool salt (240 lbs) for a saltwater chlorinator."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15000-gallon-inground-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20000-gallon-inground-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-18ft-x-38ft-true-l-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

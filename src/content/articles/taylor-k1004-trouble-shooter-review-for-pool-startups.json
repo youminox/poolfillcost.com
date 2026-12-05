@@ -1,0 +1,77 @@
+{
+  "slug": "taylor-k1004-trouble-shooter-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k-1004 trooper dpd chlorine, ph & alkalinity kit review",
+  "title": "Taylor K-1004 Trooper DPD Chlorine, pH & Alkalinity Kit Review for Pool Startups",
+  "seoTitle": "Taylor K-1004 Trooper Kit Review: DPD Chlorine, pH & Alkalinity",
+  "metaDescription": "Taylor K-1004 Trooper reviewed for small and above-ground pools: DPD drop kit, 0.5-10 ppm Cl, travel case, 12,000-gal dosing math, and a calculator link.",
+  "excerpt": "The Taylor K-1004 Trooper is a compact DPD drop kit for chlorine, pH, and total alkalinity in a hard travel case. This review shows who it suits, what it cannot test, and how it handles a 12,000-gallon above-ground startup.",
+  "quickAnswer": "The Taylor K-1004 Trooper is a DPD drop-titration kit with a 0.5 to 10 ppm chlorine range, plus pH and total alkalinity tests, packed in a hard travel case for simple above-ground upkeep. On a 12,000-gallon above-ground pool filled at 8.5 GPM in about 23.5 hours for roughly $66 at $5.50 per 1,000 gallons, it covers the daily basics, but it has no CYA or calcium hardness test, so pair it with a K-2006 class kit for startups.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead photo of an open hard plastic carry case with small reagent dropper bottles and test vials sitting on the top rail of a round above-ground pool with a steel wall and blue liner, sunny backyard with wooden deck, no text, no logos, no watermarks",
+    "alt": "Open hard travel case of dropper bottles and vials on the deck beside a round above-ground pool with a blue liner"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the Trooper kit is built for" },
+    { "type": "p", "text": "The Taylor K-1004 Trooper is a compact residential kit using DPD drop titration for chlorine, with additional pH and total alkalinity tests. The stated chlorine range is 0.5 to 10 ppm. It ships in a hard travel case, which is practical for owners who keep supplies in a garage or deck box and want everything in one place. Its sweet spot is a simple above-ground or small in-ground pool where the owner wants reliable daily numbers without a full lab setup." },
+    { "type": "p", "text": "Titration in this context means you add a measured sample to a vial, add reagent, and count drops until a color change ends. Drop counting avoids the judgment of matching a shade against a printed card, which is the main weakness of strips and comparator blocks." },
+    { "type": "h2", "text": "A worked example: a 12,000-gallon above-ground pool" },
+    { "type": "p", "text": "Take a 24-foot round pool with a 4-foot water depth. Volume is π × 12² × 4 × 7.48 = 3.1416 × 144 × 4 × 7.48 ≈ 13,534 gallons by geometry, and the 5.87519 round multiplier in our calculator gives a similar figure when diameter-squared times depth is applied (24 × 24 × 4 × 5.875 = 13,536). For a 21-foot round at 4 feet it is 21 × 21 × 4 × 5.875 = 10,364 gallons. This article uses 12,000 gallons as a middle example." },
+    { "type": "p", "text": "Filled on a standard 5/8-inch hose at 8.5 GPM, 12,000 gallons takes 1,412 minutes, or 23.5 hours. At $5.50 per 1,000 gallons, that costs $66.00. The same volume in CCF is 16.04, since 12,000 ÷ 748.052 = 16.04. Dual spigots at 20 GPM shorten the fill to 10 hours." },
+    { "type": "table", "caption": "Fill benchmarks for a 12,000-gallon above-ground pool", "headers": ["Method", "Flow", "Fill time", "Cost"], "rows": [
+      ["5/8-inch hose", "8.5 GPM", "23.5 hours", "$66.00 at $5.50 per 1,000 gal"],
+      ["1/2-inch or 100-ft run", "5.5 GPM", "36.4 hours", "$66.00 at $5.50 per 1,000 gal"],
+      ["Dual spigots", "20 GPM", "10.0 hours", "$66.00 at $5.50 per 1,000 gal"],
+      ["Private well", "9 GPM average", "22.2 hours", "$3.00 pump electricity"],
+      ["Water truck", "6,500 gal per load", "1.85 loads", "$295 to $525 per load"]
+    ] },
+    { "type": "h2", "text": "Dosing with the kit's numbers" },
+    { "type": "p", "text": "At 12,000 gallons, one fluid gallon of 12.5 percent liquid chlorine raises free chlorine by roughly 12 ppm, because that gallon contains about 1.25 pounds of available chlorine and 1 ppm in 12,000 gallons is 0.1 pound. For a new above-ground liner pool, a target of 3 ppm free chlorine takes about 32 ounces, and the Trooper's DPD range, starting at 0.5 ppm, lets you verify it." },
+    { "type": "p", "text": "Total alkalinity is the stabilizer for pH. At 12,000 gallons, 1.4 pounds of baking soda raises alkalinity by about 10 ppm. Reaching 90 ppm from a 50 ppm fill-water reading therefore takes about 5.6 pounds, added in two doses with circulation between." },
+    { "type": "callout", "variant": "warning", "title": "No CYA or calcium hardness test", "text": "The K-1004 does not measure cyanuric acid or calcium hardness. In a sunny outdoor pool with zero stabilizer, unprotected chlorine can drop several ppm in a few hours, and a plaster or concrete-wall pool needs hardness verified. Add a Taylor K-2006 or K-2006C to cover these." },
+    { "type": "h2", "text": "Strengths and limits" },
+    { "type": "ul", "items": [
+      "Hard travel case keeps reagent bottles upright and shielded from sun, which extends reagent life compared with loose bottles in a shed.",
+      "DPD drop titration gives a defined endpoint rather than a color-card guess.",
+      "A range of 0.5 to 10 ppm chlorine covers normal and shock levels for a residential above-ground pool.",
+      "Missing parameters: CYA, calcium hardness, and combined chlorine are not in scope.",
+      "Reagent life: DPD reagents degrade with heat and age, so refresh them yearly, and note that the FAS-DPD refill packs such as R-0870 and R-0871 apply to the K-2006 family rather than a DPD-only kit."
+    ] },
+    { "type": "h2", "text": "Using it on a startup day" },
+    { "type": "steps", "items": [
+      { "name": "Rinse the sample vial with pool water", "text": "Rinse twice, then fill to the marked line from elbow depth, away from jets." },
+      { "name": "Test chlorine first", "text": "Chlorine reagents react quickly. Read immediately, not after a minute of standing." },
+      { "name": "Test pH and alkalinity", "text": "Use fresh water for each test and hold the dropper vertically to keep drop size consistent." },
+      { "name": "Dose in portions", "text": "Add about half of the calculated chemical, circulate for an hour, and retest." },
+      { "name": "Log the results", "text": "Write down each reading so you can see how many ounces moved how many ppm in your specific pool." }
+    ] },
+    { "type": "table", "caption": "Which Taylor kit fits which pool", "headers": ["Kit", "Method", "Covers", "Best for"], "rows": [
+      ["K-1004 Trooper", "DPD drop titration", "Chlorine, pH, alkalinity", "Simple above-ground upkeep"],
+      ["K-2006 (0.75 oz)", "FAS-DPD titration", "FC, CC, pH, TA, CH, CYA", "Weekly and startup testing"],
+      ["K-2006C (2 oz)", "FAS-DPD titration", "Same, larger reagent volume", "Fresh-fill startup and SLAM"],
+      ["K-2005", "DPD color comparator", "9 parameters incl. bromine", "Chlorine and bromine spas and pools"]
+    ] },
+    { "type": "p", "text": "Seasonal budgets give context. DIY chemicals average about $68 per month and a weekly pro averages $215 per month for a typical pool. A $0 test mistake is not possible, but a kit that prevents one unnecessary shock dose per month or one drain-and-refill (12,000 gallons is $66.00 in water) pays for itself quickly." },
+    { "type": "cta", "text": "Plan your above-ground fill and chemical budget with the Seasonal Maintenance Estimator." }
+  ],
+  "faqs": [
+    { "q": "Is the Taylor K-1004 enough for a new above-ground pool?", "a": "It covers chlorine from 0.5 to 10 ppm, pH, and alkalinity, which handles daily upkeep. It does not test CYA or calcium hardness, so a K-2006 or K-2006C is better for the startup week." },
+    { "q": "How long does a 12,000-gallon above-ground fill take?", "a": "About 23.5 hours on a 5/8-inch hose at 8.5 GPM, or about 10 hours with two spigots at 20 GPM. The water costs about $66 at $5.50 per 1,000 gallons, which is 16.04 CCF." },
+    { "q": "What is the difference between DPD and FAS-DPD?", "a": "DPD kits titrate or compare to a color change for chlorine. FAS-DPD uses ferrous ammonium sulfate drops counted to a clear endpoint, giving 0.2 ppm resolution on the K-2006 and either 0.2 or 0.5 ppm on the K-2006C, and it also resolves combined chlorine." },
+    { "q": "Does a solar cover change how often I test?", "a": "A solar cover can cut evaporation by about 78 percent and raise water temperature, which speeds chlorine demand. Test chlorine at least every other day during the first week under a cover, and reduce makeup fills accordingly." }
+  ],
+  "amazonProductIds": ["taylor-k1004-trouble-shooter", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-r0870-r0871-refill-pack-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-r0013-cya-refill-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

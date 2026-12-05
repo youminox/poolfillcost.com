@@ -1,0 +1,59 @@
+{
+  "slug": "aquastrong-smart-cover-pump-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/aquastrong-smart-cover-pump-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "aquastrong 1/3 hp bottom-suction pool drain pump review",
+  "title": "AQUASTRONG 1/3 HP Bottom-Suction Pool Drain Pump Review: 2,259 GPH in Real Drain-and-Refill Math",
+  "seoTitle": "AQUASTRONG 1/3 HP Bottom-Suction Pool Drain Pump Review (2,259 GPH)",
+  "metaDescription": "AQUASTRONG 1/3 HP drain pump rated 2,259 GPH (~37 GPM): drain-down hours for 15,000 and 25,000-gallon pools, head loss, and refill cost. Run your numbers.",
+  "excerpt": "The AQUASTRONG 1/3 HP bottom-suction pump is rated at 2,259 GPH, about 37 GPM, and pulls water down to roughly 1/5 inch. This review converts that rating into drain-down hours, real-world derating, and the refill bill that follows.",
+  "quickAnswer": "The AQUASTRONG 1/3 HP bottom-suction pump is rated at 2,259 GPH (about 37.7 GPM), so a 20,000-gallon pool drains in roughly 8.9 hours at the rated figure and 11 to 13 hours after realistic hose-length and lift losses. Refilling that pool at 14.5 GPM through a 3/4\" hose then takes about 23 hours, which makes the drain side the short half of the job.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a compact black and blue submersible utility pump sitting on the shallow floor of a nearly drained backyard swimming pool, a flat discharge hose running up the steps and across the lawn, a few inches of clear water remaining, overhead three-quarter camera angle, bright morning sunlight, no text, no logos, no watermarks",
+    "alt": "Submersible utility drain pump resting on the floor of a nearly empty residential pool with a discharge hose leading across the lawn"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the AQUASTRONG bottom-suction pump is built to do" },
+    { "type": "p", "text": "The AQUASTRONG 1/3 HP Bottom-Suction Pool Drain Pump is a submersible utility pump with an intake on the underside of the housing. That design lets it keep pulling water until the pool floor is covered by only about 1/5 inch, where a side-intake pump starts sucking air and stalls at an inch or more. It ships with a 1-1/4\" discharge connection plus a 3/4\" adapter and includes a check valve to prevent backflow into the pool when the pump shuts off." },
+    { "type": "p", "text": "The rated output is 2,259 gallons per hour. Divide by 60 and you get 37.65 GPM. For context, our high-flow 3/4\" hose benchmark is 14.5 GPM, so the pump moves water out about 2.6 times faster than a good hose puts it back." },
+    { "type": "h2", "text": "Drain-down time at the rated GPH" },
+    { "type": "p", "text": "Pool volume in gallons is length times width times average depth times 7.48 for rectangular pools. A 16 by 32 foot rectangular pool with 5 feet average depth holds 16 x 32 x 5 x 7.48, or 19,150 gallons. Round pools use 5.875 as the multiplier on diameter squared times depth, and ovals about 6.08 on length times width times depth." },
+    { "type": "table", "caption": "Drain time at 2,259 GPH rated and a derated 1,700 GPH real-world figure", "headers": ["Pool size", "Gallons", "Hours at 2,259 GPH", "Hours at 1,700 GPH derated"], "rows": [["12 x 24 ft rectangle, 4.5 ft avg", "9,693 gal", "4.3 hr", "5.7 hr"], ["15 ft round above-ground, 4 ft", "5,288 gal", "2.3 hr", "3.1 hr"], ["16 x 32 ft rectangle, 5 ft avg", "19,150 gal", "8.5 hr", "11.3 hr"], ["18 x 36 ft rectangle, 5.5 ft avg", "26,660 gal", "11.8 hr", "15.7 hr"], ["Water truck load (6,500 gal) for scale", "6,500 gal", "2.9 hr", "3.8 hr"]] },
+    { "type": "p", "text": "The derated column is not a lab measurement. Submersible pumps lose output with discharge lift and friction in the hose, and a 1/3 HP pump pushing through 50 to 100 feet of flat hose with a 3-foot rise typically delivers well under its free-flow rating. We use 1,700 GPH, about 28 GPM, as a planning number; your result depends on your hose and lift, so time a bucket at the discharge end." },
+    { "type": "callout", "variant": "benchmark", "title": "Drain-and-refill rule of thumb", "text": "Draining 19,150 gallons takes about 8.5 to 11 hours with this pump. Refilling at 14.5 GPM takes 22 hours, and at 8.5 GPM it takes 37.5 hours. Plan the refill, not the drain, as your schedule driver." }, 
+    { "type": "h2", "text": "What the refill costs after you drain" },
+    { "type": "p", "text": "Municipal water is billed per 1,000 gallons or per CCF, where 1 CCF equals 748 gallons. Using an illustrative $5.00 per 1,000 gallons, refilling 19,150 gallons costs about $95.75. At $4.00 per CCF, it is 25.6 CCF, or $102.40. Many cities only charge water, not sewer, on outdoor fills if you request a seasonal sewer credit or have an irrigation meter, so check with your utility before you assume sewer charges." },
+    { "type": "table", "caption": "Refill hours and illustrative cost for a 19,150-gallon pool by source", "headers": ["Source", "Flow", "Hours", "Illustrative cost"], "rows": [["Standard 5/8\" hose", "8.5 GPM", "37.5 hr", "$95.75 at $5.00/1,000 gal"], ["High-flow 3/4\" hose", "14.5 GPM", "22.0 hr", "$95.75 at $5.00/1,000 gal"], ["Two hoses combined", "20.0 GPM", "16.0 hr", "$95.75 at $5.00/1,000 gal"], ["Water truck, 3 loads at average $385", "6,500 gal each", "about 2.3 hr unloading", "$1,155 for 19,500 gal"]] },
+    { "type": "p", "text": "The table shows why the hose and pump pairing matters: the water cost is identical across hose sizes, but your time and risk are not. A pool left open and empty for 37 hours is a pool exposed to hydrostatic pressure and plaster drying for longer." },
+    { "type": "h2", "text": "Safety and structural cautions before you drain" },
+    { "type": "p", "text": "Draining an in-ground pool is not always safe. High groundwater can push an empty shell upward, a risk known as hydrostatic lift, especially after heavy rain or in areas with a shallow water table. Fiberglass and vinyl-liner pools are especially vulnerable. If you have any doubt, ask a local pool builder before you start pumping." },
+    { "type": "ul", "items": ["Check your municipality's rules on pool discharge; many require discharge to a landscaped area or sanitary sewer cleanout rather than storm drains.", "Dechlorinate to below 0.1 ppm before discharge; let chlorine dissipate or use a neutralizer and test with a Taylor FAS-DPD kit.", "Do not leave the pump unattended in a pool containing salt, algae, or debris that can clog the intake screen.", "Plug the pump into a GFCI-protected outlet with an outdoor-rated cord.", "Run the pump on its check valve side in the right orientation so water does not fall back into the pool."] },
+    { "type": "h2", "text": "Pairing the pump with hoses and pre-filters for the refill" },
+    { "type": "p", "text": "Drain-and-refill jobs are a good time to improve the water you put back. The Pleatco PureStart pre-filter (3/4\" GHT, up to 40,000 gallons, carbon plus KDF) and the Boogie Blue Plus (45,000-gallon capacity, KDF-55 plus carbon) both fit a 19,000-gallon refill within their rated capacity. The CuLator (up to 20,000 gallons, metal-binding resin) is closer to the limit on a pool this size, so inspect it halfway if your source water is heavy in iron." },
+    { "type": "p", "text": "The pump's 3/4\" adapter lets it discharge through the same style of hose you will use for the refill, which keeps your hose inventory simple. Use a flat discharge hose for drainage and reserve your hose-and-filter combination for clean refill water only." },
+    { "type": "steps", "items": [{ "name": "Calculate volume", "text": "Multiply length by width by average depth by 7.48 for a rectangle, or use 5.875 for round pools." }, { "name": "Check groundwater and permits", "text": "Confirm discharge rules and groundwater conditions before the pump goes in." }, { "name": "Position the pump", "text": "Place it at the deep end on a firm surface and run the discharge hose downhill if possible to reduce lift." }, { "name": "Run in cycles", "text": "Monitor the first 15 minutes, then check hourly. When the water drops near the floor, move the pump to puddles." }, { "name": "Refill promptly", "text": "Start the refill with your 3/4\" hose and filter as soon as the shell is clean." }] },
+    { "type": "callout", "variant": "warning", "title": "Never run it dry", "text": "Even a bottom-suction submersible relies on water for cooling. Once the intake is exposed, shut it off. Running dry for more than a few minutes can burn the motor." },
+    { "type": "h2", "text": "Verdict" },
+    { "type": "p", "text": "At 2,259 GPH, the AQUASTRONG is a sensible fit for homeowners who drain a pool every few years, handle winter cover water, or need to finish the last inch of water in the deep end. It is not a replacement for a dedicated trash pump on large commercial jobs, and it will not beat a high-head sump pump for long uphill discharge runs. For typical 10,000 to 25,000-gallon residential pools, it turns a two-day job into a day." },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to turn your pool dimensions into drain gallons, refill hours, and the water bill for your next drain-and-refill." }
+  ],
+  "faqs": [
+    { "q": "How many gallons per minute is 2,259 GPH?", "a": "2,259 divided by 60 is 37.65 GPM. That is the pump's rated free-flow output; real flow through a long discharge hose with some lift will be lower, often 25 to 30 GPM, so use a derated figure when scheduling." },
+    { "q": "How long will it take to drain a 20,000-gallon pool?", "a": "At the rated 2,259 GPH it takes 8.9 hours. At a derated 1,700 GPH it takes about 11.8 hours. Add time for moving the pump in the last few inches of water, where you are pumping puddles rather than a pool." },
+    { "q": "Can I discharge pool water onto my lawn or into the street?", "a": "Rules vary by municipality. Many prohibit discharge to storm drains because chlorine and salt harm waterways. Dechlorinate first, confirm the level with a Taylor FAS-DPD test, and direct water to a landscaped area or sanitary sewer cleanout if your local code allows." },
+    { "q": "Should I drain my pool at all, or just partially drain?", "a": "Partial drains of 1/4 to 1/3 of the volume are usually safer and cheaper, and they can fix high cyanuric acid or calcium. A full drain risks hydrostatic lift in high-water-table areas and costs a full refill at roughly $5 per 1,000 gallons plus time. For a 19,150-gallon pool, a 25% partial drain is about 4,800 gallons and $24 of replacement water." }
+  ],
+  "amazonProductIds": ["aquastrong-smart-cover-pump", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/pleatco-purestart-vs-boogie-blue-plus-hose-filter/",
+    "/hose-pre-filters-hoses-and-draining-pumps/pleatco-purestart-vs-culator-metal-prefilter/",
+    "/hose-pre-filters-hoses-and-draining-pumps/flow-tite-heavy-brass-shutoff-review-for-pool-owners/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

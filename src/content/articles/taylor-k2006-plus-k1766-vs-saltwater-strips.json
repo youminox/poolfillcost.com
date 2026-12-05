@@ -1,0 +1,78 @@
+{
+  "slug": "taylor-k2006-plus-k1766-vs-saltwater-strips",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k2006-plus-k1766-vs-saltwater-strips/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k2006 k1766 vs saltwater test strips",
+  "title": "Taylor K-2006 + K-1766 Combo vs. Saltwater Test Strips",
+  "seoTitle": "Taylor K-2006 + K-1766 vs Saltwater Test Strips: 15,000-Gal Math",
+  "metaDescription": "Taylor K-2006 plus K-1766 vs saltwater test strips: what a 15,000-gal fill and 400 lb of salt demand in accuracy. Run your numbers in our calculator.",
+  "excerpt": "A salt pool startup puts about 400 lb of salt into a 15,000-gallon fill, so a bad salinity reading is an expensive mistake. This comparison shows where a Taylor K-2006 plus K-1766 pairing beats strips and where strips are good enough.",
+  "quickAnswer": "For a fresh 15,000-gallon saltwater fill, the Taylor K-2006 plus K-1766 pairing gives drop-count chlorine at 0.2 ppm steps and salt at 200 ppm steps, while strips only give color bands. Strips are fine for a quick weekly glance, but at startup a 200 ppm salt error equals about 25 lb of salt and the fill itself costs roughly $90 at $4.50/CCF, so titration is the safer buy.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead view of a Taylor-style drop titration test kit and a salt test kit with small reagent bottles and a titration vial on a stone pool coping, a fresh-filled backyard saltwater pool softly rippling behind, morning sunlight, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Drop titration test kits with reagent bottles and vial resting on pool coping beside a freshly filled backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why the salt test matters more at fill time than at any other moment" },
+    { "type": "p", "text": "A saltwater pool is only as good as its first fill. Once the hose is off, you have one chance to dose salt into a known volume. For a 15,000-gallon pool, the target of 3,200 ppm requires about 15,000 gal x 8.34 lb/gal x 3,200 / 1,000,000 = 400 lb of salt, which is ten 40-lb bags. Each 200 ppm of error is 25 lb, or roughly one extra bag you either wasted or forgot." },
+    { "type": "p", "text": "The water itself is the cheaper part of the equation. At a municipal rate of $4.50 per CCF (748 gallons), the same 15,000 gallons is 20.05 CCF, or about $90. Even a 3-load water truck delivery at $385 per 6,500-gallon load would be $1,155. Compared with those figures, the test equipment is a small line item, which is why accuracy should win the decision." },
+    { "type": "h2", "text": "How each method actually measures" },
+    { "type": "p", "text": "The Taylor K-2006 uses FAS-DPD drop titration for chlorine: you add reagent drops until a pink endpoint turns clear, and each drop equals a fixed amount of chlorine (0.2 ppm resolution in the kit spec). The Taylor K-1766 uses silver nitrate titration for salt: you count drops until a color change, and each drop corresponds to 200 ppm of sodium chloride." },
+    { "type": "p", "text": "Saltwater strips use a different principle. A pad reacts with chloride ions and develops a color that you compare against a printed chart. The chart usually has only four to six bands, so a reading between two squares becomes a judgment call. Light angle, wet fingers, and a strip held too long all shift the result." },
+    { "type": "table", "caption": "Method comparison for a 15,000-gallon salt pool", "headers": ["Feature", "Taylor K-2006 + K-1766", "Saltwater strips"], "rows": [
+      ["Chlorine method", "FAS-DPD drop count", "Pad color match (if included)"],
+      ["Chlorine resolution", "0.2 ppm per drop", "Roughly 1-2 ppm bands"],
+      ["Salt method", "Silver nitrate titration", "Chloride pad color chart"],
+      ["Salt resolution", "200 ppm per drop", "Often 500-1,000 ppm bands"],
+      ["Salt error equivalent (15,000 gal)", "25 lb per drop", "62-125 lb per band"],
+      ["Time per test", "3-5 minutes", "Under 1 minute"],
+      ["Best use", "Startup dosing and verification", "Quick weekly check"]
+    ] },
+    { "type": "h2", "text": "The cost of a salinity error, in pounds and dollars" },
+    { "type": "p", "text": "The size of the error scales with pool volume. A 1,000 ppm band on a strip equals 125 lb of salt in a 15,000-gallon pool (15,000 x 8.34 x 1,000 / 1,000,000). If you under-dose by half a band, the salt cell may read low-salt and throttle output. If you over-dose, you cannot remove salt except by draining, and each 1,000 gallons drained and refilled costs about $6 in water at the CCF rate above plus the lost chemistry." },
+    { "type": "p", "text": "A 5,000-gallon spa-sized pool changes the scale: 3,200 ppm is about 133 lb, and one drop of K-1766 error is only about 8 lb. For small volumes strips become more tolerable. For anything above 12,000 gallons, titration protects real money." },
+    { "type": "callout", "variant": "benchmark", "title": "Salt dosing math", "text": "Pounds of salt = gallons x 8.34 x target ppm / 1,000,000. For 15,000 gal at 3,200 ppm that is 400 lb. Subtract the reading you measure from fresh fill water before dosing; most municipal water starts below 400 ppm, so plan for about 350 lb on the first pass and top off after circulating." },
+    { "type": "h2", "text": "Where the K-2006 earns its place beside the salt kit" },
+    { "type": "p", "text": "A saltwater pool still depends on free chlorine, and the K-2006 FAS-DPD test is the reference you use to verify whatever the cell is making. Strip chlorine pads bleach out above roughly 10 ppm, which is exactly the range you hit during a SLAM or a post-fill shock. FAS-DPD does not bleach out; you simply keep counting drops. Pair that with the K-2006C bigger-bottle version if you test daily during startup, since its 2 oz reagents last longer." },
+    { "type": "p", "text": "The K-2006 standard kit uses 0.75 oz reagents, which is enough for a typical backyard pool tested weekly. The K-2006C uses 2 oz bottles and suits owners who run frequent tests, SLAM cycles, or several pools. The K-2005 DPD comparator covers more parameters but relies on color matching, so it reintroduces the human-eye problem you are trying to avoid." },
+    { "type": "h2", "text": "Where strips still make sense" },
+    { "type": "ul", "items": [
+      "Weekly spot checks after the cell is established and salt has been stable within 200 ppm for a month.",
+      "Quick screening before you bother with a full titration, for example after heavy rain refilled 1-2 inches of water.",
+      "Backup testing when you are away from the kit; strips fit in a pocket.",
+      "Small spas under 1,000 gallons where a single band is less than 10 lb of salt.",
+      "Teaching a family member to check basic levels without handling reagents."
+    ] },
+    { "type": "h2", "text": "Startup workflow using both kits" },
+    { "type": "steps", "items": [
+      { "name": "Fill and record volume", "text": "Run the hose and log gallons. A 5/8-inch hose at 8.5 GPM needs about 29.4 hours for 15,000 gallons; a dual-spigot setup at 20 GPM needs 12.5 hours." },
+      { "name": "Test source water", "text": "Run a baseline with the K-2006 for pH, alkalinity, calcium, and chlorine, because municipal chloramine can read as combined chlorine." },
+      { "name": "Dose salt in stages", "text": "Add about 80 percent of the calculated 350-400 lb, brush it off the floor, and run the pump for 24 hours." },
+      { "name": "Titrate with K-1766", "text": "Count drops and multiply by 200 ppm. Add the remaining salt in 25-lb increments, one per 200 ppm gap." },
+      { "name": "Verify chlorine output", "text": "After the cell runs for 8 hours, measure free chlorine with FAS-DPD and adjust cell output percentage." }
+    ] },
+    { "type": "h2", "text": "Practical verdict for buyers" },
+    { "type": "p", "text": "Buy the pairing if you are starting a new saltwater pool, converting from chlorine tablets, or refilling after a drain. Keep strips only as a convenience layer. If you already own a K-2006 and only need salt, adding the K-1766 is the minimal-cost upgrade. The reagent kit lasts 30 or more salt tests, which covers a full season of monthly checks plus startup verification." },
+    { "type": "callout", "variant": "warning", "title": "Do not trust a cell display alone", "text": "Many salt cell controllers estimate salinity from conductivity and temperature. A cell reading of 3,000 ppm can be 300-500 ppm off when the cell is scaled. Confirm with a titration before adding any additional bags." },
+    { "type": "cta", "text": "Plan your fill before you plan your salt: use the Pool Volume & Fill Cost Calculator to confirm gallons and water cost, or the Seasonal Maintenance Estimator to see what testing and salt cost across a full year." }
+  ],
+  "faqs": [
+    { "q": "How many pounds of salt does a 15,000-gallon pool need?", "a": "About 400 lb to reach 3,200 ppm from zero, using gallons x 8.34 x ppm / 1,000,000. Subtract any salt already in the fill water. Dose around 80 percent first, circulate for 24 hours, then titrate with the K-1766 and top off in 25-lb steps for each 200 ppm of shortfall." },
+    { "q": "Can saltwater strips replace the K-1766?", "a": "For routine weekly checks on an established pool, yes. For startup dosing they are too coarse, since one color band can represent 500 to 1,000 ppm, or 62 to 125 lb of salt in a 15,000-gallon pool. Use titration while you are building salinity, then strips for convenience." },
+    { "q": "Why use FAS-DPD instead of strips for chlorine in a salt pool?", "a": "FAS-DPD counts drops to a clear endpoint at 0.2 ppm resolution and does not bleach out at high chlorine levels. Strip pads can read falsely low above about 10 ppm, which is the range you reach during a SLAM or a post-fill shock." },
+    { "q": "How much does the fill water cost compared with the test equipment decision?", "a": "A 15,000-gallon fill is 20.05 CCF, about $90 at $4.50 per CCF, or $1,155 if hauled in three 6,500-gallon truck loads at $385 each. A salt overdose that forces a partial drain of 3,000 gallons wastes about $18 in water plus chemistry, so avoiding the error pays for careful testing quickly." }
+  ],
+  "amazonProductIds": ["taylor-k2006-standard-kit", "taylor-k1766-salt-test-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1106-phosphate-kit-vs-strip-tests/",
+    "/pool-water-test-kits-and-digital-testers/best-pool-water-test-kits-for-fresh-fill-startups/",
+    "/pool-water-test-kits-and-digital-testers/sutro-monitor-vs-apera-ph20-plus-k2006/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

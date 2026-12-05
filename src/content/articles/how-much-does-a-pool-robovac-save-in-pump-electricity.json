@@ -1,0 +1,180 @@
+{
+  "slug": "how-much-does-a-pool-robovac-save-in-pump-electricity",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/how-much-does-a-pool-robovac-save-in-pump-electricity/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "robotic pool cleaner vs pressure cleaner kwh cost",
+  "title": "Robotic Pool Cleaner vs. Booster Pump Cleaner: Annual kWh Savings",
+  "seoTitle": "Robotic Pool Cleaner vs Pressure Cleaner kWh Cost ($140–$360 Saved)",
+  "metaDescription": "Robotic pool cleaner vs pressure cleaner kWh cost compared: 150W robovac vs 1,100W booster pump saves $140–$360/yr in electricity. See 15,000-gal math.",
+  "excerpt": "Pressure-side pool cleaners rely on a dedicated 3/4-HP booster pump—plus your main circulation pump—drawing up to 2,500 watts combined just to vacuum the floor. Switching to a low-voltage robotic cleaner slashes cleaning electricity by 85% to 92% while cutting filter backwash water loss.",
+  "quickAnswer": "Comparing robotic pool cleaner vs. pressure cleaner kWh cost at the US average of $0.17/kWh, a 150-watt robotic vacuum costs roughly $0.05 per 2-hour cycle ($9 to $18/year), whereas a 3/4-HP booster pump plus main circulation pump draws 2,200–2,800 watts and costs $0.75 to $0.95 per 2-hour run ($150 to $375/year). Switching saves $140 to $360 annually in electricity alone, with even higher savings in $0.30–$0.45/kWh states like California and the Northeast.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead-angle photo of a sleek cordless robotic pool cleaner scrubbing the blue plaster floor of a clear US residential swimming pool in bright midday sunlight, gentle water ripples, travertine coping visible at edge, zero text or logos.",
+    "alt": "Robotic pool cleaner vacuuming the blue plaster floor of a residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Robotic Pool Cleaner vs. Pressure Cleaner kWh Cost: The Wattage Gap"
+    },
+    {
+      "type": "p",
+      "text": "The biggest misconception in residential pool cleaning is that a pressure-side cleaner (such as a Polaris 280 or 380) is \"free\" to run because it comes plumbed into your equipment pad. In reality, a pressure cleaner requires two pumps running simultaneously: your main circulation pump to feed pressurized water to the pad, and a dedicated 3/4-HP booster pump drawing 1,000 to 1,250 watts (roughly 5.5 to 6.5 amps at 230V) to drive the cleaner's wheels and venturi jets."
+    },
+    {
+      "type": "p",
+      "text": "Even if your main pump is a variable-speed unit, you must ramp it up to 2,400–2,800 RPM (900 to 1,300 watts) while the booster pump is active, bringing total system draw to roughly 2,100–2,450 watts. If your main pump is an older single-speed 1.5-HP unit (1,800 watts), the combined draw hits 2,900 watts. By contrast, a modern 24V DC robotic pool cleaner plugs into a standard GFCI outlet (or charges a lithium battery) and draws 120 to 180 watts total—completely independent of your main pool pump."
+    },
+    {
+      "type": "table",
+      "caption": "Annual Electricity Cost by Cleaner Type (2 Hours/Day, 300 Days/Year Sunbelt vs. 180 Days Northern)",
+      "headers": [
+        "Cleaner Setup",
+        "Total Power Draw",
+        "kWh per 2-Hr Cycle",
+        "180-Day Northern Cost ($0.17/kWh)",
+        "300-Day Sunbelt Cost ($0.17/kWh)",
+        "High-Rate CA/NE Cost ($0.35/kWh)"
+      ],
+      "rows": [
+        [
+          "Robotic Cleaner (24V DC)",
+          "150 W (0.15 kW)",
+          "0.30 kWh",
+          "$9.18 / yr",
+          "$15.30 / yr",
+          "$31.50 / yr"
+        ],
+        [
+          "Suction Cleaner + VS Pump (2,400 RPM)",
+          "950 W (0.95 kW)",
+          "1.90 kWh",
+          "$58.14 / yr",
+          "$96.90 / yr",
+          "$199.50 / yr"
+        ],
+        [
+          "Pressure Cleaner + Booster + VS Pump",
+          "2,150 W (2.15 kW)",
+          "4.30 kWh",
+          "$131.58 / yr",
+          "$219.30 / yr",
+          "$451.50 / yr"
+        ],
+        [
+          "Pressure Cleaner + Booster + Single-Speed",
+          "2,900 W (2.90 kW)",
+          "5.80 kWh",
+          "$177.48 / yr",
+          "$295.80 / yr",
+          "$609.00 / yr"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Suction-Side Cleaners Compare on Variable-Speed Pumps"
+    },
+    {
+      "type": "p",
+      "text": "Suction-side cleaners (plumbed into a skimmer or dedicated vacuum line) skip the booster pump, which makes them cheaper to run than pressure cleaners—but they still penalize your variable-speed pump efficiency. A variable-speed pump achieves its massive 70% electricity savings by running slowly at 1,200 to 1,500 RPM (150 to 250 watts). Most suction cleaners stall or lose wall-climbing traction below 2,200–2,500 RPM, where pump power draw jumps to 850–1,100 watts due to the hydraulic Affinity Law (power scales with the cube of RPM)."
+    },
+    {
+      "type": "p",
+      "text": "Using a robotic cleaner decouples vacuuming from circulation. You can leave your variable-speed pump locked at an ultra-low 1,350 RPM (180 watts) for gentle skimming and chlorination while the 150-watt robot handles heavy floor and waterline scrubbing on its own schedule."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Hidden Bonus: Less Filter Backwashing & Water Loss",
+      "text": "Suction cleaners dump every leaf, pine needle, and fine silt particle directly into your main pool filter, accelerating pressure buildup. Robotic cleaners trap debris in self-contained 2- to 50-micron baskets you rinse with a garden hose in 60 seconds—saving 1,500 to 3,000 gallons of annual backwash water on sand and DE systems."
+    },
+    {
+      "type": "h2",
+      "text": "Payback Period: Does a $900–$1,200 Robovac Pay for Itself?"
+    },
+    {
+      "type": "p",
+      "text": "A mid-to-upper-tier corded robotic cleaner costs $750 to $1,250, while a replacement 3/4-HP booster pump runs $350 to $500 installed plus $150/year in replacement bags, sweep tails, and rebuild kits for a pressure cleaner. Let's look at the net math for a 15,000-gallon Sunbelt pool:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Annual electricity saved vs. pressure + booster + VS pump ($0.17/kWh): $204.00/year.",
+        "Annual electricity saved vs. pressure + booster + single-speed pump ($0.17/kWh): $280.50/year.",
+        "Avoided pressure-cleaner parts (tail scrubbers, tires, bearings, debris bags): $85.00/year.",
+        "Avoided backwash/filter cleaning water & chemical top-off: $35.00/year.",
+        "Total annual savings in $0.17/kWh states: $324 to $400/year (2.5- to 3.2-year payback on a $1,000 robot; under 18 months in $0.35/kWh California or Northeast markets)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Amortizing Robotic Cleaner Repairs and Lifespan"
+    },
+    {
+      "type": "p",
+      "text": "Just like salt cells and filter cartridges, robotic cleaners are wear items. Drive belts, foam or rubber tracks, impeller motors, and swivel cables experience constant chlorine exposure. A well-maintained corded robot typically lasts 4 to 6 years before requiring a major motor block replacement ($350–$450) or full unit swap, while cordless lithium-battery robots last 3 to 5 years before battery capacity fades. Pulling the robot out of the water after its cycle—rather than leaving it submerged 24/7 in chlorinated water—extends seal and cable life by 30% to 40%."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Decommission the booster pump at the breaker",
+          "text": "Turn off the 230V double-pole breaker feeding your booster pump and remove the wall fitting so the main pump never dead-heads against a closed line."
+        },
+        {
+          "name": "Drop your variable-speed pump RPM to filtration-only speed",
+          "text": "Lower main pump speed from 2,500 RPM down to 1,350–1,600 RPM, verifying at least 20–30 GPM so your salt cell flow switch or heater stays happy."
+        },
+        {
+          "name": "Schedule the robot 3 to 4 times per week instead of daily",
+          "text": "Running a 2-hour robotic cycle every other day cuts robotic runtime in half while keeping floors spotless, dropping annual cleaner kWh below $8."
+        },
+        {
+          "name": "Rinse the robot basket and store in shade",
+          "text": "UV sunlight degrades plastic housings and power cords faster than pool water; store the unit on a caddy in the shade between cycles."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to calculate your total pool electricity, chemical, and refill water budget? Use our Seasonal Maintenance Estimator or Pool Volume & Fill Cost Calculator to model your exact kWh savings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a robotic pool cleaner use per cycle?",
+      "a": "Most corded 24V DC robotic pool cleaners draw 120 to 180 watts. Over a standard 2-hour cleaning cycle, that equals 0.24 to 0.36 kWh—costing roughly $0.04 to $0.06 per clean at the US national average of $0.17/kWh."
+    },
+    {
+      "q": "How much electricity does a pool booster pump use per month?",
+      "a": "A 3/4-HP booster pump draws roughly 1,100 watts (1.1 kW). Running it 2 hours a day for 30 days consumes 66 kWh ($11.22/month at $0.17/kWh) for the booster alone, plus another 60 to 110 kWh from ramping up your main pool pump to feed it."
+    },
+    {
+      "q": "Can I remove my pressure cleaner and plug the wall port?",
+      "a": "Yes. Once you turn off the booster pump breaker, you can unscrew the quick-disconnect wall fitting and cap it or leave it open as an extra return line if your plumbing allows—just verify your main pump valves are set so water still circulates properly."
+    },
+    {
+      "q": "Do robotic cleaners save water as well as electricity?",
+      "a": "Yes. Because robotic cleaners trap leaves and fine dirt in their own internal filter baskets, your main sand, DE, or cartridge filter loads up much more slowly—reducing annual backwash water losses by 1,500 to 3,000 gallons per year."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/pool-pump-runtime-hours-calculator-formula-for-summer/",
+    "/seasonal-pool-maintenance-costs/off-peak-time-of-use-pool-pump-scheduling-savings/",
+    "/seasonal-pool-maintenance-costs/pool-filter-cartridge-replacement-and-cleaning-costs/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

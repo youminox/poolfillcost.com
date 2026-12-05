@@ -1,0 +1,88 @@
+{
+  "slug": "how-many-gallons-and-fill-time-15ft-x-36in-round-above-ground",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-36in-round-above-ground/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 15 ft x 36 in round above-ground pool",
+  "title": "How Many Gallons in a 15 ft x 36 in Round Above-Ground Pool? Fill & Cost",
+  "seoTitle": "15 ft x 36 in Above-Ground Pool: 3,437 Gallons, Fill Time & Cost",
+  "metaDescription": "15 ft x 36 in round above-ground pool holds about 3,437 gallons, fills in 6.7 hours on a 5/8-inch hose, costs $13.75 to $41.24. Check your fill in our calculator.",
+  "excerpt": "A 15 ft x 36 in round above-ground pool holds about 3,437 US gallons at a 2.6 ft water depth. This guide explains why a shallow wide pool matches a deeper frame pool in volume, how long a hose takes, and what evaporation costs you.",
+  "quickAnswer": "A 15 ft x 36 in round above-ground pool filled to a 2.6 ft water depth holds about 3,437 US gallons (4.59 CCF). A standard 5/8-inch hose at 8.5 GPM takes about 6.7 hours and a 3/4-inch high-flow hose at 14.5 GPM about 4.0 hours. City water costs $13.75 at $4 per 1,000 gallons, $27.50 at $8, and $41.24 at $12.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic aerial three-quarter view of a 15 foot round above-ground pool with a white resin top rail and tan steel wall, a floating solar cover half pulled back, hose draped over the wall, wide green backyard with a privacy fence, bright summer morning light, no text, no logos, no watermarks",
+    "alt": "15 foot round above-ground pool with a solar cover partly pulled back and a garden hose over the wall"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why a 15 ft x 36 in pool matches a 14 ft x 42 in pool" },
+    { "type": "p", "text": "This pool holds 3,437 gallons, almost exactly the same as the 14 ft x 42 in frame pool at 3,455. The reason is geometry. Fifteen feet across has a footprint of 176.71 square feet, which is 15% larger than the 14 ft pool, but a 36-inch wall is filled to only 2.6 ft (about 31 inches), which is 13% shallower. The two effects cancel, so the water volume is nearly identical even though the pool looks much larger." },
+    { "type": "p", "text": "The distinction matters because the 15 ft x 36 in pool exposes a wide surface to the sun and wind. Evaporation, heat loss, and debris collection are driven by surface area, not volume, so this pool loses more water and heat per gallon than a deeper pool of the same size." },
+    { "type": "table", "caption": "Volume math for the 15 ft x 36 in pool", "headers": ["Item", "Calculation", "Result"], "rows": [
+      ["Radius", "15 ft / 2", "7.5 ft"],
+      ["Surface area", "3.1416 x 7.5 x 7.5", "176.71 sq ft"],
+      ["Operating water depth", "about 31 in", "2.6 ft"],
+      ["Volume", "176.71 x 2.6", "459.5 cu ft"],
+      ["US gallons", "459.5 x 7.48052", "3,437 gal"],
+      ["Billing units", "3,437 / 748.052", "4.59 CCF"],
+      ["Gallons per inch", "176.71 x 7.48052 / 12", "about 110 gal/in"],
+      ["Water weight", "3,437 x 8.34 lb", "about 28,700 lb"]
+    ] },
+    { "type": "h2", "text": "Hose timing: 110 gallons per inch is the number to watch" },
+    { "type": "p", "text": "At 110 gallons per inch, even a small mis-judgment is expensive. A standard hose at 8.5 GPM adds one inch every 13 minutes, and a high-flow hose at 14.5 GPM adds one inch every 7.6 minutes. If you stop at 28 inches instead of 31 inches, you are about 330 gallons short, and your skimmer will starve." },
+    { "type": "table", "caption": "Fill time for 3,437 gallons by supply", "headers": ["Supply", "Flow (GPM)", "Hours to fill"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "10.4"],
+      ["Standard 5/8-inch hose at 45 PSI", "8.5", "6.7"],
+      ["Private well with rest cycles", "9.0", "6.4"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "4.0"],
+      ["Dual spigots / two hoses", "20.0", "2.9"]
+    ] },
+    { "type": "p", "text": "Upgrading to a true 3/4-inch ID hose cuts the fill by about 2.7 hours versus a 5/8-inch hose. If you will fill once a year, the saving is mostly convenience; if you also top off weekly in summer or run a sprinkler from the same hose, it earns its keep." },
+    { "type": "h2", "text": "Water bill and tier effects" },
+    { "type": "table", "caption": "City water cost to fill 3,437 gallons (4.59 CCF)", "headers": ["Scenario", "Rate per 1,000 gal", "Rate per CCF", "Fill cost"], "rows": [
+      ["Low (water only)", "$4", "$2.99", "$13.75"],
+      ["Mid (water + sewer)", "$8", "$5.98", "$27.50"],
+      ["High (water + sewer)", "$12", "$8.98", "$41.24"]
+    ] },
+    { "type": "p", "text": "Most utilities bill in CCF with two or three inclining tiers. A 4.59 CCF fill can easily move a household that normally uses 5 to 6 CCF a month into the second tier, which can double the marginal rate on part of the fill. Before you start, read your last bill and note the tier breakpoints, then decide if you want to spread the fill across two billing cycles by filling two-thirds now and the rest after the next meter read." },
+    { "type": "ul", "items": [
+      "A single 6,500-gallon tanker covers the pool at 53% capacity, but at $295 to $525 per load the cost per 1,000 gallons used is $86 to $153.",
+      "A private well costs about 5.0 kWh or $0.86 in electricity for this fill at 1.45 kWh per 1,000 gallons.",
+      "Well pumps should follow a 45 minutes on, 25 minutes rest cycle if the recovery rate is slow.",
+      "A solar cover cuts evaporation by about 78%, which at 110 gallons per inch is worth about 27 gallons per week of avoided makeup water for each 0.25 inch lost."
+    ] },
+    { "type": "h2", "text": "Evaporation and the wide-pool penalty" },
+    { "type": "p", "text": "A 176.71 square foot surface in summer can lose 0.25 inch per day, which is 27.5 gallons daily and roughly 190 gallons per week. Over a 20-week season that is 3,850 gallons, more than a full refill. Treated at a mid-range $8 per 1,000 gallons, the cost is about $31 per season in top-off water, a figure a solar cover cuts to roughly $7." },
+    { "type": "p", "text": "The wide, shallow shape also warms faster in spring and cools faster in autumn. A fresh fill from a 55 °F supply takes several sunny days to reach 78 °F, and starting chlorine on cold water is slower because the stabilizer dissolves more gradually." },
+    { "type": "h2", "text": "Startup dosing for 3,437 gallons" },
+    { "type": "p", "text": "Forty parts per million of CYA needs about 1.1 lb of stabilizer for this volume. If you plan to run a salt cell, reaching 2,700 ppm requires about 78 lb of salt, which is two 40-lb bags. Dissolve stabilizer in a sock near a return, test again after 48 hours, and avoid adding it directly to the skimmer basket where it can clog." },
+    { "type": "callout", "variant": "benchmark", "title": "15 ft x 36 in at a glance", "text": "3,437 gallons, 4.59 CCF, 110 gallons per inch, 6.7 hours at 8.5 GPM, 4.0 hours at 14.5 GPM, $27.50 at a mid-range combined rate, one tanker load at 53% capacity." },
+    { "type": "callout", "variant": "tip", "title": "Meter the fill, then meter the top-offs", "text": "A brass inline meter with a resettable total lets you measure both the initial fill and each top-off. If your weekly makeup is more than about 190 gallons in summer, you likely have a leak or a very windy site." },
+    { "type": "h2", "text": "Fill procedure" },
+    { "type": "steps", "items": [
+      { "name": "Verify the ring", "text": "Level the ground and confirm the wall is round before the liner goes in." },
+      { "name": "Fill to the first 2 inches", "text": "Smooth the liner with bare feet and check the cove at the wall." },
+      { "name": "Run at full flow", "text": "At 8.5 GPM run 5.7 hours or at 14.5 GPM about 3.4 hours, then check the water line." },
+      { "name": "Finish to mid-skimmer", "text": "Add the last few inches in short bursts and stop at the middle of the skimmer opening." },
+      { "name": "Start the pump and test", "text": "Run the pump continuously for 24 hours and measure free chlorine, pH, alkalinity, and CYA." }
+    ] },
+    { "type": "cta", "text": "Compare your hose against a tanker delivery in the Garden Hose vs. Water Truck Calculator, or enter your rate in the Pool Volume & Fill Cost Calculator." }
+  ],
+  "faqs": [
+    { "q": "How many gallons is a 15 ft x 36 in pool?", "a": "About 3,437 US gallons at a 31-inch water depth. If you fill to a full 36 inches the volume would be 3,970 gallons, but that leaves no freeboard and breaks the skimmer's function, so 3,437 is the number to use." },
+    { "q": "Why does it hold the same as a 14 ft x 42 in pool?", "a": "Because the larger footprint is offset by a shallower water depth. 176.71 sq ft x 2.6 ft is 459.5 cubic feet, and 153.94 sq ft x 3.0 ft is 461.8 cubic feet. The two pools differ by about 18 gallons." },
+    { "q": "How long should a standard hose run?", "a": "About 6.7 hours at 8.5 GPM. Measure your real flow with a bucket: if 5 gallons takes 35 seconds you have 8.6 GPM and the table applies directly. A 100 ft run may give 5.5 GPM and a 10-hour fill." },
+    { "q": "What does it cost on well water?", "a": "About $0.86 in electricity for 4.59 CCF, using 1.45 kWh per 1,000 gallons at $0.17 per kWh. Plan on a 45 minutes on, 25 minutes rest pump cycle, and expect the fill to take roughly 6.4 clock hours." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "flexzilla-3-4-garden-hose-50ft", "taylor-k2006c-fas-dpd-kit", "orbit-bhyve-xd-smart-timer"],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-48in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-52in-round-steel-wall/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-42in-round-frame-pool/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

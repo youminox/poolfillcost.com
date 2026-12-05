@@ -1,0 +1,185 @@
+{
+  "slug": "how-to-do-the-pool-bucket-test-evaporation-vs-leak",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/how-to-do-the-pool-bucket-test-evaporation-vs-leak/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool bucket test evaporation vs leak guide",
+  "title": "The 24-Hour Pool Bucket Test: Evaporation vs. Structural Leak",
+  "seoTitle": "Pool Bucket Test Guide: Evaporation vs. Leak in 24 Hours",
+  "metaDescription": "Run the 24-hour pool bucket test to separate normal 1/4-inch evaporation from costly leaks. Includes step-by-step math, pump checks, and refill cost estimator.",
+  "excerpt": "Before paying $400+ for a professional leak-detection crew, a 5-gallon bucket and 24 hours will tell you whether your pool is losing water to weather or a hidden breach. Follow this exact hydraulic protocol—including pump-on vs. pump-off comparison—to isolate structural shell leaks from pressurized return-line leaks.",
+  "quickAnswer": "To run the 24-hour pool bucket test, place a weighted 5-gallon bucket on your second pool step, fill it so the water inside matches the pool's outside waterline, and mark both levels. After 24 hours, if the pool drops noticeably more than the water inside the bucket (more than 1/8 inch difference), you have a leak—where even a 1/4-inch daily leak wastes 80 gallons/day (2,400 gal/month, or $26.40/month at $11.00/1,000 gal) on a 16x32 ft pool.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a clean white 5-gallon plastic bucket weighted with smooth river stones sitting on the second underwater step of a residential swimming pool, clear blue water, dark waterproof marker line visible inside and outside the bucket at the waterline, bright natural daylight, zero text, zero logos, zero watermarks",
+    "alt": "Weighted 5-gallon bucket resting on an underwater pool step for a 24-hour evaporation test"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the Bucket Test Works (Equalizing Micro-Climate Variables)"
+    },
+    {
+      "type": "p",
+      "text": "Evaporation is governed by water temperature, air temperature, relative humidity, and wind speed. By submerging a 5-gallon bucket halfway into your pool on the first or second step, the pool water surrounding the bucket acts as a thermal bath—keeping the water inside the bucket at the exact same temperature as the pool itself. Both surfaces also experience identical sunlight, wind, and humidity."
+    },
+    {
+      "type": "p",
+      "text": "Because the bucket is watertight, the only way its internal water level can drop is through natural evaporation. If your pool loses 1/4 inch and the bucket loses 1/4 inch, your water loss is 100% atmospheric. If the bucket drops 1/4 inch while the pool drops 5/8 inch, that extra 3/8 inch (120 gallons per day on a 16x32 ft pool) is escaping through a crack, skimmer throat, light niche, or underground plumbing line."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 24-Hour Pool Bucket Test Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Turn Off Autofill & Water Features",
+          "text": "Shut off any mechanical autofill valve (such as a Pool Sentry M-3000), close the manual fill line, and disable spillover spas, fountains, and slide jets. Keep swimmers out for 24 hours and do not test if rain is forecast."
+        },
+        {
+          "name": "Weight and Position the Bucket",
+          "text": "Place a clean 5-gallon bucket on the second pool step so at least half of the bucket is submerged. Place two clean bricks or smooth river stones inside so it cannot tip or float."
+        },
+        {
+          "name": "Match the Waterlines",
+          "text": "Fill the bucket with pool water until the water level inside the bucket is within 1 inch of the rim and sits at roughly the same height as the pool water outside."
+        },
+        {
+          "name": "Mark Both Levels Precisely",
+          "text": "Use a strip of waterproof painter's tape or a grease pencil to mark the exact water level on the inside of the bucket and the exact pool level on the outside of the bucket."
+        },
+        {
+          "name": "Wait 24 Hours and Measure",
+          "text": "Return exactly 24 hours later (when the pump is in the same state as when you started) and measure the vertical drop from each mark to the nearest 1/16 inch."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Interpreting Results: Evaporation vs. Suction, Return, or Shell Leak"
+    },
+    {
+      "type": "p",
+      "text": "A single 24-hour test tells you whether a leak exists. Running a second 24-hour test with the circulation pump switched completely off pinpoints where the leak lives. Pressurized return lines only leak aggressively when the pump is running, whereas structural shell cracks, vinyl tears, and hydrostatic valves leak continuously 24 hours a day."
+    },
+    {
+      "type": "table",
+      "caption": "24-Hour Bucket Test Diagnostic Matrix & Monthly Cost of Unchecked Leaks (16x32 ft Pool)",
+      "headers": [
+        "Pool Drop vs. Bucket Drop",
+        "Pump-On vs. Pump-Off Behavior",
+        "Likely Diagnosis",
+        "Extra Water Lost (16x32 Pool)",
+        "Added Monthly Cost ($11/1,000 gal)"
+      ],
+      "rows": [
+        [
+          "Equal (+/- 1/16\")",
+          "Same with pump on or off",
+          "Normal Evaporation (No Leak)",
+          "0 gal/day extra",
+          "$0.00 / mo"
+        ],
+        [
+          "Pool drops 1/4\" more",
+          "Worse with pump ON",
+          "Pressurized Return Line or Multiport Backwash Valve",
+          "+80 gal/day (+2,400 gal/mo)",
+          "+$26.40 / mo"
+        ],
+        [
+          "Pool drops 1/4\" more",
+          "Identical with pump ON or OFF",
+          "Static Shell, Light Niche, Skimmer Throat, or Vinyl Tear",
+          "+80 gal/day (+2,400 gal/mo)",
+          "+$26.40 / mo"
+        ],
+        [
+          "Pool drops 1/2\"+ more",
+          "Severe drop with pump OFF",
+          "Main Drain, Hydrostatic Valve, or Major Plumbing Breach",
+          "+160+ gal/day (+4,800+ gal/mo)",
+          "+$52.80+ / mo"
+        ],
+        [
+          "Pool drops more ONLY with pump OFF",
+          "Holds better when running",
+          "Suction-Side Plumbing Leak (Air Bubbles in Pump Basket)",
+          "+60–100 gal/day",
+          "+$19.80–$33.00 / mo"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check the Backwash Waste Line First",
+      "text": "Before assuming an underground pipe is cracked, inspect your filter's waste/backwash sight glass or discharge pipe while the pump is running in Filter mode. A worn $15 spider gasket inside a multiport valve can silently dump 5 to 15 GPM straight into your yard or sewer."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Cost of Ignoring a 1/4-Inch Daily Leak"
+    },
+    {
+      "type": "p",
+      "text": "A 1/4-inch daily leak looks harmless on a pool tile line, but the utility and chemical math adds up rapidly. On a 16x32 ft (512 sq ft) pool, 1/4 inch equals 79.8 gallons per day—or 2,394 gallons per 30-day month (3.2 CCF). On a larger 20x40 ft (800 sq ft) pool, a 1/4-inch leak wastes 124.7 gallons daily (3,740 gallons/month, or 5.0 CCF). At $11.00 per 1,000 gallons, that quiet leak costs $26 to $41 per month in water alone, plus extra stabilizer, salt, and calcium needed to replace treated pool water."
+    },
+    {
+      "type": "p",
+      "text": "Worse, underground leaks erode the compacted soil or vermiculite base supporting concrete decks and vinyl walls. If your bucket test confirms a leak, continuous monitoring with a Flume 2 Smart Home Water Monitor (0.01 gal/min sensitivity at the municipal meter) or logging autofill volume with a RESTMO Brass Water Flow Meter gives a leak-detection technician exact gallon-per-hour loss rates before they pressurize your lines."
+    },
+    {
+      "type": "h2",
+      "text": "How to Prevent False Positives During Your Test"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Eliminate Wave Action: Keep pets and kids out of the pool; even minor splash-out invalidates a 1/16-inch measurement.",
+        "Fill the Bucket High Enough: If the bucket water sits 6 inches below the rim, the bucket walls shield the water from wind, causing the bucket to evaporate slower than the open pool and creating a false leak alarm.",
+        "Confirm Zero Autofill Seepage: Disconnect your garden hose from the autofill completely; a weeping float valve masks real water loss.",
+        "Measure at the Same Hour: Water expands and contracts slightly with temperature, and morning dew can skew readings if you check at 8 AM after starting at 4 PM."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "If your bucket test confirmed normal evaporation rather than a leak, estimate your seasonal chemical, pump electricity, and makeup-water budget in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should the pool pump be on or off during a bucket test?",
+      "a": "Run your first 24-hour bucket test with the pump on its normal daily schedule. If the pool drops more than the bucket, run a second 24-hour test with the pump turned completely off. If the leak stops when the pump is off, the issue is on the pressurized return side or multiport valve."
+    },
+    {
+      "q": "How much difference between the pool and bucket means I have a leak?",
+      "a": "A difference of 1/16 inch or less is within normal measurement margin. If the pool drops 1/8 inch (0.125\") to 1/4 inch (0.25\") or more than the bucket over 24 hours, you almost certainly have a leak—worth 40 to 80+ gallons per day on a 16x32 ft pool."
+    },
+    {
+      "q": "Why did my bucket lose more water than the pool?",
+      "a": "This usually happens if the bucket was sitting on a shallow sun shelf where dark plaster or direct sun heated the bucket water warmer than the main pool, or if an automatic pool fill valve was accidentally left connected and topped off the pool overnight."
+    },
+    {
+      "q": "If the bucket test shows normal evaporation, how can I cut that daily loss?",
+      "a": "Covering the pool with a 12-mil bubble solar blanket reduces daily evaporation by 75% to 90% (78% average benchmark). On a 16x32 ft pool losing 80 gallons per day, that saves roughly 1,870 gallons per month."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-4-inch-daily-evaporation-drop-cost/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-2-inch-daily-evaporation-drop-cost/",
+    "/pool-evaporation-and-refill-cost-guides/weekly-pool-evaporation-cost-by-us-climate-zone/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

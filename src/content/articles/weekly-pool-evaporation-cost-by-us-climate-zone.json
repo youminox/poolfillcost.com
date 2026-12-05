@@ -1,0 +1,191 @@
+{
+  "slug": "weekly-pool-evaporation-cost-by-us-climate-zone",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/weekly-pool-evaporation-cost-by-us-climate-zone/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "weekly pool evaporation refill cost us",
+  "title": "Weekly Pool Evaporation Water Cost Across US Climate Zones",
+  "seoTitle": "Weekly Pool Evaporation Cost by US Climate Zone (Gallons & $)",
+  "metaDescription": "Weekly pool evaporation ranges from 448 to 2,233 gallons across US climate zones, costing $4.93 to $36.85/week. Compare regions and calculate your fill cost.",
+  "excerpt": "Where you live in the United States dictates whether your uncovered pool loses 1/8 inch or 1/2 inch per day—a fourfold swing in weekly makeup water. Compare weekly gallon losses, municipal CCF and per-1,000-gallon utility bills, and hose refill times across five distinct US climate zones.",
+  "quickAnswer": "On a standard 16x32 ft (512 sq ft) residential pool, weekly evaporation ranges from 448 gallons (0.20\"/day) in the humid Southeast to 1,564–2,233 gallons (0.44\"–0.50\"+/day) in the arid Southwest. At municipal rates between $6.50 and $16.50 per 1,000 gallons, weekly refill costs span $2.91 to $36.85 per week—meaning an uncovered desert pool can burn through $450+ in makeup water alone over a 20-week season.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic split-style backyard view of a residential swimming pool in arid Southwest desert landscape with travertine pavers, cactus and agave in background, bright midday sun, clear turquoise water, coiled dark garden hose with brass shutoff near pool deck, natural lighting, wide shot, zero text, zero logos, zero watermarks",
+    "alt": "Southwest backyard swimming pool with travertine deck and garden hose under bright summer sun"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why US Climate Zones Create a 4x Evaporation Gap"
+    },
+    {
+      "type": "p",
+      "text": "Two identical 16x32 ft pools in Orlando, Florida, and Phoenix, Arizona, can experience vastly different water bills even when both cities sit in the 90°F+ summer belt. The difference is relative humidity and overnight dew point. In the Southeast and Gulf Coast, summer relative humidity hovers between 65% and 85%, keeping vapor pressure high and suppressing daily evaporation to roughly 0.14 to 0.20 inches per day—often offset entirely by afternoon thunderstorms."
+    },
+    {
+      "type": "p",
+      "text": "In the Desert Southwest and Intermountain West, daytime humidity routinely plunges below 15%, while desert winds and cool night air strip moisture from uncovered pools at 0.35 to 0.50+ inches per day. Because water rates in arid Western municipalities are frequently structured in steep conservation tiers—charging $12.00 to $18.00 per 1,000 gallons ($8.98 to $13.46 per CCF) once a household crosses baseline indoor usage—evaporation becomes both a volume problem and a tier-jump penalty."
+    },
+    {
+      "type": "table",
+      "caption": "Weekly Evaporation Loss & Utility Cost for a 16x32 ft (512 sq ft) Uncovered Pool by US Region",
+      "headers": [
+        "US Climate Zone",
+        "Avg Summer Daily Drop",
+        "Weekly Water Loss (gal)",
+        "Weekly CCF (748 gal)",
+        "Est. Rate ($/1,000 gal)",
+        "Weekly Refill Cost ($)"
+      ],
+      "rows": [
+        [
+          "Southeast / Gulf Coast (Humid)",
+          "0.15 in/day",
+          "335 gal",
+          "0.45 CCF",
+          "$8.50",
+          "$2.85 / wk"
+        ],
+        [
+          "Mid-Atlantic / Midwest (Temperate)",
+          "0.20 in/day",
+          "447 gal",
+          "0.60 CCF",
+          "$10.50",
+          "$4.69 / wk"
+        ],
+        [
+          "South Central / Texas (Hot-Dry/Windy)",
+          "0.30 in/day",
+          "670 gal",
+          "0.90 CCF",
+          "$11.50",
+          "$7.71 / wk"
+        ],
+        [
+          "Coastal California (Mild-Dry)",
+          "0.25 in/day",
+          "559 gal",
+          "0.75 CCF",
+          "$15.50",
+          "$8.66 / wk"
+        ],
+        [
+          "Desert Southwest (Arid/High-Wind)",
+          "0.45 in/day",
+          "1,006 gal",
+          "1.34 CCF",
+          "$14.00",
+          "$14.08 / wk"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Weekly Hose Run Times & Tiered Municipal Billing Traps"
+    },
+    {
+      "type": "p",
+      "text": "Replacing 1,006 gallons per week in a Desert Southwest 16x32 ft pool requires 118 minutes (nearly 2 hours) of continuous flow from a standard 5/8-inch garden hose at 8.5 GPM, or 69 minutes on a 3/4-inch contractor hose at 14.5 GPM. For larger 20x40 ft (800 sq ft) pools in the same climate, a 0.45-inch daily drop equals 1,571 gallons per week—more than 2.1 CCF every seven days."
+    },
+    {
+      "type": "p",
+      "text": "What surprises most homeowners is how pool top-offs interact with tiered municipal rate structures. Many cities price Tier 1 (indoor baseline, e.g., 0–4 CCF) at $5.00 to $7.00 per CCF, but push Tier 3 or Tier 4 outdoor consumption above $11.00 to $15.00 per CCF. Because your pool's 1.34 CCF weekly evaporation sits on top of household showers, laundry, and lawn irrigation, those pool gallons are billed at your highest marginal tier—not your average bill rate."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Drought Restrictions & Autofill Ordinances",
+      "text": "Several Western water districts restrict daytime outdoor watering and require backflow preventers on permanent autofill lines. Even if your deck-mounted leveler is exempt, never leave an unattended manual hose running without a mechanical timer or inline shutoff."
+    },
+    {
+      "type": "h2",
+      "text": "How Much Does a Solar Cover or Autofill Save Each Week?"
+    },
+    {
+      "type": "p",
+      "text": "Applying a 78% solar cover evaporation reduction benchmark transforms weekly water math across every US region. In the Desert Southwest example above (1,006 gallons/week uncovered), a 12-mil Sun2Solar Clear/Blue blanket cuts weekly loss to roughly 221 gallons—saving 785 gallons and $10.99 every single week. Over a 26-week Southwest swim season, that single cover prevents 20,410 gallons of potable water waste (more than three 6,500-gallon bulk water truckloads) and saves $286 in municipal water charges."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Inline Flow Verification: Use a RESTMO Brass Water Flow Meter (3/4-inch GHT, +/- 5% accuracy from 0.3 to 12 GPM) at the spigot to record exact weekly top-off gallons for municipal sewer-credit documentation.",
+        "Whole-Home Leak Guard: Strap a Flume 2 Smart Home Water Monitor onto your municipal meter to separate normal pool autofill cycles from 24/7 underground plumbing leaks at 0.01 gal/min sensitivity.",
+        "Automated Skimmer Protection: In hot, windy zones where forgetting to top off for four days drops the waterline below the skimmer weir, a weighted Pool Sentry M-3000 float valve maintains exact skimmer height automatically.",
+        "Well-Water Economics: Rural pool owners on private wells pay roughly $0.25 per 1,000 gallons in electricity (1.45 kWh at $0.17/kWh), but should still cover the pool to reduce mineral scaling (calcium hardness buildup) from hard groundwater."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Weekly Chemical & Heating Penalties Tied to Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "Water cost is only half the weekly evaporation bill. As pure H2O evaporates, calcium, cyanuric acid (CYA), and total dissolved solids (TDS) stay behind, concentrating mineral hardness and increasing scaling risk on salt chlorine generator cells. Meanwhile, the latent heat of vaporization steals 8,700+ BTU for every gallon that evaporates. On a 16x32 ft pool losing 670 gallons per week in South Central Texas, evaporation strips roughly 5.8 million BTU per week—forcing gas heaters or heat pumps to run hours longer just to hold 82°F."
+    },
+    {
+      "type": "h2",
+      "text": "Regional Action Plan to Cut Weekly Refill Bills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Your Marginal Water Tier",
+          "text": "Check your latest municipal utility bill to find your highest CCF or per-1,000-gallon tier rate, including any sewer surcharge."
+        },
+        {
+          "name": "Log 7 Days of Uncovered Loss",
+          "text": "Measure daily depth drop at the skimmer for one week and multiply by your pool's gallons-per-inch factor (surface area × 0.62338)."
+        },
+        {
+          "name": "Deploy a 12-Mil Solar Blanket Overnight",
+          "text": "Even if you prefer swimming uncovered during the day, rolling on a 12-mil cover at dusk blocks the steep nighttime water-to-air temperature differential."
+        },
+        {
+          "name": "Turn Off Spillovers When Not Entertaining",
+          "text": "Running a raised spa spillover or sheer descent 8 hours a day can add 20% to 35% to your weekly evaporation total."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare the weekly cost of topping off by garden hose versus ordering a 6,500-gallon bulk water truck—or test your pool's exact weekly evaporation budget—using our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which US state has the highest weekly pool evaporation loss?",
+      "a": "Arizona, Nevada, New Mexico, and inland Southern California consistently see the highest weekly evaporation rates—often 0.35 to 0.50 inches per day (1,000 to 1,500+ gallons per week on a 16x32 ft pool) due to single-digit or low-teen relative humidity, intense solar radiation, and dry desert winds."
+    },
+    {
+      "q": "Does rain in the Southeast completely cancel out weekly pool evaporation?",
+      "a": "Often, yes. In humid summer markets like Florida, Georgia, and Louisiana, weekly evaporation on an uncovered 16x32 ft pool averages 300 to 400 gallons (roughly 1 inch of depth), which is frequently matched or exceeded by 1 to 2 inches of weekly summer rainfall. However, heavy rain dilutes stabilizer and chlorine, shifting costs from water to chemicals."
+    },
+    {
+      "q": "How many CCF of water does an uncovered pool lose per week?",
+      "a": "Since 1 CCF equals 748.052 US gallons, a 16x32 ft pool losing 1/4 inch per day (80 gallons/day, or 560 gallons/week) consumes 0.75 CCF per week. In an arid Southwest climate at 0.45 inches per day (1,006 gallons/week), the same pool loses 1.34 CCF weekly."
+    },
+    {
+      "q": "Is it cheaper to top off a pool with a garden hose or a water truck?",
+      "a": "For routine weekly evaporation (300 to 1,500 gallons), a municipal garden hose is far cheaper—usually $3 to $25 per week—even in high-tier cities. A bulk 6,500-gallon water truck averages $385 ($295 to $525 range) and is reserved for full pool fills, drought-restricted zones, or low-yield private wells."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/how-to-do-the-pool-bucket-test-evaporation-vs-leak/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-does-a-1-4-inch-daily-evaporation-drop-cost/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-water-does-a-pool-lose-to-evaporation-per-day/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

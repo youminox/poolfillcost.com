@@ -1,0 +1,193 @@
+{
+  "slug": "cost-to-fill-a-pool-in-nashville-tn",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-nashville-tn/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in nashville tn",
+  "title": "Cost to Fill a Pool in Nashville, TN: Water & Sewer Rates",
+  "seoTitle": "Nashville, TN Pool Fill Cost: Metro Water CCF & Sewer Credit",
+  "metaDescription": "Nashville, TN pool fills run $83.25-$210.00 for 15,000 gal via Metro Water CCF rates. Compare sewer credits, hose GPM hours & $355 water trucks.",
+  "excerpt": "Filling a residential pool in Nashville, Tennessee costs $83.25 to $210.00 for 15,000 gallons depending on Metro Water Services' advance-notice sewer credit. Review exact CCF billing conversions, 5/8-inch vs. 3/4-inch hose hours, and bulk tanker comparisons.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Nashville, TN costs $210.00 at Metro Water Services' combined $14.00 per 1,000-gallon rate ($5.55 water plus $8.45 sewer) or $83.25 with a seasonal sewer credit. A 20,000-gallon fill runs $280.00 uncredited or $111.00 water-only, taking 29.4 to 39.2 hours on an 8.5 GPM garden hose.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard view in Nashville Tennessee showing a limestone-coping rectangular swimming pool filling with clear water from a heavy-duty garden hose connected to a digital brass water flow meter on a cedar deck, lush green lawn and mature oaks in morning sun, no text or watermarks",
+    "alt": "Nashville TN limestone-coping backyard swimming pool being filled via a metered garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Metro Water Services CCF Rates and Sewer Math in Nashville"
+    },
+    {
+      "type": "p",
+      "text": "Most Davidson County homeowners receive water and wastewater billing from **Metro Water Services (MWS)**, which meters residential usage in **CCF (100 cubic feet = 748.052 gallons)**. Using Nashville's benchmark volumetric rates of **$5.55 per 1,000 gallons** ($4.15 per CCF) for treated Cumberland River water and **$8.45 per 1,000 gallons** ($6.32 per CCF) for sanitary sewer, the uncredited combined cost reaches **$14.00 per 1,000 gallons** ($10.47 per CCF)."
+    },
+    {
+      "type": "p",
+      "text": "That steep wastewater rate makes Metro Water's seasonal pool-fill adjustment worth triple digits on every residential fill. On a **15,000-gallon** pool (20.05 CCF), sewer charges add **$126.75** on top of **$83.25** in water, pushing the bill to **$210.00**. On a **20,000-gallon** pool (26.74 CCF), sewer adds **$169.00** onto **$111.00** in water for a **$280.00** total. Note that homes in Brentwood, Hendersonville, or Nolensville outside MWS territory may sit under separate utility districts with different tier caps."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Advance Notice Required for Metro Water Services Pool Credit",
+      "text": "Without an approved adjustment, Nashville's combined CCF rate climbs to **$14.00 per 1,000 gallons**. Metro Water Services grants a seasonal pool-fill sewer credit **with advance notice**, so contact MWS before opening your outdoor hose bib—retroactive claims without prior notification risk denial."
+    },
+    {
+      "type": "h2",
+      "text": "Nashville Pool Fill Cost & Hose Time by Pool Volume"
+    },
+    {
+      "type": "p",
+      "text": "To estimate CCF consumption accurately before dialing Metro Water, measure your shell and apply standard US hydraulic constants: **Length × Width × Average Depth × 7.48052** for rectangular, L-shaped, and spa basins; **Diameter² × Average Depth × 5.87519** for circular pools; **Length × Width × Average Depth × 6.08** for ovals; and **Length × Average Width × Average Depth × 6.73247** for kidney shapes."
+    },
+    {
+      "type": "table",
+      "caption": "Nashville, TN Municipal Pool Fill Costs & Hose Fill Durations",
+      "headers": [
+        "Pool Gallonage",
+        "MWS CCF Units",
+        "With Sewer Credit ($5.55/1k)",
+        "No Credit ($14.00/1k)",
+        "5/8\" Hose (8.5 GPM)",
+        "3/4\" Hose (14.5 GPM)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$55.50", "$140.00", "19.6 hours", "11.5 hours"],
+        ["15,000 gal", "20.05 CCF", "$83.25", "$210.00", "29.4 hours", "17.2 hours"],
+        ["20,000 gal", "26.74 CCF", "$111.00", "$280.00", "39.2 hours", "23.0 hours"],
+        ["25,000 gal", "33.42 CCF", "$138.75", "$350.00", "49.0 hours", "28.7 hours"],
+        ["30,000 gal", "40.10 CCF", "$166.50", "$420.00", "58.8 hours", "34.5 hours"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Hose sizing directly affects how safely you can finish a fill within MWS's adjustment window. A narrow **1/2-inch hose or 100-foot backyard run** drops flow to **5.5 GPM (330 gal/hr)**, dragging a 20,000-gallon fill to **60.6 hours**. A typical **5/8-inch garden hose** at 45 PSI delivers **8.5 GPM (510 gal/hr)**, finishing 15,000 gallons in **29.4 hours** and 20,000 gallons in **39.2 hours**. Stepping up to a **3/4-inch contractor hose** at **14.5 GPM (870 gal/hr)** cuts those runs to **17.2 hours** and **23.0 hours**, while **dual spigots at 20.0 GPM (1,200 gal/hr)** fill 20,000 gallons in **16.7 hours**."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Workflow to Lock In Nashville's Sewer Adjustment"
+    },
+    {
+      "type": "p",
+      "text": "Because Metro Water Services requires advance notice and verifiable usage numbers, pairing municipal meter photos with a dedicated inline hose meter prevents billing disputes:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Notify Metro Water Services Before Filling",
+          "text": "Call or submit an online pool-fill notification to Metro Water Services ahead of your planned fill date so the account is flagged for a seasonal wastewater credit."
+        },
+        {
+          "name": "Install a Brass Inline Flow Meter",
+          "text": "Connect a **RESTMO Brass Water Flow Meter** (3/4-inch GHT brass threads, +/- 5% accuracy across 0.3–12 GPM) at the hose bib and reset its Total Gallons display to zero."
+        },
+        {
+          "name": "Snap Before-and-After Curb Meter Photos",
+          "text": "Record timestamped photos of your main CCF meter register right before opening the valve and immediately after shutting off the pool hose."
+        },
+        {
+          "name": "Prevent Overnight Overflows with Smart Shutoff",
+          "text": "Place an **Orbit B-hyve XD Smart Hose Watering Timer** (1-minute to 24-hour cycles with Wi-Fi Hub) inline so multi-day fills pause automatically before reaching the coping stone."
+        },
+        {
+          "name": "Verify the $126.75–$169.00 Credit on Your Next Bill",
+          "text": "Cross-check your CCF consumption against your **Flume 2 Smart Home Water Monitor** (0.01 gal/min sensitivity) and confirm the wastewater deduction on your MWS statement."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose vs. Bulk Water Truck in Middle Tennessee"
+    },
+    {
+      "type": "p",
+      "text": "Middle Tennessee bulk water haulers charge an average of **$355 per 6,500-gallon tanker load**, pumping off each truck in roughly **45 minutes**. Even at Nashville's $14.00/1,000-gallon uncredited combined rate, hose water stays substantially cheaper than multiple truckloads—though the cost gap narrows on very large 30,000-gallon builds if no sewer credit applies."
+    },
+    {
+      "type": "table",
+      "caption": "Nashville, TN Pool Delivery Comparison (15,000 & 20,000 Gallons)",
+      "headers": [
+        "Method",
+        "Flow Rate",
+        "15,000-Gal Cost",
+        "20,000-Gal Cost",
+        "Recommended Scenario"
+      ],
+      "rows": [
+        ["Metro Water Hose (w/ Credit)", "8.5–14.5 GPM", "$83.25", "$111.00", "Standard fill with advance MWS notice"],
+        ["Metro Water Hose (No Credit)", "8.5–14.5 GPM", "$210.00", "$280.00", "Emergency top-off without advance notice"],
+        ["Dual Hose Bibs Combined", "20.0 GPM", "$83.25–$210.00", "$111.00–$280.00", "Halving fill time on 15k–30k pools"],
+        ["Water Tanker (6,500 gal @ $355)", "~144 GPM unload", "$710–$1,065 (2–3 loads)", "$1,065–$1,420 (3–4 loads)", "Same-day liner lock-in or fresh plaster"],
+        ["Private Well (45m run / 25m rest)", "9.0 GPM avg", "$3.75 electricity", "$5.00 electricity", "Rural Williamson/Wilson lots; rest pump"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On outlying rural acreage using a **private well**, electricity costs just **$0.25 per 1,000 gallons** (1.45 kWh/1,000 gal at $0.17/kWh), totaling **$3.75** for 15,000 gallons or **$5.00** for 20,000 gallons. Stick strictly to a **45-minute run / 25-minute recovery rest cycle** (averaging 9.0 GPM) to protect your submersible motor, and expect Middle Tennessee limestone groundwater to bring elevated Calcium Hardness and potential metals that must be sequestered on startup."
+    },
+    {
+      "type": "h2",
+      "text": "Nashville 6.5-Month Swim Season, Evaporation & Startup Costs"
+    },
+    {
+      "type": "p",
+      "text": "Nashville's **6.5-month swim season (roughly 28.2 weeks)** averages **1.35 inches of water loss per week**—totaling **38.0 inches** between mid-April and late October. On a **16 × 32-foot rectangular pool** (512 sq ft, 319.2 gallons per inch), seasonal evaporation strips **12,135 gallons** from the basin, costing **$67.35** in water-only refills or **$169.90** at Metro Water's combined rate."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**78% Solar Blanket Savings:** Using a solar cover reduces Nashville's seasonal evaporation by **9,466 gallons**, cutting makeup-water bills by **$52.53** (water-only) to **$132.52** (combined rate) each year while extending comfortable water temperatures past 80 °F in May and September.",
+        "**Startup Chemistry & Testing:** Plan **$145** for baseline 15,000-gallon fresh-fill chemicals. Use the **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (2 oz bottles, 0.2/0.5 ppm FC titration) to balance Cumberland River municipal water before adding chlorine stabilizer.",
+        "**Pump Electricity & Ongoing Care:** Variable-speed pumps average **135 kWh/month** (~$22.95/month at $0.17/kWh) versus **420 kWh/month** (~$71.40/month) for legacy single-speed motors—saving **$48.45/month** over Nashville's 6.5-month season alongside **$68/month** DIY chemicals (**$48/month** amortized salt cell or **$215/month** weekly service)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Estimate Your Exact Nashville Pool Fill & Operating Cost"
+    },
+    {
+      "type": "p",
+      "text": "Before scheduling a tanker or calling Metro Water Services for your pool credit, run your exact pool dimensions and hose flow rate to see every CCF and dollar side by side."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Nashville dimensions, 8.5–20.0 GPM flow rate, and Metro Water tiers into our Pool Volume & Fill Cost Calculator, or model annual chemical and pump power costs in the Seasonal Pool Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I get a sewer credit for filling my pool in Nashville, TN?",
+      "a": "Metro Water Services offers a seasonal pool-fill sewer credit, but you must provide advance notice before filling and document your meter readings. Securing the credit removes the $8.45 per 1,000-gallon wastewater fee, saving $126.75 on a 15,000-gallon fill or $169.00 on a 20,000-gallon fill."
+    },
+    {
+      "q": "How does Nashville bill water for swimming pools?",
+      "a": "Metro Water Services bills in CCF (100 cubic feet = 748.052 US gallons). At benchmark rates of $5.55 per 1,000 gallons ($4.15/CCF) for water and $8.45 per 1,000 gallons ($6.32/CCF) for sewer, a 15,000-gallon pool equals 20.05 CCF and a 20,000-gallon pool equals 26.74 CCF."
+    },
+    {
+      "q": "How much does a water truck cost to fill a pool in Nashville?",
+      "a": "Bulk water trucks in the Nashville market average $355 per 6,500-gallon load. Filling a 15,000-gallon pool requires 2 loads ($710 for 13,000 gal plus hose top-off) to 3 loads ($1,065), making Metro Water hose fills ($83.25–$210.00) much cheaper unless you need rapid 45-minute-per-load delivery for a new liner or plaster finish."
+    },
+    {
+      "q": "How can I tell if my Nashville pool is evaporating or leaking?",
+      "a": "Normal evaporation in Nashville averages 1.35 inches per week across a 6.5-month season (roughly 0.19 inches per day). If your water level drops more than 1/4 inch daily, check your Flume 2 Smart Home Water Monitor for continuous autofill flow or run a 24-hour bucket test."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-memphis-tn/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-knoxville-tn/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-greenville-sc/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

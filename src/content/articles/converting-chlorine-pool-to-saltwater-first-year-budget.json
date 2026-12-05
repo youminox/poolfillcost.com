@@ -1,0 +1,177 @@
+{
+  "slug": "converting-chlorine-pool-to-saltwater-first-year-budget",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/converting-chlorine-pool-to-saltwater-first-year-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "convert chlorine pool to saltwater cost",
+  "title": "Chlorine-to-Saltwater Conversion: Generator, Salt Bags & Water Math",
+  "seoTitle": "Convert Chlorine Pool to Saltwater: First-Year Cost Breakdown",
+  "metaDescription": "Converting a 15,000-gal chlorine pool to saltwater costs $1,450–$2,450 in year one, including SWCG hardware, 10–12 salt bags, and dilution water math.",
+  "excerpt": "Converting an existing 15,000-gallon chlorine pool to a saltwater chlorine generator (SWCG) system costs $1,450 to $2,450 in year one, factoring in the salt cell, initial salt bags, sacrificial zinc anode, and any partial drain-and-refill needed to drop high CYA. Here is the exact hardware, salt, and water-dilution math.",
+  "quickAnswer": "Converting a 15,000-gallon US residential pool from traditional chlorine to saltwater averages $1,450 to $2,450 in year one: $1,100–$1,850 for a properly oversized 25,000–40,000-gallon SWCG unit, $75–$100 for 10 to 12 bags (400–480 lbs) of pool salt, $120–$350 for electrical/plumbing install, and $30–$95 if you must partially drain and refill to lower high Cyanuric Acid (CYA) before startup.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential swimming pool equipment pad showing PVC return plumbing with a modern inline saltwater chlorine generator cell, variable speed pool pump, and clean concrete pad in soft afternoon sunlight, zero text or brand logos",
+    "alt": "Residential pool equipment pad with PVC plumbing and inline saltwater chlorine generator cell"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Year-One Saltwater Conversion Budget Breakdown (15,000-Gal Pool)"
+    },
+    {
+      "type": "p",
+      "text": "Converting to a saltwater chlorine generator (SWCG) does not mean eliminating chlorine—the electrolytic cell simply manufactures sodium hypochlorite on-site from dissolved sodium chloride (3,000 to 3,400 ppm salt). While saltwater pools save time on lugging liquid chlorine jugs, the upfront year-one hardware and water-prep bill is substantial."
+    },
+    {
+      "type": "table",
+      "caption": "Year-One Saltwater Conversion Cost: DIY vs. Pro Install (15,000-Gal Pool)",
+      "headers": [
+        "Conversion Line Item",
+        "DIY Plumb & Wire",
+        "Pro Pool Tech Install",
+        "Notes & Specs"
+      ],
+      "rows": [
+        [
+          "SWCG System (Rated 30k–40k Gal)",
+          "$1,250",
+          "$1,750",
+          "Oversize 2x pool volume for cell longevity"
+        ],
+        [
+          "Pool Salt (10–12 x 40-lb Bags)",
+          "$85",
+          "$115",
+          "99.8% pure evaporated salt (~3,200 ppm)"
+        ],
+        [
+          "50% CYA Dilution Drain + Refill (7,500 gal)",
+          "$60",
+          "$60",
+          "10 CCF municipal water + CYA/pH balance"
+        ],
+        [
+          "Sacrificial Zinc Anode + Salt Test Strips",
+          "$65",
+          "$95",
+          "Protects heater cores & stainless rails"
+        ],
+        [
+          "Muriatic Acid & CYA Startup (Season 1)",
+          "$110",
+          "$140",
+          "SWCG pools consume more pH-down acid"
+        ],
+        [
+          "Total First-Year Conversion Budget",
+          "$1,570",
+          "$2,160",
+          "Excludes new GFCI breaker if needed"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Why oversize the salt cell to 30,000 or 40,000 gallons for a 15,000-gallon pool? Every SWCG cell has a finite plate coating life measured in generating hours—typically 8,000 to 10,000 hours. A 15k-rated cell must run near 100% output during July heatwaves, burning out in 3 years. A 40k-rated cell runs at 35% to 45% output, lasting 5 to 7 years and lowering your amortized replacement cell cost to roughly $48 per month across the swim season."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Water Cost: Fixing High CYA Before Adding Salt"
+    },
+    {
+      "type": "p",
+      "text": "Many homeowners convert to saltwater after years of using stabilized trichlor tablets, which quietly drive Cyanuric Acid (CYA) above 100 to 150 ppm. If you install an SWCG without checking CYA first, the slow, steady output of a salt cell cannot keep up with the high Free Chlorine minimum required at 120+ ppm CYA, resulting in persistent algae despite a brand-new generator."
+    },
+    {
+      "type": "p",
+      "text": "Use a Taylor K-2006C FAS-DPD kit to test your exact CYA before buying salt. If CYA sits at 120 ppm and your target for saltwater is 60 to 70 ppm, you must drain and refill roughly 45% to 50% of the pool—7,500 gallons on a 15,000-gallon basin (10.03 CCF at 748.052 gallons per CCF). Using a Little Giant APCP-1700 utility pump (29 GPM) drains 7,500 gallons in 4.3 hours. Refilling takes 14.7 hours on a 5/8\" garden hose (8.5 GPM) or 8.6 hours on a 3/4\" contractor hose (14.5 GPM). Do this dilution before dumping 440 lbs of salt into the pool, or you will literally pump your new salt straight down the drain."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Exact Salt Dosing Math by Pool Size",
+      "text": "To raise salinity from 0 ppm to 3,200 ppm requires 26.7 lbs of pure pool salt per 1,000 gallons. Always test existing salt levels first—years of liquid chlorine and muriatic acid often leave 600 to 1,200 ppm of background salt already in the water, saving you 3 to 4 bags."
+    },
+    {
+      "type": "h2",
+      "text": "Saltwater vs. Liquid Chlorine: 5-Year Payback Reality"
+    },
+    {
+      "type": "p",
+      "text": "Saltwater systems are frequently marketed as \"free chlorine,\" which ignores the amortized cost of replacing the titanium cell every 4 to 6 years ($650–$950 for a replacement cell, or roughly $48/month amortized over 5-month seasons). When you add muriatic acid ($45–$75/season because SWCG aeration drives pH upward) and occasional salt top-offs after splash-out or backwashing, saltwater and DIY liquid chlorine end up nearly identical in 5-year total cost."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "DIY liquid chlorine average: ~$68/month in chemicals ($340 per 5-month season, or $1,700 over 5 years) with zero cell replacement cost.",
+        "Saltwater amortized average: ~$48/month cell amortization + ~$22/month acid, CYA, and salt top-offs = ~$70/month ($350 per season, plus the initial controller purchase).",
+        "Where saltwater wins: Automated daily chlorination without hauling 10-lb jugs every 3 days, plus softer-feeling water at 3,200 ppm salinity.",
+        "Water-saving tip: A Sun2Solar 12-Mil Solar Cover cuts evaporation by 78%, reducing both municipal refill bills and UV chlorine loss so your salt cell runs fewer hours per day."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Checklist for a Clean Saltwater Startup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test baseline CYA and existing salt",
+          "text": "Run a full Taylor K-2006C panel and a salt drop test; partially drain and refill with a RESTMO Brass Water Flow Meter if CYA exceeds 80 ppm."
+        },
+        {
+          "name": "Plumb the cell after the heater and add an anode",
+          "text": "Install the SWCG cell as the last component on the return line after any gas heater, and clamp a sacrificial zinc anode into the bonding loop."
+        },
+        {
+          "name": "Dissolve salt with the SWCG powered off",
+          "text": "Brush 40-lb bags of pool salt into the shallow end with the circulation pump running for 24 hours before energizing the salt cell."
+        },
+        {
+          "name": "Dial in output percentage and lower TA",
+          "text": "Keep Total Alkalinity around 60–70 ppm to slow pH rise, and adjust SWCG percentage so Free Chlorine holds at 7%–8% of your CYA level."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Planning a partial drain to reset CYA before adding salt? Calculate your exact pool gallons, hose fill time, and utility cost in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many bags of salt do I need for a 15,000-gallon pool conversion?",
+      "a": "Starting from 0 ppm salt, a 15,000-gallon pool needs 400 lbs (10 x 40-lb bags) to reach 3,200 ppm. However, because liquid chlorine and muriatic acid leave residual sodium and chloride behind, most existing chlorine pools already test at 600–1,000 ppm salt and only need 7 to 9 bags."
+    },
+    {
+      "q": "Does a saltwater pool save money compared to liquid chlorine?",
+      "a": "Over a 5-year span, saltwater usually costs roughly the same as DIY liquid chlorine—about $68 to $75 per swim month—once you factor in $48/month in amortized replacement salt cell costs and higher muriatic acid use. The real benefit is convenience, not massive chemical savings."
+    },
+    {
+      "q": "Why do I lose salt if water evaporates from my saltwater pool?",
+      "a": "You don't. Salt does not evaporate into the air; only pure H2O leaves. Salt concentration only drops when physical water leaves the pool through backwashing, splash-out, leaks, or winterizing drain-downs."
+    },
+    {
+      "q": "Can I convert to saltwater if my CYA is 110 ppm?",
+      "a": "You should partially drain and refill first. At 110 ppm CYA, you need 8 to 9 ppm Free Chlorine to prevent algae, which forces a salt cell to run overtime. Draining 40% (6,000 gallons on a 15k pool) drops CYA to a healthy 66 ppm before you add salt."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter",
+    "sun2solar-12mil-rect-16x32"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/draining-and-replacing-an-above-ground-pool-liner-cost/",
+    "/seasonal-pool-maintenance-costs/first-year-new-pool-owner-equipment-and-water-budget/",
+    "/seasonal-pool-maintenance-costs/converting-from-baquacil-biguanide-to-chlorine-cost/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

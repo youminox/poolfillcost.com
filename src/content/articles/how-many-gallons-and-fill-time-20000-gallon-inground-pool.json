@@ -1,0 +1,191 @@
+{
+  "slug": "how-many-gallons-and-fill-time-20000-gallon-inground-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20000-gallon-inground-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 20,000-gallon standard pool benchmark",
+  "title": "20,000-Gallon Standard Pool Benchmark: Fill Time, Cost & Dosages",
+  "seoTitle": "20,000-Gallon Pool Benchmark: Fill Time (23.0–39.2 Hrs) & Cost",
+  "metaDescription": "A 20,000-gallon pool (16x34 ft, 4.9 ft avg) takes 23.0–39.2 hours to fill by hose and costs $120–$300 in tap water. Compare 3.1 tanker loads and run our calculator.",
+  "excerpt": "A 20,000-gallon standard pool benchmark—roughly 16x34 ft with a 4.9 ft average depth—requires 23 to 39 hours on a single garden hose. Compare municipal CCF utility costs, 3.1-load water truck math, well pump duty cycles, and startup chemical dosages.",
+  "quickAnswer": "A 20,000-gallon standard pool benchmark (approx. 16x34 ft, 3.5 to 6.3 ft depth, 4.9 ft average) equals 2,673.6 cubic feet or 26.74 CCF. Filling with a standard 5/8-inch garden hose at 8.5 GPM takes 39.2 hours, whereas a 3/4-inch high-flow hose at 14.5 GPM finishes in 23.0 hours; municipal tap water typically costs $120 to $300, compared to $915 to $1,630 for 3.1 bulk tanker loads (6,500 gal each).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic shot of a 16x34 ft 20,000-gallon rectangular inground swimming pool in a sunlit US backyard, concrete deck, 3/4-inch high-flow lime-green garden hose filling the pool with a brass water flow meter on an exterior brick wall, clear morning light, no text or logos.",
+    "alt": "20,000-gallon 16x34 ft inground pool filling with a high-flow garden hose in a US backyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dimensions & Hydraulic Math for a 20,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "A 20,000-gallon inground pool—typically measuring 16x34 ft (544 sq ft) with a 3.5 ft shallow end and a 6.3 ft deep end (4.9 ft average depth)—is the standard full-size family swimming pool across the United States. Multiplying 16 ft x 34 ft x 4.9 ft gives 2,665.6 cubic feet, which converts at 7.48052 gallons per cubic foot to 19,940 gallons (right on the 20,000-gallon benchmark)."
+    },
+    {
+      "type": "p",
+      "text": "Across its 544 sq ft surface footprint, every 1 vertical inch of water equals 339.1 US gallons. That metric is useful both when timing the final hours of a fresh fill and when tracking summer evaporation losses."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "26.74 CCF Municipal Billing Benchmark",
+      "text": "20,000 US gallons equals 26.74 CCF (hundred cubic feet) or 20.0 thousand-gallon billing units. Most residential water utilities place 26+ CCF into a higher summer conservation tier, making a pre-fill sewer credit inquiry worthwhile."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Times from 5.5 to 20.0 GPM"
+    },
+    {
+      "type": "p",
+      "text": "At 45 PSI, a standard 5/8-inch garden hose delivers 8.5 GPM (510 gal/hr), requiring 39.2 continuous hours to fill 20,000 gallons. Upgrading to a 3/4-inch high-flow contractor hose at 14.5 GPM (870 gal/hr) cuts 16.2 hours off the job, finishing in 23.0 hours. Dual hoses fed by separate supply lines (20.0 GPM) finish in 16.7 hours."
+    },
+    {
+      "type": "table",
+      "caption": "Fill Time & Cost Comparison for a 20,000-Gallon Standard Pool",
+      "headers": [
+        "Fill Method / Hose Configuration",
+        "Flow Rate",
+        "Total Fill Time",
+        "Estimated Cost (USD)"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "60.6 hrs (2.5 days)",
+          "$120 – $300 (Municipal)"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "39.2 hrs (1.6 days)",
+          "$120 – $300 (Municipal)"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest)",
+          "9.0 GPM avg",
+          "37.0 hrs (1.5 days)",
+          "$4.93 – $8.00 (Electricity)"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "23.0 hrs (1.0 day)",
+          "$120 – $300 (Municipal)"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "16.7 hrs (0.7 days)",
+          "$120 – $300 (Municipal)"
+        ],
+        [
+          "Bulk Water Truck (6,500-gal loads)",
+          "~144 GPM unload",
+          "3.1 loads (~2.3 hrs)",
+          "$915 – $1,628 (Delivered)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Water Utility Bills & Sewer Credit Savings"
+    },
+    {
+      "type": "p",
+      "text": "At a moderate US combined rate of $6.00 per 1,000 gallons, a 20,000-gallon fill adds $120.00 to your water bill. In high-tier coastal or Sunbelt utilities charging $15.00 per 1,000 gallons combined water and wastewater, the fill reaches $300.00. Securing a one-time pool-fill sewer credit (typically 50% to 65% of the per-gallon rate) saves $60 to $175."
+    },
+    {
+      "type": "h2",
+      "text": "3.1 Bulk Water Truck Loads vs. Private Well Fills"
+    },
+    {
+      "type": "p",
+      "text": "A 6,500-gallon potable water truck averages $385 per load ($295 low-end, $525 high-end). Filling 20,000 gallons requires 3.1 loads—roughly $915 to $1,628 delivered. Most homeowners who use bulk delivery for a 20,000-gallon vinyl-liner pool order 3 full loads (19,500 gallons) and top off the final 500 gallons by garden hose in 35 minutes."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Well Pump Rest Cycles for 20,000 Gallons",
+      "text": "Never draw 20,000 gallons continuously from a residential well. Cycle the pump 45 minutes on and 25 minutes off so the well bore recovers and the motor stays cool. Electricity runs just ~$4.93 total at 1.45 kWh/1,000 gal and $0.17/kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Startup Chemical Dosages & Recommended Hardware"
+    },
+    {
+      "type": "p",
+      "text": "On a 20,000-gallon fresh fill, reaching a 40 ppm Cyanuric Acid (CYA) baseline requires 6.6 lbs of granular stabilizer. For saltwater pools targeting 3,200 ppm salinity, budget for thirteen 40-lb bags of pool salt (520 lbs). Equip your spigot with accurate metering and automated shutoff:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "RESTMO Brass Water Flow Meter: 3/4\" GHT solid brass swivel with +/- 5% accuracy across 0.3–12 GPM and Total Gallons LCD mode for utility sewer-credit verification.",
+        "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose: 3/4\" ID hybrid polymer rated to 150 PSI working pressure, lifting flow to ~14.5 GPM and shaving 16.2 hours off a 20,000-gallon fill.",
+        "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit: 2 oz reagent bottles performing 0.2 or 0.5 ppm FAS-DPD Free Chlorine drop titration along with pH, Alkalinity, Calcium Hardness, and CYA.",
+        "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: App-controlled 3/4\" GHT valve with 1-minute to 24-hour cycle limits to prevent accidental overnight overflows."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install flow meter and Wi-Fi timer",
+          "text": "Thread the RESTMO flow meter and Orbit B-hyve XD timer onto your spigot, log the starting household meter reading, and connect a 3/4\" hose."
+        },
+        {
+          "name": "Cushion the hose outlet in the deep end",
+          "text": "Place the hose nozzle inside a clean bucket or wrapped in a towel on the 6.3 ft deep-end floor to prevent liner or plaster damage."
+        },
+        {
+          "name": "Stage a 20-hour timer cycle",
+          "text": "Program the timer to pause around 17,500 gallons so you can monitor the final 2,500 gallons (about 7.4 vertical inches) during daylight."
+        },
+        {
+          "name": "Test baseline water and add 6.6 lbs CYA",
+          "text": "Run a full Taylor K-2006C test panel, balance pH and alkalinity, and dissolve 6.6 lbs of stabilizer once the circulation pump is running."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Dial in your local water tier and fill duration in our Pool Volume & Fill Cost Calculator, or compare tanker vs. tap economics in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool with a garden hose?",
+      "a": "At 8.5 GPM from a standard 5/8-inch hose, 20,000 gallons takes 39.2 hours. Using a 3/4-inch high-flow hose at 14.5 GPM drops the time to 23.0 hours, and two hoses on separate lines (20.0 GPM) finish in 16.7 hours."
+    },
+    {
+      "q": "How much does 20,000 gallons of water cost to fill a pool?",
+      "a": "Municipal tap water typically costs $120 to $300 (at $6 to $15 per 1,000 gallons combined water and sewer). Applying for a pool-fill sewer credit can cut $60 to $175 off that total."
+    },
+    {
+      "q": "How many water trucks are needed for a 20,000-gallon pool?",
+      "a": "At 6,500 gallons per truck, 20,000 gallons equals 3.1 loads ($915 to $1,628). Most owners order 3 full loads (19,500 gallons) and finish the last 500 gallons with a hose."
+    },
+    {
+      "q": "How much salt and CYA does a 20,000-gallon pool require at startup?",
+      "a": "From 0 ppm on a fresh fill, a 20,000-gallon pool needs 6.6 lbs of Cyanuric Acid to reach 40 ppm and thirteen 40-lb bags of pool salt (520 lbs) for a saltwater chlorinator."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-25000-gallon-inground-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-30000-gallon-inground-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15000-gallon-inground-pool/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

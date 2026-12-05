@@ -1,0 +1,123 @@
+{
+  "slug": "cost-to-fill-a-pool-in-wichita-ks",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-wichita-ks/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in wichita ks",
+  "title": "Cost to Fill a Pool in Wichita, KS: Water & Sewer Rates",
+  "seoTitle": "Wichita Pool Fill Cost: $175.50 per 15k Gal, Wind Evaporation",
+  "metaDescription": "Wichita pool fill cost: $175.50 for 15,000 gal with sewer, $79.50 water-only, vs $1,035 by tanker. Model windy evaporation in our calculator.",
+  "excerpt": "This guide prices a Wichita pool fill at $5.30 water and $6.40 sewer per 1,000 gallons for 15,000 and 20,000-gallon pools. It also quantifies High Plains wind evaporation and compares hose and tanker costs.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Wichita costs about $175.50 at the combined $11.70 per 1,000 gallons ($5.30 water plus $6.40 sewer), or $79.50 when winter sewer averaging keeps the sewer line flat. A 20,000-gallon pool costs $234.00 with sewer or $106.00 without. On a standard 5/8-inch hose at 8.5 GPM the fill takes about 29 hours, and tanker loads at roughly $345 each would cost $1,035 or more.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle photo of a round above-ground-to-in-ground hybrid pool on the Kansas plains at mid-afternoon, a solar cover half rolled back, wind rippling the water, a flagpole-free horizon of flat prairie and a wooden windbreak fence, garden hose in the foreground, no text, no words, no logos, no watermarks",
+    "alt": "Windy Kansas backyard pool in Wichita with a half-rolled solar cover and a garden hose in the foreground"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Wichita fill math at $5.30 water and $6.40 sewer" },
+    { "type": "p", "text": "Wichita bills water and sewer per 1,000 gallons. A 15,000-gallon fill is 15 units: water at $5.30 is $79.50, sewer at $6.40 is $96.00, and the pair totals $175.50. A 20,000-gallon fill is $106.00 for water plus $128.00 for sewer, or $234.00. Volume in cubic feet is gallons divided by 7.48, so 15,000 gallons is about 2,005 ft³ and 20,000 gallons is about 2,674 ft³." },
+    { "type": "p", "text": "Wichita has the lowest combined rate of the eight cities in this batch at $11.70 per 1,000 gallons, but the fill is not the largest cost to watch. Evaporation on the High Plains is." },
+    {
+      "type": "table",
+      "caption": "Wichita fill cost by pool volume at benchmark rates",
+      "headers": ["Pool volume", "1,000-gal units", "Water only ($5.30)", "Water + sewer ($11.70)", "Sewer dollars at stake"],
+      "rows": [
+        ["10,000 gal", "10", "$53.00", "$117.00", "$64.00"],
+        ["15,000 gal", "15", "$79.50", "$175.50", "$96.00"],
+        ["20,000 gal", "20", "$106.00", "$234.00", "$128.00"],
+        ["25,000 gal", "25", "$132.50", "$292.50", "$160.00"]
+      ]
+    },
+    { "type": "h2", "text": "Winter sewer averaging in Wichita" },
+    { "type": "p", "text": "Wichita Public Works uses winter sewer averaging. The sewer charge is calculated from water use in the cold months, when little is going to irrigation or a pool, and then applied through the summer. A one-time pool fill raises the water line but does not automatically raise the sewer line, which is how a 15,000-gallon fill can come out near $79.50 instead of $175.50." },
+    { "type": "p", "text": "Two practical issues apply. First, the averaging window is set by the utility, so a fill during the wrong season or for a new account can behave differently. Second, if you drain and refill later in the year or fill during the winter itself, that water counts toward the average and can raise sewer charges for months." },
+    {
+      "type": "ul",
+      "items": [
+        "Avoid filling or topping off heavily during the winter months that set the sewer average.",
+        "Keep a copy of the winter bills you expect the average to come from.",
+        "Ask what happens if you drain and refill outside the normal swim season.",
+        "If you plan a repair that needs a partial drain, schedule it for spring or summer."
+      ]
+    },
+    { "type": "callout", "variant": "warning", "title": "Wind can double your top-off bill", "text": "High Plains winds push Wichita evaporation to about 1.65 inches per week, versus 1.25 inches in Des Moines. On a 450-square-foot pool that is about 463 gallons lost per week, or around 11,060 gallons across a 5.5-month season. At the $5.30 water rate that is nearly $59 for top-offs alone, and it grows if those gallons also carry a sewer charge." },
+    { "type": "h2", "text": "Hose fill hours for Wichita pools" },
+    { "type": "p", "text": "Most Wichita homes run a 5/8-inch hose at about 8.5 GPM. On a 450-square-foot pool, that raises the level roughly 1.8 inches per hour. Wind keeps pulling water off during the fill, so add a small margin of about 2 percent to the run time." },
+    {
+      "type": "table",
+      "caption": "Fill hours by hose setup for Wichita pools",
+      "headers": ["Setup", "GPM", "15,000 gal", "20,000 gal"],
+      "rows": [
+        ["Light 1/2-inch hose or long 100 ft run", "5.5", "45.5 hr", "60.6 hr"],
+        ["Standard 5/8-inch hose at 45 PSI", "8.5", "29.4 hr", "39.2 hr"],
+        ["High-flow 3/4-inch contractor hose", "14.5", "17.2 hr", "23.0 hr"],
+        ["Dual spigots, two hoses combined", "20.0", "12.5 hr", "16.7 hr"]
+      ]
+    },
+    { "type": "p", "text": "A smart hose timer with scheduled cycles lets you spread the fill across cooler evening hours, which cuts evaporation during the fill itself. Add an inline meter to confirm gallons and you will have a record if the sewer average comes up later." },
+    { "type": "h2", "text": "Tanker truck versus hose in Wichita" },
+    { "type": "p", "text": "Bulk water in the Wichita area averages about $345 per 6,500-gallon load, with a 45-minute unload. Three loads for 15,000 gallons costs $1,035, and four loads for 20,000 gallons costs $1,380. That is 5.9 times the full municipal price of $175.50 and about 13 times the averaged price of $79.50." },
+    {
+      "type": "table",
+      "caption": "Municipal fill versus tanker delivery in Wichita",
+      "headers": ["Method", "15,000 gal cost", "20,000 gal cost", "Notes"],
+      "rows": [
+        ["Hose, water + sewer", "$175.50", "$234.00", "Before averaging"],
+        ["Hose, winter-averaged sewer", "$79.50", "$106.00", "Water line only"],
+        ["Tanker, 3 and 4 loads at $345", "$1,035.00", "$1,380.00", "2.25 hr and 3 hr unloading"]
+      ]
+    },
+    { "type": "h2", "text": "Covering the pool in a windy climate" },
+    { "type": "p", "text": "A solar cover cuts evaporation by about 78 percent. Using the 450-square-foot example, that saves roughly 8,630 gallons per season, or about $46 at water-only rates, and more if sewer applies. Wichita's wind also means you need a cover that tracks with a reel or tight edge anchors, because a loose cover can blow into the water and tangle with the skimmer." },
+    { "type": "p", "text": "A fence, hedge, or wooden windbreak on the prevailing south side can reduce surface wind and evaporation without costing anything in water. Combine that with a cover and a weekly check of the level against a waterline mark." },
+    { "type": "h2", "text": "A Wichita fill-day sequence" },
+    {
+      "type": "steps",
+      "items": [
+        { "name": "Check the season", "text": "Confirm your fill falls outside the winter window that sets the sewer average." },
+        { "name": "Record the baseline", "text": "Photograph the meter and note your hose-end meter total." },
+        { "name": "Fill in the evening", "text": "Schedule runs from dusk to dawn to cut wind and sun losses." },
+        { "name": "Stop at the midpoint", "text": "Measure the level against the skimmer opening and top off by hand." },
+        { "name": "Cover immediately", "text": "Put the solar cover on once the pool is full and chemically balanced." }
+      ]
+    },
+    { "type": "h2", "text": "Startup chemistry and wind" },
+    { "type": "p", "text": "Wind-blown debris and dust bring organics into a freshly filled pool, so test for free chlorine and combined chlorine with FAS-DPD drops before you swim. If combined chlorine is above 0.5 ppm, shock to break point. Keep cyanuric acid at 30 to 50 ppm so strong prairie sun does not strip chlorine within hours." },
+    { "type": "cta", "text": "Use the Pool Volume & Fill Cost Calculator to enter your pool's real dimensions, and the Seasonal Maintenance Estimator to see how wind-driven top-offs affect your summer total." }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Wichita?",
+      "a": "About $175.50 at the combined $11.70 per 1,000 gallons, made up of $79.50 water and $96.00 sewer. If winter averaging keeps your sewer line flat, the fill costs about $79.50. A 20,000-gallon pool costs $234.00 or $106.00."
+    },
+    {
+      "q": "Why does Wichita lose more water than Des Moines?",
+      "a": "Open prairie wind, lower humidity, and strong sun push evaporation to about 1.65 inches per week against 1.25 inches in Des Moines. For a 450-square-foot pool, that is 463 gallons per week versus 351. The difference adds up to about 4,200 gallons over a swim season."
+    },
+    {
+      "q": "Should I use a water truck in Wichita?",
+      "a": "Rarely. Three loads at about $345 cost $1,035 for 15,000 gallons, against $175.50 by hose. A truck only makes sense when your hose is a 5.5 GPM run that needs 45 hours or when a private well cannot keep up."
+    },
+    {
+      "q": "Does a solar cover really pay for itself in Wichita?",
+      "a": "On a 450-square-foot pool it saves about 8,630 gallons per season, worth about $46 at the water-only $5.30 rate. If those gallons also carry sewer, the saving is about $101. Add heat retention and fewer chemical additions, and a cover is one of the better returns in the area."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-overland-park-ks/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-denver-co/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-des-moines-ia/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "slug": "cost-to-fill-a-pool-in-augusta-ga",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-augusta-ga/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in augusta ga",
+  "title": "Cost to Fill a Pool in Augusta, GA: Water, Sewer Rates & Truck Math",
+  "seoTitle": "Augusta, GA Pool Fill Cost: 1,000-Gal Rates & Sewer Credits",
+  "metaDescription": "Augusta, GA pool fill cost: 15k-20k gal costs $79.50-$106.00 with sewer credit vs $176.25-$235.00 billed. Compare hose GPM times, trucks & calculator.",
+  "excerpt": "Unlike most Southeast utilities that bill in 748-gallon CCF blocks, Augusta Utilities bills directly per 1,000 gallons—making pool math refreshingly straightforward. Learn exact fill costs, one-time annual sewer credit rules, hose fill hours, and water truck trade-offs.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Augusta, GA costs $79.50 with an Augusta Utilities sewer credit or $176.25 with sewer billed ($11.75 per 1,000 gallons combined), while a 20,000-gallon pool runs $106.00 credited versus $235.00 billed. Using a standard 5/8-inch hose at 8.5 GPM takes 29.4 to 39.2 hours, versus $690 to $1,035 for 6,500-gallon tanker trucks.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Augusta Georgia suburban backyard with tall pines and manicured azaleas, a rectangular vinyl-lined residential swimming pool filling with crystal clear water from a 3/4-inch black contractor garden hose routed through a brass flow meter beside a concrete deck, bright morning sun, wide shot, no text, no words, no logos, no watermarks",
+    "alt": "Residential swimming pool in Augusta Georgia filling through a 3/4-inch hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Augusta 1,000-Gallon Water & Sewer Rates by Pool Size"
+    },
+    {
+      "type": "p",
+      "text": "Augusta Utilities bills residential accounts directly in **1,000-gallon increments** rather than 748.052-gallon CCF units, simplifying pool-fill budgeting across Richmond County. At benchmark city rates of **$5.30 per 1,000 gallons** for water supply and **$6.45 per 1,000 gallons** for sewer, your combined unadjusted rate is **$11.75 per 1,000 gallons**."
+    },
+    {
+      "type": "p",
+      "text": "Because wastewater charges make up **54.9%** of Augusta's combined rate, confirming whether your fill qualifies for a sewer adjustment saves **$96.75** on a 15,000-gallon pool and **$129.00** on a 20,000-gallon pool. If you use a CCF-based online worksheet, remember that 15,000 gallons equals **20.05 CCF** and 20,000 gallons equals **26.74 CCF**, though your Augusta bill reads directly in thousands of gallons."
+    },
+    {
+      "type": "table",
+      "caption": "Augusta, GA Pool Fill Cost by Volume (1,000-Gal Utility Billing vs. Water Truck)",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "Billed Units (1,000 Gal)",
+        "Water-Only Cost (With Credit)",
+        "Combined Water + Sewer",
+        "Sewer Credit Savings",
+        "6,500-Gal Truck Equivalent ($345/Load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "10.0 units",
+          "$53.00",
+          "$117.50",
+          "$64.50",
+          "2 loads (13,000 gal): $690.00"
+        ],
+        [
+          "15,000 gal",
+          "15.0 units",
+          "$79.50",
+          "$176.25",
+          "$96.75",
+          "2 loads ($690) + 2,000 gal hose ($10.60-$23.50)"
+        ],
+        [
+          "20,000 gal",
+          "20.0 units",
+          "$106.00",
+          "$235.00",
+          "$129.00",
+          "3 loads ($1,035) + 500 gal hose ($2.65-$5.88)"
+        ],
+        [
+          "25,000 gal",
+          "25.0 units",
+          "$132.50",
+          "$293.75",
+          "$161.25",
+          "4 loads (26,000 gal): $1,380.00"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Augusta Utilities One-Time Annual Sewer Adjustment",
+      "text": "Augusta Utilities allows a **one-time annual sewer adjustment** for residential swimming pool fills. You must **verify and record your water meter reading immediately before and after filling**—household usage during the fill window stays billed at normal rates."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Guide to Documenting Your Augusta Pool Fill"
+    },
+    {
+      "type": "p",
+      "text": "Augusta's one-time annual credit applies cleanly when your street meter delta matches your pool's physical geometry (**length x width x avg depth x 7.48052 gal/ft3** for rectangular pools, or **6.08** for oval and **5.87519** for round above-ground shells). Follow this clean workflow to lock in the credit without billing delays:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Capture Baseline Street Meter & Shut Off Irrigation",
+          "text": "Turn off lawn sprinklers for the fill window and take a clear, time-stamped photo of your Augusta Utilities meter dial before opening the hose bibb."
+        },
+        {
+          "name": "Install an Inline Totalizer or Smart Meter Strap",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** onto your 3/4-inch GHT spigot (or attach a **Flume 2 Smart Home Water Monitor** on the street meter) to verify gallonage independently."
+        },
+        {
+          "name": "Protect Against Multi-Day Overflows",
+          "text": "Use an **Orbit B-hyve XD Smart Hose Watering Timer** to schedule unattended fills in controlled blocks so water stops cleanly at the mid-skimmer plate."
+        },
+        {
+          "name": "Record Final Meter Reading & Apply for Credit",
+          "text": "Take a second time-stamped meter photo the moment you close the valve, then submit both readings and pool dimensions to Augusta Utilities for your annual sewer adjustment."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose GPM Flow Rates & Rural Well Fill Schedules"
+    },
+    {
+      "type": "p",
+      "text": "Augusta neighborhoods span older high-pressure city mains near Summerville and West Lake to sprawling acreages across Evans, Martinez, and Hephzibah on private wells. Hose diameter controls your fill calendar: a **5/8-inch standard hose (8.5 GPM)** needs **39.2 hours** for 20,000 gallons, whereas dual spigots (**20.0 GPM**) cut that to **16.7 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Augusta Pool Fill Hours Across Hose Presets & Private Well Duty Cycles",
+      "headers": [
+        "Supply Configuration",
+        "Flow Rate (GPM)",
+        "10,000 Gal Time",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "25,000 Gal Time"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose or Long 100ft Run",
+          "5.5 GPM",
+          "30.3 hr",
+          "45.5 hr",
+          "60.6 hr",
+          "75.8 hr"
+        ],
+        [
+          "Standard 5/8\" Garden Hose (45 PSI)",
+          "8.5 GPM",
+          "19.6 hr",
+          "29.4 hr",
+          "39.2 hr",
+          "49.0 hr"
+        ],
+        [
+          "Private Well (45 min run / 25 min rest avg)",
+          "9.0 GPM",
+          "18.5 hr",
+          "27.8 hr",
+          "37.0 hr",
+          "46.3 hr"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "11.5 hr",
+          "17.2 hr",
+          "23.0 hr",
+          "28.7 hr"
+        ],
+        [
+          "Dual Spigots / Two Hoses Combined",
+          "20.0 GPM",
+          "8.3 hr",
+          "12.5 hr",
+          "16.7 hr",
+          "20.8 hr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Private Well Cost & Pump Duty Cycle in Richmond & Columbia Counties",
+      "text": "If you fill from a private residential well, electricity averages **1.45 kWh per 1,000 gallons**—just **$0.25 per 1,000 gallons** at **$0.17/kWh** (**$3.75** for 15,000 gallons or **$5.00** for 20,000 gallons). Run the pump **45 minutes on and 25 minutes off** (**9.0 GPM** average) so the well casing recovers and the submersible motor does not overheat."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Hose vs. 6,500-Gallon Water Truck Delivery in Augusta"
+    },
+    {
+      "type": "p",
+      "text": "Bulk tanker trucks in the Augusta market average **$345 per 6,500-gallon load** (**$53.08 per 1,000 gallons**) and unload in **45 minutes per truck**. That makes bulk water roughly **10 times more expensive** per gallon than Augusta's **$5.30/1,000 gal** credited tap water, and **4.5 times** more expensive than uncredited municipal water (**$11.75/1,000 gal**)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**15,000-gal pool:** Municipal hose costs **$79.50** (with credit) or **$176.25** (without credit). Two 6,500-gal truckloads cost **$690.00** for 13,000 gallons, plus **$10.60-$23.50** via hose for the final 2,000 gallons.",
+        "**20,000-gal pool:** Municipal hose costs **$106.00** (with credit) or **$235.00** (without credit). Three truckloads cost **$1,035.00** for 19,500 gallons in ~2.25 hours, plus **$2.65-$5.88** via hose for the final 500 gallons.",
+        "**Best hybrid use case:** Vinyl-liner installers in Augusta sometimes order **one 6,500-gallon tanker ($345)** to weigh down deep-end corners and seat seams cleanly in 45 minutes, then finish the shallow end via hose for pennies per thousand gallons."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Augusta Summer Evaporation, Solar Covers & Startup Operating Costs"
+    },
+    {
+      "type": "p",
+      "text": "Augusta's inland Savannah River Valley climate creates an **8.0-month swim season** (~34.6 weeks) with **1.45 inches of evaporation per week**. On a 16-by-32-foot (**512 sq ft**) backyard pool, evaporation removes **463 gallons per week**—totaling **16,031 gallons per season** (**$84.97** water-only or **$188.37** combined if sewer applies to top-offs)."
+    },
+    {
+      "type": "p",
+      "text": "Deploying a solar cover reduces evaporation by **78%**, holding **361 gallons per week** (**12,504 gallons per season**) inside the pool and saving **$66.27 to $146.93** per year in refill charges. Combine that with **$145** base startup chemicals for 15,000 gallons, **$68/month** DIY chemicals (**$48/mo** amortized salt cell or **$215/mo** pro weekly service), and a variable-speed pump (**135 kWh/mo** = **$22.95/mo** vs. **420 kWh/mo** = **$71.40/mo** single-speed at $0.17/kWh) to keep Augusta pool ownership lean."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Metering, Timer & Startup Water Testing Gear"
+    },
+    {
+      "type": "p",
+      "text": "Pairing accurate gallon tracking with drop-count water chemistry testing prevents overfilling and helps balance fresh Savannah River municipal water right after startup:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**RESTMO Brass Water Flow Meter:** Built with **3/4-inch GHT brass** threads, **IPX6 housing**, CR2032 power, and **+/- 5% accuracy (0.3-12 GPM)** across Flow, Single, Avg, and Total gallon modes up to 99,999 gal.",
+        "**Orbit B-hyve XD Smart Hose Watering Timer:** **3/4-inch GHT brass-swivel** valve with **Wi-Fi hub** and **1-minute to 24-hour cycles** (2x AA batteries) to automate well recovery rests or shut off fills remotely.",
+        "**Flume 2 Smart Home Water Monitor:** **Magnetic meter strap** with **0.01 gal/min sensitivity** and Wi-Fi bridge—tracks full-home and dual-hose fills straight from the street meter and alerts you to hidden pool leaks.",
+        "**Taylor K-2006C Complete FAS-DPD Test Kit:** Pro **FAS-DPD drop titration (0.2 or 0.5 ppm FC)** with **2 oz large reagents** for Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA plus LSI balancing."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact gallonage for your rectangular, kidney, or round Augusta pool and compare hose fill times against local bulk delivery quotes using the [Pool Volume & Fill Cost Calculator](/pool-volume-and-fill-cost-calculator/) or [Garden Hose vs. Water Truck Calculator](/garden-hose-vs-water-truck-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is pool fill water billed in Augusta, GA?",
+      "a": "Augusta Utilities bills directly per 1,000 gallons rather than 748-gallon CCF increments. At benchmark rates of $5.30 per 1,000 gallons for water and $6.45 per 1,000 gallons for sewer ($11.75 combined), a 15,000-gallon fill is $176.25 billed or $79.50 with a sewer credit."
+    },
+    {
+      "q": "Can I get a sewer adjustment for filling a pool in Augusta?",
+      "a": "Yes. Augusta Utilities permits a one-time annual sewer adjustment for swimming pool fills when you verify and submit your before-and-after water meter readings. For a 20,000-gallon pool, that adjustment removes $129.00 in sewer charges, lowering the fill cost from $235.00 to $106.00."
+    },
+    {
+      "q": "How long does it take to fill a 20,000-gallon pool in Augusta using a garden hose vs. a private well?",
+      "a": "A standard 5/8-inch garden hose at 8.5 GPM fills 20,000 gallons in 39.2 hours, while a 3/4-inch contractor hose at 14.5 GPM takes 23.0 hours. On a private well cycled 45 minutes on and 25 minutes off (averaging 9.0 GPM), 20,000 gallons takes 37.0 hours and consumes roughly $5.00 in pump electricity."
+    },
+    {
+      "q": "When is a 6,500-gallon water truck worth the $345 price in Augusta?",
+      "a": "At $345 per load ($53.08 per 1,000 gallons), three tanker loads for a 20,000-gallon pool cost $1,035—nearly ten times Augusta's credited tap rate ($106.00). Most Augusta homeowners only use a single 45-minute tanker load ($345) to seat a new vinyl liner or jump-start a plaster cure before finishing with a hose."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-charlotte-nc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-raleigh-nc/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-savannah-ga/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

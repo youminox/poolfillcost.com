@@ -1,0 +1,52 @@
+{
+  "slug": "best-budget-pre-filters-for-hot-tubs-and-stock-tanks",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/best-budget-pre-filters-for-hot-tubs-and-stock-tanks/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best budget inline hose filter for hot tub",
+  "title": "Best Budget Inline Hose Filters for Hot Tubs and Stock Tank Pools",
+  "seoTitle": "Budget Inline Hose Filter for Hot Tubs & Stock Tanks: Gallons & Cost",
+  "metaDescription": "Budget inline hose filters for hot tubs and stock tanks: a 400-gal spa fills in 47 min at 8.5 GPM. Compare four filters by capacity, then use our calculator.",
+  "excerpt": "Small-volume spas and stock tank pools do not need a 45,000-gallon filter, but they do need to catch metals and sediment. This guide matches cartridge capacity to actual gallons and compares cost per fill.",
+  "quickAnswer": "A 400-gallon hot tub fills in about 47 minutes at 8.5 GPM, and a 300-gallon stock tank in about 35 minutes, so a budget 3/4-inch GHT carbon/KDF filter can treat dozens of fills before replacement. Choose by media (KDF/GAC for chlorine, resin for iron) rather than by headline gallon rating.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a galvanized stock tank pool and a cedar hot tub side by side on a backyard patio, a garden hose with a small inline filter filling the stock tank, late afternoon light, steam rising from the hot tub, no text, no logos, no watermarks",
+    "alt": "Garden hose with a small inline filter filling a galvanized stock tank pool beside a backyard hot tub"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Small volumes change the buying math" },
+    { "type": "p", "text": "Pool-scale filters are rated in tens of thousands of gallons, but a hot tub holds 300 to 500 gallons and a round 8-foot stock tank holds about 600 gallons at 24 inches deep (5.875 x 8 x 8 x 1.6 ft average depth, rounded). That means a filter rated for 20,000 gallons covers 40 to 60 fills. The cost per fill is small, so a budget cartridge is a rational purchase if it matches the water problem you actually have." },
+    { "type": "table", "caption": "Fill time and water cost for small vessels (748.052 gal per CCF; $5.00 per 1,000 gal illustrative)", "headers": ["Vessel", "Gallons", "CCF", "Fill at 8.5 GPM", "Fill at 5.5 GPM (1/2\" or long run)", "Water cost"], "rows": [["Plunge tub / small spa", "250", "0.33", "29 min", "45 min", "$1.25"], ["4-person hot tub", "400", "0.53", "47 min", "73 min", "$2.00"], ["Stock tank pool (8 ft round)", "600", "0.80", "71 min", "109 min", "$3.00"], ["Swim spa", "1,500", "2.00", "2.9 h", "4.5 h", "$7.50"]] },
+    { "type": "h2", "text": "What problem are you filtering?" },
+    { "type": "ul", "items": ["Chlorine and chloramine odor: a GAC + KDF cartridge, like the Camco TastePURE style, is the budget answer. It improves taste and smell and reduces the chlorine demand on your sanitizer.", "Iron and copper stains on a hot tub shell or stock tank: a metal-binding resin, like the CuLator, targets dissolved metals directly. Carbon alone does not remove them.", "Sediment and rust flakes from old pipes: a carbon block or any pleated cartridge captures particles but may clog quickly in rural wells.", "Hardness (calcium): none of these filters softens water. If your tap is 300 ppm calcium hardness, a hose filter will not prevent scale in a heated spa."] },
+    { "type": "callout", "variant": "benchmark", "title": "Budget filter payback", "text": "A hot tub refilled 4 times a year uses 1,600 gallons. A 2-pack of cartridges covers that many years. The payoff is mostly reduced startup chemicals and fewer cloudy, odorous fills. It is not a large dollar saving, so choose the cheapest option that addresses your actual water test." },
+    { "type": "h2", "text": "Comparing the four options for small fills" },
+    { "type": "table", "caption": "Four hose filters compared (specs from product metadata)", "headers": ["Filter", "Thread", "Rated capacity", "Media", "Best small-volume use"], "rows": [["Camco TastePURE 2-pack", "3/4\" GHT, 2-pack", "Seasonal top-offs", "GAC + KDF", "Hot tub top-offs, stock tanks, plunge pools"], ["Pleatco PureStart", "3/4\" GHT inline", "Up to 40,000 gal", "Carbon + KDF", "Swim spas and several refills per year"], ["CuLator metal eliminator", "3/4\" GHT inline", "Up to 20,000 gal", "Metal-binding resin", "Iron-rich well water in spas"], ["Boogie Blue Plus", "3/4\" GHT high-flow", "45,000 gal", "KDF-55 + carbon", "Overkill for spas, good if shared with a pool"]] },
+    { "type": "p", "text": "The two-pack is the natural budget pick for hot tubs and stock tanks because you can keep a fresh cartridge for each season and the capacity rating is irrelevant for a few hundred gallons per use. The larger Pleatco or Boogie units make sense if the same filter also serves a pool fill." },
+    { "type": "h2", "text": "Hot tub specifics: temperature and bromine" },
+    { "type": "p", "text": "Do not fill a hot tub through a filter with hot hose water. A black hose lying on a deck in July can deliver water above 100 degrees Fahrenheit for the first minute, and plastic filter housings and KDF media perform best in cool water. Drain the hose first. Many hot tub owners run bromine, and bromine is not removed by a filter pre-fill, so the filter helps only before the water enters the tub." },
+    { "type": "callout", "variant": "warning", "title": "Stock tank pools need a drain plan", "text": "Galvanized tanks can react with low-pH or high-chlorine water and release zinc. Keep pH near 7.2 to 7.6, free chlorine near 1 to 3 ppm, and drain and refill every few weeks if you do not use a filter pump. Check local rules on discharge, and never drain chlorinated water into a storm sewer." },
+    { "type": "h2", "text": "How to fill a spa or tank correctly" },
+    { "type": "steps", "items": [ { "name": "Flush the hose", "text": "Run the hose for 30 seconds to clear hot or stagnant water." }, { "name": "Attach the filter at the spigot", "text": "Use a washer in each coupling and hand tighten. Orient the arrow with the flow." }, { "name": "Fill to the proper level", "text": "Fill to the skimmer line for hot tubs, or 4 to 6 inches below the rim for a stock tank." }, { "name": "Test and balance", "text": "Test pH, alkalinity, and sanitizer with a Taylor FAS-DPD or a strip test. Add chemicals only after the fill." }, { "name": "Replace on schedule", "text": "Replace the cartridge after 6 months or when flow drops by 25 percent." } ] },
+    { "type": "p", "text": "At about $0.25 per 1,000 gallons for well pump electricity, filling a 400-gallon hot tub costs about 10 cents, so the main cost is time and chemistry, not water." },
+    { "type": "cta", "text": "Check the Pool Volume & Fill Cost Calculator with the spa preset to see gallons, CCF, and fill time for your tub, or use the Seasonal Maintenance Estimator for yearly chemical costs." }
+  ],
+  "faqs": [
+    { "q": "How long does it take to fill a 400-gallon hot tub?", "a": "About 47 minutes at 8.5 GPM on a 5/8-inch hose, or 73 minutes at 5.5 GPM on a long half-inch run. At $5 per 1,000 gallons it costs roughly $2." },
+    { "q": "Which budget filter is best for iron-stained hot tub water?", "a": "A metal-binding resin filter is the best match for dissolved iron. Carbon alone does not remove it. Test the water with a metals kit before and after." },
+    { "q": "Do inline hose filters remove calcium hardness?", "a": "No. They are not softeners. Scale in a spa comes from calcium and alkalinity, which require a sequestrant or a softened source." },
+    { "q": "How often should I replace a hose filter used on a hot tub?", "a": "Replace every six months or when flow drops noticeably, whichever comes first, even if the gallon rating is not reached, because wet carbon media can harbor bacteria." }
+  ],
+  "amazonProductIds": ["pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-sun-resistant-rubber-hoses-for-110f-backyards/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-lightweight-woven-3-4-hoses-for-easy-storage/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-weighted-hose-diffusers-for-vinyl-and-plaster/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

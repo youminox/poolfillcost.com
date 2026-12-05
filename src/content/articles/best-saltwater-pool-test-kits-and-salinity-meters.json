@@ -1,0 +1,75 @@
+{
+  "slug": "best-saltwater-pool-test-kits-and-salinity-meters",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-saltwater-pool-test-kits-and-salinity-meters/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best saltwater pool test kit salinity meter",
+  "title": "Best Saltwater Pool Test Kits & Digital Salinity Meters",
+  "seoTitle": "Saltwater Pool Test Kits vs Salinity Meters: 3,200 ppm Dosing Guide",
+  "metaDescription": "Saltwater pool test kit or salinity meter? Compare K-1766 titration at 200 ppm steps with 400 lb salt per 15,000 gal. Run your fill in the calculator.",
+  "excerpt": "Salt cells need salinity inside a narrow band, and a bad reading wastes bags of salt. This roundup explains how titration kits and electronic meters differ, and how to dose a fresh fill correctly.",
+  "quickAnswer": "The Taylor K-1766 titration kit reads salt in 200 ppm drop steps, which on a 15,000-gallon pool is a 25 lb resolution, enough to dose 400 lb to 3,200 ppm accurately. Electronic salinity meters are faster but drift without calibration, so pair either one with a FAS-DPD chlorine kit like the K-2006C to check cell output.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of 40-pound bags of pool salt stacked beside a backyard saltwater swimming pool with a small titration test kit and sample vial resting on the pool deck, overcast soft daylight, three-quarter camera angle, no text, no logos, no watermarks",
+    "alt": "Stacked bags of pool salt next to a backyard saltwater pool with a small titration test kit on the deck"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The salinity window and why it is narrow" },
+    { "type": "p", "text": "Most residential salt chlorine generators operate best between roughly 2,700 and 3,400 ppm, with 3,200 ppm a common target. Below the minimum, the cell either shuts off or runs inefficiently. Far above it, the cell can fault and metal fittings can stain. The window is only about 700 ppm wide, so a tester with 200 ppm resolution places you inside it with three or four steps to spare." },
+    { "type": "p", "text": "Check your own cell manual, because exact ranges vary by manufacturer. The math below works regardless of the target you choose." },
+    { "type": "h2", "text": "Dosing math for a fresh fill" },
+    { "type": "p", "text": "Pounds of salt = gallons x 8.34 x ppm / 1,000,000. For 15,000 gallons at 3,200 ppm: 15,000 x 8.34 x 3,200 / 1,000,000 = 400 lb. At 20,000 gallons the figure is 534 lb, and at 10,000 gallons it is 267 lb. Each 200 ppm increment equals 25 lb at 15,000 gallons, so a tester step maps neatly onto a half-bag." },
+    { "type": "table", "caption": "Salt required to reach 3,200 ppm from fresh water at near 0 ppm", "headers": ["Pool volume", "Total salt (lb)", "40-lb bags", "Lb per 200 ppm step"], "rows": [
+      ["10,000 gal", "267", "6.7", "16.7"],
+      ["15,000 gal", "400", "10", "25.0"],
+      ["20,000 gal", "534", "13.4", "33.4"],
+      ["25,000 gal", "667", "16.7", "41.7"],
+      ["30,000 gal", "800", "20", "50.0"]
+    ] },
+    { "type": "p", "text": "Pool volume itself deserves a check: a rectangular pool is length x width x average depth x 7.48 gallons per cubic foot, and a round pool uses the 5.875 multiplier against diameter squared times depth. A 10 percent volume error becomes a 10 percent salt error." },
+    { "type": "h2", "text": "Titration kit: Taylor K-1766" },
+    { "type": "p", "text": "The K-1766 uses silver nitrate titration, with each drop worth 200 ppm of salt. The spec lists 30 or more tests. It does not rely on electronics, does not need calibration solution, and gives the same result in January as in July. The downside is manual steps: measuring the sample, counting drops, and handling silver nitrate reagent safely." },
+    { "type": "p", "text": "Accuracy is bounded by the 200 ppm step. A reading of 3,000 could really be 2,900 to 3,100, which is a 12.5 lb uncertainty at 15,000 gallons. That is fine for dosing and for cell protection." },
+    { "type": "h2", "text": "Electronic salinity meters" },
+    { "type": "p", "text": "Electronic meters measure conductivity and convert to salt. They are faster and often show 100 ppm increments, but accuracy depends on calibration and temperature compensation. Conductivity also rises with other dissolved solids such as calcium and CYA, so a pool with high TDS can read artificially high. This article's product list contains titration kits only, so the practical advice is to use a meter for speed and verify with titration at startup and once per season." },
+    { "type": "h2", "text": "How the supporting kits fit" },
+    { "type": "ul", "items": [
+      "Taylor K-2006C: FAS-DPD kit with 2 oz bottles; verifies actual free chlorine from the cell at 0.2 or 0.5 ppm resolution.",
+      "Taylor K-2006: same method with 0.75 oz reagents; adequate for weekly salt pool maintenance.",
+      "Taylor K-2005: DPD color comparator; handy if you also run a bromine spa, but less precise for cell tuning.",
+      "Taylor K-1766: the salt-specific titration kit and the only one in this group that measures sodium chloride."
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Where the money goes", "text": "Salt at 400 lb for 15,000 gallons is the largest chemical purchase in a salt conversion. The water is about 20.05 CCF, roughly $90 at $4.50/CCF, and the seasonal benchmark lists about $48 per month for amortized salt cell cost versus $68 per month for DIY chemicals." },
+    { "type": "h2", "text": "Startup procedure for a salt pool" },
+    { "type": "steps", "items": [
+      { "name": "Balance first", "text": "Set alkalinity, calcium, and CYA before salt. Add salt only after pH and TA are in range." },
+      { "name": "Turn the cell off", "text": "Keep the generator off while you add salt so it does not run in low-salinity conditions." },
+      { "name": "Broadcast salt", "text": "Pour bags across the shallow end, brush the pile toward the main drain, and run the pump at full speed." },
+      { "name": "Wait 24 hours", "text": "Salt takes time to mix fully. Testing early gives falsely high or low samples." },
+      { "name": "Titrate and top off", "text": "Run the K-1766, convert drops to ppm, then add the shortfall in 25-lb steps for a 15,000-gallon pool." }
+    ] },
+    { "type": "h2", "text": "Common errors in salt testing" },
+    { "type": "p", "text": "The most frequent mistake is testing a sample taken near the spot where you poured salt. Another is forgetting that a rain event or a partial drain changes the volume. A heavy storm adding 2 inches over a 15 x 30 ft pool brings in about 15 x 30 x (2/12) x 7.48 = 561 gallons, diluting 3,200 ppm to roughly 3,085 ppm. That is a measurable drop but well within your safe window, so do not rush to add salt after small rains." },
+    { "type": "p", "text": "Splash-out and backwash remove salt too. Backwashing a sand filter for 3 minutes at 40 GPM discharges about 120 gallons, which at 3,200 ppm carries away about 3.2 lb of salt. Adding up a season of backwashes, you may replace a bag or two." },
+    { "type": "callout", "variant": "warning", "title": "Salt discharge rules", "text": "Some municipalities restrict discharging salt pool water into storm drains or sewers. Check local rules before draining, and remember that diluting by drain and refill costs about $6 per 1,000 gallons at $4.50 per CCF before sewer charges." },
+    { "type": "cta", "text": "Confirm your pool volume with the Pool Volume & Fill Cost Calculator before you order salt, so your bag count matches real gallons." }
+  ],
+  "faqs": [
+    { "q": "How much salt do I need for a 15,000-gallon pool?", "a": "About 400 lb to reach 3,200 ppm from fresh water, calculated as 15,000 x 8.34 x 3,200 / 1,000,000. That is ten 40-lb bags. Subtract salt already present, add 80 percent first, circulate for 24 hours, and titrate." },
+    { "q": "Is a titration kit more accurate than an electronic meter?", "a": "A titration kit like the K-1766 steps in 200 ppm and does not drift. Electronic meters can show finer increments but depend on calibration, temperature compensation and dissolved solids. Verify any meter against titration at least once per season." },
+    { "q": "Does rain dilute my salt noticeably?", "a": "A 2-inch rain on a 15 x 30 ft pool adds about 561 gallons, dropping 3,200 ppm to about 3,085 ppm if it all stays in the pool. That is usually inside the cell window, so retest before adding salt." },
+    { "q": "What chlorine test should accompany a salt pool?", "a": "A FAS-DPD kit such as the K-2006 or K-2006C. It verifies actual free chlorine at 0.2 ppm resolution and does not bleach out at high levels, so you can confirm the cell output and run a SLAM when needed." }
+  ],
+  "amazonProductIds": ["taylor-k1766-salt-test-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-fas-dpd-chlorine-test-kits-for-high-shock-levels/",
+    "/pool-water-test-kits-and-digital-testers/best-well-water-iron-and-copper-test-kits-for-pools/",
+    "/pool-water-test-kits-and-digital-testers/best-digital-pool-water-testers-no-color-guessing/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

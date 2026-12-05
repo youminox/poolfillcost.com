@@ -1,0 +1,170 @@
+{
+  "slug": "high-alkalinity-well-water-acid-demand-guide",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/high-alkalinity-well-water-acid-demand-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "high alkalinity well water fill ph rise",
+  "title": "High-Alkalinity Well Water: Why pH Keeps Climbing After Refilling",
+  "seoTitle": "High-Alkalinity Well Water: Muriatic Acid & pH Rise Math",
+  "metaDescription": "Well water at 220+ ppm total alkalinity drives constant pH bounce. Calculate exact muriatic acid gallons for a 15,000-gal fill and budget costs in our tool.",
+  "excerpt": "Limestone and carbonate aquifers across the US routinely produce well water with 180 to 300+ ppm total alkalinity, causing pool pH to rebound above 7.8 within hours of every acid dose. Understanding bicarbonate off-gassing and staged muriatic acid math stops the chemical yo-yo.",
+  "quickAnswer": "High-alkalinity well water (180–300+ ppm TA) is loaded with dissolved bicarbonates that continually outgas carbon dioxide (CO2) at the pool surface, pulling pH upward toward 8.0+ even after you add acid. Lowering TA from 240 ppm to a target 80 ppm in a 15,000-gallon pool requires roughly 3.1 gallons (396 fl oz) of 31.45% muriatic acid added in staged doses—never all at once—while keeping well pump fills on a 45-minute run / 25-minute rest cycle.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US rural backyard swimming pool with a clean pebble plaster finish, a 3/4-inch garden hose connected to an inline pre-filter and digital flow meter resting near the edge, clear blue water rippling in afternoon sunlight, zero text or logos",
+    "alt": "Garden hose with inline pre-filter and flow meter filling a residential pool from a private well"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Chemistry Behind Stubborn pH Rise in Well-Filled Pools"
+    },
+    {
+      "type": "p",
+      "text": "Private wells drilled into limestone, dolomite, or chalk aquifers across Florida, Texas, the Midwest, and parts of the Northeast frequently deliver water with Total Alkalinity (TA) between 180 and 320 ppm—more than double the ideal 70 to 90 ppm pool target. Well water sits underground under pressure with high dissolved carbon dioxide (CO2), which keeps pH near 7.0 to 7.3 at the spigot."
+    },
+    {
+      "type": "p",
+      "text": "The moment that water hits your pool and splashes through returns, waterfalls, or spillways, dissolved CO2 escapes into the atmosphere (Henry's Law). Losing CO2 drives pH sharply upward to 7.8 or 8.2 while TA stays stuck above 200 ppm. Worse, high pH slashes the sanitizing power of free chlorine—at pH 8.0, less than 25% of chlorine is in active hypochlorous acid (HOCl) form—and pushes the Langelier Saturation Index (LSI) into scale-forming territory."
+    },
+    {
+      "type": "h2",
+      "text": "Muriatic Acid Demand Math for a 15,000-Gallon Well Fill"
+    },
+    {
+      "type": "p",
+      "text": "As a rule of thumb in pool hydraulics, 25.6 fl oz of full-strength 31.45% (20° Baumé) muriatic acid lowers Total Alkalinity by 10 ppm in 10,000 gallons. Scaled to a standard 15,000-gallon pool, every 10 ppm reduction in TA requires 38.4 fl oz (0.30 gallons) of 31.45% muriatic acid—or twice that volume if you buy 14.5% \"low-fume\" acid."
+    },
+    {
+      "type": "table",
+      "caption": "Muriatic Acid (31.45%) Required to Lower Well Water TA to 80 ppm (15,000-Gal Pool)",
+      "headers": [
+        "Starting Well Water TA",
+        "TA Reduction Needed",
+        "31.45% Muriatic Acid (15k Gal)",
+        "14.5% Low-Fume Acid (15k Gal)",
+        "Est. Acid Cost ($9.50/gal 31.45%)"
+      ],
+      "rows": [
+        [
+          "140 ppm (Mildly High)",
+          "60 ppm",
+          "1.8 gal (230 fl oz)",
+          "3.9 gal",
+          "~$17"
+        ],
+        [
+          "180 ppm (Moderately High)",
+          "100 ppm",
+          "3.0 gal (384 fl oz)",
+          "6.5 gal",
+          "~$29"
+        ],
+        [
+          "240 ppm (High Limestone Well)",
+          "160 ppm",
+          "4.8 gal (614 fl oz)",
+          "10.4 gal",
+          "~$46"
+        ],
+        [
+          "300 ppm (Extreme Aquifer)",
+          "220 ppm",
+          "6.6 gal (845 fl oz)",
+          "14.3 gal",
+          "~$63"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Dump 3+ Gallons of Acid Into a Pool at Once",
+      "text": "Adding more than 1 quart (32 fl oz) of 31.45% muriatic acid per 10,000 gallons in a single dose can crash pH below 6.8, corrode copper heat exchangers, and etch fresh plaster. Always stage acid additions in smaller rounds and retest after 4 to 6 hours of circulation."
+    },
+    {
+      "type": "h2",
+      "text": "The Acid-and-Aeration Protocol: Dropping TA Without Crashing pH"
+    },
+    {
+      "type": "p",
+      "text": "Because acid lowers both pH and Total Alkalinity simultaneously, you cannot simply pour in 4.8 gallons on day one. Instead, use the proven acid-and-aeration cycle to strip alkalinity efficiently while keeping pH safe for swimmers and equipment:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter Your Well Fill and Protect the Pump",
+          "text": "Run your private well on a 45-minute run / 25-minute recovery rest cycle (averaging ~9.0 GPM effective flow, or 27.8 hours total for 15,000 gallons at roughly $0.25 per 1,000 gallons in electricity). Track exact gallons with a 3/4-inch brass flow meter."
+        },
+        {
+          "name": "Dose Acid to Drop pH to 7.2",
+          "text": "With the pool pump running, slowly pour 31.45% muriatic acid (maximum 48 fl oz per 15,000 gallons per round) in front of a deep-end return jet to bring pH down to 7.0–7.2."
+        },
+        {
+          "name": "Aerate Aggressively to Raise pH Only",
+          "text": "Point return eyeballs upward to break the water surface, run spa spillways or deck jets, or use a submersible fountain. Aeration off-gasses CO2 and raises pH back to 7.6–7.8 without adding any alkalinity."
+        },
+        {
+          "name": "Repeat Until TA Hits 70–90 ppm",
+          "text": "Once pH reaches 7.6, repeat the 48 fl oz acid dose. Each cycle trims roughly 12.5 ppm of TA until your Taylor drop-count test stabilizes between 70 and 90 ppm."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Well Water Economics vs. Bulk Water Truck Delivery"
+    },
+    {
+      "type": "p",
+      "text": "Even with $30 to $60 in muriatic acid, filling from a healthy private well remains dramatically cheaper than hauling municipal water by tanker. At 1.45 kWh per 1,000 gallons and $0.17/kWh, well electricity costs just $0.25 per 1,000 gallons—only $3.75 for a 15,000-gallon fill. By comparison, two 6,500-gallon bulk water truck loads average $385 per load ($770 total for 13,000 gallons). However, if your well also carries severe iron staining or struggles to recover during 45/25 rest cycles, ordering one or two truck loads saves days of pump wear and chemical balancing."
+    },
+    {
+      "type": "h2",
+      "text": "Ongoing Top-Off Control During Peak Summer Evaporation"
+    },
+    {
+      "type": "p",
+      "text": "After initial balancing, every inch of evaporation topped off with 240 ppm TA well water re-injects fresh alkalinity. On a 450-square-foot pool losing 2 inches per week (560 gallons), you add roughly 9 ppm of TA every week—meaning pH will still creep up slowly. Installing a solar cover reduces evaporation by up to 78%, cutting well-water top-off volume and slashing weekly acid demand by more than three-quarters."
+    },
+    {
+      "type": "cta",
+      "text": "Want to compare your private well's $0.25/1,000-gallon electricity cost and rest-cycle fill hours against a 6,500-gallon bulk water truck? Run your numbers in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use dry acid (sodium bisulfate) instead of muriatic acid on high-alkalinity well water?",
+      "a": "You can, but it is roughly twice as expensive per ppm of alkalinity reduction and adds sulfates to the water. High sulfate levels (above 300 ppm) can damage concrete/plaster surfaces and corrode saltwater chlorine generator plates, making liquid 31.45% muriatic acid the better choice for heavy well-water corrections."
+    },
+    {
+      "q": "Does running well water through an inline hose pre-filter lower total alkalinity?",
+      "a": "No. Carbon and KDF inline hose pre-filters remove sediment, chlorine, and trace metals like iron and copper, but they do not remove dissolved calcium or bicarbonate alkalinity. Only reverse osmosis (RO) or acid titration lowers TA."
+    },
+    {
+      "q": "Why does my pH bounce right back to 8.0 the morning after adding acid?",
+      "a": "Acid temporarily lowers pH, but if Total Alkalinity is still above 150 ppm, the huge reserve of dissolved bicarbonates buffers the water back upward as CO2 off-gasses overnight. You must bring TA down into the 70–90 ppm range before pH will stay stable."
+    },
+    {
+      "q": "What if my well water has both high alkalinity and low calcium?",
+      "a": "Do not lower alkalinity too aggressively before checking your Langelier Saturation Index (LSI). If Calcium Hardness is below 150 ppm, keep TA closer to 90–100 ppm initially until you add calcium chloride so the water does not become corrosive."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/low-calcium-soft-well-water-plaster-etching/",
+    "/garden-hose-flow-rate-and-well-water-guides/high-calcium-hard-arizona-texas-fill-water/",
+    "/garden-hose-flow-rate-and-well-water-guides/chlorine-demand-of-municipal-chloramines-vs-free-chlorine/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

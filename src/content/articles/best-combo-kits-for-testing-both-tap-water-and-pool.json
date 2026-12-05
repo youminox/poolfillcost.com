@@ -1,0 +1,85 @@
+{
+  "slug": "best-combo-kits-for-testing-both-tap-water-and-pool",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-combo-kits-for-testing-both-tap-water-and-pool/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best test kit for tap hose water and pool",
+  "title": "Best Dual-Purpose Kits for Testing Raw Tap Water & Pool Balance",
+  "seoTitle": "Tap Water + Pool Balance Test Kit: Hose Fill Sampling Guide",
+  "metaDescription": "Test tap water and pool balance with one kit: sampling the hose at 8.5 GPM, what to measure before a 15,000-gal fill, and a Fill Cost Calculator CTA.",
+  "excerpt": "The water you add decides the chemistry you fix, so a single kit that can read both raw tap water and pool water saves money and guesswork. You will learn what to test at the hose, how to read the results, and which Taylor kit fits your pool.",
+  "quickAnswer": "Test the hose water before and during a fill: a 15,000-gallon fill at 8.5 GPM runs 29.4 hours and costs about $82 at $5.50 per 1,000 gallons, so catching high alkalinity or chlorine in the tap early prevents costly corrections. The Taylor K-2006C FAS-DPD kit reads chlorine, pH, alkalinity, calcium, and CYA on both tap and pool samples.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic split-composition backyard scene: a garden hose running into a clear sample bottle at a hose bib in the foreground and a sparkling in-ground pool in soft focus behind, a test kit open on a nearby paver step, early morning light, no text, no logos, no watermarks",
+    "alt": "Garden hose filling a sample bottle at a spigot with a backyard pool and test kit in the background"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why Test the Tap, Not Just the Pool" },
+    { "type": "p", "text": "Most owners test pool water only. Yet every top-off and every refill brings the tap chemistry with it. A utility that disinfects with chloramine delivers 2 to 4 ppm of combined chlorine; a utility with hard source water delivers 250 ppm alkalinity or more; a private well may carry iron or sulfur. Knowing those numbers explains why a pool drifts after every fill." },
+    { "type": "p", "text": "One kit used on both samples gives you a consistent method, which removes the noise that comes from comparing a strip on Monday with a liquid test on Friday." },
+    { "type": "callout", "variant": "benchmark", "title": "How much tap water your pool really takes in", "text": "A 400 sq ft surface losing 0.25 inch per day evaporates about 62 gallons daily, or about 435 gallons weekly. Over a 24-week season that is about 10,400 gallons, roughly 14 CCF, or about $57 at $5.50 per 1,000 gallons. Every one of those gallons carries tap chemistry." },
+    { "type": "h2", "text": "What to Measure on Each Sample" },
+    { "type": "table", "caption": "Tap versus pool testing priorities", "headers": ["Parameter", "Tap water sample", "Pool water sample", "Why it matters"], "rows": [
+      ["Free and combined chlorine", "Detects chloramine in the supply", "Verifies sanitizer", "Chloramine tap water reads combined chlorine before swimmers"],
+      ["pH", "Usually 7.2 to 8.0", "7.4 to 7.6 target", "Determines acid or base need"],
+      ["Total alkalinity", "Often 80 to 300 ppm", "80 to 120 ppm target", "Drives acid dosing"],
+      ["Calcium hardness", "Varies widely", "200 to 400 ppm target", "Scaling or etching"],
+      ["CYA", "0 ppm", "30 to 50 ppm target", "Confirms tap adds none"],
+      ["Salt", "Typically under 500 ppm", "2,700 to 3,400 ppm for most cells", "Salt-cell startup"]
+    ] },
+    { "type": "h2", "text": "Listed Kits Compared" },
+    { "type": "table", "caption": "Taylor kits for dual tap and pool sampling", "headers": ["Kit", "Method", "Spec", "Best for"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD titration", "0.2 or 0.5 ppm FC, 2 oz reagents", "Owners who test often and own a pool above 10,000 gal"],
+      ["Taylor K-2006", "FAS-DPD titration", "0.2 ppm resolution, 0.75 oz reagents", "Smaller pools and occasional tap checks"],
+      ["Taylor K-2005", "DPD color comparator", "9 parameters incl. bromine", "Spa plus pool households"],
+      ["Taylor K-1766", "Silver nitrate titration", "Plus or minus 200 ppm, 30+ tests", "Salt pools, verifying salt after bag additions"]
+    ] },
+    { "type": "p", "text": "FAS-DPD has an advantage on tap samples: it can discriminate free chlorine from combined chlorine at a sharp endpoint, which a color comparator cannot do as cleanly when the tap carries 3 ppm of chloramine." },
+    { "type": "h2", "text": "Sampling the Tap Correctly" },
+    { "type": "steps", "items": [
+      { "name": "Flush the line", "text": "Run the spigot for 60 seconds to clear water that sat in the hose bib and pipe." },
+      { "name": "Skip the hose", "text": "Fill the sample directly from the spigot or use a clean hose that has not baked in the sun. A hot hose can distort pH and chlorine." },
+      { "name": "Rinse the vial three times", "text": "Use the sample water to rinse the tube so that old reagent traces do not skew the result." },
+      { "name": "Test chlorine first", "text": "Chlorine fades quickly in open vials, so test it before pH and alkalinity." },
+      { "name": "Log with the date and source", "text": "Label the entry as tap or pool and note hose size so you can compare fill rates later." }
+    ] },
+    { "type": "h2", "text": "Using Tap Results to Plan the Fill" },
+    { "type": "p", "text": "Suppose your tap reads 280 ppm alkalinity and 340 ppm calcium. A 15,000-gallon fill will start well above the 80 to 120 ppm alkalinity target and near the top of the calcium range. You can plan for about 3 gallons of muriatic acid to drop alkalinity by 100 ppm, at roughly 39 fluid ounces per 10 ppm for 15,000 gallons." },
+    { "type": "p", "text": "Now suppose the tap carries 3 ppm combined chlorine from chloramine. Fill water at that level reads as combined chlorine and can cause the familiar pool smell until sunlight and shock burn it off. Knowing that in advance prevents a panicked shock and an unneeded SLAM." },
+    { "type": "table", "caption": "15,000-gallon fill benchmarks at $5.50 per 1,000 gal", "headers": ["Source", "Flow", "Fill hours", "Cost"], "rows": [
+      ["5/8 inch hose", "8.5 GPM", "29.4", "$82.50"],
+      ["Light 1/2 inch or 100 ft run", "5.5 GPM", "45.5", "$82.50"],
+      ["3/4 inch contractor hose", "14.5 GPM", "17.2", "$82.50"],
+      ["Dual spigots", "20 GPM", "12.5", "$82.50"],
+      ["Water truck, avg $385 per 6,500 gal", "Truck", "About 2.3 loads", "About $889"]
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Test tap at 3 points in the fill", "text": "Municipal water chemistry can change when a utility switches sources or adjusts disinfection. Sample at the start, the midpoint (7,500 gallons), and near the end to catch swings." },
+    { "type": "h2", "text": "Choosing One Kit" },
+    { "type": "ul", "items": [
+      "Pick the K-2006C for general use, since 2 oz reagents cover many tap and pool tests across a year.",
+      "Pick the K-2006 if the pool is under 10,000 gallons and you test the tap only at fills.",
+      "Pick the K-2005 if you run a spa on bromine and want one comparator kit.",
+      "Add the K-1766 if you run a salt cell. It resolves salt in 200 ppm steps, and a 15,000-gallon pool needs about 25 lb of salt per 200 ppm.",
+      "Skip duplicate kits: one reagent set serves both tap and pool as long as you rinse the vial between samples."
+    ] },
+    { "type": "cta", "text": "Turn your tap numbers into a fill plan in the Pool Volume & Fill Cost Calculator, then price the season in the Seasonal Maintenance Estimator." }
+  ],
+  "faqs": [
+    { "q": "Can one kit really test both tap water and pool water?", "a": "Yes. FAS-DPD kits like the Taylor K-2006C work on any aqueous sample. Rinse the vial between samples and label results as tap or pool, and you have one consistent method for both." },
+    { "q": "Why does my tap show combined chlorine?", "a": "Many utilities disinfect with chloramine, which reads as combined chlorine at 2 to 4 ppm. A FAS-DPD test separates free and combined chlorine, which helps you avoid treating a tap artifact as a pool problem." },
+    { "q": "How much tap water does a pool use per season?", "a": "A 400 sq ft pool evaporates about 435 gallons weekly at 0.25 inch per day, roughly 10,400 gallons over 24 weeks or about $57 at $5.50 per 1,000 gallons. A solar cover can cut that by about 78 percent." },
+    { "q": "How long does a 15,000-gallon fill take on a garden hose?", "a": "About 29.4 hours at 8.5 GPM on a 5/8 inch hose, 17.2 hours at 14.5 GPM on a 3/4 inch hose, and 12.5 hours with two spigots at 20 GPM. The metered water costs about $82 in each case." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-calibrated-ph-and-salt-buffer-solutions-for-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-portable-hard-case-pool-test-kits-for-techs/",
+    "/pool-water-test-kits-and-digital-testers/best-water-testing-kits-for-stock-tank-and-plunge-pools/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

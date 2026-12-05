@@ -1,0 +1,173 @@
+{
+  "slug": "sewer-credit-rules-for-partial-cya-drains-vs-full-fills",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/sewer-credit-rules-for-partial-cya-drains-vs-full-fills/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "sewer credit partial drain and refill pool",
+  "title": "Do Cities Grant Sewer Credits for 50% Partial CYA Drain-and-Refills?",
+  "seoTitle": "Sewer Credits for 50% Partial CYA Pool Drain-and-Refills (US Rules)",
+  "metaDescription": "Learn when US cities grant sewer credits for a 50% CYA drain-and-refill (7,500 gal in 14.7 hrs at 8.5 GPM). Estimate refill costs in our Seasonal Estimator.",
+  "excerpt": "High cyanuric acid (CYA) forces many pool owners to drain and replace 50% of their water—but does that partial refill qualify for a municipal sewer credit? See how US utilities distinguish sanitary sewer discharges from yard or storm-safe refills.",
+  "quickAnswer": "Whether a city grants a sewer credit for a 50% partial CYA drain-and-refill (7,500 gallons on a 15,000-gallon pool) depends on where you pumped the old water and your utility's minimum gallon threshold. Utilities that allow credits for 5,000+ gallon refills generally approve them only if the old water was dechlorinated and irrigated onto turf rather than pumped into a sanitary sewer cleanout.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard swimming pool with water level lowered halfway down the plaster wall during a partial CYA drain, a blue 1.5-inch lay-flat discharge hose snaking across a green lawn away from the pool, bright afternoon sun, natural residential setting, zero text or logos",
+    "alt": "Inground pool lowered halfway for a partial CYA drain with a lay-flat discharge hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Cyanuric Acid (CYA) Buildup Forces Partial Drain-and-Refills"
+    },
+    {
+      "type": "p",
+      "text": "If you sanitize your pool with stabilized trichlor tablets or dichlor shock, every 10 ppm of free chlorine added also leaves behind roughly 6 ppm of cyanuric acid (CYA). Because CYA does not evaporate, levels routinely climb past 90 to 120 ppm over two or three swim seasons, causing 'chlorine lock' where algae blooms even at normal chlorine readings. Since chemical CYA reducers are notoriously unreliable in cold or unbalanced water, draining 40% to 50% of the basin and refilling with fresh tap water is the industry-standard reset."
+    },
+    {
+      "type": "p",
+      "text": "On a 15,000-gallon pool (20.05 CCF), a 50% dilution replaces 7,500 gallons (10.03 CCF). Draining that volume with a submersible pump like the Little Giant APCP-1700 (rated at 1,745 GPH or ~29 GPM) and a 1.5-inch x 50-ft lay-flat discharge hose takes about 4.3 hours, while refilling 7,500 gallons on a standard 8.5 GPM 5/8-inch garden hose takes 14.7 hours."
+    },
+    {
+      "type": "h2",
+      "text": "Sanitary Sewer Cleanout vs. Yard Discharge: The Utility Rulebook"
+    },
+    {
+      "type": "p",
+      "text": "A sewer credit exists to refund wastewater treatment charges for water that never entered the municipal sanitary sewer system. That single principle explains why partial CYA drain-and-refills face stricter scrutiny than brand-new pool fills:"
+    },
+    {
+      "type": "table",
+      "caption": "How US Utilities Treat 50% Partial CYA Drain-and-Refills vs. Full Fills",
+      "headers": [
+        "Drain & Refill Scenario",
+        "Typical Volume (15k Pool)",
+        "Sanitary Sewer Impact",
+        "Typical Sewer Credit Eligibility",
+        "Required Proof"
+      ],
+      "rows": [
+        [
+          "New Pool Startup / Liner Replacement",
+          "15,000 gal (20.05 CCF)",
+          "Zero (evaporated or hauled)",
+          "High (standard approval)",
+          "Builder receipt or before/after meter photos"
+        ],
+        [
+          "50% CYA Drain to Lawn / Permeable Turf",
+          "7,500 gal (10.03 CCF)",
+          "Zero (absorbed on-site)",
+          "Moderate (approved if >= min threshold)",
+          "Inline flow meter + dechlorination test log"
+        ],
+        [
+          "50% CYA Drain to Sanitary Sewer Cleanout",
+          "7,500 gal (10.03 CCF)",
+          "100% enters wastewater plant",
+          "Denied (water used the sewer)",
+          "Not eligible for sewer rebate"
+        ],
+        [
+          "Minor Top-Offs / 15% Backwash Dilution",
+          "2,250 gal (3.01 CCF)",
+          "Minimal",
+          "Usually Denied (below 5,000-gal floor)",
+          "Below minimum CCF/gallon credit rule"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Minimum Gallon Thresholds and Winter-Averaging Traps"
+    },
+    {
+      "type": "p",
+      "text": "Even when you irrigate your 7,500-gallon drain onto your lawn or drywell, two billing rules can block a credit. First, many utilities set a minimum adjustment floor—commonly 5,000 to 10,000 gallons (7 to 13 CCF) above your 12-month historical average. A 50% drain on a smaller 10,000-gallon pool (only 5,000 gallons replaced) may fall right on the borderline."
+    },
+    {
+      "type": "p",
+      "text": "Second, cities that use Winter Quarter Averaging (WQA) already cap your year-round sewer bill based on your December–February indoor water usage. If your utility uses WQA, a summer CYA drain-and-refill adds $0.00 in extra sewer charges anyway—so no credit application is needed."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Dechlorinate Before Discharging 7,500 Gallons to Turf",
+      "text": "Before pumping pool water onto your lawn or toward a permitted drainage swale, let free chlorine drop below 0.1 ppm (verified with a Taylor FAS-DPD drop test) or neutralize it with sodium thiosulfate. High-chlorine discharge kills turfgrass and violates municipal stormwater ordinances."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Documenting a Partial CYA Refill for Sewer Credit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Call utility billing before you pump",
+          "text": "Confirm that partial maintenance refills qualify and ask for the minimum gallon or CCF threshold."
+        },
+        {
+          "name": "Pump to permeable turf at a controlled rate",
+          "text": "Use a Little Giant APCP-1700 submersible pump with a 1.5-inch lay-flat discharge hose routed across your yard so water absorbs into soil without pooling into the street gutter."
+        },
+        {
+          "name": "Meter the exact refill gallons",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT) onto your hose bib and photograph your curb meter before and after the 14.7-hour (at 8.5 GPM) or 8.6-hour (at 14.5 GPM) refill."
+        },
+        {
+          "name": "Protect against overflow with a smart timer",
+          "text": "Set an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub to shut off 30 minutes before your calculated target volume so you can top off the final inch manually."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Financial Reality: Should You Chase the Credit or Split Billing Cycles?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "At a typical volumetric sewer rate of $7.50 per 1,000 gallons, a 7,500-gallon partial refill carries $56.25 in sewer charges—worth claiming if your city offers a free online form.",
+        "If your city charges a $25 to $50 administrative inspection fee for sewer credits, a small 5,000-gallon partial refill barely breaks even.",
+        "After refilling, switch to unstabilized liquid chlorine or a salt chlorine generator ($48/mo amortized salt cell) so CYA stops climbing and you avoid repeating partial drains."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Planning a 50% CYA dilution? Estimate your exact refill gallons, hose hours, and post-drain chemical reset costs in the Seasonal Pool Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I get a sewer credit if I drain my pool into my house sewer cleanout?",
+      "a": "No. If you pump pool water into a sanitary sewer cleanout, your municipal wastewater plant must treat those gallons, so utilities strictly deny sewer credits for sewer-discharged drains."
+    },
+    {
+      "q": "How long does a 50% drain-and-refill take on a 15,000-gallon pool?",
+      "a": "Draining 7,500 gallons with a 1,745 GPH (~29 GPM) submersible pump takes roughly 4.3 hours. Refilling 7,500 gallons takes 14.7 hours on an 8.5 GPM 5/8-inch hose, or 8.6 hours on a 14.5 GPM 3/4-inch contractor hose."
+    },
+    {
+      "q": "What is the minimum gallonage most cities require for a pool sewer credit?",
+      "a": "Most US utilities that offer pool-fill sewer credits require a minimum fill of 5,000 to 10,000 gallons (roughly 7 to 13 CCF) above your baseline household monthly usage."
+    },
+    {
+      "q": "Does a Winter Quarter Averaging (WQA) city charge sewer for a summer CYA refill?",
+      "a": "No. In WQA cities, your sewer bill is capped based on winter indoor consumption, meaning summer pool refills incur zero extra volumetric sewer charges."
+    }
+  ],
+  "amazonProductIds": [
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/how-often-utilities-allow-a-pool-fill-sewer-rebate/",
+    "/utility-sewer-credits-and-drought-rules/municipal-permit-requirements-before-emptying-inground-pool/",
+    "/utility-sewer-credits-and-drought-rules/property-tax-and-water-district-surcharges-in-municipal-bills/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

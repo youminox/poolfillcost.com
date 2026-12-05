@@ -1,0 +1,62 @@
+{
+  "slug": "cost-to-fill-a-pool-in-fort-wayne-in",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fort-wayne-in/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in fort wayne in",
+  "title": "Cost to Fill a Pool in Fort Wayne, IN: Water & Sewer Rates",
+  "seoTitle": "Fort Wayne, IN Pool Fill Cost: $189.75 for 15,000 Gallons",
+  "metaDescription": "Fort Wayne pool fill cost: $189.75 for 15,000 gal at $12.65/1,000 gal, or $78 with a sewer credit. Compare hose GPM to tankers, then run the calculator.",
+  "excerpt": "You will see exactly what 15,000- and 20,000-gallon fills cost in Fort Wayne at $5.20 water and $7.45 sewer per 1,000 gallons. You will also learn how to document the fill for the City Utilities summer sewer credit and when a water truck beats the hose.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Fort Wayne costs about $189.75 when water and sewer are both billed ($12.65 per 1,000 gal), or $78.00 if the sewer charge is waived through the City Utilities pool credit. A 20,000-gallon pool runs $253.00 with sewer or $104.00 without, and a standard 5/8\" hose at 8.5 GPM needs about 29 hours for the 15,000-gallon fill.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard in suburban Fort Wayne, Indiana at golden hour, a green garden hose draped over the coping of a half-filled rectangular in-ground vinyl pool, brass flow meter threaded on the spigot in the foreground, low three-quarter camera angle, soft natural light, no text, no words, no logos, no watermarks",
+    "alt": "Garden hose with a brass flow meter filling a half-full backyard in-ground pool in a Fort Wayne, Indiana suburb"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What a Fort Wayne fill costs at $5.20 water and $7.45 sewer" },
+    { "type": "p", "text": "Fort Wayne City Utilities bills residential customers roughly $5.20 per 1,000 gallons for water and $7.45 per 1,000 gallons for sewer, a combined $12.65. Because the meter is read in CCF (748 gallons), the math is simple: gallons divided by 748 gives the CCF you will be billed, and the combined rate per CCF works out to about $9.46. A pool is just a very large, one-time water draw, so the bill scales linearly with volume unless a tier or a credit changes the rate." },
+    { "type": "table", "caption": "Fort Wayne pool fill cost by volume (water $5.20 + sewer $7.45 per 1,000 gal)", "headers": ["Pool volume", "CCF billed", "Water + sewer ($12.65)", "Water only ($5.20)", "Sewer credit saves"], "rows": [["10,000 gal", "13.37", "$126.50", "$52.00", "$74.50"], ["15,000 gal", "20.05", "$189.75", "$78.00", "$111.75"], ["20,000 gal", "26.74", "$253.00", "$104.00", "$149.00"], ["25,000 gal", "33.42", "$316.25", "$130.00", "$186.25"]] },
+    { "type": "p", "text": "To estimate your own volume, a rectangular pool holds length × width × average depth × 7.48 gallons per cubic foot. A 16 × 32 ft pool with a 3.5 to 5 ft slope averages about 4 ft, so 512 ft² × 4 ft × 7.48 = 15,319 gallons. That is why the 15,000-gallon column above is the most common planning number for Fort Wayne backyards." },
+    { "type": "h2", "text": "How CCF billing changes the way you read the meter" },
+    { "type": "p", "text": "One CCF is 100 cubic feet, or 748.052 gallons. A 15,000-gallon fill therefore adds 20.05 CCF to a single billing period. If you normally use 5 to 7 CCF per month, your fill month will show 25 to 27 CCF, and the line item will look alarming even though the unit price has not changed. Check the usage history on your statement before you start so you can compare the billed CCF to what your own flow meter recorded." },
+    { "type": "p", "text": "A threaded 3/4\" GHT brass meter on the spigot gives you a second, independent reading, accurate to roughly ±5% between 0.3 and 12 GPM. That is good enough to catch a meter-read error of a few hundred gallons, and it doubles as the documentation City Utilities asks for when you request the pool adjustment." },
+    { "type": "h2", "text": "Fort Wayne's summer sewer cap and pool credit" },
+    { "type": "p", "text": "Fort Wayne City Utilities provides a summer sewer cap or pool credit, which matters because sewer is 59% of your combined rate ($7.45 of $12.65). Water that goes into a pool does not return to the sanitary sewer, so utilities that offer a credit remove the sewer charge for the metered pool volume. On a 15,000-gallon fill that is $111.75; on 20,000 gallons it is $149.00." },
+    { "type": "callout", "variant": "compliance", "title": "Submit the request with a flow gauge reading", "text": "City Utilities expects an account request supported by a flow gauge reading. Photograph the meter display before and after the fill, note the date and the starting and ending gallons, and submit before the billing cycle closes. Confirm current rules, deadlines, and any annual cap directly with the utility, since credit policies change." },
+    { "type": "steps", "items": [{ "name": "Record the starting meter state", "text": "Photograph the street meter register and your threaded hose meter at zero, with the date visible, before opening the spigot." }, { "name": "Fill through one metered path", "text": "Run every gallon through the hose meter so the pool volume is separate from household use that month." }, { "name": "Log the finishing totals", "text": "Capture the final total-gallons reading and the water level at the skimmer mouth, then calculate the expected volume from 7.48 gal/ft³." }, { "name": "File the account request", "text": "Send the readings and photos to City Utilities using the pool credit request route on your account, and keep a copy until the credit posts." }] },
+    { "type": "h2", "text": "Hose fill time: hours at the Fort Wayne spigot" },
+    { "type": "p", "text": "Cost is only half the story. A pool that fills at 5.5 GPM through a long, thin hose can take two and a half days, during which you are paying for water that sits in an unprotected, unfiltered pool. Use the table to pick your hose and plan around a single weekend." },
+    { "type": "table", "caption": "Hose fill hours and running cost at the combined $12.65 rate", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal", "Gallons per hour", "Cost per hour"], "rows": [["1/2\" or 100 ft run", "5.5", "45.5 hr", "60.6 hr", "330", "$4.17"], ["Standard 5/8\" (45 PSI)", "8.5", "29.4 hr", "39.2 hr", "510", "$6.45"], ["3/4\" contractor hose", "14.5", "17.2 hr", "23.0 hr", "870", "$11.01"], ["Two spigots combined", "20.0", "12.5 hr", "16.7 hr", "1,200", "$15.18"]] },
+    { "type": "p", "text": "The hourly cost rises with the flow rate, but the total cost does not: you pay for gallons, not hours. Doubling the hoses finishes sooner and shortens the window in which a thunderstorm, a bad liner wrinkle, or a forgotten hose can cause problems." },
+    { "type": "h2", "text": "Water truck versus hose in Fort Wayne" },
+    { "type": "p", "text": "The average 6,500-gallon bulk load in the Fort Wayne market is about $335, which is $51.54 per 1,000 gallons. Against the $12.65 combined municipal rate that is 4.1 times as expensive, and against the $5.20 water-only rate after a sewer credit it is nearly 10 times as expensive. The truck makes sense when your hose pressure is poor, the pool is a fill-from-empty after a liner replacement that must finish in a day, or the municipal supply is restricted." },
+    { "type": "table", "caption": "Municipal hose versus 6,500-gallon tanker loads (average $335 per load)", "headers": ["Pool volume", "Tanker loads needed", "Tanker cost", "Hose with sewer", "Hose with credit"], "rows": [["10,000 gal", "2 (13,000 gal)", "$670", "$126.50", "$52.00"], ["15,000 gal", "3 (19,500 gal)", "$1,005", "$189.75", "$78.00"], ["20,000 gal", "4 (26,000 gal)", "$1,340", "$253.00", "$104.00"]] },
+    { "type": "p", "text": "Each load takes about 45 minutes to unload, so two loads is a morning job and four loads is an all-day job. Many haulers charge by the load rather than by the gallon, so ask whether a partial last load is prorated. Ordering 3 loads for a 15,000-gallon pool leaves 4,500 gallons of capacity unused, which is why some owners top off the final load with the hose." },
+    { "type": "h2", "text": "Evaporation and top-off water through the Fort Wayne swim season" },
+    { "type": "p", "text": "Fort Wayne's swim season averages about 4.5 months, and evaporation runs near 1.15 inches per week. Every square foot of surface loses 0.623 gallons per inch, so a 512 ft² pool loses roughly 367 gallons per week. Across about 19.5 weeks that is around 7,200 gallons, or about $91 if every top-off gallon were billed at the combined rate." },
+    { "type": "p", "text": "A liquid or solid solar cover cuts evaporation by roughly 78%, saving about 5,600 gallons and around $71 in a season at worst-case combined pricing. That is a decent payback on its own, but the bigger value is that a monitor on the municipal line can separate evaporation from a leak: a pool that drops more than 1.5 inches in a week with the cover on deserves a bucket test." },
+    { "type": "h2", "text": "Startup chemistry after a fresh fill" },
+    { "type": "p", "text": "Fresh municipal water starts at zero cyanuric acid and zero free chlorine, so your first test after the fill sets the baseline. A drop-count FAS-DPD kit reads free and combined chlorine to a 0.2 or 0.5 ppm resolution, which is what you need to hold a stable level once stabilizer is added. Test your tap water for calcium hardness and alkalinity before you add anything, because Fort Wayne's supply blends surface and groundwater sources and your results may differ from a neighbor's." },
+    { "type": "ul", "items": ["Fill to the middle of the skimmer opening, not the top, to leave room for rain.", "Run the pump for the entire fill once the water covers the skimmer to keep the new water circulating.", "Test free chlorine, pH, alkalinity, calcium hardness, and CYA the day after the fill and again at 72 hours.", "Set a smart timer with a hard cutoff so a forgotten hose cannot overfill the pool.", "Keep the meter photos and invoice together for the sewer credit file."] },
+    { "type": "cta", "text": "Plug your pool dimensions and Fort Wayne's $5.20 and $7.45 rates into the Pool Volume & Fill Cost Calculator, then compare the result against tanker loads in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How much does it cost to fill a 15,000-gallon pool in Fort Wayne?", "a": "About $189.75 if both water ($5.20) and sewer ($7.45) are billed per 1,000 gallons, which is 20.05 CCF at roughly $9.46 per CCF. With the City Utilities sewer credit applied, only the $78.00 water charge remains. A 20,000-gallon pool costs $253.00 or $104.00 with the credit." },
+    { "q": "How long does it take to fill a 20,000-gallon pool with a garden hose?", "a": "A standard 5/8\" hose at 8.5 GPM needs about 39.2 hours, a 3/4\" contractor hose at 14.5 GPM needs about 23 hours, and two spigots at a combined 20 GPM need about 16.7 hours. A long 1/2\" run at 5.5 GPM takes more than 60 hours and is not recommended." },
+    { "q": "Is a water truck cheaper than the hose in Fort Wayne?", "a": "No. At an average $335 per 6,500-gallon load, bulk water costs $51.54 per 1,000 gallons against $12.65 for municipal water and sewer. A 15,000-gallon fill by tanker takes three loads and costs about $1,005, compared with $189.75 on the hose. Trucks only win on speed or when household pressure is inadequate." },
+    { "q": "What do I need to prove my fill for the Fort Wayne sewer credit?", "a": "Submit an account request with a flow gauge reading. A brass 3/4\" GHT meter on the hose bib, dated photos of the starting and ending totals, and your pool volume calculation (length × width × average depth × 7.48) make a strong record. Confirm the filing window with the utility before you fill." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-detroit-mi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-grand-rapids-mi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-indianapolis-in/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

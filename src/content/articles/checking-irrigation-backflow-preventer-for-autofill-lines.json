@@ -1,0 +1,169 @@
+{
+  "slug": "checking-irrigation-backflow-preventer-for-autofill-lines",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/checking-irrigation-backflow-preventer-for-autofill-lines/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool autofill pvb backflow preventer check",
+  "title": "Inspecting Pool Autofill Backflow Valves & Pressure Vacuum Breakers",
+  "seoTitle": "Pool Autofill PVB Backflow Preventer Check & Flow Guide",
+  "metaDescription": "Inspect your pool autofill PVB or RPZ backflow preventer for silent leaks and pressure loss. Catch 2-5 GPM weeping that adds $45-$150/month to water bills.",
+  "excerpt": "A failing Pressure Vacuum Breaker (PVB) or Double Check valve on a swimming pool autofill line can silently dump 500 to 3,000 gallons per month into your yard or let chlorinated pool water siphon into your home's drinking lines. Learning how to inspect air-inlet seals, shutoff ball valves, and flow restriction protects both potable water safety and your utility bill.",
+  "quickAnswer": "To check a pool autofill PVB backflow preventer, inspect the brass bell housing for weeping, verify the unit sits at least 12 inches above the pool's flood rim, and close the downstream #2 shutoff valve to test whether the float or check valve is leaking. A stuck PVB or leaking autofill float can waste 1,500+ gallons weekly ($15–$40+ per week in tiered water and sewer fees).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up shot of a brass Pressure Vacuum Breaker (PVB) backflow preventer mounted 12 inches above grade on copper risers beside a stucco residential wall, with shutoff ball valves and test cocks clearly visible in crisp morning sunlight, swimming pool deck blurred in the background, no text or watermarks",
+    "alt": "Brass Pressure Vacuum Breaker backflow preventer with ball valves installed on a residential pool autofill line"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Every Pool Autofill Line Needs a Working Backflow Preventer"
+    },
+    {
+      "type": "p",
+      "text": "An automatic pool water leveler (autofill) is a permanent cross-connection between your municipal potable water supply and a body of chlorinated, cyanuric-acid-treated water. Unlike a garden hose hanging 6 inches above the coping, an autofill float valve sits inside a deck canister right at pool water level. If street water pressure ever drops suddenly—during a neighborhood fire-hydrant flush, water main break, or heavy irrigation cycle—negative back-siphonage can pull pool water backward into your kitchen sink and municipal main."
+    },
+    {
+      "type": "p",
+      "text": "To prevent contamination, US plumbing codes (IPC and UPC) mandate an approved backflow assembly on every dedicated pool fill line: typically a Pressure Vacuum Breaker (PVB) installed at least 12 inches above the highest downstream outlet (the pool's coping or overflow rim), or a Reduced Pressure Zone (RPZ) assembly when the valve must sit lower or under continuous backpressure."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "The 12-Inch Elevation Rule for PVBs",
+      "text": "A Pressure Vacuum Breaker only stops back-siphonage, not backpressure. If your PVB is installed in a below-ground valve box or lower than 12 inches above the pool's maximum water level, it violates plumbing code and will constantly spit water out of its air-inlet canopy whenever the autofill closes."
+    },
+    {
+      "type": "h2",
+      "text": "How a Failing PVB Costs You Money (and Kills Flow Rate)"
+    },
+    {
+      "type": "p",
+      "text": "Beyond compliance, backflow assemblies are mechanical spring-and-rubber-poppet devices that wear out from chlorine vapor, mineral scale, and winter freeze cycles. A fouled internal check valve or cracked silicone air-inlet seal creates two expensive problems: constant drip waste at the bell housing, or severe pressure drop (10–15 PSI loss) that starves the autofill float during peak summer evaporation."
+    },
+    {
+      "type": "table",
+      "caption": "Backflow Assembly Types for Pool Autofills: Elevation, Loss & Annual Cost",
+      "headers": [
+        "Assembly Type",
+        "Required Elevation Above Pool",
+        "Typical Pressure Drop",
+        "Common Failure Symptom",
+        "Hidden Water Waste if Leaking"
+      ],
+      "rows": [
+        [
+          "Pressure Vacuum Breaker (PVB)",
+          "Min. 12 inches above flood rim",
+          "3 to 6 PSI",
+          "Water spurting from top brass bell",
+          "300–1,800 gal/month ($4–$25+)"
+        ],
+        [
+          "Spill-Resistant Vacuum Breaker (SVB)",
+          "Min. 12 inches above flood rim",
+          "4 to 7 PSI",
+          "Slow weep under plastic canopy",
+          "150–900 gal/month ($2–$12+)"
+        ],
+        [
+          "Reduced Pressure Zone (RPZ)",
+          "Min. 12 inches above grade (no flood)",
+          "8 to 14 PSI",
+          "Continuous dump from bottom relief port",
+          "1,500–6,000 gal/month ($20–$85+)"
+        ],
+        [
+          "Anti-Siphon Hose Bibb Vacuum Breaker",
+          "At spigot (non-continuous only)",
+          "2 to 4 PSI",
+          "Sprays at hose threads on shutoff",
+          "100–500 gal/month if left pressurized"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Homeowner Visual & Valve Inspection"
+    },
+    {
+      "type": "p",
+      "text": "While certified annual testing with a differential pressure gauge is required by many US water utilities, you can run a 5-minute diagnostic check anytime you suspect a hidden leak or sluggish autofill flow."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check the vertical clearance",
+          "text": "Measure from the top of the pool coping (or overflow drain) to the critical-level mark stamped on the PVB body. Confirm it sits at least 12 inches higher."
+        },
+        {
+          "name": "Inspect the canopy during a fill cycle",
+          "text": "Push down on the autofill float inside the pool deck canister to trigger flow, then release it. A healthy PVB may burp a thimble of water on sudden shutoff, then seal completely dry within 2 seconds."
+        },
+        {
+          "name": "Isolate the downstream #2 shutoff valve",
+          "text": "Close the downstream ball valve (after the PVB) and watch your main municipal water meter's low-flow leak triangle. If the meter stops spinning, the leak is downstream in the autofill float or buried PVC pipe—not the PVB."
+        },
+        {
+          "name": "Clean debris from the internal poppet",
+          "text": "If the PVB weeps continuously, shut off the upstream #1 valve, unscrew the canopy and plastic bonnet, and rinse sand or scale off the rubber air-inlet disc and O-ring."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tracking Manual Top-Offs When You Shut Off a Faulty Autofill"
+    },
+    {
+      "type": "p",
+      "text": "If you discover a weeping PVB or suspect a buried autofill line leak, shut off the #1 isolation valve immediately and switch to controlled manual hose top-offs while awaiting repair. Using a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) lets you measure exact evaporation replacement gallons—giving you solid data to spot whether your pool is losing water to evaporation or a structural leak."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Prevent overflow during manual fills: Pair your hose with an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub (3/4\" GHT, 1 min to 24 hr cycles) so manual top-offs shut off automatically.",
+        "Speed up top-offs without over-pressurizing: A Flexzilla 3/4-inch x 50-ft heavy-duty high-flow garden hose (150 PSI working pressure) delivers up to 14.5 GPM—40% faster than a 5/8-inch hose (8.5 GPM).",
+        "Filter metals on manual makeup water: Thread a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (3/4\" GHT inline, carbon + KDF media up to 40,000 gallons) onto the hose to strip dissolved iron and copper."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Estimate how much a leaking autofill or evaporation costs your household each summer using our Seasonal Maintenance Estimator and Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is water spraying out of the top of my pool autofill PVB valve?",
+      "a": "A PVB sprays from the top air-inlet canopy when debris is wedged under the rubber poppet disc, the O-ring is cracked from freeze damage, or the unit is installed less than 12 inches above the pool's water level."
+    },
+    {
+      "q": "Can I leave a standard garden hose vacuum breaker pressurized 24/7 for an autofill?",
+      "a": "No. Standard hose-bibb anti-siphon vacuum breakers are rated for intermittent use only; continuous 24/7 static pressure causes their internal rubber diaphragm to stick or fail, violating plumbing codes."
+    },
+    {
+      "q": "How much water does a leaking pool autofill backflow preventer waste?",
+      "a": "Even a slow 0.25 GPM weep from a fouled PVB or RPZ relief port wastes 360 gallons per day—roughly 10,800 gallons per month (14.4 CCF), adding $80 to $180+ per month on tiered municipal water and sewer bills."
+    },
+    {
+      "q": "How do I tell if my PVB is leaking vs. my pool autofill float?",
+      "a": "Close the downstream (#2) ball valve on the PVB. If water stops dripping and your utility meter's leak indicator stops moving, the PVB is holding pressure and the leak is in the buried PVC line or autofill float valve."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-hot-water-heater-to-warm-a-small-frame-pool/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-keep-hose-end-clean-off-muddy-lawn-during-fill/",
+    "/garden-hose-flow-rate-and-well-water-guides/pvc-temporary-fill-line-from-main-irrigation-manifold/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

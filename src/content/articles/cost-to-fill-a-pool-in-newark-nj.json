@@ -1,0 +1,52 @@
+{
+  "slug": "cost-to-fill-a-pool-in-newark-nj",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-newark-nj/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in newark nj",
+  "title": "Cost to Fill a Pool in Newark, NJ: Water & Sewer Rates by the CCF",
+  "seoTitle": "Newark NJ Pool Fill Cost: $242.25 per 15,000 Gallons",
+  "metaDescription": "Newark NJ pool fill cost: $242.25 for 15,000 gal with sewer, $108 with a credit, at $16.15/1,000 gal (CCF billing). Use our calculator for your pool.",
+  "excerpt": "Newark bills by the CCF (748 gallons), and the combined water and sewer rate of $16.15 per 1,000 gallons turns a pool fill into a four-figure question only if you rely on a truck. This guide breaks down 15,000- and 20,000-gallon fills, CCF rounding, sewer credits, and May tanker availability.",
+  "quickAnswer": "A 15,000-gallon pool in Newark, NJ costs about $242.25 to fill with water and sewer ($16.15 per 1,000 gal), or about $108.00 with a sewer credit; a 20,000-gallon pool costs $323.00 or $144.00. Billing is by the CCF (748 gal), and a 5/8-inch hose at 8.5 GPM takes about 29.4 hours for 15,000 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic late-afternoon scene of a compact rectangular in-ground pool in a New Jersey rowhouse-style backyard near Newark, a brass inline flow meter threaded onto a hose bib in the foreground with water running to the pool, brick wall, tomato planters and patio chairs, warm golden light, shot at hose-bib height, no text, no words, no logos, no watermarks",
+    "alt": "Brass inline flow meter on a hose spigot filling an in-ground pool in a brick-walled Newark, New Jersey backyard at golden hour"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Newark bills in CCF, so convert before you budget" },
+    { "type": "p", "text": "Newark meters water in hundred-cubic-foot units, and one CCF equals 748 gallons. The tariff figures used here, $7.20 water and $8.95 sewer per 1,000 gallons, add up to $16.15. Expressed per CCF that is roughly $5.39 water plus $6.70 sewer, or about $12.08 per 748 gallons." },
+    { "type": "p", "text": "Pool volume comes first. A 16 × 32 ft rectangle with a 4 ft average depth holds 512 × 4 × 7.48 = about 15,319 gallons, which is 20.5 CCF. Because your bill counts whole units, a fill that registers 20 versus 21 CCF swings the total by about $12. That is rounding noise, not a rate problem, but it is why a hand-read start and end figure beats a guess." },
+    { "type": "table", "caption": "Newark, NJ pool fill cost ($7.20 water + $8.95 sewer per 1,000 gal)", "headers": ["Pool volume", "Approx. CCF", "Total with sewer", "Total with sewer credit", "Credit savings"], "rows": [["10,000 gal", "13.4", "$161.50", "$72.00", "$89.50"], ["15,000 gal", "20.1", "$242.25", "$108.00", "$134.25"], ["20,000 gal", "26.7", "$323.00", "$144.00", "$179.00"], ["25,000 gal", "33.4", "$403.75", "$180.00", "$223.75"]] },
+    { "type": "h2", "text": "How New Jersey sewer credits actually work" },
+    { "type": "p", "text": "New Jersey has no single statewide pool credit. Municipal utilities vary, and many suburban NJ towns grant one annual pool credit, often tied to a request filed before the fill. Newark proper is more variable than its suburbs, so the safest framing is that a credit is available in some form but is not guaranteed, and the paperwork is the deciding factor." },
+    { "type": "callout", "variant": "compliance", "title": "Ask for the credit in writing", "text": "Before you fill, ask the water account office whether a one-time pool credit applies, what documentation they accept, and whether it covers sewer on the metered gallons or a fixed allowance. Keep their answer. The potential saving is $134.25 on a 15,000-gallon fill and $179.00 on 20,000 gallons." },
+    { "type": "p", "text": "If the utility allows a submeter or documented volume, a 3/4-inch GHT brass flow meter with a Total Gallons mode produces the evidence. Pair it with photos of your house meter before and after. If you want a record that also shows leak behavior over the season, a strap-on monitor with 0.01 gal/min sensitivity can distinguish a leaking return line from evaporation overnight." },
+    { "type": "h2", "text": "Fill hours and what each running hour costs" },
+    { "type": "p", "text": "A standard garden hose at 8.5 GPM moves 510 gallons per hour. Against Newark's combined rate, each running hour costs about $8.24 with sewer and about $3.67 on water alone. That is why a hose left running overnight past its target shows up as a double-digit mistake rather than a rounding error." },
+    { "type": "table", "caption": "Hose fill hours for Newark pool sizes", "headers": ["Hose setup", "GPM", "15,000 gal", "20,000 gal", "Cost per running hour (with sewer)"], "rows": [["1/2-inch or long 100 ft run", "5.5", "45.5 hr", "60.6 hr", "$5.33"], ["Standard 5/8-inch", "8.5", "29.4 hr", "39.2 hr", "$8.24"], ["High-flow 3/4-inch", "14.5", "17.2 hr", "23.0 hr", "$14.05"], ["Two hoses, dual spigot", "20.0", "12.5 hr", "16.7 hr", "$19.38"]] },
+    { "type": "p", "text": "Cost per hour rises with flow but total cost stays flat, since you pay for gallons, not time. Faster hoses only shorten the monitoring window. In dense Newark blocks, a faster fill also reduces the chance a neighbor's dry-spell restriction or a low-pressure afternoon stretches the job into another day." },
+    { "type": "h2", "text": "Tanker trucks in May: price, speed, and access" },
+    { "type": "p", "text": "Suburban New Jersey bulk water haulers are widely available in May, which is also when every pool owner wants a fill. The average 6,500-gallon load near Newark runs $450, or $69.23 per 1,000 gallons. That is 4.3 times the sewer-inclusive municipal rate and 9.6 times the water-only rate with a credit." },
+    { "type": "table", "caption": "Newark hose versus truck for 15,000 gallons", "headers": ["Method", "Total cost", "Per 1,000 gal", "Notes"], "rows": [["Hose, with sewer", "$242.25", "$16.15", "29.4 hr at 8.5 GPM"], ["Hose, with credit", "$108.00", "$7.20", "Needs approved credit"], ["Truck, 3 loads at $450", "$1,350.00", "$69.23", "Delivers 19,500 gal; about 2.25 hr unloading"], ["Truck, 2 loads + hose top-off", "$900 + about $32", "About $62", "13,000 gal by truck, 2,000 by hose"]] },
+    { "type": "p", "text": "The hybrid option saves a full load charge and still gets the pool most of the way full in under two hours. Confirm hose length to the pool before booking, because a driver cannot reach a backyard behind a narrow side yard with the standard hose." },
+    { "type": "h2", "text": "Evaporation top-offs across a 4.5-month season" },
+    { "type": "p", "text": "Newark's season runs about 4.5 months with approximately 1.15 inches lost per week. On a 512 sq ft surface, one inch is 319 gallons, so the season total is about 19.6 weeks × 1.15 in × 319 = roughly 7,180 gallons. At $16.15 that is about $115.90; on water alone, $51.70." },
+    { "type": "ul", "items": ["A solar cover at 78% evaporation reduction keeps about 5,600 gallons in the pool, saving roughly $90 at the sewer-inclusive rate.", "Smart hose timers with 1-minute to 24-hour cycles let you add a fixed 0.5-inch top-off weekly without standing over the hose.", "A strap-on monitor helps you prove a nightly loss of more than 1 inch is a leak, not heat and wind."] },
+    { "type": "h2", "text": "Fresh-fill startup checklist" },
+    { "type": "steps", "items": [{ "name": "Fill to mid-skimmer", "text": "Stop when water reaches the middle of the skimmer opening so the pump can prime." }, { "name": "Test the baseline", "text": "Measure TA, calcium hardness, and CYA with a drop-count kit before adding chemicals." }, { "name": "Balance alkalinity first", "text": "Adjust total alkalinity to about 80–100 ppm, then set pH." }, { "name": "Add stabilizer", "text": "Dose cyanuric acid to match your chlorine plan, usually 30–50 ppm for liquid chlorine pools." }, { "name": "Shock and retest", "text": "Bring free chlorine to target and confirm combined chlorine reads near zero with FAS-DPD." }] },
+    { "type": "cta", "text": "Enter your pool shape and the $7.20 / $8.95 Newark rates into the Pool Volume & Fill Cost Calculator, or use the Garden Hose vs. Water Truck Calculator to test the hybrid option." }
+  ],
+  "faqs": [
+    { "q": "How much does it cost to fill a 15,000-gallon pool in Newark, NJ?", "a": "About $242.25 with water and sewer at a combined $16.15 per 1,000 gallons, which is roughly 20 CCF at about $12.08 per CCF. With a sewer credit the charge falls to about $108.00. A standard hose at 8.5 GPM needs about 29.4 hours." },
+    { "q": "Is the CCF the same as 1,000 gallons on my Newark bill?", "a": "No. One CCF is 748 gallons, so 1,000 gallons is 1.337 CCF. If your bill shows CCF, divide gallons by 748. A 15,000-gallon fill is 20.05 CCF, and the meter's whole-unit rounding can add or remove about $12 on the sewer-inclusive rate." },
+    { "q": "Can I get a sewer credit for filling a pool in Newark?", "a": "Credits exist in many New Jersey municipalities, often as one annual pool allowance, but rules vary by utility. Ask your water account office before filling and document gallons with a meter reading or an inline flow meter. The saving is about $134 on 15,000 gallons." },
+    { "q": "Should I order a water truck in May?", "a": "Only if the hose cannot do the job. At $450 per 6,500-gallon load, three loads cost $1,350 against $242.25 by hose. A hybrid of two truck loads plus a hose top-off cuts the truck cost to about $900 and finishes the bulk of the fill in under two hours." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "orbit-bhyve-xd-smart-timer", "flume-2-smart-water-monitor", "taylor-k2006c-fas-dpd-kit"],
+  "related": ["/pool-fill-cost-by-city/", "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-jersey-city-nj/", "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-boston-ma/", "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-rochester-ny/", "/garden-hose-vs-water-truck-calculator/"]
+}

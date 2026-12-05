@@ -1,0 +1,75 @@
+{
+  "slug": "best-wireless-autofill-systems-with-no-deck-hoses",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best wireless pool autofill no hose on deck",
+  "title": "Best Wireless Skimmer-Mounted Autofills (No Hose Across Deck)",
+  "seoTitle": "Wireless Pool Autofill Controls With No Hose Across the Deck",
+  "metaDescription": "Wireless pool autofill with no deck hose: 80 gal/day evaporation, 560 gal weekly top-off, 66 min at 8.5 GPM. Size your refill in our calculator.",
+  "excerpt": "A hose across the deck is a trip hazard and a forgotten-valve risk. This guide shows how to pair a wireless timer with a fixed, hidden fill line to get hands-off top-offs, with the gallon math to size them.",
+  "quickAnswer": "A 16 x 32 ft pool loses about 80 gallons per day to evaporation, so a weekly top-off is roughly 560 gallons, or about 66 minutes at 8.5 GPM. Pair a wireless timer such as the Orbit B-hyve XD or LinkTap G2S at a spigot with a fixed line to the pool edge, and you get scheduled, metered top-offs with no hose lying across the deck.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic tidy backyard pool deck with no hose lying across the pavers, a small smart hose timer on a wall spigot at the edge of the patio and a slim fixed fill line disappearing into a landscaping bed toward the pool coping, water level at the skimmer opening, dusk light, wide shot from deck corner, no text, no words, no logos, no watermarks",
+    "alt": "Clean pool deck with wireless timer at a spigot and a hidden fixed fill line instead of a hose across the pavers"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What no deck hose really means" },
+    { "type": "p", "text": "A true in-ground autofill uses a float-operated valve in a canister or at the skimmer, connected to a buried supply line. Hardware like that is plumbing, not an accessory. The practical wireless alternative is a smart timer or flow-metered valve at the supply end, a short run of hose or rigid tubing hidden along the fence or planting bed, and a fixed discharge point at the pool edge. The result looks like an autofill and gives you scheduled and logged top-offs without a drag line across the deck." },
+    { "type": "p", "text": "The control layer is what the products in this guide supply. They do not sense pool level by themselves, so the program must be based on measured evaporation, not on a float. If you want level-sensing, combine the timer with a mechanical float valve as a second safety, which the replacement-valve guide in this series covers." },
+    { "type": "h2", "text": "Sizing the top-off from evaporation" },
+    { "type": "p", "text": "Evaporation in the US ranges from about 1/8 inch per day in mild, humid weather to 1/4 inch or more in hot, dry, windy summers. Water loss in gallons equals surface area in square feet multiplied by depth lost in feet, multiplied by 7.48. For a 16 x 32 ft pool that is 512 square feet. At 1/4 inch per day, 512 x (0.25 / 12) x 7.48 is about 80 gallons per day, or 560 gallons per week." },
+    { "type": "table", "caption": "Daily and weekly evaporation top-off for common pool surface areas at 1/4 inch per day", "headers": ["Pool surface", "Surface sq ft", "Gallons per day", "Gallons per week", "Minutes per week at 8.5 GPM"], "rows": [
+      ["12 x 24 ft", "288", "45", "315", "37"],
+      ["14 x 28 ft", "392", "61", "428", "50"],
+      ["16 x 32 ft", "512", "80", "560", "66"],
+      ["20 x 40 ft", "800", "125", "875", "103"],
+      ["Round 24 ft", "452", "70", "494", "58"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Solar cover cuts the top-off by about 78 percent", "text": "Using the 0.78 evaporation-reduction benchmark for a solar cover, the 16 x 32 ft pool needs only about 123 gallons per week instead of 560, which is 14.5 minutes of fill at 8.5 GPM. A cover is the cheapest autofill upgrade there is." },
+    { "type": "h2", "text": "Which timer fits a hidden fill line" },
+    { "type": "ul", "items": [
+      "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: one 3/4-inch GHT valve with cycles from 1 minute to 24 hours, the straightforward choice for a small weekly or daily top-off.",
+      "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge: lets the same spigot serve the pool line on one zone and landscape irrigation on another.",
+      "LinkTap G2S Wireless Water Timer: built-in flow meter closes the valve at a target gallon count, which is the closest this category gets to metered autofill, even without continuous Wi-Fi.",
+      "LinkTap Q1 4-Zone Smart Hose Timer and Flow Sensor: per-zone flow monitoring, suited to a pool, spa, and two planting zones sharing one tap."
+    ] },
+    { "type": "p", "text": "For daily top-offs, a volume cutoff is the better method. Set the G2S to 80 gallons and it ends the cycle at that count regardless of pressure. With a clock-only timer, 80 gallons at 8.5 GPM is 9.4 minutes, but a 20 percent pressure swing changes the delivered volume by about 10 percent, so check the level weekly." },
+    { "type": "h2", "text": "Installing a no-hose autofill line" },
+    { "type": "steps", "items": [
+      { "name": "Choose the discharge point", "text": "Pick a spot where water enters the pool above the waterline and falls through air, such as over the coping or into a skimmer well. Do not submerge the end of the line; see the vacuum-breaker guide in this series." },
+      { "name": "Run the line out of the walkway", "text": "Use UV-rated polyethylene or a rigid line along the fence or in a planting bed, with a hose bib or GHT adapter at each end." },
+      { "name": "Install a vacuum breaker at the discharge side", "text": "Put a hose-bib vacuum breaker downstream of the timer to protect the house supply from backsiphoning pool water." },
+      { "name": "Calibrate the volume", "text": "Run the valve for 10 minutes, measure the level rise or the meter count, and record GPM. 85 gallons in 10 minutes equals 8.5 GPM." },
+      { "name": "Program the schedule", "text": "Set a short daily window, such as 80 gallons at 6 AM, and add a hard maximum so a stuck program cannot run all day." }
+    ] },
+    { "type": "h2", "text": "What evaporation top-off costs per season" },
+    { "type": "p", "text": "At 560 gallons per week over a 26-week swim season, the 16 x 32 ft pool uses about 14,560 gallons. At an illustrative municipal rate of $5.00 per 1,000 gallons that is $72.80 for the season, or 19.5 CCF at 748 gallons per CCF. With a solar cover at 78 percent reduction the same season needs about 3,203 gallons, or $16.01, so the cover returns about $56.79 each season in water alone, before counting heating and chemical savings." },
+    { "type": "table", "caption": "Seasonal evaporation water cost for a 16 x 32 ft pool at $5.00 per 1,000 gal", "headers": ["Scenario", "Gallons per season", "Water cost"], "rows": [
+      ["No cover, 1/4 inch per day", "14,560", "$72.80"],
+      ["No cover, 1/8 inch per day", "7,280", "$36.40"],
+      ["Solar cover, 78 percent reduction", "3,203", "$16.01"],
+      ["Well pump power, no cover", "14,560", "About $3.64 at $0.25 per 1,000 gal"]
+    ] },
+    { "type": "p", "text": "The bigger cost is a mistake. A line left open at 8.5 GPM wastes 12,240 gallons per day, or about $61 per day at $5 per 1,000 gallons, and the pool overflows into the yard or sewer. Volume caps and a visual weekly check cost nothing and prevent that scenario." },
+    { "type": "cta", "text": "Run your surface area and local water rate through the Garden Hose vs. Water Truck Calculator and the Pool Volume & Fill Cost Calculator to set your daily top-off volume." }
+  ],
+  "faqs": [
+    { "q": "Does a wireless smart timer sense my pool level?", "a": "No. These timers open and close on a schedule or a volume count. For level sensing, add a mechanical float valve or a pot-style autofill, and use the timer as a backstop to cap daily gallons." },
+    { "q": "How many gallons does a typical pool lose to evaporation?", "a": "About 1/8 to 1/4 inch per day. A 16 x 32 ft pool at 1/4 inch loses roughly 80 gallons per day. A solar cover cuts that by about 78 percent according to our benchmark." },
+    { "q": "Is a hidden fill line legal everywhere?", "a": "Local codes differ, but the common requirement is an air gap or a vacuum breaker so pool water cannot be siphoned back into the drinking supply. Never submerge the hose end, and check your municipality's cross-connection rules." },
+    { "q": "Can I use this setup with a private well?", "a": "Yes, with small daily volumes. Keep each run under the 45-minute pump limit and do not stack other irrigation in the same window. At 1.45 kWh per 1,000 gallons, a weekly 560-gallon top-off uses roughly 0.8 kWh." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-hose-vacuum-breakers-for-submerged-pool-fills/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

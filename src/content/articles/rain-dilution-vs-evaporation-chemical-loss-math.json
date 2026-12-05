@@ -1,0 +1,177 @@
+{
+  "slug": "rain-dilution-vs-evaporation-chemical-loss-math",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/rain-dilution-vs-evaporation-chemical-loss-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "evaporation concentrates cya calcium pool",
+  "title": "Why Evaporation Leaves Salt, Calcium & CYA Behind (Scaling Math)",
+  "seoTitle": "Evaporation Concentrates CYA & Calcium in Pools: Dilution Math",
+  "metaDescription": "Evaporation concentrates CYA, calcium hardness, and TDS while tap refills add even more minerals. See the exact 15,000-gallon pool scaling math and costs.",
+  "excerpt": "When pool water evaporates, pure H2O escapes into the air while every gram of cyanuric acid, calcium hardness, salt, and total dissolved solids stays behind. Understanding how evaporation concentrates CYA and calcium explains why hard-water pools scale up even when you top them off weekly.",
+  "quickAnswer": "Evaporation removes pure H2O vapor and leaves 100% of dissolved minerals behind. On a 15,000-gallon pool losing 20% of its volume (3,000 gallons) to evaporation, calcium hardness climbs from 300 ppm to 375 ppm before refilling—and topping back up with 150 ppm tap water permanently raises baseline calcium to 330 ppm (+30 ppm per cycle). Over a 25,000-gallon desert evaporation year, tap refills alone add +250 ppm calcium hardness.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of white calcium scale buildup along blue ceramic waterline tile on a sunny residential concrete swimming pool edge, clear turquoise water gently rippling, natural afternoon sunlight, crisp detail, zero text or logos",
+    "alt": "White calcium scale deposits along blue ceramic waterline tile of a sunlit residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics: Pure Vapor Leaves, Dissolved Solids Stay"
+    },
+    {
+      "type": "p",
+      "text": "A common misconception among pool owners is that refilling an evaporated pool 'freshens' the water and dilutes high stabilizer or calcium. In reality, solar evaporation is a natural distillation process. Only pure H2O molecules transition from liquid to vapor. Cyanuric acid (CYA), calcium ions, sodium chloride (salt), sulfates, and total dissolved solids (TDS) have zero vapor pressure at pool temperatures—they remain locked in the basin."
+    },
+    {
+      "type": "p",
+      "text": "Because evaporation concentrates CYA and calcium in the remaining volume, your Langelier Saturation Index (LSI) shifts upward toward scaling conditions even before you turn on the garden hose. Once you top the pool back up with municipal tap water, CYA returns to its starting concentration (since tap water has 0 ppm CYA), but calcium hardness and TDS ratchet permanently higher because tap water carries its own mineral load."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Scaling Math on a 15,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "Assume a 15,000-gallon inground pool (roughly 16x32 ft at 4.7 ft average depth) starts the season balanced at 50 ppm CYA, 300 ppm Calcium Hardness (CH), and 1,200 ppm TDS. Your municipal water supply contains 150 ppm CH and 250 ppm TDS—typical for Phoenix, Dallas, Southern California, or Las Vegas."
+    },
+    {
+      "type": "table",
+      "caption": "Evaporation Concentration vs. Rain Dilution (15,000-Gallon Pool)",
+      "headers": [
+        "Water Chemistry Event",
+        "CYA (ppm)",
+        "Calcium Hardness (ppm)",
+        "TDS (ppm)",
+        "Net Scaling Risk"
+      ],
+      "rows": [
+        [
+          "1. Season Baseline (15,000 gal)",
+          "50 ppm",
+          "300 ppm",
+          "1,200 ppm",
+          "Balanced (LSI ~ 0.0)"
+        ],
+        [
+          "2. After 3,000 Gal Evaporated (12,000 gal left)",
+          "62.5 ppm",
+          "375 ppm",
+          "1,500 ppm",
+          "High scaling on tile & heater"
+        ],
+        [
+          "3. Refilled +3,000 Gal Tap (150 ppm CH / 250 ppm TDS)",
+          "50 ppm",
+          "330 ppm (+30)",
+          "1,250 ppm (+50)",
+          "Permanent mineral creep"
+        ],
+        [
+          "4. After 15,000 Gal Annual Evap + Tap Refill",
+          "50 ppm",
+          "450 ppm (+150)",
+          "1,450 ppm (+250)",
+          "Severe scale at 85°F+"
+        ],
+        [
+          "5. After 3,000 Gal Rain Overflow Dilution",
+          "40 ppm (-10)",
+          "240 ppm (-60)",
+          "960 ppm (-240)",
+          "True dilution; needs pH/TA check"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Desert Pools Hit 600+ ppm Calcium in Two Summers",
+      "text": "If a 15,000-gallon pool in an arid metro loses 25,000 gallons per year to evaporation (167% of total pool volume) and refills with 180 ppm calcium tap water, evaporation and top-ups alone inject +300 ppm of calcium hardness every 12 months. Within two summers without partial draining or Reverse Osmosis, calcium exceeds 600 ppm and coats salt cells and heater exchangers."
+    },
+    {
+      "type": "h2",
+      "text": "Why Rainwater Dilutes While Tap Top-Ups Concentrate"
+    },
+    {
+      "type": "p",
+      "text": "Rainwater is essentially distilled water with 0 ppm CYA, 0 ppm calcium hardness, and 0 ppm salt. When a heavy summer storm drops 4 inches of rain into a pool and forces 3 inches (958 gallons on a 16x32 ft pool) out the overflow pipe, you achieve genuine dilution: every dissolved solid drops proportionally by the percentage of water exchanged."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Evaporation + Tap Refill: Zero dilution of CYA or salt; steady upward creep in Calcium Hardness and TDS.",
+        "Rain Overflow Dilution: True percentage reduction in CYA, Calcium, Salt, and TDS, though heavy rain (pH ~5.6) slightly lowers Total Alkalinity.",
+        "Splash-Out & Sand Backwash + Tap Refill: Reduces CYA and Salt, while Calcium moves toward whatever ppm your tap water supplies.",
+        "Trichlor Tablet Creep: Every 10 ppm of Free Chlorine added by stabilized trichlor pucks also adds 6 ppm of CYA—which evaporation never removes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Stop Evaporation-Driven Mineral Creep"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Block 75%–90% of Vapor Loss With a Solar Cover",
+          "text": "Cutting evaporation with a Sun2Solar Clear/Blue 12-Mil 16x32 ft Solar Pool Cover is the single cheapest way to stop calcium creep—fewer top-up gallons mean fewer incoming tap minerals."
+        },
+        {
+          "name": "Meter Your Autofill Gallons",
+          "text": "Pair a Pool Sentry M-3000 Automatic Pool Water Leveler (3/4\" GHT float valve) with a RESTMO Brass Water Flow Meter or a Flume 2 Smart Home Water Monitor so you know how many thousands of gallons of hard tap water entered the pool each month."
+        },
+        {
+          "name": "Switch to Unstabilized Liquid Chlorine or Salt",
+          "text": "Once CYA reaches 40–50 ppm, stop using trichlor pucks so CYA does not climb alongside evaporation-driven calcium."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Dilution Requires a Partial Drain"
+    },
+    {
+      "type": "p",
+      "text": "When CYA crosses 80–100 ppm or calcium hardness exceeds 500 ppm, no chemical treatment can remove them—only physical water exchange works. Replacing 50% of a 15,000-gallon pool (7,500 gallons) takes 14.7 hours on a 5/8-inch hose (8.5 GPM) and costs $45 to $98 in municipal water at $6 to $13 per 1,000 gallons, immediately resetting CYA by half and pulling calcium down toward your tap water baseline."
+    },
+    {
+      "type": "cta",
+      "text": "Need to calculate how many gallons a 30% or 50% dilution drain requires and what it will cost on your water bill? Run your exact dimensions in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does cyanuric acid (CYA) evaporate out of a swimming pool?",
+      "a": "No. Cyanuric acid has virtually zero volatility at pool temperatures. When water evaporates, CYA stays behind in the pool, temporarily raising its ppm concentration until you refill back to the original waterline."
+    },
+    {
+      "q": "Why does my calcium hardness keep rising if I never add calcium increaser?",
+      "a": "Municipal tap water in much of the US contains 100 to 250+ ppm of calcium hardness. Because evaporation leaves existing calcium behind and your garden hose brings in fresh calcium with every refill gallon, hardness steadily climbs all summer."
+    },
+    {
+      "q": "How much does rain dilute pool chemicals?",
+      "a": "If rain only replaces water lost to evaporation without overflowing the pool, it simply restores the original volume and concentration. True dilution only happens when rain pushes excess water out the overflow line or when you pump down water—for example, draining 10% of pool volume drops CYA and calcium by 10%."
+    },
+    {
+      "q": "Can a solar cover reduce calcium scaling?",
+      "a": "Yes, indirectly. By reducing daily evaporation by 75% to 90%, a 12-mil solar cover slashes the volume of hard municipal tap water you have to add each month, dramatically slowing calcium and TDS accumulation."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/partial-drain-and-refill-vs-reverse-osmosis-pool-water/",
+    "/pool-evaporation-and-refill-cost-guides/how-many-inches-should-pool-water-sit-on-skimmer/",
+    "/pool-evaporation-and-refill-cost-guides/winter-evaporation-and-mesh-vs-solid-safety-covers/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

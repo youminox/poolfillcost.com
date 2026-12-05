@@ -1,0 +1,95 @@
+{
+  "slug": "how-many-gallons-and-fill-time-21ft-x-52in-round-above-ground",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-21ft-x-52in-round-above-ground/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 21 ft x 52 in round above-ground pool",
+  "title": "21 ft x 52 in Round Above-Ground Pool: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "21 ft x 52 in Round Pool: 10,105 Gallons, 19.8 Hr on 5/8 Hose",
+  "metaDescription": "21 ft x 52 in round above-ground pool holds 10,105 gallons: 19.8 hr at 8.5 GPM, 11.6 hr at 14.5 GPM, $35-$101 in water. Calculate your fill cost.",
+  "excerpt": "At 10,105 gallons, the 21 ft x 52 in pool is the first in this series to cross 10,000 gallons and to need a truck plus a long hose top-off. Read the volume math, the fill schedule, the tiered billing impact, and the startup dosing.",
+  "quickAnswer": "A 21 ft x 52 in round above-ground pool at a 3.9 ft water depth holds about 10,105 US gallons (1,350.8 ft³). A 5/8-inch hose at 8.5 GPM needs 19.8 hours, a 3/4-inch hose at 14.5 GPM needs 11.6 hours, and the water costs roughly $35 to $101 at $3.50 to $10.00 per 1,000 gallons (13.51 CCF). It needs about 1.55 truck loads of 6,500 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide backyard photograph of a 21 foot round above-ground pool with 52 inch steel walls and a white top rail, two garden hoses running from two outdoor spigots into the water, one orange hose and one green hose, a ladder on the deck side, hazy late morning sun, elevated camera angle from a back porch, no text, no logos, no watermarks",
+    "alt": "Large 21 foot round above-ground pool with two garden hoses from separate spigots filling it in a suburban backyard"
+  },
+  "blocks": [
+    { "type": "h2", "text": "How 21 ft by 3.9 ft becomes 10,105 gallons" },
+    { "type": "p", "text": "A 21 ft circle has a radius of 10.5 ft and a floor area of 346.4 square feet. With a 52 in wall, the operating water depth is 3.9 ft (46.8 in), about 5.2 in below the top rail. Multiply 346.4 by 3.9 and you get 1,350.8 ft³, which times 7.48052 is 10,105 gallons. Check with the round multiplier: 5.87519 x 21² x 3.9 = 10,105." },
+    { "type": "p", "text": "Each inch of depth holds 216 gallons. Two inches of rain or evaporation equal 432 gallons, which is a hose-day of top-off at 8.5 GPM, so a 21 ft pool amplifies every small level change." },
+    { "type": "table", "caption": "21 ft x 52 in pool volume breakdown", "headers": ["Quantity", "Value", "Derivation"], "rows": [
+      ["Diameter / radius", "21 ft / 10.5 ft", "Measured at the wall base"],
+      ["Water depth", "3.9 ft (46.8 in)", "52 in wall minus 5.2 in freeboard"],
+      ["Volume in cubic feet", "1,350.8 ft³", "3.1416 x 10.5² x 3.9"],
+      ["Volume in US gallons", "10,105 gal", "1,350.8 x 7.48052"],
+      ["Utility meter units", "13.51 CCF", "10,105 / 748.052"],
+      ["Gallons per inch of depth", "216 gal", "10,105 / 46.8 in"],
+      ["Water weight", "about 84,300 lb", "10,105 x 8.34 lb/gal"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "The 10,000-gallon line matters", "text": "Many pool chemical labels, salt cells and pumps are sized in 5,000-gallon steps. At 10,105 gallons you sit just over the 10,000 mark, so check that the pump, cell and any chemical dosing chart cover at least 12,000 gallons rather than the rounded 10,000." },
+    { "type": "h2", "text": "Fill hours: where the hose choice becomes a schedule decision" },
+    { "type": "p", "text": "At 8.5 GPM, 10,105 gallons need 19.8 hours, so a standard 5/8-inch hose delivers a fill that crosses midnight. Upgrading to a 3/4-inch ID hose at 14.5 GPM cuts that to 11.6 hours. Running two hoses from two spigots at a combined 20 GPM brings it to 8.4 hours. Fresh water in a half-full pool is also vulnerable to wind blowing debris in, so shorter is better." },
+    { "type": "table", "caption": "Fill hours for 10,105 gallons", "headers": ["Water source", "Flow (GPM)", "Fill hours", "Schedule"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "30.6 hr", "Almost 1.3 days"],
+      ["Standard 5/8-inch hose at 45 PSI", "8.5", "19.8 hr", "Starts at dawn, ends next morning"],
+      ["Private well with rest cycles (average)", "9.0", "18.7 hr", "45 min on, 25 min rest, longer elapsed time"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "11.6 hr", "Single working day"],
+      ["Two hoses on two spigots", "20.0", "8.4 hr", "Half a day"]
+    ] },
+    { "type": "p", "text": "For a well, 18.7 hours at an average of 9 GPM includes the pump's rest cycles. That works out to about 14.4 hours of actual pump run time if you follow a 45-minute run and 25-minute rest pattern, and the electricity is about $2.53 (14.7 kWh at $0.17)." },
+    { "type": "h2", "text": "Cost: how tiers can double the effective rate" },
+    { "type": "p", "text": "Pool fills of 13.51 CCF are large enough to trigger the upper tier on a tiered water bill. If your first tier ends at 8 CCF per month and the next tier is 50 percent higher, the effective average rate on this fill rises accordingly. At $4.50 per CCF flat, the fill is $61, but a tiered utility can add 20 to 40 percent." },
+    { "type": "table", "caption": "Cost of one 10,105-gallon fill", "headers": ["Scenario", "Rate per 1,000 gal", "Fill cost", "Comment"], "rows": [
+      ["Low rate, sewer credit", "$3.50", "$35", "Flat rate, no sewer on outdoor"],
+      ["Mid-range with partial sewer", "$6.00", "$61", "Typical suburban utility"],
+      ["Water and sewer on every gallon", "$10.00", "$101", "Common in large metros"],
+      ["Private well electricity", "$0.25", "$2.53", "Pump cost only"]
+    ] },
+    { "type": "p", "text": "Splitting the fill across two billing cycles can keep part of the volume out of the highest tier, but only if you can tolerate an unfinished pool for a week. Most owners instead ask for an outdoor-use sewer credit." },
+    { "type": "h2", "text": "Truck math: 1.55 loads and a 3,605-gallon remainder" },
+    { "type": "p", "text": "One 6,500-gallon truck covers 64 percent of the pool at $295, $385 or $525, and the remaining 3,605 gallons take 7.1 hours at 8.5 GPM or 4.1 hours at 14.5 GPM. Another truck, delivered only partly full if the supplier allows partial loads, costs about 55 percent of a load price if priced by gallon, but many haulers have a minimum delivery fee." },
+    { "type": "p", "text": "The truck-plus-hose hybrid saves roughly 8 hours on a 5/8-inch hose, but costs $295 to $525 more than hose-only. It is rational if the delivery timeline is critical, for instance when a liner is installed and must be covered quickly to prevent sun damage." },
+    { "type": "callout", "variant": "warning", "title": "Do not backwash into a half-full pool fill plan", "text": "If you plan to start the pump with the water at the skimmer level, ensure the water covers the skimmer mouth by at least 2 in, or the pump will run dry and the seals can fail within minutes." },
+    { "type": "h2", "text": "Startup chemistry for 10,105 gallons" },
+    { "type": "p", "text": "To lift fresh water to 40 ppm CYA you need about 3.3 lb. For a salt cell, seven 40 lb bags provide 280 lb, or about 3,320 ppm in this volume. If your cell recommends 3,000 to 3,200 ppm, add six bags first (about 2,850 ppm) and top up after a test. Always measure free chlorine with a drop-count method, as strips are unreliable at the high-CYA levels common in outdoor pools." },
+    { "type": "ul", "items": [
+      "CYA: 3.3 lb for about 40 ppm",
+      "Salt: 7 bags of 40 lb for about 3,320 ppm, or 6 bags for about 2,850 ppm",
+      "Free chlorine: 3 to 5 ppm at 40 ppm CYA",
+      "Alkalinity: 70 to 90 ppm",
+      "Calcium hardness: 150 to 250 ppm"
+    ] },
+    { "type": "h2", "text": "A fill plan for a 10,000-gallon above-ground pool" },
+    { "type": "steps", "items": [
+      { "name": "Measure flow at each spigot", "text": "Read GPM with a meter on each outdoor spigot so you know the combined flow before you start." },
+      { "name": "Choose the method", "text": "Hose-only if you can supervise 11.6 hours, truck plus hose if you cannot." },
+      { "name": "Fill the first 12 in slowly", "text": "Smooth the liner and verify the wall stays plumb." },
+      { "name": "Automate the stop", "text": "Use a smart timer for the calculated duration minus 30 minutes." },
+      { "name": "Record and test", "text": "Record the meter total, run the pump, dose CYA and salt, then test." }
+    ] },
+    { "type": "cta", "text": "Open the Garden Hose vs. Water Truck Calculator to compare hose-only against a truck plus top-off for your 10,105 gallons, or run the Pool Volume & Fill Cost Calculator with your local rate." }
+  ],
+  "faqs": [
+    { "q": "How many gallons are in a 21 ft x 52 in round pool?", "a": "About 10,105 US gallons at a 3.9 ft water depth, which is 1,350.8 ft³ x 7.48052. That is 216 gallons per inch of water depth, so lowering the water line 3 inches removes 648 gallons." },
+    { "q": "Can I fill it in one day?", "a": "Yes, with a 3/4-inch ID hose at 14.5 GPM (11.6 hours) or two hoses at 20 GPM combined (8.4 hours). A 5/8-inch hose at 8.5 GPM needs 19.8 hours, which is more than a day of daylight." },
+    { "q": "How many truck loads does it take?", "a": "1.55 loads of 6,500 gallons. One load leaves 3,605 gallons for the hose, which takes 4.1 to 7.1 hours. Ask your hauler if they offer partial loads, since a full second truck would be 35 percent empty." },
+    { "q": "How big should the pump be for 10,105 gallons?", "a": "Size the pump to turn the volume over once in 8 to 10 hours, or at least 17 to 21 GPM. A variable-speed pump that runs at lower speeds uses about 135 kWh per month compared with about 420 kWh for a single-speed pump, which is $23 versus $71 per month at $0.17 per kWh." }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-21ft-x-54in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-22ft-x-52in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20ft-x-48in-round-frame-pool/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

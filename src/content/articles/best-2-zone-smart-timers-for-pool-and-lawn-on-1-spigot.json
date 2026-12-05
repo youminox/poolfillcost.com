@@ -1,0 +1,79 @@
+{
+  "slug": "best-2-zone-smart-timers-for-pool-and-lawn-on-1-spigot",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-2-zone-smart-timers-for-pool-and-lawn-on-1-spigot/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best 2 zone smart hose timer pool and yard",
+  "title": "Best 2-Zone Smart Timers for Sharing 1 Spigot With Your Pool",
+  "seoTitle": "2-Zone Smart Hose Timer for Pool and Lawn on One Spigot",
+  "metaDescription": "2-zone smart hose timers split one spigot between pool fill and lawn: 8.5 GPM, 510 gal/hr, 20,000 gal in 39 hours. Run your fill math in our calculator.",
+  "excerpt": "One outdoor faucet rarely has the flow to run a pool fill and a sprinkler zone at the same time. This guide shows how a 2-zone smart timer sequences both jobs, with gallon, GPM, and hour math you can verify.",
+  "quickAnswer": "A standard 5/8-inch hose on a 45 PSI spigot delivers about 8.5 GPM, or 510 gallons per hour, so a 20,000-gallon fill takes roughly 39 hours. A 2-zone timer such as the Orbit B-hyve 2-Zone or the LinkTap Q1 lets the pool run in one zone and the lawn in another, so the two never split that 8.5 GPM and stretch the fill past two days.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard in late afternoon golden light: a single brass outdoor spigot on a stucco wall with a two-outlet smart hose timer attached, one green hose running across pavers into an inground pool and a second hose feeding a lawn sprinkler, low three-quarter camera angle, shallow depth of field, no text, no words, no logos, no watermarks",
+    "alt": "Two-outlet smart hose timer on one backyard spigot feeding a pool hose and a lawn sprinkler hose"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why one spigot cannot feed a pool and a lawn at once" },
+    { "type": "p", "text": "Most US homes have a 3/4-inch supply line serving every hose bib on the property. At typical static pressure around 45 to 60 PSI, a 5/8-inch garden hose delivers roughly 8.5 GPM, which is the benchmark we use throughout this site. Open a second hose on the same bib or a second bib on the same branch, and the two loads share a fixed pipe capacity. Each runs slower, and your pool fill time stretches without any warning." },
+    { "type": "p", "text": "The arithmetic is simple. 8.5 GPM multiplied by 60 minutes is 510 gallons per hour. A 16 x 32 ft rectangular pool at an average 4.5 ft depth holds 16 x 32 x 4.5 x 7.48 = about 17,230 gallons, so a full refill needs roughly 34 hours of uninterrupted flow. If a lawn sprinkler pulls 4 GPM away during that window, the pool only gets 4.5 GPM and the same job needs about 64 hours. A 2-zone timer solves this by making the jobs take turns instead of competing." },
+    { "type": "h2", "text": "What a 2-zone smart timer actually does" },
+    { "type": "p", "text": "A 2-zone hose timer has two independently controlled valve outlets on one inlet. Each outlet has its own schedule, run length, and often its own rain delay. For a pool owner the useful pattern is a long, low-priority run on Zone 1 (the pool hose) and a short, scheduled run on Zone 2 (lawn or garden beds). Because the valves open one after another, the pool receives the full 8.5 GPM whenever the lawn is idle." },
+    { "type": "p", "text": "The Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge is built around this pattern, with a dual 3/4-inch GHT valve body and independent zone scheduling. The LinkTap Q1 4-Zone adds flow sensing per outlet and volume cutoffs, which matters when you want the pool zone to stop at an exact gallon count rather than a clock time. Both use standard garden hose threads, so no plumbing changes are needed." },
+    { "type": "table", "caption": "Fill time by flow rate for a 17,230-gallon pool (16 x 32 ft, 4.5 ft average depth)", "headers": ["Hose setup", "GPM", "Gallons per hour", "Hours to fill 17,230 gal"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "330", "52.2"],
+      ["Standard 5/8-inch hose, pool only", "8.5", "510", "33.8"],
+      ["5/8-inch hose shared with 4 GPM sprinkler", "4.5", "270", "63.8"],
+      ["High-flow 3/4-inch hose", "14.5", "870", "19.8"],
+      ["Dual spigots, two hoses combined", "20.0", "1,200", "14.4"]
+    ] },
+    { "type": "h2", "text": "Matching products to your spigot setup" },
+    { "type": "p", "text": "The right model depends on whether you want simple sequencing, remote monitoring, or exact-gallon shutoff. The list below sorts the four timers in this batch by what they do best, using only published specs." },
+    { "type": "ul", "items": [
+      "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge: dual 3/4-inch GHT valves, independent 2-zone scheduling, AA powered, best for pool fill plus yard on one spigot.",
+      "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub: single-zone 3/4-inch GHT, cycles from 1 minute to 24 hours, best as a dedicated pool top-off valve when the lawn has its own spigot.",
+      "LinkTap G2S Wireless Water Timer: built-in flow meter with volume and time cutoff through a Zigbee gateway, best when the pool zone must stop at an exact gallon target.",
+      "LinkTap Q1 4-Zone Smart Hose Timer: four outlets with per-zone volume cutoff and flow monitoring, best if the pool, a spa, and two yard zones share one bib."
+    ] },
+    { "type": "h2", "text": "Scheduling the pool zone around the lawn zone" },
+    { "type": "p", "text": "Lawn watering works best in the early morning to limit evaporation, which usually means 4 to 7 AM. Pool filling has no such constraint, but it should avoid peak-demand hours if your utility has tiered or seasonal rates. A practical split is lawn zone 5:00 to 5:45 AM, then pool zone from 6:30 AM through early evening in capped blocks of 4 to 6 hours. A 6-hour block at 8.5 GPM adds 3,060 gallons, so a 17,230-gallon refill needs about six blocks across three to six days if you prefer not to leave water running overnight." },
+    { "type": "callout", "variant": "warning", "title": "Never leave the pool zone on an unmetered clock", "text": "Time-based cutoffs assume constant flow. If pressure rises at night, a 6-hour run can deliver 20 to 30 percent more water than planned. Use a volume cutoff such as LinkTap's, or set a time limit with a 15 percent safety margin and check the water level before each cycle." },
+    { "type": "h2", "text": "Cost impact: what shared flow does to your bill" },
+    { "type": "p", "text": "Sequencing does not change the gallons you buy, but it prevents the two expensive errors: overfilling and running sprinklers into a pool deck. Overfill is the common loss. At an illustrative municipal rate of $5.00 per 1,000 gallons, a 17,230-gallon fill costs about $86. One forgotten overnight run at 8.5 GPM for 10 hours adds 5,100 gallons, or $25.50, plus sewer charges if your utility bills sewer on metered use rather than winter averages." },
+    { "type": "p", "text": "If you buy by the CCF (748 gallons), the same 17,230 gallons equals 23.0 CCF. Multiply by your local per-CCF rate to compare against a truck delivery. At the benchmark average of $385 for a 6,500-gallon load, trucked water costs about $59 per 1,000 gallons, which is why a hose plus a timer is almost always cheaper for a municipal-water home." },
+    { "type": "table", "caption": "Cost to fill 17,230 gallons at different supply costs", "headers": ["Supply source", "Rate basis", "Estimated cost"], "rows": [
+      ["Municipal water", "$4.00 per 1,000 gal", "$68.92"],
+      ["Municipal water", "$5.00 per 1,000 gal", "$86.15"],
+      ["Municipal water", "$8.00 per 1,000 gal", "$137.84"],
+      ["Private well pump power", "$0.25 per 1,000 gal", "$4.31"],
+      ["Water truck, average load", "$385 per 6,500 gal", "About $1,020 (2.65 loads prorated; 3 full loads bill $1,155)"]
+    ] },
+    { "type": "h2", "text": "Setup steps for a pool-and-lawn 2-zone install" },
+    { "type": "steps", "items": [
+      { "name": "Measure real flow first", "text": "Time how long the hose takes to fill a 5-gallon bucket. 35 seconds equals 8.6 GPM. Record this as your pool zone baseline." },
+      { "name": "Attach the timer to the spigot by hand", "text": "Use the included washer, hand-tighten, and add a hose-bib vacuum breaker upstream if your spigot lacks one." },
+      { "name": "Assign Zone 1 to the pool", "text": "Connect the pool hose and set a maximum run length, or a gallon target if the model has a flow meter." },
+      { "name": "Assign Zone 2 to the lawn", "text": "Schedule it in a window that does not overlap Zone 1, and enable the rain delay." },
+      { "name": "Verify the first cycle in person", "text": "Watch the pool level and the hose connection for the first run, then check the water meter before and after to confirm gallons delivered." }
+    ] },
+    { "type": "cta", "text": "Enter your pool dimensions and local water rate in the Pool Volume & Fill Cost Calculator to see exactly how many hours your zone must run and what each fill costs." }
+  ],
+  "faqs": [
+    { "q": "Can a 2-zone timer run both zones at the same time?", "a": "Technically yes, but both zones then share one pipe. If your spigot delivers 8.5 GPM total, a 4 GPM sprinkler leaves only 4.5 GPM for the pool and the fill takes nearly twice as long. Scheduling the zones back to back avoids the split." },
+    { "q": "Will a timer valve reduce my 3/4-inch hose flow?", "a": "Any inline valve adds some restriction. Measure with a 5-gallon bucket before and after installing. A loss of 0.5 to 1 GPM is normal on a 5/8-inch hose; a drop of 3 GPM or more means the valve orifice or a clogged screen is choking the line." },
+    { "q": "Should I use a volume cutoff or a time cutoff for pool filling?", "a": "Volume is safer because pressure varies through the day. A LinkTap G2S set to 3,000 gallons stops at 3,000 even if flow runs 10 GPM instead of 8.5, while a 6-hour timer would deliver 3,060 only at exactly 8.5 GPM." },
+    { "q": "Does it matter if my water comes from a well?", "a": "Yes. A well averages about 9 GPM with rest cycles, and the benchmark pump cycle is 45 minutes on and 25 minutes recovery. Set the pool zone for no longer than 45 minutes at a time, and keep lawn watering out of the same window so the pump is not forced into continuous duty." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-brass-inlet-hose-timers-that-wont-crack-at-70-psi/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-mechanical-no-battery-timers-for-quick-top-offs/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "best-timers-for-automated-50-gallon-daily-evap-top-offs",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-timers-for-automated-50-gallon-daily-evap-top-offs/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best daily timer for 50 gallon pool evaporation",
+  "title": "Best Automated Daily Timers for 50-Gallon Pool Evaporation Top-Offs",
+  "seoTitle": "50 Gallon Daily Pool Evaporation Timer: 6 Minute Top-Off Guide",
+  "metaDescription": "Daily timer for 50 gallon pool evaporation: 50 gal is about 6 minutes at 8.5 GPM and roughly $7.50 a month. Compare four timers and run the estimator.",
+  "excerpt": "Fifty gallons a day sounds small, but it adds up to 1,500 gallons a month in desert summers. Learn the run times, the monthly cost, and which timers handle tiny daily cycles accurately.",
+  "quickAnswer": "Fifty gallons takes about 5.9 minutes at 8.5 GPM, or 9.1 minutes on a 5.5 GPM line, so a daily timer needs minute-level accuracy. Over a 30-day month that is 1,500 gallons (2.0 CCF), about $7.50 at an illustrative $5.00 per 1,000 gallons. Choose a flow-metered timer like the LinkTap G2S for exact gallons, or a B-hyve for a simple daily schedule.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic early-morning view of a rectangular backyard swimming pool in a desert-style yard with a thin hose draped over the coping, the water level just under the tile line, a small smart hose timer on a spigot in sharp focus at the left, soft golden sunrise light, side-angle camera, no text, no words, no logos, no watermarks",
+    "alt": "Backyard pool with a hose over the coping at sunrise and a small smart timer on the spigot for daily top-offs"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What 50 gallons a day means in inches" },
+    { "type": "p", "text": "One inch of water over one square foot is 0.623 gallons (7.48 gallons per cubic foot, divided by 12). On a 15 by 30 ft pool with 450 square feet of surface, one inch is 280 gallons. So 50 gallons is about 0.18 inches, which sits well within a normal summer evaporation range. Hot, dry, windy days can reach 0.25 inches or more, which is about 70 gallons on the same pool." },
+    { "type": "p", "text": "That daily loss is easy to automate. You do not need a large valve or a float device. You need a hose, an outdoor spigot, and a timer that runs for a few minutes each morning. The challenge is precision. A timer that only runs in 5-minute steps cannot deliver 50 gallons consistently, and a short run on a long hose may still be filling the hose when the timer closes." },
+    { "type": "table", "caption": "Daily top-off run times for 50 gallons", "headers": ["Hose / source", "GPM", "Minutes for 50 gal", "Gallons per 30 days", "Monthly water cost at $5.00 per 1,000 gal"], "rows": [
+      ["Light 1/2\" or 100 ft run", "5.5", "9.1", "1,500", "$7.50"],
+      ["Standard 5/8\" hose", "8.5", "5.9", "1,500", "$7.50"],
+      ["High-flow 3/4\" hose", "14.5", "3.4", "1,500", "$7.50"],
+      ["Private well with rest cycles", "9.0", "5.6", "1,500", "about $0.38 in pump power"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "A solar cover changes the schedule", "text": "A solar cover cuts evaporation by roughly 78 percent in our benchmark. On a pool losing 50 gallons a day uncovered, a covered pool loses about 11 gallons. That means a 1.3-minute top-off at 8.5 GPM, or just 330 gallons a month instead of 1,500." },
+    { "type": "h2", "text": "Why short cycles need a different timer spec" },
+    { "type": "p", "text": "Hose timers were designed for lawn irrigation, where cycles last 10 to 60 minutes. A 6-minute pool top-off is small enough that the fill of the hose can matter. A 50 ft, 5/8\" hose holds about 0.016 gallons per foot, or around 0.8 gallons. That is small, but a 100 ft run holds about 1.6 gallons, and the first 15 to 20 seconds of flow is lower while the line pressurizes." },
+    { "type": "p", "text": "Look for three attributes: a minimum run granularity of one minute or less, a flow meter if you want volume precision, and a rain delay or skip function so the timer does not top off a pool the day after a half-inch storm. On a 450-square-foot pool, a half-inch of rain adds 140 gallons, which is almost three days of evaporation." },
+    { "type": "h2", "text": "How the four timers fit a daily top-off" },
+    { "type": "table", "caption": "Spec comparison (verify current features on the listing)", "headers": ["Timer", "Thread / type", "Range / cutoff", "Daily top-off fit"], "rows": [
+      ["Orbit B-hyve XD Smart Timer", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr cycles", "Good for a fixed 6 to 9 minute run on a known hose; adjust seasonally in the app"],
+      ["Orbit B-hyve 2-Zone Timer", "3/4\" GHT dual valve", "Independent 2-zone", "Zone 1 for the pool top-off, Zone 2 for yard beds on the same spigot"],
+      ["LinkTap G2S Wireless Timer", "3/4\" GHT + gateway", "Volume and time cutoff", "Best precision: program 50 gallons and the valve closes at that count"],
+      ["LinkTap Q1 4-Zone Timer", "3/4\" GHT 4-zone", "Volume per zone", "Useful if the same spigot feeds a spa, a fountain, and the pool"]
+    ] },
+    { "type": "h2", "text": "Calibrating your schedule" },
+    { "type": "steps", "items": [
+      { "name": "Mark the starting level", "text": "Place a piece of waterproof tape on the skimmer throat or tile as a baseline, and note the level at the same time each day for a week." },
+      { "name": "Estimate your real loss", "text": "Multiply surface area by inches lost times 0.623. A 450 ft² pool losing 0.2 inches loses 56 gallons." },
+      { "name": "Convert to minutes", "text": "Divide gallons by your measured GPM. 56 gallons at 8.5 GPM is 6.6 minutes." },
+      { "name": "Program a morning run", "text": "Run before 8 a.m., when pressure is highest and the hose is cool, and set a hard time cap of roughly double the target." },
+      { "name": "Review monthly", "text": "Compare the timer's total with the utility meter. Seasonal swings can be 2 to 3 times, so update the run time in May and again in September." }
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Do not leave a hose permanently draped", "text": "A hose that sits full and in sun can degrade the jacket, and a hose left on the coping can slip into the pool and siphon back. Use a vacuum-breaker or backflow device on the spigot where code requires it, and bring the end in when swimming." },
+    { "type": "h2", "text": "Cost reality check" },
+    { "type": "p", "text": "At 1,500 gallons a month, a 5-month hot season is 7,500 gallons, about 10 CCF, and roughly $37.50 at an illustrative $5.00 per 1,000 gallons. That is small compared with the cost of a stuck valve. This is why the safety features matter more than the schedule: a missed shutoff on a 5/8\" hose can lose 510 gallons per hour, which is 10 days of evaporation in a single hour." },
+    { "type": "p", "text": "If you are paying a tiered rate, remember that the top-off falls on the upper tier in summer when irrigation also spikes. Check whether your utility bills sewer on the same gallons. Many do not offer a credit for pool water, and the additional sewer charge can double the effective price per gallon. In that case a solar cover is the cheapest improvement, and a volume-limited timer is the cheapest protection." },
+    { "type": "cta", "text": "Use the Seasonal Maintenance Estimator to add your daily top-off gallons, solar cover use, and local water rate into a monthly and yearly pool cost." }
+  ],
+  "faqs": [
+    { "q": "How long should a timer run to add 50 gallons to a pool?", "a": "On a standard 5/8\" hose at about 8.5 GPM, run it for 5.9 minutes. On a 100 ft light hose at 5.5 GPM, it takes 9.1 minutes. Measure your own GPM with a 5-gallon bucket, since your pressure may differ from the 45 PSI benchmark." },
+    { "q": "Is 50 gallons per day normal evaporation?", "a": "For a 450 square foot pool in summer, yes. It equals about 0.18 inches of level per day. A loss much higher than 0.25 inches daily may signal a leak, which you can test with the bucket method." },
+    { "q": "How much does a daily top-off cost per year?", "a": "At 50 gallons a day, a full year is 18,250 gallons, 24.4 CCF. At an illustrative $5.00 per 1,000 gallons that is about $91, though real use is lower in winter and a solar cover can reduce it by about 78 percent." },
+    { "q": "Does a well make daily top-offs cheaper?", "a": "Yes. Pumping costs around $0.25 per 1,000 gallons (1.45 kWh at $0.17), so 1,500 gallons a month is about $0.38. A 6-minute run is also gentle on the pump, but avoid scheduling it right after a long irrigation cycle that has depleted the well." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-budget-digital-faucet-timers-under-50-on-amazon/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-heavy-duty-diaphragm-valves-for-hot-arizona-decks/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-dual-spigot-timer-kits-for-20000-gallon-fills/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

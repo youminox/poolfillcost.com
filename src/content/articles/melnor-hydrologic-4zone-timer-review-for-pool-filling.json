@@ -1,0 +1,56 @@
+{
+  "slug": "melnor-hydrologic-4zone-timer-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/melnor-hydrologic-4zone-timer-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "melnor hydrologic 4-zone digital water timer pool review",
+  "title": "Melnor HydroLogic 4-Zone Digital Water Timer: Pool Filling Review",
+  "seoTitle": "Melnor HydroLogic 4-Zone Pool Review: Pulsing Well Fills",
+  "metaDescription": "Melnor HydroLogic 4-zone pool review: 360-min cycles and pulsed runs fit a 45-on/25-rest well, moving 15,000 gal in about 27.8 hrs. Plan it in our calculator.",
+  "excerpt": "This review tests the Melnor HydroLogic 4-Zone timer as a well-friendly pool filling controller. You will learn how multiple runs per zone and four outlets map onto well duty cycles and fill hours.",
+  "quickAnswer": "The Melnor HydroLogic 4-Zone has four 3/4\" GHT outlets with brass swivels, up to 360 minutes per cycle, and several timed runs per zone, which suits pulsing a private well. A 15,000-gallon pool at 9.0 GPM needs about 27.8 hours of delivered flow and roughly $3.75 of pump electricity.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic four-outlet digital water timer with brass swivel fittings mounted on a rural backyard faucet, one garden hose running to a freeform pool in the background, wellhead pressure tank shed visible, golden hour light, no text, no logos, no watermarks",
+    "alt": "Four-outlet digital water timer on a rural spigot with a hose running to a backyard swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why a four-zone timer belongs in a pool fill discussion" },
+    { "type": "p", "text": "Most pool timers are single-outlet. The Melnor HydroLogic 4-Zone splits one faucet into four independently scheduled outlets, each on 3/4\" GHT with a brass swivel, and allows up to four timed runs per zone. Cycles reach 360 minutes. The extra zones are not about watering more things; for a pool, the real value is the multiple-runs-per-day pattern, which lets you pulse a private well instead of hammering it for hours." },
+    { "type": "p", "text": "You can use zone 1 for the pool hose, zone 2 for a planter or lawn, and leave the others for drip lines. That keeps one battery set, one faucet connection, and one schedule screen." },
+    { "type": "h2", "text": "Mapping the timer to a well duty cycle" },
+    { "type": "p", "text": "Our well benchmark is 45 minutes of run time followed by 25 minutes of recovery rest, averaging about 9.0 GPM of delivered flow. Within each 70-minute window the well delivers 45 x 9.0 = 405 gallons, which is an effective 5.8 GPM average. A 15,000-gallon pool therefore needs about 37 such windows, or 43 clock hours, if you actually respected the rest period every time." },
+    { "type": "p", "text": "The timer's four runs per zone cover four 45-minute pulses per day at most, so you will not hit that continuous schedule with one zone alone. A practical pattern is four 90-minute runs spread across the day with long rests between. That delivers 4 x 90 x 9.0 = 3,240 gallons per day, finishing the fill in about 4.6 days." },
+    { "type": "table", "caption": "Daily gallons from pulsed well schedules at 9.0 GPM (15,000-gallon pool)", "headers": ["Daily pattern", "Run minutes per day", "Gallons per day", "Days to fill 15,000 gal", "Electricity at $0.25 per 1,000 gal"], "rows": [["4 runs x 45 min", "180", "1,620", "9.3", "$3.75 total"], ["4 runs x 90 min", "360", "3,240", "4.6", "$3.75 total"], ["4 runs x 120 min", "480", "4,320", "3.5", "$3.75 total"], ["2 runs x 180 min", "360", "3,240", "4.6", "$3.75 total"]] },
+    { "type": "p", "text": "Electricity cost is the same for every pattern, because 1.45 kWh per 1,000 gallons at $0.17 per kWh depends on volume, not schedule. What the pattern changes is stress on the pump. A longer rest between runs lets the aquifer recharge and keeps the pressure tank cycling normally." },
+    { "type": "callout", "variant": "tip", "title": "Use the extra zones as a safeguard", "text": "Set zone 2 on a short run that coincides with the end of the pool run. If someone forgets to close the pool hose by hand, you will see the lawn zone start in the app-free display and notice the pool run is still active." },
+    { "type": "h2", "text": "Municipal use and the 360-minute ceiling" },
+    { "type": "p", "text": "On city water, the 360-minute ceiling means a 6-hour max cycle per run. At 8.5 GPM that is 3,060 gallons per run. Four runs a day would deliver 12,240 gallons, so a 15,000-gallon fill finishes in roughly 1.25 days of aggressive scheduling. That is the speed of a pair of hoses, and the cost is the same $82.50 at $5.50 per 1,000 gallons, or about $4.11 per CCF." },
+    { "type": "p", "text": "Do not overlook utility rate tiers. A fill that pushes a household into a higher consumption tier can raise the marginal rate on the whole bill. Spread the fill across a billing-cycle boundary when you can, or ask whether your utility offers a one-time fill adjustment for new pools." },
+    { "type": "h2", "text": "Programming steps for a pulsed fill" },
+    { "type": "steps", "items": [{ "name": "Test the well flow", "text": "Bucket-test the hose for 5 gallons. Multiply the result by the minutes you plan to run to estimate gallons per pulse." }, { "name": "Pick the pulse length", "text": "Use 45 to 90 minutes. Never exceed the pump's tolerated continuous run." }, { "name": "Space the starts", "text": "Set runs about 3 hours apart. At 4 runs a day that means starts near 7 AM, 10 AM, 1 PM, and 4 PM." }, { "name": "Set a daily gallon budget", "text": "Run minutes times measured GPM equals gallons. Stop the schedule when the sum reaches your target." }, { "name": "Check pressure and clarity", "text": "Watch the pressure tank gauge. If it cycles rapidly or the water carries sediment, lower the run time by 30 percent." }] },
+    { "type": "h2", "text": "Strengths and weak points" },
+    { "type": "ul", "items": ["Strength: four separate outlets and up to four runs per zone give real schedule flexibility.", "Strength: brass swivel connections resist cross-threading better than plastic nuts.", "Weak point: no flow measurement, so gallons are always estimated.", "Weak point: no pool-level input, so rain can cause an overfill during a scheduled run.", "Weak point: battery-powered, so replace the AA cells before a long unattended fill."] },
+    { "type": "h2", "text": "Comparing against smart alternatives" },
+    { "type": "table", "caption": "Specifications of the Melnor and its comparison timers", "headers": ["Model", "Thread or type", "Range", "Power", "Best use"], "rows": [["Melnor HydroLogic 4-Zone", "3/4\" GHT 4-outlet", "Up to 360 min per cycle", "2x AA + brass swivel", "Well pump duty and rest pulsing"], ["Orbit B-hyve XD", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr", "2x AA + hub", "Timed shutoff"], ["Orbit B-hyve 2-Zone", "3/4\" GHT dual valve", "Independent 2-zone", "AA + bridge", "Pool plus yard"], ["LinkTap G2S", "3/4\" GHT + gateway", "Volume and time cutoff", "Zigbee gateway + AA", "Exact-gallon shutoff"]] },
+    { "type": "p", "text": "If you need remote shutoff from your phone, the Orbit models are better. If you need a gallon target, the LinkTap G2S meters flow. The Melnor wins on local scheduling depth and wired-simple reliability for a well-fed pool." },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare a 15,000-gallon pulsed well fill against a 6,500-gallon water truck load before you commit to a schedule." }
+  ],
+  "faqs": [
+    { "q": "How long does a pulsed well fill take for a 15,000-gallon pool?", "a": "Four 90-minute runs per day at 9.0 GPM deliver 3,240 gallons per day, so about 4.6 days. Shorter 45-minute pulses roughly double that to 9.3 days but are gentler on the pump." },
+    { "q": "What does a well fill cost?", "a": "About 1.45 kWh per 1,000 gallons at $0.17 per kWh, or $0.25 per 1,000 gallons. A 15,000-gallon fill costs about $3.75 in electricity, plus pump wear that is hard to quantify." },
+    { "q": "Is the Melnor useful on city water?", "a": "Yes. Each 6-hour run at 8.5 GPM delivers 3,060 gallons. The bill is $82.50 at $5.50 per 1,000 gallons, which equals about $4.11 per CCF at 748 gallons." },
+    { "q": "Can I leave it running while on vacation?", "a": "Limit it to a short top-off schedule. Without a level sensor, an unexpected rain event can overfill. Consider a float-style leveler for long absences." }
+  ],
+  "amazonProductIds": ["melnor-hydrologic-4zone-timer", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/hunter-btt-bluetooth-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/diivoo-wifi-dual-hose-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-timer-review-for-pool-filling/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

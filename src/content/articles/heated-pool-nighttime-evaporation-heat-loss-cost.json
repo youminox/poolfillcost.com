@@ -1,0 +1,154 @@
+{
+  "slug": "heated-pool-nighttime-evaporation-heat-loss-cost",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/heated-pool-nighttime-evaporation-heat-loss-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "heated pool evaporation overnight gas bill",
+  "title": "Heated Pools & Cool Nights: The Double Cost of Water + Gas Heat Loss",
+  "seoTitle": "Heated Pool Overnight Evaporation: Water & Gas Bill Cost",
+  "metaDescription": "Heated pool evaporation overnight gas bill math: losing 115 gal/night wastes 995,000 BTU of gas heat plus $38/mo in refill water. See how a solar cover cuts both.",
+  "excerpt": "See why running a pool heater on cool nights creates a double utility penalty—spiking both municipal water refill bills and natural gas or heat-pump electricity costs. Calculate overnight BTU losses and 12-mil solar blanket payback.",
+  "quickAnswer": "Heating a 16x32-foot pool to 84°F during 58°F nights causes roughly 110 to 130 gallons of overnight evaporation, which strips 950,000+ BTU of heat—roughly 11.4 therms of natural gas ($17+ per night at $1.50/therm with 83% heater efficiency) plus $38 to $45 per month in refill water. A 12-mil bubble solar blanket cuts overnight evaporation and gas heating bills by 70% to 80%.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic dusk backyard photograph of a heated residential swimming pool with faint wisps of warm mist rising off calm illuminated water under cool twilight sky, pool heater pad faintly visible near side hedge, natural low-light photography, warm underwater LED glow, zero text or logos",
+    "alt": "Heated residential swimming pool at twilight with faint mist rising from warm water into cool evening air"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Warm Water Steams on Cool Nights—and Why It Costs Twice"
+    },
+    {
+      "type": "p",
+      "text": "When daytime air drops from 82°F to 58°F after sunset while your pool heater holds the water at 84°F, you see faint mist rising off the surface. That mist is not harmless condensation—it is rapid evaporative cooling driven by a steep vapor-pressure gap between 84°F water and 58°F air."
+    },
+    {
+      "type": "p",
+      "text": "Every single gallon of water that evaporates from a heated pool carries away roughly 8,700 BTU of latent heat of vaporization. On top of that thermal loss, you must pay municipal water rates (and often sewer fees) to replace the missing gallons, then burn additional natural gas or electricity to warm that cold 55°F–65°F tap water back up to 84°F."
+    },
+    {
+      "type": "h2",
+      "text": "Overnight Water + Natural Gas Cost Breakdown (16x32 Heated Pool)"
+    },
+    {
+      "type": "p",
+      "text": "Consider a 20,000-gallon (16x32-foot, 512 sq ft) heated pool maintained at 84°F during spring or fall shoulder seasons when overnight lows hit 58°F with a 4 mph breeze. An 83% AFUE natural gas pool heater paying $1.50 per therm (100,000 BTU input = 83,000 BTU delivered) faces massive overnight thermal losses, roughly 70% of which come directly from evaporation rather than radiation or conduction."
+    },
+    {
+      "type": "table",
+      "caption": "30-Day Shoulder-Season Water + Gas Heating Cost (20,000-Gal Pool Held at 84°F, 58°F Nights)",
+      "headers": [
+        "Cover Status",
+        "Monthly Evap Loss (Gal)",
+        "Water Refill Cost ($11.50 / 1,000 Gal)",
+        "Overnight Evap Heat Loss (Therms)",
+        "Monthly Gas Bill ($1.50 / Therm, 83% Eff.)",
+        "Combined Monthly Water + Gas Cost"
+      ],
+      "rows": [
+        [
+          "Uncovered Pool (24/7)",
+          "3,450 gal (4.61 CCF)",
+          "$39.68",
+          "361 therms",
+          "$541.50",
+          "$581.18"
+        ],
+        [
+          "Liquid Solar Cover (Calm Yard)",
+          "2,415 gal (3.23 CCF)",
+          "$27.77",
+          "253 therms",
+          "$379.50",
+          "$407.27"
+        ],
+        [
+          "12-Mil Bubble Blanket (Overnight Only)",
+          "860 gal (1.15 CCF)",
+          "$9.89",
+          "90 therms",
+          "$135.00",
+          "$144.89"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Hidden Cold-Water Makeup Penalty",
+      "text": "Replacing 3,450 gallons of evaporated water with 60°F municipal tap water adds another 690,000 BTU (roughly 8.3 therms, or $12.45 in gas) just to re-heat the cold makeup water to 84°F—on top of the latent heat lost during evaporation itself."
+    },
+    {
+      "type": "h2",
+      "text": "Electric Heat Pumps vs. Natural Gas Heaters on Cool Nights"
+    },
+    {
+      "type": "p",
+      "text": "If you heat with an electric air-source heat pump instead of natural gas, overnight evaporation hits your electric bill just as hard. Heat pump Coefficient of Performance (COP) drops from 5.5 in warm 80°F air down to roughly 3.0–3.5 when ambient air falls below 58°F. Running a heat pump overnight to replace 1,000,000 BTU of evaporative heat loss consumes roughly 90 kWh per night ($15.30 at $0.17/kWh) while fighting its lowest efficiency window."
+    },
+    {
+      "type": "p",
+      "text": "Pulling a Sun2Solar 12-mil bubble solar blanket across the pool at dusk traps 75% to 80% of that overnight heat and moisture. In many spring and fall climates, a 12-mil blanket pays for itself within two to three weeks of gas or electric savings alone—before even counting the 2,590 gallons of monthly refill water saved."
+    },
+    {
+      "type": "h2",
+      "text": "Practical Habits to Slash Heated Pool Evaporation & Utility Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Cover Before Sunset: Roll your 12-mil bubble cover on as soon as swimming finishes—the steepest evaporation spike happens between 6:00 PM and 11:00 PM while water is warmest and air cools rapidly.",
+        "Drop Thermostat 2°F–3°F on Unused Weekdays: Lowering water from 84°F to 81°F cuts vapor pressure difference by roughly 18%, reducing both overnight evaporation and gas runtime.",
+        "Turn Off Spillovers and Deck Jets at Night: Running an aerated spa spillover at night turns your pool into an evaporative cooling tower, stripping 20% to 35% more heat.",
+        "Meter Your Makeup Water: Use a RESTMO Brass Water Flow Meter (3/4\" GHT) or Flume 2 Smart Home Water Monitor to verify that heavy overnight water loss is actually evaporation rather than an underground heater-bypass leak."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Autofill Safety on Heated Pools"
+    },
+    {
+      "type": "p",
+      "text": "Heated pools lose water quickly enough in dry spring weather that a skimmer can run dry and cavitate the pump if neglected for a week. A deck-mounted Pool Sentry M-3000 Automatic Pool Water Leveler prevents pump burnout by feeding 3/4-inch GHT hose water whenever levels drop. Just remember to shut off the autofill valve for 24 hours once a month to run a quick level check—otherwise an automatic valve will quietly feed cold tap water into a leaking pipe while your gas heater burns overtime to warm it."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate how much a 78% solar cover reduction saves on your seasonal water, pump, and chemical budget in our Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much gas does an uncovered heated pool waste overnight?",
+      "a": "An uncovered 16x32-foot pool held at 84°F during 58°F nights loses roughly 115 gallons of water and 1,000,000 BTU of latent heat overnight—requiring about 12 therms of natural gas ($18/night at $1.50/therm) just to hold temperature."
+    },
+    {
+      "q": "Should I turn my pool heater off at night or leave it on?",
+      "a": "With a 12-mil bubble solar blanket, leaving the heater off overnight and letting the water drift down 1°F–2°F saves slightly more fuel than holding maximum temperature all night. Without a cover, leaving the heater running continuously overnight wastes far more gas because warmer water evaporates faster."
+    },
+    {
+      "q": "Does a liquid solar cover save gas on a heated pool?",
+      "a": "In a completely sheltered, wind-free courtyard, a liquid cover trims overnight evaporative heat loss by 25% to 35%. However, any breeze above 6 mph breaks the monolayer, making a physical 12-mil bubble blanket roughly 2.5 times more effective for heated pools."
+    },
+    {
+      "q": "How long does it take a garden hose to replace 3,000 gallons of heated pool evaporation?",
+      "a": "A standard 5/8-inch garden hose at 8.5 GPM takes 5 hours and 53 minutes to deliver 3,000 gallons. A high-flow 3/4-inch contractor hose at 14.5 GPM cuts that refill time to 3 hours and 27 minutes."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/waterfalls-spillovers-and-deck-jets-evaporation-penalty/",
+    "/pool-evaporation-and-refill-cost-guides/automatic-pool-autofill-pros-cons-hidden-leak-risk/",
+    "/pool-evaporation-and-refill-cost-guides/how-wind-speed-triples-backyard-pool-evaporation/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

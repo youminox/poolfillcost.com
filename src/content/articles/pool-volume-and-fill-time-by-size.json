@@ -1,0 +1,310 @@
+{
+  "slug": "pool-volume-and-fill-time-by-size",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "pool volume gallons and hose fill time by size",
+  "title": "Pool Volume in Gallons & Garden Hose Fill Time by Pool Size",
+  "seoTitle": "Pool Volume in Gallons & Hose Fill Time by Size (2026 Guide)",
+  "metaDescription": "Exact pool gallon formulas (7.48 gal/ft³) and hose fill hours from 1,175 to 37,403 gal at 5.5, 8.5, 14.5, and 20 GPM + Pool Fill Calculator.",
+  "excerpt": "Every cubic foot of pool water holds 7.48052 US gallons, turning small depth or hose-diameter changes into hours of extra fill time. Reference exact capacities and garden hose fill durations across popular above-ground, fiberglass, and inground pool sizes.",
+  "quickAnswer": "US residential pools hold from 1,175 gallons (10 ft x 30 in frame pool) to 37,403 gallons (20 x 40 ft deep diving pool), with a standard 16 x 32 ft inground pool holding 19,150 gallons. At a typical 8.5 GPM 5/8-inch garden hose flow rate, filling takes 2.3 hours for a 10 ft frame pool, 29.7 hours for a 15 x 30 ft inground pool (15,148 gal), and 37.5 hours for a 16 x 32 ft inground pool—while upgrading to a 14.5 GPM 3/4-inch contractor hose cuts fill time by 41%.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic crisp morning view of a rectangular residential inground swimming pool in a US backyard with two high-flow garden hoses resting over the travertine coping filling the pool, gentle water ripples and sunlight refraction on tiled steps, wide-angle lens, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Rectangular US inground swimming pool filling from two garden hoses draped over stone coping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Standard US Pool Volume Formulas (7.48 Gal/Ft³)"
+    },
+    {
+      "type": "p",
+      "text": "Accurate pool water budgeting starts with actual interior **water depth** rather than nominal wall height. A 48-inch above-ground frame pool holds roughly 42 inches (**3.5 ft**) of water once you leave 6 inches of freeboard below the top rail, and an inground pool fills to the mid-skimmer faceplate—never flush to the deck coping. Using that true average water depth (`(Shallow Depth + Deep Depth) / 2`), US residential geometry breaks into four standard multipliers based on `7.48052` gallons per cubic foot:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-Shape & Spa Pools:** `Length (ft) x Width (ft) x Avg Depth (ft) x 7.48052`. For L-shapes, calculate the main rectangle and wing separately and add them together.",
+        "**Round Pools:** `Diameter (ft) x Diameter (ft) x Avg Depth (ft) x 5.87519` (derived from `pi / 4 x 7.48052`).",
+        "**Oval Pools:** `Length (ft) x Width (ft) x Avg Depth (ft) x 6.08` for standard stadium/rounded-end above-ground ovals.",
+        "**Kidney & Freeform Lagoon Pools:** `Max Length (ft) x Max Width (ft) x Avg Depth (ft) x 6.73247` (`0.90 x 7.48052`) to account for inward curves."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Common Mistake: Wall Height vs. Water Depth Inflates Estimates by 15%–20%",
+      "text": "Calculating a 10 ft x 30 in frame pool at a full 2.5 ft depth yields 1,469 gallons instead of its true 2.0 ft operating fill of 1,175 gallons—overstating startup stabilizer and shock dosages by 25%. Always measure from the floor liner to the skimmer centerline."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Pool Gallons & Hose Fill Time Table by Size"
+    },
+    {
+      "type": "p",
+      "text": "Fill duration depends linearly on spigot GPM: `Fill Hours = Gallons / (GPM x 60)`. Below are verified volumes and exact fill durations across our core US pool sizes using four realistic residential hose setups—from a restricted 100-foot 1/2-inch hose (**5.5 GPM**) up to combined dual exterior spigots (**20.0 GPM**)."
+    },
+    {
+      "type": "table",
+      "caption": "US Pool Volume in Gallons & Garden Hose Fill Hours by Flow Rate",
+      "headers": [
+        "Pool Size & Style",
+        "True Water Dimensions",
+        "Volume (Gal)",
+        "1/2\" / 100ft (5.5 GPM)",
+        "Std 5/8\" Hose (8.5 GPM)",
+        "3/4\" Hose (14.5 GPM)",
+        "Dual Spigots (20.0 GPM)"
+      ],
+      "rows": [
+        [
+          "[10 ft x 30 in Round Frame](/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/)",
+          "10 ft dia x 2.0 ft",
+          "1,175",
+          "3.6 hrs",
+          "2.3 hrs",
+          "1.4 hrs",
+          "1.0 hr"
+        ],
+        [
+          "[12 ft x 30 in Round Frame](/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/)",
+          "12 ft dia x 2.1 ft",
+          "1,777",
+          "5.4 hrs",
+          "3.5 hrs",
+          "2.0 hrs",
+          "1.5 hrs"
+        ],
+        [
+          "[12 ft x 36 in Above-Ground](/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground/)",
+          "12 ft dia x 2.5 ft",
+          "2,115",
+          "6.4 hrs",
+          "4.1 hrs",
+          "2.4 hrs",
+          "1.8 hrs"
+        ],
+        [
+          "[14 ft x 42 in Round Frame](/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-42in-round-frame-pool/)",
+          "14 ft dia x 3.0 ft",
+          "3,455",
+          "10.5 hrs",
+          "6.8 hrs",
+          "4.0 hrs",
+          "2.9 hrs"
+        ],
+        [
+          "[15 ft x 36 in Above-Ground](/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-36in-round-above-ground/)",
+          "15 ft dia x 2.6 ft",
+          "3,437",
+          "10.4 hrs",
+          "6.7 hrs",
+          "4.0 hrs",
+          "2.9 hrs"
+        ],
+        [
+          "18 ft x 48 in Round Above-Ground",
+          "18 ft dia x 3.5 ft",
+          "6,662",
+          "20.2 hrs",
+          "13.1 hrs",
+          "7.7 hrs",
+          "5.6 hrs"
+        ],
+        [
+          "15 x 30 ft Oval Above-Ground",
+          "15 x 30 ft x 4.0 ft",
+          "10,944",
+          "33.2 hrs",
+          "21.5 hrs",
+          "12.6 hrs",
+          "9.1 hrs"
+        ],
+        [
+          "24 ft x 52 in Round Above-Ground",
+          "24 ft dia x 3.9 ft",
+          "13,198",
+          "40.0 hrs",
+          "25.9 hrs",
+          "15.2 hrs",
+          "11.0 hrs"
+        ],
+        [
+          "15 x 30 ft Inground Rectangular",
+          "15 x 30 ft (3.5–5.5 ft)",
+          "15,148",
+          "45.9 hrs",
+          "29.7 hrs",
+          "17.4 hrs",
+          "12.6 hrs"
+        ],
+        [
+          "16 x 32 ft Kidney Inground",
+          "16 x 32 ft (3.5–6.5 ft)",
+          "17,235",
+          "52.2 hrs",
+          "33.8 hrs",
+          "19.8 hrs",
+          "14.4 hrs"
+        ],
+        [
+          "16 x 32 ft Standard Inground",
+          "16 x 32 ft (3.5–6.5 ft)",
+          "19,150",
+          "58.0 hrs",
+          "37.5 hrs",
+          "22.0 hrs",
+          "16.0 hrs"
+        ],
+        [
+          "18 x 36 ft Standard Inground",
+          "18 x 36 ft (3.5–7.0 ft)",
+          "25,449",
+          "77.1 hrs",
+          "49.9 hrs",
+          "29.3 hrs",
+          "21.2 hrs"
+        ],
+        [
+          "20 x 40 ft Estate Inground",
+          "20 x 40 ft (3.5–7.5 ft)",
+          "32,914",
+          "99.7 hrs",
+          "64.5 hrs",
+          "37.8 hrs",
+          "27.4 hrs"
+        ],
+        [
+          "20 x 40 ft Deep Diving Pool",
+          "20 x 40 ft (3.5–9.0 ft)",
+          "37,403",
+          "113.3 hrs",
+          "73.3 hrs",
+          "43.0 hrs",
+          "31.2 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hose Hydraulics: 1/2\" vs. 5/8\" vs. 3/4\" Contractor Hose vs. Dual Spigots"
+    },
+    {
+      "type": "p",
+      "text": "Many US homeowners blame low street water pressure for a 40-hour fill when friction loss inside a narrow garden hose is the real bottleneck. At a standard 45 PSI residential hose bibb, stepping up from a **1/2-inch or long 100-ft hose (5.5 GPM)** to a **5/8-inch standard hose (8.5 GPM)** boosts delivery by 55%. Upgrading to a true **3/4-inch internal-diameter contractor hose (14.5 GPM)** raises flow another 71%, trimming a 19,150-gallon fill from 37.5 hours down to 22.0 hours."
+    },
+    {
+      "type": "p",
+      "text": "When speed matters—such as filling fresh gunite/plaster continuously to prevent hydration marks—running **two hoses from separate hose bibbs (20.0 GPM combined)** cuts a 16 x 32 ft pool fill to roughly 16 hours. Notice that splitting one spigot with a brass Y-adapter barely increases GPM because the interior 1/2-inch or 3/4-inch supply copper leading to that single sillcock remains the choke point; only separate front and rear bibbs or dedicated irrigation lines deliver true dual-spigot flow. Explore full pipe-friction charts in our [Garden Hose GPM & Well Water Guides](/garden-hose-flow-rate-and-well-water-guides/)."
+    },
+    {
+      "type": "table",
+      "caption": "US Residential Garden Hose Flow Presets & 15,000-Gallon Fill Benchmarks",
+      "headers": [
+        "Hose Setup Preset",
+        "Flow Rate (GPM)",
+        "Gallons / Hour",
+        "Hours for 15,000 Gal",
+        "Best Application"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or Long 100ft Run", "5.5 GPM", "330 GPH", "45.5 hrs", "Small frame pools & gentle top-offs"],
+        ["Standard 5/8\" Garden Hose (45 PSI)", "8.5 GPM", "510 GPH", "29.4 hrs", "Average suburban above-ground & mid fills"],
+        ["Private Well (45 min run / 25 min rest)", "9.0 GPM avg", "540 GPH avg", "27.8 hrs", "Duty-cycled rural wells preventing burnout"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "870 GPH", "17.2 hrs", "Cutting inground fill duration by ~41%"],
+        ["Dual Spigots (Front + Rear Bibbs)", "20.0 GPM", "1,200 GPH", "12.5 hrs", "Continuous new plaster & deep-end fills"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Private Well Duty Cycles & Multi-Day Fill Safety"
+    },
+    {
+      "type": "p",
+      "text": "Homes on private submersible wells pay almost nothing for raw water—just **$0.25 per 1,000 gallons** in pump electricity (`1.45 kWh/1,000 gal` at `$0.17/kWh`, or roughly $3.75 for 15,000 gallons)—but face real mechanical risk from continuous pumping. Running a residential well nonstop over 24 to 50 hours can drop the static water table below the intake screen, pulling iron sediment into the pool or overheating the pump motor."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Recommended Well Pump Schedule: 45 Min Run / 25 Min Recovery",
+      "text": "Setting a smart hose shutoff valve to a 45-minute run / 25-minute rest duty cycle yields a safe ~9.0 GPM effective average (27.8 hours elapsed per 15,000 gal) while protecting your well pump. If you need 15,000+ gallons in one afternoon, check [Water Truck vs. Garden Hose benchmarks](/water-truck-delivery-vs-garden-hose/)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Measure Your Actual Spigot GPM & Prevent Overflows"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run a 5-gallon bucket test at your target spigot",
+          "text": "Open the bibb fully with the exact hose you plan to use and time how many seconds it takes to fill a 5-gallon bucket; divide 300 by those seconds to calculate exact GPM (for example, 35 seconds = 8.6 GPM)."
+        },
+        {
+          "name": "Install a high-flow 3/4-inch hose and inline flow meter",
+          "text": "Attach a RESTMO Brass Water Flow Meter at the spigot before connecting a 3/4-inch Flexzilla hose so you track live GPM and cumulative gallons without guessing."
+        },
+        {
+          "name": "Automate exact-gallon or timed shutoff",
+          "text": "Program a LinkTap G2S Wireless Water Timer (volume cutoff) or Orbit B-hyve XD Smart Timer (1 min to 24 hr cycles) roughly 10% below target capacity so you finish the final 2 inches manually."
+        },
+        {
+          "name": "Anchor the hose inside the deep end",
+          "text": "Weight the hose nozzle inside a clean sock or towel on a pool step—never let a high-pressure brass nozzle whip around a vinyl liner or sit against bare plaster."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "High-Flow Hoses, Flow Meters & Auto-Shutoff Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Upgrading fill hardware costs less than one emergency overflow repair or ruined water-meter dispute. Replacing a kink-prone 5/8-inch hose with the **Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose** (true 3/4-inch ID hybrid polymer, 150 PSI working pressure, anodized aluminum 3/4-inch GHT fittings) immediately unlocks up to ~14.5 GPM on high-pressure city taps—cutting multi-day fills by roughly 40%."
+    },
+    {
+      "type": "p",
+      "text": "Pair that line with the **RESTMO Brass Water Flow Meter** (3/4-inch GHT brass swivel, +/- 5% across 0.3–12 GPM) to log exact fill gallons, or choose the **LinkTap G2S Wireless Water Timer** (Zigbee gateway + built-in flow meter) to close the valve automatically at an exact target gallon count—even if home Wi-Fi drops mid-fill. For multi-stage timed fills and well recovery rest cycles, the **Orbit B-hyve XD Smart Hose Watering Timer** delivers 1-minute to 24-hour app-controlled scheduling from a brass-swivel 3/4-inch GHT manifold."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your pool shape, exact shallow and deep measurements, and hose GPM into the Pool Volume & Fill Cost Calculator, compare speed against bulk tankers in the Garden Hose vs. Water Truck Calculator, or budget ongoing evaporation refills in the Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons are in a standard 16 x 32 ft or 18 x 36 ft inground pool?",
+      "a": "A standard 16 x 32 ft rectangular inground pool with a 3.5-ft shallow end and 6.5-ft deep end (5.0 ft average depth) holds 19,150 gallons, while a shallow 16 x 32 ft sport pool (4.25 ft avg) holds 16,278 gallons. An 18 x 36 ft standard inground pool (3.5–7.0 ft) holds 25,449 gallons."
+    },
+    {
+      "q": "How long does it take to fill a pool with a regular garden hose?",
+      "a": "At the US benchmark 8.5 GPM flow rate for a standard 5/8-inch garden hose, a 3,455-gallon 14 ft x 42 in frame pool takes 6.8 hours, a 15,148-gallon 15 x 30 ft inground pool takes 29.7 hours, and a 25,449-gallon 18 x 36 ft pool takes 49.9 hours. Switching to a 3/4-inch high-flow hose at 14.5 GPM cuts those durations to 4.0, 17.4, and 29.3 hours respectively."
+    },
+    {
+      "q": "Why does my pool fill calculator use 5.875 for round pools and 6.08 for ovals instead of 7.48?",
+      "a": "One cubic foot holds 7.48052 US gallons, which applies directly to flat-walled rectangular pools. Because a round pool covers pi/4 (0.7854) of a square footprint, multiplying 7.48052 by 0.7854 yields 5.87519. Above-ground oval pools with curved ends and straight side panels average a 6.08 multiplier."
+    },
+    {
+      "q": "Can I fill my pool faster by attaching a Y-splitter to one outdoor faucet?",
+      "a": "Splitting a single outdoor sillcock rarely saves meaningful time because the 1/2-inch or 3/4-inch supply pipe behind the wall restricts total flow. To reach 18 to 22 GPM safely, connect two hoses to two separate outdoor hose bibbs fed from different interior supply branches."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "linktap-g2s-wireless-timer",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-42in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-36in-round-above-ground/"
+  ]
+}

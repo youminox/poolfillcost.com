@@ -1,0 +1,57 @@
+{
+  "slug": "culator-prefilter-vs-boogie-blue-for-iron-wells",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/culator-prefilter-vs-boogie-blue-for-iron-wells/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "culator vs boogie blue iron well water",
+  "title": "CuLator vs. Boogie Blue Plus for Iron-Heavy Private Well Fills",
+  "seoTitle": "CuLator vs Boogie Blue Plus: Iron Well Pool Fill Filter Compared",
+  "metaDescription": "CuLator vs Boogie Blue Plus for iron wells: capacity math for a 15,000-gallon fill at 9 GPM, filter cost per 1,000 gal, then run the fill calculator.",
+  "excerpt": "You will see how a metal-binding resin filter and a KDF-55 plus carbon filter differ when a private well feeds a 15,000-gallon pool. The article converts rated capacity, flow, and well rest cycles into fill hours and cartridge counts.",
+  "quickAnswer": "For a 15,000-gallon fill from an iron-heavy well running 9 GPM average, the CuLator (3/4\" GHT, metal-binding resin, rated to 20,000 gallons) is the targeted iron and copper tool, while the Boogie Blue Plus (3/4\" GHT, KDF-55 plus carbon, 45,000-gallon rating) is the better high-flow, chlorine-and-metals generalist. Plan on roughly 27.8 hours of pumping and expect a heavy-iron well to exhaust either cartridge well before its label capacity.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of two inline garden hose filter cartridges side by side on a wet concrete pool deck, one with amber-stained resin visible through a clear housing, a green hose running to a half-filled in-ground pool, low morning sunlight, shallow depth of field, no text, no logos, no watermarks",
+    "alt": "Two inline hose filter cartridges on a pool deck connected to a hose filling a backyard pool from a private well"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What iron actually does to a fresh fill" },
+    { "type": "p", "text": "Dissolved ferrous iron is invisible at the spigot. The moment it meets pool chlorine it oxidizes to ferric iron and turns the water tea-colored, then settles as rust stains on plaster, vinyl, and fiberglass. Stain risk starts around 0.3 mg/L (ppm), which is the secondary drinking-water guideline for iron. Many private wells in the Southeast, Midwest, and Northeast read 1 to 5 ppm." },
+    { "type": "p", "text": "The mass adds up quickly. A 15,000-gallon pool holds about 56,800 liters. At 1 ppm, that is roughly 57 grams of iron entering the pool in one fill. At 3 ppm it is about 170 grams. Neither filter removes all of it, and neither should be your only line of defense. A metal sequestrant at the first chlorination and a Taylor-style test before and after the fill are still part of the plan." },
+    { "type": "h2", "text": "How the two filters work differently" },
+    { "type": "p", "text": "The CuLator is a metal-binding resin cartridge on a 3/4\" GHT inline body. Its listed job is dissolved copper, iron, and manganese, and it carries a 20,000-gallon rating. Resin that binds metals has a finite number of sites. Once they fill, metals pass through, so heavy iron shortens real capacity." },
+    { "type": "p", "text": "The Boogie Blue Plus pairs KDF-55 with catalytic carbon in a 3/4\" GHT high-flow body with a 45,000-gallon rating. KDF-55 is a copper-zinc media that works through redox reactions. It handles chlorine, chloramines, and some trace metals. It is typically strongest on hot water and trace metals, and weaker on heavy dissolved iron loads. Carbon matters when the water source is municipal and chloraminated, less so for a well." },
+    { "type": "table", "caption": "CuLator vs. Boogie Blue Plus specs from the batch metadata", "headers": ["Spec", "CuLator metal eliminator", "Boogie Blue Plus"], "rows": [["Thread", "3/4\" GHT inline", "3/4\" GHT high-flow"], ["Media", "Metal-binding resin", "KDF-55 plus carbon"], ["Rated capacity", "Up to 20,000 gal", "45,000 gal"], ["Best use", "High-iron well fills", "High-GPM 3/4\" hose fills"], ["Fills of a 15,000-gal pool at label rating", "1.3", "3.0"], ["Main weakness", "Resin exhausts fast at high ppm", "Less targeted for heavy dissolved iron"]] },
+    { "type": "h2", "text": "Fill time and well cost for a 15,000-gallon pool" },
+    { "type": "p", "text": "Pricing benchmarks assume a private well averages 9.0 GPM once rest cycles are counted, with a 45-minute run and 25-minute recovery pattern. At that rate, 15,000 gallons takes 15,000 divided by 9, or 1,667 minutes, about 27.8 hours. Pumping cost at 1.45 kWh per 1,000 gallons and $0.17 per kWh is about $0.25 per 1,000 gallons, or $3.75 for the whole fill." },
+    { "type": "p", "text": "The same fill from a 6,500-gallon water truck needs 2.3 loads, so three loads at the $385 average is $1,155. Your own well plus filters is far cheaper, which is why iron control deserves a real budget instead of a hunch." },
+    { "type": "table", "caption": "Fill hours for 15,000 gallons at preset flows", "headers": ["Source", "GPM", "Hours", "Water or pumping cost"], "rows": [["Private well with rest cycles", "9.0", "27.8", "About $3.75"], ["Standard 5/8\" hose", "8.5", "29.4", "Utility rate dependent"], ["High-flow 3/4\" hose", "14.5", "17.2", "Utility rate dependent"], ["Water truck, 3 loads at avg", "n/a", "About 2.3 hr unloading", "$1,155"]] },
+    { "type": "callout", "variant": "benchmark", "title": "Cartridge count math", "text": "Divide pool gallons by a derated capacity, not the label. If your well tests at 2 ppm iron and you assume a cartridge delivers 40 percent of its rating, a CuLator treats about 8,000 gallons, so a 15,000-gallon fill needs two. Test the filtered outflow after the first 3,000 gallons and again at 7,000 to find the real breakthrough point." },
+    { "type": "h2", "text": "Which filter wins by scenario" },
+    { "type": "ul", "items": ["Iron above 2 ppm, mostly clear well: lead with the CuLator and plan on two cartridges per fill, with the Boogie Blue Plus downstream only if chlorine or copper is also present.", "Iron below 1 ppm with a 3/4\" hose: the Boogie Blue Plus fits the flow better and its 45,000-gallon rating covers a fill and a top-off season.", "Mixed municipal and well top-offs: Pleatco PureStart (3/4\" GHT, carbon plus KDF, 40,000-gallon rating) is a middle option for general fresh fills.", "Spa, stock tank, or small above-ground top-offs: the Camco TastePURE 2-pack (3/4\" GHT, GAC plus KDF) is built for seasonal top-offs, not a full 15,000-gallon iron job."] },
+    { "type": "h2", "text": "Step-by-step: run the filtered fill without wasting media" },
+    { "type": "steps", "items": [{ "name": "Test the raw well water", "text": "Use a lab strip or a Taylor-style iron test at the hose bib and record ppm iron, copper, and pH. Without a number you cannot size cartridges." }, { "name": "Bucket-test flow", "text": "Time how long the unfiltered hose takes to fill a 5-gallon bucket. GPM equals 300 divided by seconds. Repeat with the filter attached to see the flow loss." }, { "name": "Flush the cartridge", "text": "Run 2 to 5 gallons through the new cartridge before aiming it at the pool so carbon fines and resin dust do not enter." }, { "name": "Respect the pump duty cycle", "text": "Stick to roughly 45 minutes on and 25 minutes rest. A pump running continuously at 9 GPM may draw down the well and pull sediment." }, { "name": "Sample outflow at intervals", "text": "Test the filtered water every 3,000 gallons. Swap the cartridge when iron reads above 0.3 ppm." }, { "name": "Treat the pool after the fill", "text": "Add a sequestrant before the first chlorine dose and retest iron once the pool has circulated for 24 hours." }] },
+    { "type": "callout", "variant": "warning", "title": "Never chlorinate first", "text": "Shocking before the metals are sequestered or removed oxidizes iron and locks in stains that need an acid wash to reverse. Fill, test, sequester, then chlorinate." },
+    { "type": "h2", "text": "Hidden costs and failure modes" },
+    { "type": "p", "text": "Two filters in series restrict flow. A 3/4\" hose at 14.5 GPM does not stay there through a media bed, and a drop to 9 GPM stretches the fill from 17.2 to 27.8 hours. A fill that long runs into well recovery limits, which is why the rest cycle exists." },
+    { "type": "p", "text": "Also watch for hot-sun exposure. A filter lying in direct sun heats the media and can release more than it removes. Shade it, and drain the housing after the final fill to avoid algae growth inside." },
+    { "type": "cta", "text": "Plug your pool dimensions, well GPM, and rest cycle into the Garden Hose vs. Water Truck Calculator to see your fill hours and decide whether filtered well water beats a 6,500-gallon truck." }
+  ],
+  "faqs": [
+    { "q": "Can one cartridge handle a full 15,000-gallon fill from a 2 ppm iron well?", "a": "Probably not. The CuLator is rated to 20,000 gallons, but that rating usually reflects light metal loading. At 2 ppm, plan on two cartridges and test the outflow every 3,000 gallons to catch breakthrough." },
+    { "q": "How long will a well-fed fill take if I add a filter?", "a": "At the 9.0 GPM rest-cycle average, 15,000 gallons takes about 27.8 hours. A filter that cuts flow to 7 GPM stretches that to roughly 35.7 hours, so keep the 45 minute run and 25 minute rest pattern." },
+    { "q": "Does a hose filter replace sequestrant or Taylor FAS-DPD testing?", "a": "No. A filter reduces the metal load but does not guarantee zero. Test the pool after filling, add sequestrant before chlorine, and use a reliable test method for free chlorine afterward." },
+    { "q": "Is a water truck a better answer for iron wells?", "a": "Only if the well is unusually bad. A 15,000-gallon truck fill needs three 6,500-gallon loads at the $385 average, about $1,155, versus a few dollars of pumping plus cartridge cost. Municipal truck water also carries chlorine, which you must manage." }
+  ],
+  "amazonProductIds": ["culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter", "pleatco-purestart-hose-prefilter", "camco-tastepure-2pack-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-garden-hose-pre-filters-for-filling-a-pool/",
+    "/hose-pre-filters-hoses-and-draining-pumps/best-well-water-iron-and-metal-hose-filters/",
+    "/hose-pre-filters-hoses-and-draining-pumps/wayne-wapc250-vs-superior-pump-91330/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

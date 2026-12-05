@@ -1,0 +1,73 @@
+{
+  "slug": "taylor-k1766-salt-test-kit-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k1766-salt-test-kit-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k-1766 sodium chloride review",
+  "title": "Taylor K-1766 Sodium Chloride Salt Test Kit Review: Dosing Startup Salt on a 15,000-Gallon Pool",
+  "seoTitle": "Taylor K-1766 Salt Test Kit Review: 400 lb Startup Salt Math",
+  "metaDescription": "Taylor K-1766 salt test kit review with 15,000-gal startup math: 400 lb for 3,200 ppm, 25 lb per 200 ppm step, and a fill-cost calculator link.",
+  "excerpt": "This review ties the Taylor K-1766 silver nitrate titration kit to real salt-bag math for a fresh 15,000-gallon saltwater pool. You will learn what a 200 ppm increment means in pounds of salt and how to avoid overshooting your cell's range.",
+  "quickAnswer": "The Taylor K-1766 measures salt by silver nitrate titration in 200 ppm increments, with 30 or more tests per kit. A 15,000-gallon pool needs about 400 lb of salt for 3,200 ppm, and each 200 ppm step equals about 25 lb, so the kit's resolution matches one partial bag of pool salt.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of white pool salt being poured from a bag into the shallow end of a newly filled backyard saltwater pool, a small titration vial and dropper bottle sitting on the coping, clear turquoise water, bright midday sun, no text, no words, no logos, no watermarks",
+    "alt": "Pool salt being poured into a new backyard saltwater pool with a titration vial resting on the coping"
+  },
+  "blocks": [
+    { "type": "h2", "text": "How the K-1766 reads salt" },
+    { "type": "p", "text": "The K-1766 uses argentometric titration. You add a measured sample to a vial, add a chromate indicator, then add silver nitrate titrant drop by drop until the sample changes from yellow to a persistent reddish-brown. Each drop represents a fixed amount of chloride, and the kit is calibrated so that each drop equals 200 ppm of salt. The result is a count, not a color estimate, which is why it is considered more trustworthy than salt test strips." },
+    { "type": "p", "text": "Resolution is the key spec. At plus or minus 200 ppm, the kit is coarse compared with a conductivity meter, but pool salt cells operate in broad ranges, typically 2,700 to 3,400 ppm depending on the cell manufacturer. A 200 ppm step is a small portion of that window." },
+    { "type": "h2", "text": "The salt math the kit has to support" },
+    { "type": "p", "text": "Pounds of salt needed equal gallons times 8.34 lb per gallon times target ppm divided by one million. For 15,000 gallons at 3,200 ppm, that is 15,000 times 8.34 times 3,200 divided by 1,000,000, or about 400 lb. Ten 40-lb bags is the usual purchase. A single 200 ppm step is 25 lb, which is about 0.6 of a 40-lb bag. That means the test resolution is finer than the bag size, so the kit is adequate for staged dosing." },
+    { "type": "table", "caption": "Salt required by pool size and target concentration", "headers": ["Pool gallons", "2,700 ppm target", "3,200 ppm target", "3,400 ppm target", "Pounds per 200 ppm step"], "rows": [
+      ["10,000", "225 lb", "267 lb", "284 lb", "17 lb"],
+      ["15,000", "338 lb", "400 lb", "425 lb", "25 lb"],
+      ["20,000", "450 lb", "534 lb", "567 lb", "33 lb"],
+      ["25,000", "563 lb", "667 lb", "709 lb", "42 lb"]
+    ] },
+    { "type": "p", "text": "These figures assume zero starting salt. A fresh fill from municipal water typically starts at 50 to 200 ppm of dissolved chloride, so you need slightly less salt. Softened source water may start much higher, which is another reason to test before pouring a single bag." },
+    { "type": "h2", "text": "Timing: why you should wait before testing" },
+    { "type": "p", "text": "Fill cost and time set the schedule. At $5.50 per 1,000 gallons and 8.5 GPM, a 15,000-gallon pool takes 29.4 hours to fill and costs $82.50, or about 20 CCF. Add salt only after the pool is at operating level, since a partly filled pool changes the volume you are dosing. Pour salt across the deep end with the pump running, brush undissolved salt around the floor, and wait 24 hours before testing. Salt settles at the deepest point, so a sample taken too soon from the surface reads low and invites overdosing." },
+    { "type": "callout", "variant": "warning", "title": "Do not test the same day you pour", "text": "Undissolved salt sitting on the pool floor does not reach the sample vial. Run the pump for at least 24 hours with the main drain open, then sample at elbow depth away from the return. Dosing again based on a premature low reading can push the pool above 4,000 ppm, which can corrode metal fixtures and shorten cell life." },
+    { "type": "h2", "text": "Using the kit through a startup" },
+    { "type": "steps", "items": [
+      { "name": "Test source water", "text": "Before adding salt, run one titration on fill water. A result of one or two drops means you can ignore the baseline, while higher numbers reduce the bags you need." },
+      { "name": "Calculate the bags", "text": "Multiply gallons by 8.34 and by target ppm, then divide by one million. Subtract baseline salt, then round to whole bags." },
+      { "name": "Pour half, circulate, test", "text": "Add roughly 70 percent of the calculated amount, run the pump 24 hours, and test. Top up in 25 lb increments." },
+      { "name": "Confirm the cell's range", "text": "Check your chlorine generator's manual for its minimum and optimal range. Many cells shut off below 2,500 ppm and show a low-salt warning." },
+      { "name": "Retest after rain or backwash", "text": "Dilution from heavy rain, splash-out and backwashing lowers salt. Retest monthly or after any major water replacement." }
+    ] },
+    { "type": "h2", "text": "Reagent life and accuracy limits" },
+    { "type": "p", "text": "With 30 or more tests per kit, a typical household uses the K-1766 for startup, a few mid-season checks and a closing test, which can cover one to two seasons. Silver nitrate is light-sensitive, so keep the titrant bottle capped and dark. Do not touch the dropper tip with your fingers, and rinse the vial thoroughly between tests since chloride contamination from tap water adds a drop." },
+    { "type": "p", "text": "The 200 ppm resolution means readings of 3,000 and 3,200 differ by only one drop, and endpoints can be hard to call. If your cell is sensitive to a narrow range, run the test twice and average. A conductivity meter is more precise but must be calibrated, and many owners use a titration kit as the reference to check it." },
+    { "type": "callout", "variant": "benchmark", "title": "Salt loss reality", "text": "Salt does not evaporate. Losses come from splash-out, backwashing and draining. Replacing 1,500 gallons of a 15,000-gallon pool lowers salt by 10 percent, or about 320 ppm at 3,200 ppm. That is roughly one and a half drops on this kit." },
+    { "type": "h2", "text": "Who benefits from the K-1766" },
+    { "type": "ul", "items": [
+      "New saltwater pool owners dosing startup salt who need a number before the cell is turned on.",
+      "Owners converting an existing chlorine pool to salt who need to know baseline chloride.",
+      "Pools on a private well or softened water where baseline salt is unknown.",
+      "Anyone who distrusts strips and wants a titration reference for a meter.",
+      "Pool owners who refill after heavy backwashing and need to rebuild salt without overshooting."
+    ] },
+    { "type": "p", "text": "It is not a replacement for a FAS-DPD or DPD kit. It reads only salt, so pair it with a chlorine and pH kit. Confirm current kit contents and test counts on the listing page before ordering." },
+    { "type": "cta", "text": "Enter your pool shape and dimensions in the Pool Volume & Fill Cost Calculator to get exact gallons, then use that figure for your salt bag count and fill-time estimate." }
+  ],
+  "faqs": [
+    { "q": "How many pounds of salt does a 15,000-gallon pool need?", "a": "About 400 lb to reach 3,200 ppm from zero, which is ten 40-lb bags. Each 200 ppm step is 25 lb. Subtract baseline chloride from your source water, which for typical municipal supply is under 200 ppm." },
+    { "q": "Is a 200 ppm resolution good enough for a salt cell?", "a": "Yes for most cells, whose operating window spans several hundred ppm. A 200 ppm step is about 25 lb on a 15,000-gallon pool, less than one 40-lb bag, so you can dose in controlled increments. If your cell is tight on range, run duplicate tests." },
+    { "q": "Will a hose fill with well water affect the salt reading?", "a": "It can. Well water may carry chloride, especially near coastal areas or road salt, and softened supply adds sodium chloride. A 15,000-gallon fill from a well at 9 GPM average takes about 27.8 hours, so test the first hour of flow and subtract any baseline from your bag count." },
+    { "q": "Does a solar cover affect salt concentration?", "a": "Yes. Evaporation removes water but not salt, so concentration rises slowly. A cover that reduces evaporation by about 78 percent keeps salt steady and reduces top-off water, which means fewer drops in concentration from fresh fill-ins and fewer salt adjustments." }
+  ],
+  "amazonProductIds": ["taylor-k1766-salt-test-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-speedstir-magnetic-mixer-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-colorq-2x-pro-7-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2005-dpd-kit-review-for-pool-startups/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

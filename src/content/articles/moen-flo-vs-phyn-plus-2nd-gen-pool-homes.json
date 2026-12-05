@@ -1,0 +1,164 @@
+{
+  "slug": "moen-flo-vs-phyn-plus-2nd-gen-pool-homes",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/moen-flo-vs-phyn-plus-2nd-gen-pool-homes/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "moen flo vs phyn plus 2nd gen pool home",
+  "title": "Moen Flo vs. Phyn Plus 2nd Gen for Homes With Swimming Pools",
+  "seoTitle": "Moen Flo vs. Phyn Plus 2nd Gen: Best Monitor for Pool Homes",
+  "metaDescription": "Moen Flo vs. Phyn Plus 2nd Gen for pool homes: compare 3/4\" inline ultrasonic turbines vs. 240Hz pressure shutoffs on 1\" lines during 20,000-gal fills.",
+  "excerpt": "Compare the Moen Flo 3/4-inch smart water shutoff and the Phyn Plus 2nd Gen (3/4\" to 1.25\" mainline) for US homes with swimming pools. Learn how pipe sizing, flow restriction, and false-positive shutoffs behave during 20,000-gallon fills.",
+  "quickAnswer": "For homes with swimming pools, Phyn Plus 2nd Gen (3/4\" to 1.25\" mainline, 240Hz ultrasonic pressure sensing with zero internal turbine) avoids restricting flow on 1-inch or 1.25-inch supply lines during 14.5 to 20.0 GPM dual-hose pool fills. The Moen Flo 3/4-inch Smart Water Shutoff uses an inline ultrasonic turbine suited for 3/4-inch residential mainlines; both require enabling temporary Fill/Override mode so a 29-hour, 15,000-gallon pool fill does not trigger an automatic leak shutoff.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic editorial photo of an indoor residential US utility room copper main water riser fitted with a sleek inline smart water shutoff valve and pressure sensor, clean modern plumbing, soft natural window light, 35mm lens, zero text or logos",
+    "alt": "Inline smart water shutoff valve installed on a residential copper main water supply riser"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Swimming Pools Challenge Whole-Home Automatic Shutoff Valves"
+    },
+    {
+      "type": "p",
+      "text": "Whole-home smart shutoff valves are trained to protect houses from burst washing-machine hoses and slab leaks—events that look suspiciously similar to filling a swimming pool. When you run a 5/8-inch garden hose at 8.5 GPM for 39.2 hours to fill a 20,000-gallon pool (26.74 CCF at 748.052 gal/CCF), an automated monitor sees uninterrupted high flow far longer than any shower or irrigation zone."
+    },
+    {
+      "type": "p",
+      "text": "Comparing Moen Flo and Phyn Plus 2nd Gen for a pool-equipped home comes down to three hydraulic realities: main pipe diameter (3/4-inch vs. 1-inch+), pressure drop during dual-hose fills, and how cleanly each app handles intentional multi-day pool fills and automatic pool autofills."
+    },
+    {
+      "type": "table",
+      "caption": "Moen Flo vs. Phyn Plus 2nd Gen for Pool-Equipped US Homes",
+      "headers": [
+        "Technical Attribute",
+        "Moen Flo (3/4-Inch Model)",
+        "Phyn Plus 2nd Gen"
+      ],
+      "rows": [
+        [
+          "Supported Mainline Size",
+          "3/4\" NPT inline (adapters for larger)",
+          "3/4\" to 1.25\" mainline (full bore)"
+        ],
+        [
+          "Flow Sensing Method",
+          "Ultrasonic turbine",
+          "Ultrasonic 240Hz pressure + flow"
+        ],
+        [
+          "Power & Connectivity",
+          "AC power + Wi-Fi",
+          "AC power + Wi-Fi"
+        ],
+        [
+          "Motorized Auto Shutoff",
+          "Yes (integrated ball valve)",
+          "Yes (integrated ball valve)"
+        ],
+        [
+          "Pool Autofill & Hose Fit",
+          "Good on 3/4\" single-hose homes",
+          "Ideal for 1\"–1.25\" mains & dual-hose fills"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pipe Diameter and Pressure Drop During 20 GPM Dual-Hose Fills"
+    },
+    {
+      "type": "p",
+      "text": "Many modern US homes with inground pools and multi-zone irrigation are plumbed with 1-inch or 1.25-inch main water risers. Necking a 1-inch copper or PEX mainline down to a 3/4-inch Moen Flo valve body introduces permanent friction loss—noticeable when running two outdoor hoses at 20.0 GPM simultaneously with indoor showers or laundry."
+    },
+    {
+      "type": "p",
+      "text": "Phyn Plus 2nd Gen accommodates up to 1.25-inch mainlines with an unobstructed ultrasonic flow path, preserving static and dynamic PSI during 14.5 GPM contractor-hose fills or 20.0 GPM dual-spigot setups. If your home already has a 3/4-inch main service line, Moen Flo fits natively without pipe-size compromises."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Verify Outdoor Spigot Plumbing Before Buying Either Inline Valve",
+      "text": "In many Sunbelt states (Arizona, Texas, Florida), exterior hose bibbs and pool autofill lines branch off the main supply underground before entering the garage. An inline Moen Flo or Phyn Plus mounted inside the garage will NOT monitor or shut off a pre-branch pool autofill."
+    },
+    {
+      "type": "h2",
+      "text": "Managing False Alarms During Pool Fills and Autofill Cycles"
+    },
+    {
+      "type": "p",
+      "text": "Both Moen Flo and Phyn Plus run nightly micro-leak pressure tests (typically between 1:00 AM and 4:00 AM) by briefly closing the motorized valve and watching for pressure decay. If your pool's mechanical float autofill opens at 2:30 AM to replace 150 gallons of evaporation, the test can flag a fixture leak until the system learns your summer pattern."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pause Auto-Shutoff Before Full Pool Fills",
+          "text": "In either app, enable Sleep/Override mode (or select 'Yes, that was me' on the initial high-flow push alert) before running a multi-hour hose fill so the valve does not close mid-fill."
+        },
+        {
+          "name": "Teach the System Your Autofill Signature",
+          "text": "Label recurring 0.5–1.5 GPM outdoor events as pool autofill or irrigation so the AI distinguishes normal evaporation top-offs from a burst indoor supply line."
+        },
+        {
+          "name": "Pair With a Dedicated 3/4\" GHT Hose Meter",
+          "text": "Attach a RESTMO Brass Water Flow Meter or RESTMO Wi-Fi Smart Water Flow Meter at the spigot so you have an isolated gallon count for municipal sewer credits without indoor household usage mixed in."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose vs. Bulk Water Truck When Whole-Home Shutoffs Are Installed"
+    },
+    {
+      "type": "p",
+      "text": "If you are refilling a 20,000-gallon pool after an acid wash or liner replacement, you do not have to push all 20,000 gallons through your indoor smart valve. A 6,500-gallon bulk water truck averages $385 per load ($295–$525) and unloads in 45 minutes directly over the coping—bypassing your home's plumbing, avoiding sewer charges, and keeping your indoor water pressure untouched."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Choose Phyn Plus 2nd Gen if your home has a 1\" or 1.25\" mainline, high-GPM dual-spigot pool fills, or you want 240Hz ultrasonic pressure diagnostics.",
+        "Choose Moen Flo (3/4\") if your house has a standard 3/4\" main riser and you prefer its ecosystem for indoor fixture protection.",
+        "Add a RESTMO Brass or RESTMO Wi-Fi hose meter on the backyard spigot for clean, resettable pool-only gallon logs."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "See whether a multi-day hose fill or a 6,500-gallon bulk water delivery saves more money in our Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will Moen Flo or Phyn Plus automatically shut off my water if a pool hose bursts?",
+      "a": "Yes—provided the outdoor spigot is downstream of the indoor shutoff valve and the system is in active Home or Away protection mode (not paused in long-fill override). A sudden 10+ GPM flow spike lasting beyond your threshold triggers an alert and automatic closure."
+    },
+    {
+      "q": "Can I install Moen Flo or Phyn Plus outdoors by the pool equipment pad?",
+      "a": "Both units are weather-resistant for covered outdoor or utility enclosures in mild climates, but they require AC power and must be protected from freezing temperatures and direct submergence. Check local plumbing codes and freeze-protection enclosures first."
+    },
+    {
+      "q": "How much water does a pool autofill add per month in summer?",
+      "a": "An uncovered 16x32-foot pool losing 1/4 inch per day evaporates roughly 160 gallons daily—or 4,800 gallons (6.42 CCF) per 30-day month. Adding a solar cover cuts that evaporation loss by 78%, dropping monthly autofill demand to about 1,056 gallons."
+    },
+    {
+      "q": "What if my home is on a private well instead of municipal water?",
+      "a": "Smart shutoff valves can protect homes on private wells, though well pressure tanks cycle between cut-in and cut-out PSI (such as 40/60 PSI). During a pool fill on a well, keep your pump to a 45-minute run / 25-minute recovery rest cycle (averaging 9.0 GPM)."
+    }
+  ],
+  "amazonProductIds": [
+    "moen-flo-smart-water-shutoff",
+    "phyn-plus-smart-water-assistant",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/rainpoint-wifi-vs-flume-2-evaporation-tracking/",
+    "/water-flow-meters-and-smart-monitors/best-brass-water-flow-meters-for-filling-a-pool/",
+    "/water-flow-meters-and-smart-monitors/restmo-o-flow-vs-restmo-standard-brass-meter/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

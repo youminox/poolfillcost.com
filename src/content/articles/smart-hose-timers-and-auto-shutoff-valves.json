@@ -1,0 +1,256 @@
+{
+  "slug": "smart-hose-timers-and-auto-shutoff-valves",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/",
+  "isPillar": true,
+  "isTransactional": true,
+  "primaryKeyword": "best smart hose timers auto shutoff pool fill",
+  "title": "Best Smart Hose Timers & Auto-Shutoff Valves for Pool Filling (US Guide)",
+  "seoTitle": "Smart Hose Timers & Auto-Shutoff Valves for Pools (US Flow Guide)",
+  "metaDescription": "Smart hose timers and auto-shutoff valves stop 15,000-gal overflows at 8.5-14.5 GPM and $10-$22/1,000 gal rates. Compare specs and run the Fill Calculator.",
+  "excerpt": "Compare timed Wi-Fi hose valves, exact-gallon flow shutoff controllers, well-pump interval timers, and deck float autofills using US pool fill math. Learn how to stop multi-hundred-dollar overflows while matching 5.5 to 20.0 GPM spigot flow.",
+  "quickAnswer": "For unattended multi-hour pool fills, a volumetric shutoff controller like the LinkTap G2S closes automatically at an exact target gallon count, while Wi-Fi timers like the Orbit B-hyve XD and Rachio Smart Hose Timer handle scheduled 1 to 24-hour runs. On a 15,148-gallon 15x30 ft pool (29.7 hours at 8.5 GPM or 17.4 hours at 14.5 GPM), preventing a single 6-hour overnight overflow at 14.5 GPM saves 5,220 gallons ($56.12 to $118.76 on typical US utility bills) and keeps startup chemicals intact.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle morning photograph of a US suburban backyard concrete swimming pool deck with a brass outdoor hose bib fitted with a compact digital smart hose timer connected to a neon lime green heavy-duty garden hose feeding crystal-clear blue pool water, warm golden hour sunlight, crisp natural shadows, clean poolside patio, no text, no words, no logos, no watermarks.",
+    "alt": "Digital smart hose timer mounted on a US backyard brass spigot feeding a garden hose into a clear swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Pool Filling Needs Automated Shutoff—Not Kitchen Timers"
+    },
+    {
+      "type": "p",
+      "text": "Filling a residential pool with a garden hose takes far longer than most homeowners expect, which is why accidental overnight overflows are one of the costliest mistakes in backyard pool ownership. Using the standard cubic-foot multiplier of 7.48052 gallons per ft³ for rectangular pools, a common 15x30 ft inground pool with a 4.5 ft average depth holds 15,148 gallons (20.25 CCF at 748.052 gallons per CCF). Through a standard 5/8-inch garden hose delivering 8.5 GPM (510 gallons per hour) at 45 PSI, that fill requires 29.7 continuous hours. Upgrading to a 3/4-inch high-flow contractor hose at 14.5 GPM (870 GPH) cuts fill time to 17.4 hours—still long enough that an afternoon fill inevitably runs past bedtime."
+    },
+    {
+      "type": "p",
+      "text": "Every extra hour past target skimmer depth carries real utility and chemical costs. If a 14.5 GPM hose runs just 6 hours too long overnight, it dumps 5,220 gallons (6.98 CCF) over the coping or out an overflow line. At combined municipal water-plus-sewer rates without a sewer credit, those 5,220 wasted gallons add $56.12 in Phoenix ($10.75 per 1,000 gal), $100.49 in Austin ($19.25 per 1,000 gal), or $118.76 in Atlanta ($22.75 per 1,000 gal), while washing out fresh liquid chlorine and cyanuric acid stabilizer. Even routine weekly evaporation top-offs add up: a 16x32 ft (512 sq ft) pool holds 319 gallons per inch of depth and loses 718 gallons per week in an arid Sunbelt climate averaging 2.25 inches of weekly evaporation—an 84.5-minute run at 8.5 GPM or 49.5 minutes at 14.5 GPM."
+    },
+    {
+      "type": "table",
+      "caption": "US Pool Size, Hose Flow GPM, and Auto-Shutoff Runtime Targets",
+      "headers": [
+        "Pool Size Benchmark",
+        "Capacity (Gallons / CCF)",
+        "100% Fill at 8.5 GPM (5/8\")",
+        "100% Fill at 14.5 GPM (3/4\")",
+        "1-Inch Top-Off Time (8.5 vs. 14.5 GPM)"
+      ],
+      "rows": [
+        [
+          "15 ft x 48 in Round Above-Ground",
+          "4,627 gal (6.19 CCF)",
+          "9.1 hrs",
+          "5.3 hrs",
+          "13.0 min / 7.6 min"
+        ],
+        [
+          "24 ft x 52 in Round Above-Ground",
+          "13,198 gal (17.64 CCF)",
+          "25.9 hrs",
+          "15.2 hrs",
+          "33.2 min / 19.5 min"
+        ],
+        [
+          "15x30 ft Inground (4.5 ft avg)",
+          "15,148 gal (20.25 CCF)",
+          "29.7 hrs",
+          "17.4 hrs",
+          "33.0 min / 19.4 min"
+        ],
+        [
+          "16x32 ft Inground (5.0 ft avg)",
+          "19,150 gal (25.60 CCF)",
+          "37.5 hrs",
+          "22.0 hrs",
+          "37.5 min / 22.0 min"
+        ],
+        [
+          "18x36 ft Inground (5.25 ft avg)",
+          "25,449 gal (34.02 CCF)",
+          "49.9 hrs",
+          "29.3 hrs",
+          "47.5 min / 27.8 min"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Timed Wi-Fi Valves vs. Volumetric Gallon Cutoffs vs. Float Autofills"
+    },
+    {
+      "type": "p",
+      "text": "Automated pool fill hardware falls into three distinct mechanical and electronic categories, and picking the wrong category for your water source leads to either under-filled skimmers or soggy decks. Timed Wi-Fi solenoid and motorized valves—such as the Orbit B-hyve XD Smart Hose Watering Timer and the Rachio Smart Hose Timer—let you set 1-minute to 24-hour schedules from a smartphone and close when the clock hits zero. Volumetric shutoff controllers like the LinkTap G2S add an integrated turbine flow sensor so the valve shuts off after delivering an exact gallon count, compensating automatically if neighborhood irrigation drops street pressure from 55 PSI down to 35 PSI overnight."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Best for exact-gallon unattended fills:** A volumetric controller such as the **LinkTap G2S Wireless Water Timer** closes automatically when your preset gallon target is reached and stores schedules locally on the valve via Zigbee gateway if home Wi-Fi blips mid-fill.",
+        "**Best for scheduled weekly top-offs:** Wi-Fi hub timers like the **Orbit B-hyve XD** (1 min to 24 hr cycles) and **Rachio Smart Hose Timer** (1 min to 12 hr runs with flow detection) replace Saturday morning babysitting with predictable 45-to-90-minute evaporation refills.",
+        "**Best for offline private wells:** A stand-alone digital timer like the **Rain Bird 1ZEHTMR** programs recurring cycle durations and intervals directly at the spigot without needing gateway signal near remote well houses.",
+        "**Best for vacation or continuous level control:** A deck-mounted float leveler like the **Pool Sentry M-3000** clamps beside the coping with a 2-to-9-inch adjustable float valve to hold water mid-skimmer while you travel—as long as you pair it with routine leak checks."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Hose Flow & Well Pump Duty Cycle Benchmarks",
+      "text": "Our hydraulic baseline sets a 1/2-inch or 100-ft long hose run at 5.5 GPM (330 GPH), a standard 5/8-inch hose at 8.5 GPM (510 GPH), a 3/4-inch contractor hose at 14.5 GPM (870 GPH), and dual spigots at 20.0 GPM (1,200 GPH). On private wells, running 45 minutes on and 25 minutes off yields an effective average of 9.0 GPM while protecting submersible motors."
+    },
+    {
+      "type": "h2",
+      "text": "How to Calibrate Timer Duration Using a 5-Gallon Bucket Test"
+    },
+    {
+      "type": "p",
+      "text": "Never program a timed shutoff valve based on an assumed GPM figure printed on a hose package. Every restriction in your fill train—an old multi-turn gate spigot, an electronic timer orifice, an inline sediment/KDF pre-filter, or a 100-ft coil—creates friction loss that commonly trims 0.5 to 2.5 GPM off bare-spigot flow. Before leaving any timed valve unattended, assemble the exact timer, backflow preventer, pre-filter, and garden hose you plan to drop into the pool, turn the spigot wide open, and time how many seconds it takes to fill a measured 5-gallon bucket to the line. Divide 300 by that second count (for example, 35 seconds equals 8.57 GPM; 21 seconds equals 14.29 GPM) and program your timer for 85% to 90% of the remaining gallon deficit so you can finish the final inch by eye."
+    },
+    {
+      "type": "table",
+      "caption": "Comparing 6 Pool Hose Timers, Volumetric Valves, and Float Levelers",
+      "headers": [
+        "Hardware Model",
+        "Shutoff Method",
+        "Thread & Radio",
+        "Cycle / Range Spec",
+        "Best Pool Fill Role"
+      ],
+      "rows": [
+        [
+          "LinkTap G2S Wireless Timer",
+          "Exact Gallon + Time Cutoff",
+          "3/4\" GHT + Zigbee Gateway",
+          "Built-in flow meter + AA batteries",
+          "Overnight & exact-gallon fills"
+        ],
+        [
+          "Orbit B-hyve XD Smart Timer",
+          "Timed Smart Valve",
+          "3/4\" GHT + Wi-Fi Hub",
+          "1 min to 24 hr cycles (2x AA)",
+          "Full-day fills & weekly top-offs"
+        ],
+        [
+          "Rachio Smart Hose Timer Kit",
+          "Timed + Flow Detection",
+          "3/4\" GHT + Wi-Fi Hub",
+          "1 min to 12 hr runs (2x AA)",
+          "Verifying top-offs actually flowed"
+        ],
+        [
+          "Pool Sentry M-3000 Leveler",
+          "Mechanical Float Valve",
+          "3/4\" GHT Deck Unit",
+          "Adjustable 2\" to 9\" water height",
+          "Vacation & hot-summer autofill"
+        ],
+        [
+          "Rain Bird 1ZEHTMR Timer",
+          "Offline Digital Timer",
+          "3/4\" GHT High-Flow",
+          "Up to 6 hrs per cycle (2x AA)",
+          "Private well duty/rest cycling"
+        ],
+        [
+          "Watts Brass Vacuum Breaker",
+          "Anti-Siphon Backflow",
+          "3/4\" GHT Forged Brass",
+          "ASSE 1011 non-continuous certified",
+          "Code compliance on submerged hoses"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Private Well Pumps With Automated Duty/Rest Cycling"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners on private wells enjoy the lowest water cost per gallon in the United States—roughly 1.45 kWh per 1,000 gallons, or $0.25 per 1,000 gallons at the $0.17/kWh national electricity benchmark, making a 15,148-gallon fill cost just $3.79 in pump power compared to $1,155 for three 6,500-gallon bulk water trucks at $385 per load ($295 to $525 range). However, running a domestic well pump nonstop for 18 to 30 hours risks dropping the casing drawdown below the intake, pulling in iron sediment, or overheating the submerged motor. Using a programmable cycle timer like the Rain Bird 1ZEHTMR or a multi-start smart schedule on the LinkTap G2S automates the recommended 45-minute run / 25-minute recovery rest rhythm, averaging 9.0 GPM over clock hours with zero trips back to the yard."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "ASSE 1011 Vacuum Breakers & Continuous-Pressure Float Valves",
+      "text": "US municipal plumbing codes require backflow protection whenever a submerged garden hose feeds a chlorinated pool. Standard ASSE 1011 hose-bib vacuum breakers (like the Watts brass unit) are rated for non-continuous pressure only: install them downstream of a smart shutoff timer—never trapped under 24/7 static pressure ahead of a continuously open float-valve autofill, which requires a continuous-pressure ASSE 1010 or 1024 device."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Setup for Zero-Overflow Smart Pool Fills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Calculate Exact Remaining Gallons",
+          "text": "Measure pool length, width, and vertical inches needed to reach the center of the skimmer faceplate, then confirm exact gallons and CCF in our Pool Volume Calculator before setting any valve."
+        },
+        {
+          "name": "Calibrate Live Flow With All Gear Attached",
+          "text": "Attach your smart timer, 3/4-inch high-flow hose, and any inline KDF pre-filter, then run a 5-gallon bucket timing test (300 / seconds = GPM) so flow losses are baked into your schedule."
+        },
+        {
+          "name": "Verify Anti-Siphon Placement and Hose Security",
+          "text": "Mount a non-continuous ASSE 1011 brass vacuum breaker after the timer if the hose end dips below the waterline, and weigh the hose down on steps or with a deck clip so pressure surges cannot whip it onto the lawn."
+        },
+        {
+          "name": "Program an 85% Primary Run Plus a Safety Ceiling",
+          "text": "Set volumetric timers like the LinkTap G2S to 85%–90% of calculated gallons (or timed valves like Orbit B-hyve XD for 85% of calculated hours) with fresh alkaline or lithium AA cells before starting."
+        },
+        {
+          "name": "Record Utility Meter Readings Before and After",
+          "text": "Snap timestamped photos of your municipal water meter before opening the valve and after final shutoff so you can document exact non-sewer gallons for utility pool-fill sewer credits."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Utility Sewer Credits, Leak Masking, and Battery Failsafes"
+    },
+    {
+      "type": "p",
+      "text": "In high-rate cities where wastewater charges represent 45% to 65% of the combined bill—such as Charlotte ($5.20 water vs. $7.90 sewer per 1,000 gal), Columbus ($6.45 water vs. $8.90 sewer), Tampa ($5.35 water vs. $7.55 sewer), or Atlanta ($7.85 water vs. $14.90 sewer)—claiming a municipal pool-fill sewer credit can cut a 15,000-gallon fill bill by $70 to $220. Smart timers that log runtimes or exact gallons help prove the water went into your pool rather than the sanitary sewer; pair them with [Water Flow Meters & Smart Monitors](/water-flow-meters-and-smart-monitors/) and check our [Sewer Credits & Water Utility Rules](/utility-sewer-credits-and-drought-rules/) guide before opening the tap. Finally, remember two critical failsafes: swap in fresh AA batteries every spring so a low-voltage solenoid never stalls open, and shut off continuous float autofills like the Pool Sentry M-3000 for 24 hours once a month for a bucket leak check so a silent underground pipe leak is never masked."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to convert your pool dimensions into exact runtime hours and shutoff gallons? Plug your length, depth, city rate, and measured GPM into our calculators—or check seasonal refill totals with the [Seasonal Pool Maintenance Cost Calculator](/seasonal-pool-maintenance-cost-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a volumetric flow-meter valve or a timed Wi-Fi hose valve safer for overnight pool fills?",
+      "a": "A volumetric shutoff valve with a built-in turbine sensor, such as the LinkTap G2S, is safer for overnight fills because it closes only after delivering your exact target gallon count. If neighborhood lawn irrigation lowers your water pressure from 55 PSI to 35 PSI at 5:00 a.m., a purely timed valve will under-fill, whereas an uncalibrated timer during a pressure spike can overfill a 16x32 ft pool at 319 gallons per inch."
+    },
+    {
+      "q": "How do I stop a battery-powered smart hose timer from failing open during a 20-hour fill?",
+      "a": "Most reputable smart hose valves use latching solenoids or motorized ball valves designed to fail closed if battery voltage drops below threshold, provided the batteries start healthy. Always install fresh lithium or name-brand alkaline AA batteries at the start of pool season, never use old zinc-carbon cells, and test one manual 2-minute open-and-close cycle in the app before leaving the hose running."
+    },
+    {
+      "q": "Can a continuous deck float leveler like the Pool Sentry M-3000 hide a pool leak?",
+      "a": "Yes. Because a mechanical float valve automatically replaces every lost quarter-inch of water, a cracked skimmer throat or leaking underground return line can silently waste 150 to 400 gallons per day—costing $50 to $250+ a month in city water—without your water line ever dropping. Shut off the autofill supply valve for 24 hours once a month and run a standard 5-gallon bucket evaporation test on the top step."
+    },
+    {
+      "q": "How should I program a hose timer to protect a private well pump during a full refill?",
+      "a": "Follow the well-pump hydraulic benchmark of 45 minutes running followed by 25 minutes of recovery rest, which averages about 9.0 GPM across clock hours. On a 15,148-gallon 15x30 ft pool, that cyclic schedule delivers roughly 1.45 kWh per 1,000 gallons ($0.25 per 1,000 gal at $0.17/kWh, or ~$3.79 total electric cost) while preventing well drawdown or thermal motor shutdown."
+    }
+  ],
+  "amazonProductIds": [
+    "orbit-bhyve-xd-smart-timer",
+    "linktap-g2s-wireless-timer",
+    "rachio-smart-hose-timer-kit",
+    "pool-sentry-m3000-leveler",
+    "rain-bird-1zehtmr-timer",
+    "insink-hose-auto-shutoff-nozzle"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-smart-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-g2s-wireless-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-smart-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rachio-smart-hose-timer-kit-review-for-pool-filling/"
+  ]
+}

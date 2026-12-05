@@ -1,0 +1,165 @@
+{
+  "slug": "gpi-tm075-vs-restmo-brass-flow-meter",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/gpi-tm075-vs-restmo-brass-flow-meter/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "gpi tm075 vs restmo hose flow meter",
+  "title": "GPI TM075 Turbine vs. RESTMO Brass Hose Meter: 20 GPM Dual-Hose Test",
+  "seoTitle": "GPI TM075 vs. RESTMO Brass Flow Meter: 20 GPM Dual-Hose Test",
+  "metaDescription": "GPI TM075 vs. RESTMO Brass flow meter: see how a 20 GPM Schedule 80 PVC turbine compares to a 12 GPM 3/4\" GHT brass meter for 18,000-gallon dual-hose fills.",
+  "excerpt": "Compare the 2–20 GPM GPI TM075 Schedule 80 PVC turbine meter against the 0.3–12 GPM RESTMO Brass 3/4\" GHT hose meter in dual-spigot pool fill scenarios. Learn where hose-end meters bottleneck flow and when NPT plumbing pays off.",
+  "quickAnswer": "In a 20.0 GPM dual-hose pool fill, the GPI TM075 (3/4\" FNPT, +/- 3% from 2–20 GPM) handles full combined flow without choking pressure, finishing an 18,000-gallon fill in 15.0 hours. The RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% from 0.3–12 GPM) is rated for single-spigot 5/8\" hoses up to 12 GPM—making it faster to thread on for routine 8.5 GPM top-offs, while dual-hose setups should either run two RESTMO meters (one per spigot) or one GPI TM075 after the Y-manifold.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene showing two garden hoses joined at a brass Y-manifold feeding a PVC inline digital water flow meter next to an inground US swimming pool deck in bright afternoon sun, crisp detail, 35mm camera, zero text or watermarks",
+    "alt": "Dual garden hoses connected to a Y-manifold and inline flow meter beside an inground swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Single-Spigot Convenience vs. Dual-Hose 20 GPM Capacity"
+    },
+    {
+      "type": "p",
+      "text": "When filling an 18,000-gallon pool (24.06 CCF at 748.052 gallons per CCF), flow rate is the difference between finishing overnight and babysitting hoses for two days. A single 5/8-inch garden hose at 8.5 GPM needs 35.3 hours, whereas two spigots combined into a 20.0 GPM rig finish in 15.0 hours."
+    },
+    {
+      "type": "p",
+      "text": "That 12-to-20 GPM jump exposes the core design split between the RESTMO Brass Water Flow Meter and the GPI TM075. RESTMO is engineered as a thread-on 3/4-inch GHT hose-end tool for 0.3 to 12 GPM, while GPI TM075 is a Schedule 80 PVC pipe-threaded turbine built for 2 to 20 GPM manifolds."
+    },
+    {
+      "type": "table",
+      "caption": "GPI TM075 vs. RESTMO Lineup: Flow Range, Threads, and Pool Fill Fit",
+      "headers": [
+        "Metric",
+        "GPI TM075 Digital Turbine",
+        "RESTMO Brass Flow Meter",
+        "RESTMO Wi-Fi / O-Flow"
+      ],
+      "rows": [
+        [
+          "Thread Type",
+          "3/4\" FNPT (needs GHT adapters)",
+          "3/4\" GHT Swivel Brass",
+          "3/4\" GHT (Brass Hub / ABS)"
+        ],
+        [
+          "Calibrated Flow Range",
+          "2.0 to 20.0 GPM (+/- 3%)",
+          "0.3 to 12.0 GPM (+/- 5%)",
+          "0.3–12 GPM (Wi-Fi) / 0.5–10.5 (O-Flow)"
+        ],
+        [
+          "Low-Flow Trickle Detection",
+          "Weak below 2.0 GPM",
+          "Strong down to 0.3 GPM",
+          "Strong down to 0.3–0.5 GPM"
+        ],
+        [
+          "20 GPM Dual-Hose Manifold",
+          "Yes (handles full 20 GPM)",
+          "Use 1 per spigot (10 GPM each)",
+          "Use 1 per spigot (10 GPM each)"
+        ],
+        [
+          "Display & Smart Alerts",
+          "Local LCD (Total / Batch)",
+          "Local LCD (4 Modes)",
+          "Wi-Fi App Alerts / 180-deg Flip LCD"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two Ways to Meter a 20 GPM Dual-Hose Pool Fill"
+    },
+    {
+      "type": "p",
+      "text": "If your property has two exterior hose bibbs on separate 3/4-inch branch lines, you have two clean hydraulic options for metering a 20.0 GPM fill:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Single-meter manifold approach: Run two 5/8-inch hoses into a full-port 3/4-inch Y-connector and place one GPI TM075 (with brass MNPT-to-GHT adapters) downstream feeding a 3/4-inch discharge hose into the pool.",
+        "Per-spigot approach: Thread one RESTMO Brass Water Flow Meter (or RESTMO O-Flow on tight wall bibbs) onto each individual spigot. Each spigot runs at ~8.5 to 10.0 GPM—inside RESTMO's 0.3–12 GPM spec—and you simply add the two totals together."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why You Should Never Run Two Hoses Through One 12 GPM Hose Meter",
+      "text": "Forcing 18 to 20 GPM through a meter rated for 12 GPM creates unnecessary friction loss (dropping your actual fill rate by 2–4 GPM) and spins the internal impeller beyond its calibrated curve, which can over-count gallons on your sewer-credit log."
+    },
+    {
+      "type": "h2",
+      "text": "Thread Durability, Brass Swivels, and Sunlight Exposure"
+    },
+    {
+      "type": "p",
+      "text": "Because pool fills happen outdoors in high UV and 85°F to 105°F summer heat, housing and thread materials matter. The RESTMO Brass Water Flow Meter uses heavy-duty brass swivel inlets and outlets rated IPX6 with a CR2032 battery, preventing cross-threading when you swap hoses between the front and back spigots."
+    },
+    {
+      "type": "p",
+      "text": "The GPI TM075 uses Schedule 80 PVC—rigid, UV-tolerant, and immune to galvanic corrosion—making it ideal if you leave it semi-permanently plumbed at your pool equipment pad. Just remember to unscrew or drain any digital meter before the first hard freeze, as trapped water expanding inside the turbine chamber will crack the housing."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Choosing Between GPI TM075 and RESTMO"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test Your Spigot Flow Rate",
+          "text": "Time how many seconds it takes to fill a 5-gallon bucket. If a 5-gallon bucket fills in 20 seconds or less (15+ GPM), choose the GPI TM075."
+        },
+        {
+          "name": "Check Your Top-Off Habits",
+          "text": "If you mostly add 300 to 800 gallons weekly to replace evaporation at 8.5 GPM, the RESTMO Brass or RESTMO Wi-Fi Smart Water Flow Meter is faster to attach and reads low flows accurately down to 0.3 GPM."
+        },
+        {
+          "name": "Verify Utility Sewer-Credit Rules",
+          "text": "Ask your water utility if they accept a photo of a single-session digital meter reset to zero before and after your spring fill."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallons, CCF conversion, and hose runtime hours in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which meter is better if I only have one 5/8-inch garden hose?",
+      "a": "The RESTMO Brass Water Flow Meter is the better choice for a single 5/8-inch hose. It threads directly onto your 3/4\" GHT spigot without adapters, tracks low flows down to 0.3 GPM, and matches the 8.5 GPM typical flow of a 5/8-inch hose."
+    },
+    {
+      "q": "Can I use the RESTMO Wi-Fi Smart Water Flow Meter for unattended overnight fills?",
+      "a": "Yes. The RESTMO Wi-Fi Smart Water Flow Meter pairs with a 2.4GHz Wi-Fi hub to stream live GPM and cumulative gallons to your phone, allowing you to set target alerts so you do not overfill the pool overnight."
+    },
+    {
+      "q": "How much does an 18,000-gallon fill cost on municipal water vs. a private well?",
+      "a": "On municipal water at $8.00 per 1,000 gallons (water + sewer), 18,000 gallons costs $144.00. On a private well averaging 1.45 kWh per 1,000 gallons at $0.17/kWh ($0.25/1,000 gal), the electricity cost is only $4.50, though you must respect a 45-minute run / 25-minute rest cycle."
+    },
+    {
+      "q": "Do I need a backflow preventer when filling a pool with a garden hose?",
+      "a": "Yes. Always keep an anti-siphon vacuum breaker on your outdoor spigot and never submerge the hose end below the pool waterline without one, preventing pool water from siphoning into your household drinking supply if municipal pressure drops."
+    }
+  ],
+  "amazonProductIds": [
+    "gpi-tm075-digital-turbine-meter",
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/gardena-aquacount-vs-save-a-drop-water-meter/",
+    "/water-flow-meters-and-smart-monitors/orbit-hose-meter-vs-save-a-drop-p0550/",
+    "/water-flow-meters-and-smart-monitors/gpi-tm075-vs-fill-rite-digital-turbine-meter/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

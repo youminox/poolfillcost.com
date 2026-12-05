@@ -1,0 +1,162 @@
+{
+  "slug": "water-truck-delivery-for-saltwater-pool-conversion",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/water-truck-delivery-for-saltwater-pool-conversion/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "water truck refill before saltwater pool conversion",
+  "title": "Draining & Refilling via Water Truck for a Saltwater Pool Conversion",
+  "seoTitle": "Water Truck Drain & Refill for a Saltwater Pool Conversion",
+  "metaDescription": "Refill after a saltwater pool conversion with a 6,500-gal water truck ($385 avg, 45 min) to reset TDS and CYA before adding salt. Run our fill calculator.",
+  "excerpt": "Converting an older chlorine pool to a salt chlorine generator often requires draining high-CYA, high-TDS water first. Learn when a 6,500-gallon bulk water truck refill pays off, how much pool-grade salt to budget, and how to prevent calcium scale on new titanium salt cells.",
+  "quickAnswer": "If your existing chlorine pool has CYA above 80 ppm, Calcium Hardness above 400 ppm, or Total Dissolved Solids (TDS) over 2,000 ppm, draining 50% to 100% before a saltwater conversion prevents immediate salt-cell scaling and chlorine lock. Refilling with 6,500-gallon potable water trucks ($385 avg per load, 45 minutes each) resets baseline water in hours instead of 15–30 hours by garden hose.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US backyard swimming pool equipment pad next to a sunlit pool, newly installed inline saltwater chlorine generator cell plumbed into white schedule-40 PVC pipe, several 40-pound bags of pool salt stacked neatly beside a clear water test kit on a paver patio, natural daylight, no brand logos or text",
+    "alt": "Residential pool equipment pad with a saltwater chlorine generator cell and pool salt bags ready for startup"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Saltwater Conversions Often Start With a Drain and Refill"
+    },
+    {
+      "type": "p",
+      "text": "Installing a salt chlorine generator (SCG) does not magically erase years of accumulated trichlor stabilizer, calcium hardness, or dissolved metals. Most salt cells require 2,700 to 3,400 ppm of pure sodium chloride (NaCl) to generate chlorine efficiently. If your 13,000-gallon or 19,500-gallon pool already carries 110 ppm CYA and 450 ppm Calcium Hardness, adding 350 to 500 pounds of salt on top of old water invites rapid calcium carbonate flaking inside the warm titanium cell plates."
+    },
+    {
+      "type": "p",
+      "text": "Performing a partial (50%) or full (100%) drain before your salt cell goes live gives you a clean 0 ppm CYA baseline and low TDS—and ordering potable water trucks gets the pool refilled in 45 to 90 minutes so plaster or vinyl walls are never left baking dry."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Existing Salt Levels Before Adding Fresh Salt",
+      "text": "Old liquid-chlorine or cal-hypo pools often already contain 600 to 1,200 ppm of residual chloride salt. Even after a 50% drain and water truck refill, always test starting salt with a Taylor K-1766 or digital salinity meter before dumping in 40-pound bags."
+    },
+    {
+      "type": "h2",
+      "text": "Saltwater Conversion Refill Math: Water Trucks vs. Garden Hose"
+    },
+    {
+      "type": "p",
+      "text": "Below is the full cost and time breakdown for a 13,000-gallon pool (two 6,500-gallon loads) and a 19,500-gallon pool (three 6,500-gallon loads) undergoing a complete drain-and-refill conversion, including baseline startup chemicals and 99.8% pure pool-grade salt."
+    },
+    {
+      "type": "table",
+      "caption": "Saltwater Conversion Refill Budget (Water Trucks vs. 3/4\" Hose @ $10/1k Gal)",
+      "headers": [
+        "Pool Size & Scope",
+        "Water Truck Cost ($385/Load)",
+        "3/4\" Hose Cost (14.5 GPM)",
+        "Salt Needed (to 3,200 ppm)",
+        "Startup Chemicals + Sequestrant"
+      ],
+      "rows": [
+        [
+          "13,000 Gal (50% Drain — 1 Truck)",
+          "$385 (45 min)",
+          "$65 (7.5 hrs)",
+          "~300–350 lbs (8–9 bags)",
+          "~$145 base startup"
+        ],
+        [
+          "13,000 Gal (100% Drain — 2 Trucks)",
+          "$770 (1.5 hrs)",
+          "$130 (14.9 hrs)",
+          "347 lbs (9 bags)",
+          "~$145 base startup"
+        ],
+        [
+          "19,500 Gal (100% Drain — 3 Trucks)",
+          "$1,155 (2.25 hrs)",
+          "$195 (22.4 hrs)",
+          "520 lbs (13 bags)",
+          "~$190 scaled startup"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Potable Stainless Tankers Are Critical for Salt Pools"
+    },
+    {
+      "type": "p",
+      "text": "Saltwater chlorine generators create a high-pH environment right at the cell plates as chlorine gas and sodium hydroxide form. If your refill water comes from an uncertified construction truck or high-iron well, dissolved iron and copper will plate onto your titanium cell blades and stain pool steps."
+    },
+    {
+      "type": "p",
+      "text": "Insist on a state-certified 304/316 stainless steel potable tanker hauling treated municipal water. If you top off the final few hundred gallons with a garden hose, run it through a Pleatco PureStart 3/4-inch GHT inline pre-filter and measure exact gallons with a RESTMO brass flow meter. Before energizing the salt cell, add Jack's Magic The Purple Stuff—specifically formulated for saltwater and high-TDS startups—to lock up trace metals."
+    },
+    {
+      "type": "h2",
+      "text": "Startup Sequence After the Water Truck Leaves"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Circulate and test baseline truck water (salt cell OFF)",
+          "text": "Leave the salt chlorine generator powered off for the first 24 hours. Circulate the fresh fill for 2 hours and test pH, Total Alkalinity, Calcium Hardness, and Free Chlorine with a Taylor K-2006C FAS-DPD kit."
+        },
+        {
+          "name": "Dose metal sequestrant and liquid chlorine",
+          "text": "Add Jack's Magic The Purple Stuff per label dosage, balance pH to 7.4–7.6, and bring Free Chlorine to 3 ppm using plain liquid bleach so the pool is sanitized immediately."
+        },
+        {
+          "name": "Dissolve pool-grade salt for 24 hours",
+          "text": "Broadcast 99.8% pure evaporated pool salt across the shallow end and brush until dissolved. Run the circulation pump continuously for 24 hours before turning the salt cell on so concentrated brine does not trip high-amp cell errors."
+        },
+        {
+          "name": "Add CYA stabilizer to 60–70 ppm",
+          "text": "Once the cell is running, hang granular CYA in a skimmer sock to reach 60–70 ppm (the sweet spot for saltwater pools) and consider a solar cover to cut evaporation by 78% and retain both heat and salt water."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Long-Term Operating Cost After Conversion"
+    },
+    {
+      "type": "p",
+      "text": "Once your fresh fill is balanced, a saltwater pool amortizes cell replacement at roughly $48 per month across a 5-year cell lifespan, compared to $68 per month in average DIY trichlor/liquid chlorine chemicals or $215 per month for full weekly service. Pairing your conversion with a variable-speed pump (135 kWh/month vs. 420 kWh/month on single-speed, saving ~$48/month at $0.17/kWh) makes the upgrade pay back even faster."
+    },
+    {
+      "type": "cta",
+      "text": "Planning a saltwater conversion this season? Compare your water truck vs. hose refill cost and ongoing monthly chemical savings in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I have to drain 100% of my pool before converting to saltwater?",
+      "a": "Not always. If your CYA is under 60 ppm and Calcium Hardness is under 350 ppm, you can convert without draining. If CYA exceeds 80–100 ppm, a 50% to 100% drain and water truck refill prevents chlorine lock and cell scaling."
+    },
+    {
+      "q": "How long should I wait after adding salt before turning on the salt cell?",
+      "a": "Wait a full 24 hours with the circulation pump running. Turning on the salt cell while undissolved salt sits on the main drain pulls hyper-saline water through the plates and can damage the power supply."
+    },
+    {
+      "q": "How many 40-lb bags of salt does a 13,000-gallon fresh fill need?",
+      "a": "To reach 3,200 ppm from zero salt in 13,000 gallons requires 347 pounds of pool salt—just under nine 40-pound bags."
+    },
+    {
+      "q": "Can I use a solar cover on a saltwater pool?",
+      "a": "Yes. A solar cover reduces water evaporation by up to 78%, which keeps your water level steady, reduces top-off water bills, and prevents salt dilution from frequent hose refills."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/water-truck-vs-2-inch-trash-pump-from-neighbor-well/",
+    "/water-truck-delivery-vs-garden-hose/septic-field-protection-heavy-water-truck-parking/",
+    "/water-truck-delivery-vs-garden-hose/what-happens-if-water-truck-comes-up-1500-gallons-short/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

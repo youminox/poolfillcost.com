@@ -1,0 +1,193 @@
+{
+  "slug": "how-many-gallons-and-fill-time-10ft-x-40ft-lap-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-40ft-lap-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 10x40 ft backyard lap pool",
+  "title": "10x40 ft Backyard Lap Pool: Exact Gallons, Fill Time & Cost",
+  "seoTitle": "10x40 ft Lap Pool Gallons (12,717 Gal), Fill Time & Cost",
+  "metaDescription": "A 10x40 ft backyard lap pool holds 12,717 US gallons and takes 24.9 hours at 8.5 GPM or 14.6 hours at 14.5 GPM. Run your exact utility bill in our calculator.",
+  "excerpt": "A standard 10x40 ft backyard lap pool with a 4.0 to 4.5 ft depth holds 12,717 US gallons (17.00 CCF) and takes 14.6 to 24.9 hours to fill by garden hose. Learn the exact volume math, municipal water vs. tanker truck costs, and startup chemical dosages for CYA and salt.",
+  "quickAnswer": "A 10x40 ft rectangular backyard lap pool with a 4.0 ft shallow end and 4.5 ft deep end (4.25 ft average depth) holds 12,717 US gallons, or 17.00 CCF. Filling it with a standard 5/8-inch garden hose at 8.5 GPM takes 24.9 hours, while a high-flow 3/4-inch hose at 14.5 GPM cuts fill time to 14.6 hours. Expect a municipal water bill of $70 to $185 depending on local sewer charges, or roughly $590 to $1,050 for 2.0 bulk water tanker loads.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a sleek 10x40 ft rectangular backyard lap pool with travertine coping in a sunlit suburban US yard, a bright green 3/4-inch garden hose with a brass inline flow meter filling the shallow end, crisp morning sunlight, clear turquoise water, zero text or logos",
+    "alt": "10x40 ft rectangular backyard lap pool filling from a high-flow garden hose in morning sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Exact Gallon Math for a 10x40 ft Backyard Lap Pool"
+    },
+    {
+      "type": "p",
+      "text": "Calculating the water volume of a 10x40 ft rectangular lap pool starts with the standard US hydraulics multiplier of 7.48052 gallons per cubic foot. Most residential lap pools maintain a uniform 4.0 ft to 4.5 ft profile so swimmers can execute flip turns without scraping knuckles on the floor while keeping total heating and chemical loads manageable. Averaging those two depths gives 4.25 ft across the 400-square-foot surface footprint."
+    },
+    {
+      "type": "p",
+      "text": "Multiplying 10 ft by 40 ft by 4.25 ft yields 1,700 cubic feet of water. Multiplying 1,700 cubic feet by 7.48052 equals 12,716.88, which rounds cleanly to 12,717 US gallons. On a municipal water meter, that volume equals exactly 17.00 CCF (hundred cubic feet, where 1 CCF = 748.052 gallons) or 12.72 billing units of 1,000 gallons."
+    },
+    {
+      "type": "p",
+      "text": "If your 10x40 ft lap pool has a flat 4.0 ft floor from end to end, volume drops to 11,969 US gallons (16.00 CCF). Conversely, a deeper 4.5 ft flat-bottom or 3.5-to-5.5 ft sport-lap configuration holds 13,465 US gallons (18.00 CCF). Always measure from the pool floor to the mid-skimmer waterline—roughly 4 to 6 inches below the coping—rather than the top of the concrete beam."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Time: 8.5 GPM vs. 14.5 GPM and Dual Spigots"
+    },
+    {
+      "type": "p",
+      "text": "Hose diameter and static household water pressure dictate whether a 12,717-gallon fill finishes in a single afternoon or stretches past a full 24-hour day. Standard 5/8-inch vinyl garden hoses at 45 PSI typically deliver 8.5 gallons per minute (GPM), whereas upgrading to a true 3/4-inch internal-diameter contractor hose boosts flow to roughly 14.5 GPM by slashing friction loss along a 50-foot run."
+    },
+    {
+      "type": "table",
+      "caption": "10x40 ft Lap Pool (12,717 Gallons) Fill Time & Delivery Benchmarks",
+      "headers": [
+        "Fill Method",
+        "Flow Rate / Load Size",
+        "Total Fill Time",
+        "Estimated Cost Range (USD)"
+      ],
+      "rows": [
+        [
+          "Light 1/2\" Hose (or 100 ft Run)",
+          "5.5 GPM",
+          "38.5 hours",
+          "$70 – $185 (Municipal)"
+        ],
+        [
+          "Standard 5/8\" Garden Hose",
+          "8.5 GPM",
+          "24.9 hours",
+          "$70 – $185 (Municipal)"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "14.6 hours",
+          "$70 – $185 (Municipal)"
+        ],
+        [
+          "Dual Spigots (Two Hoses)",
+          "20.0 GPM combined",
+          "10.6 hours",
+          "$70 – $185 (Municipal)"
+        ],
+        [
+          "Private Well (45m run / 25m rest)",
+          "9.0 GPM effective",
+          "23.6 hours",
+          "~$3.18 Electricity ($0.17/kWh)"
+        ],
+        [
+          "Bulk Water Tanker Truck",
+          "2.0 loads (6,500 gal/load)",
+          "~1.5 hours unload",
+          "$590 – $1,050"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Protect Private Wells During a 12,717-Gallon Fill",
+      "text": "Never run a residential well pump continuously for 24 hours to fill a lap pool. Follow a 45-minute run / 25-minute recovery cycle so the aquifer recharges and the submersible motor does not overheat. At 1.45 kWh per 1,000 gallons and $0.17/kWh, the electricity cost for 12,717 gallons is only ~$3.18, making well water cheap if you pace the draw."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Utility Bill vs. Bulk Water Tanker Cost"
+    },
+    {
+      "type": "p",
+      "text": "On a municipal water supply, 12,717 gallons (17.00 CCF) usually triggers tiered residential rates. In low-rate Sunbelt or Midwest cities charging $4.00 to $6.00 per 1,000 gallons with a sewer-credit waiver, the fill costs $51 to $76. In higher-tier coastal or drought-regulated districts where combined water and wastewater rates reach $11.00 to $14.50 per 1,000 gallons, the same 12,717 gallons can push your monthly bill up by $140 to $185."
+    },
+    {
+      "type": "p",
+      "text": "Calling a bulk water hauler is faster but substantially pricier per gallon. Because a standard US residential tanker holds 6,500 gallons, a 12,717-gallon lap pool requires 2.0 loads (with the second truck topping off the remaining 6,217 gallons). At $295 to $525 per load (averaging $385), two tanker deliveries run $590 to $1,050 and unload in roughly 90 minutes total."
+    },
+    {
+      "type": "h2",
+      "text": "CYA, Salt, and Startup Chemical Dosages for 12,717 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Once the waterline hits mid-skimmer, balance your 12,717-gallon shell immediately before UV rays strip free chlorine or low calcium etches plaster. Use a drop-count FAS-DPD kit rather than test strips so your initial chemical additions match the exact 12,717-gallon volume:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Cyanuric Acid (CYA / Stabilizer): Add 4.2 lbs of granular stabilizer to reach a 40 ppm baseline for chlorine protection (or 7.4 lbs if targeting 70 ppm for a saltwater chlorine generator).",
+        "Pool Salt (40-lb Bags): Add 8 bags (320 lbs) of 99.8% pure pool salt to reach roughly 3,000 ppm salinity from a 0 ppm municipal fill.",
+        "Liquid Chlorine (12.5% Sodium Hypochlorite): Add 39 fl oz (about 1.2 quarts) to establish an initial 3.0 ppm Free Chlorine residual.",
+        "Startup Chemical Budget: Expect to spend roughly $125 to $145 on initial stabilizer, calcium hardness increaser, alkalinity/pH adjusters, and chlorine for a fresh 12,717-gallon fill."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware to Meter, Speed Up, and Test Your Fill"
+    },
+    {
+      "type": "p",
+      "text": "Four pieces of brass-threaded and titration hardware make filling a 10x40 ft lap pool predictable and utility-audit ready:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install a Brass Inline Flow Meter",
+          "text": "Thread the RESTMO Brass Water Flow Meter (3/4\" GHT brass swivel, +/- 5% accuracy across 0.3–12 GPM) onto your hose bib to log exact total gallons as proof for municipal sewer-credit applications."
+        },
+        {
+          "name": "Upgrade to a 3/4-Inch High-Flow Hose",
+          "text": "Swap narrow 5/8\" tubing for a Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose (150 PSI working pressure, hybrid polymer) to jump from 8.5 GPM to ~14.5 GPM and shave 10.3 hours off your fill."
+        },
+        {
+          "name": "Set a Smart Auto-Shutoff Timer",
+          "text": "Pair your spigot with an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub (3/4\" GHT, 1 min to 24 hr cycles) so an overnight fill never overflows the coping or floods decking."
+        },
+        {
+          "name": "Verify Chemistry with Drop Titration",
+          "text": "Test pH, Total Alkalinity, Calcium Hardness, CYA, and Free Chlorine down to 0.2 or 0.5 ppm using the Taylor K-2006C Complete FAS-DPD Pool Water Test Kit before turning on the heater or salt cell."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Ready to price your exact local water tiers? Plug 12,717 gallons into our Pool Volume & Fill Cost Calculator or compare hose hours against local haulers in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many CCF is 12,717 gallons on a US water bill?",
+      "a": "Because 1 CCF (one hundred cubic feet) equals 748.052 US gallons, a 12,717-gallon fill equals exactly 17.00 CCF. If your utility bills per 1,000 gallons instead of CCF, the fill registers as 12.72 billing units."
+    },
+    {
+      "q": "Can I get a sewer credit for filling a 10x40 ft lap pool?",
+      "a": "Many US municipal utilities offer a one-time annual pool-fill sewer abatement because pool water evaporates rather than entering the sanitary sewer. Call your water department before turning on the spigot; most require starting and ending meter photos or readings from a 3/4\" GHT inline flow meter."
+    },
+    {
+      "q": "Why does a 3/4-inch hose fill a 10x40 ft pool 10 hours faster than a 5/8-inch hose?",
+      "a": "Increasing internal hose diameter from 5/8 inch to 3/4 inch boosts cross-sectional flow area by 44% and sharply reduces friction loss. At 45–55 PSI residential pressure, flow rises from roughly 8.5 GPM to 14.5 GPM, cutting a 24.9-hour fill down to 14.6 hours."
+    },
+    {
+      "q": "How much does a solar cover save on a 10x40 ft lap pool?",
+      "a": "A 400 sq ft solar blanket cuts evaporative water loss by roughly 78% and reduces heat loss overnight. In warm, windy US climates, that prevents hundreds of gallons of weekly top-offs and lowers makeup chemical demand."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "flexzilla-3-4-garden-hose-50ft",
+    "taylor-k2006c-fas-dpd-kit",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-45ft-lap-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-50ft-exercise-lap-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-20ft-x-40ft-diving-inground/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

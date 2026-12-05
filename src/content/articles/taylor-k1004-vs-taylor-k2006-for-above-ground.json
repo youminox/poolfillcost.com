@@ -1,0 +1,80 @@
+{
+  "slug": "taylor-k1004-vs-taylor-k2006-for-above-ground",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k1004-vs-taylor-k2006-for-above-ground/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k1004 vs k2006 above ground pool",
+  "title": "Taylor K-1004 vs. K-2006: Which Drop Kit for Above-Ground Pools?",
+  "seoTitle": "Taylor K-1004 vs K-2006 for Above-Ground Pools: Which Kit Fits",
+  "metaDescription": "Taylor K-1004 vs K-2006 for a 24-ft round above-ground pool (about 15,900 gal): tests covered, kit limits, fill hours. Use our fill calculator.",
+  "excerpt": "This comparison shows which Taylor drop kit matches an above-ground pool's size, chemistry, and fill routine. You get gallon math for a 24-foot round pool and a clear rule for when the simpler kit stops being enough.",
+  "quickAnswer": "The Taylor K-1004 is a compact DPD kit for chlorine, pH, and alkalinity in a hard travel case, enough for simple above-ground upkeep. The K-2006 adds FAS-DPD titration with 0.2 ppm resolution and the full panel including CYA. A 24-foot round pool at 4 feet deep holds about 14,200 gallons and takes roughly 28 hours to fill at 8.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a 24-foot round above-ground pool with a steel wall and a white resin deck ladder, a hard-case drop test kit and a compact reagent kit sitting open on a deck rail, late afternoon sun, wide angle from the deck, no text, no words, no logos, no watermarks",
+    "alt": "Round above-ground pool with two Taylor-style test kits open on the deck rail in afternoon sun"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Start with your gallons, not the kit" },
+    { "type": "p", "text": "Above-ground pools are smaller and more variable than in-ground pools, so kit choice should start with volume. A 24-foot round pool with a 4-foot water depth holds pi x 12 x 12 x 4 x 7.48 = 13,537 gallons by geometry, and using the 5.87519 round multiplier from the pricing benchmark, 24 x 24 x 4 x 5.87519 = 13,536 gallons. Most owners overestimate by assuming full wall height. A 52-inch wall filled to 48 inches in the middle is about 13,500 gallons, not 16,000." },
+    { "type": "p", "text": "Fill that with a 5/8-inch hose at 8.5 GPM and it takes 13,536 / 8.5 = 1,592 minutes, or 26.5 hours. At $5.00 per 1,000 gallons the fill is $67.68, or 18.1 CCF. Vinyl liner pools in particular should not sit empty or half filled for long, so the fill window and chemistry setup are one project." },
+    { "type": "h2", "text": "What each kit actually tests" },
+    { "type": "table", "caption": "Taylor K-1004 vs. K-2006 (listing specs)", "headers": ["Feature", "Taylor K-1004", "Taylor K-2006"], "rows": [
+      ["Chlorine method", "DPD drop titration, 0.5-10 ppm Cl", "FAS-DPD drop titration, 0.2 ppm resolution"],
+      ["pH", "Yes", "Yes"],
+      ["Total alkalinity", "Yes", "Yes"],
+      ["Calcium hardness", "Not part of the compact kit", "Yes"],
+      ["CYA", "Not part of the compact kit", "Yes"],
+      ["Combined chlorine", "Limited", "Yes, FAS-DPD separates free from total"],
+      ["Reagent volume", "Compact, hard travel case", "0.75 oz reagents"],
+      ["Best use", "Simple above-ground upkeep", "Weekly and startup testing"]
+    ] },
+    { "type": "p", "text": "The missing CYA test is the biggest limitation for an outdoor above-ground pool. Without a CYA reading you cannot choose a correct free chlorine target, and you cannot tell whether you overdosed stabilizer using trichlor pucks. Above-ground pools with a skimmer-mounted tablet feeder frequently see CYA climb past 80 ppm over a season." },
+    { "type": "callout", "variant": "benchmark", "title": "Stabilizer math for a 13,500-gallon pool", "text": "About 13 ounces of cyanuric acid per 10,000 gallons raises CYA by roughly 10 ppm, so a 13,500-gallon pool needs about 17.5 oz per 10 ppm. Reaching 40 ppm from zero takes roughly 4.4 lb. If trichlor pucks keep adding CYA, you need a CYA test to know when to stop." },
+    { "type": "h2", "text": "Which kit for which above-ground owner" },
+    { "type": "ul", "items": [
+      "Choose the K-1004 if you run liquid chlorine only, refill a small 12 to 15 foot pool each spring, and want a compact case on a deck shelf.",
+      "Choose the K-2006 if you use trichlor tablets, because CYA tracking prevents chlorine lock and over-stabilization.",
+      "Choose the K-2006C instead if your pool exceeds 18,000 gallons or you SLAM often; the 2 oz bottles last longer.",
+      "Consider the K-2005 if you run bromine or maintain a hot tub alongside the pool; it is a 9-parameter DPD color-comparator kit.",
+      "Skip the K-1004 if your fill water is hard and you have a vinyl liner and need to monitor calcium hardness, since low calcium can pit plaster but in vinyl, high calcium scales equipment."
+    ] },
+    { "type": "h2", "text": "Fill-water scenarios that change the answer" },
+    { "type": "table", "caption": "Fill benchmarks for a 24-foot round above-ground pool at 4 feet (13,536 gal)", "headers": ["Source", "Flow", "Fill hours", "Cost at $5 / 1,000 gal", "Notes"], "rows": [
+      ["Standard 5/8\" hose", "8.5 GPM", "26.5", "$67.68", "Typical single spigot"],
+      ["Long 1/2\" or 100 ft run", "5.5 GPM", "41.0", "$67.68", "Slow; plan two days"],
+      ["3/4\" high-flow hose", "14.5 GPM", "15.6", "$67.68", "Needs a 3/4\" spigot"],
+      ["Dual spigots", "20 GPM", "11.3", "$67.68", "Watch household pressure"],
+      ["Private well", "9 GPM", "25.1", "about $3.40 in electricity", "Use 45 min run / 25 min rest"],
+      ["Water truck", "6,500 gal per load", "3 loads", "about $885 to $1,575", "3 loads at $295 to $525 each"]
+    ] },
+    { "type": "p", "text": "Well fills deserve extra attention: at 1.45 kWh per 1,000 gallons and $0.17 per kWh, pumping 13,536 gallons costs about $3.34 in electricity. The bigger concern is dissolved iron. A DPD chlorine kit will not warn you that new chlorine will oxidize iron into rust-colored particles on a vinyl liner." },
+    { "type": "h2", "text": "A weekly testing routine for above-ground pools" },
+    { "type": "steps", "items": [
+      { "name": "Sample away from the return", "text": "Collect at elbow depth on the far side of the pool from the return jet." },
+      { "name": "Test free chlorine first", "text": "Chlorine decays quickly, so test it before the water sits." },
+      { "name": "Test pH and TA", "text": "Hold pH at 7.4 to 7.6 and total alkalinity at 70 to 100 ppm for vinyl; lower TA suits trichlor use." },
+      { "name": "Test CYA monthly", "text": "With the K-2006 or K-2006C, check CYA monthly and stop adding stabilizing pucks above 50 ppm." },
+      { "name": "Log values", "text": "Write down the numbers so you can spot slow drift before it causes a liner stain or algae." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Vinyl liners and low calcium or low pH", "text": "Persistently low pH or very soft water can wrinkle and fade liners over time. A kit that tests alkalinity and pH is essential, and a CYA reading prevents chlorine lock that tempts owners to over-shock." },
+    { "type": "cta", "text": "Check your own gallons and fill hours in the Pool Volume & Fill Cost Calculator before you pick a kit, since a larger pool justifies the bigger reagent volume." }
+  ],
+  "faqs": [
+    { "q": "How many gallons is a 24-foot round above-ground pool?", "a": "At 4 feet of water it is about 13,536 gallons using the 5.87519 round multiplier. At 52 inches deep it is about 14,660 gallons." },
+    { "q": "Is the K-1004 enough for a small above-ground pool?", "a": "It covers chlorine, pH, and alkalinity, which suits liquid-chlorine-only upkeep. If you use tablets with CYA, upgrade to a kit that tests CYA." },
+    { "q": "How long does it take to fill an above-ground pool with a garden hose?", "a": "A 13,536-gallon pool takes about 26.5 hours at 8.5 GPM and 15.6 hours with a 3/4-inch high-flow hose at 14.5 GPM." },
+    { "q": "Does well water fill change the kit I need?", "a": "Yes. Wells can add iron and copper that a Taylor chlorine kit does not measure. Screen the raw water first and use a kit with CYA and TA for follow-up." }
+  ],
+  "amazonProductIds": ["taylor-k1004-trouble-shooter", "taylor-k2006-standard-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-speedstir-vs-manual-swirling-accuracy/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-vs-colorq-pro-9/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-trutest-digital-vs-aquachek-select-strips/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

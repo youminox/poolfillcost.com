@@ -1,0 +1,75 @@
+{
+  "slug": "best-timers-with-long-6-to-24-hour-single-run-limits",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-timers-with-long-6-to-24-hour-single-run-limits/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best hose timer 12 hour 24 hour run limit",
+  "title": "Best Hose Timers Supporting 12-to-24-Hour Continuous Fill Runs",
+  "seoTitle": "Hose Timer With 12 to 24 Hour Run Limit for Long Pool Fills",
+  "metaDescription": "Hose timer with a 12 to 24 hour run limit: 15,000 gal takes 29.4 hr at 8.5 GPM. See which timers handle long runs, then use the fill calculator.",
+  "excerpt": "Many hose timers were built for 30-minute lawn cycles and cap a single run far below what a pool fill needs. Learn how to match the run limit to your gallons and chain cycles when you must.",
+  "quickAnswer": "A 12,000-gallon pool takes 23.5 hours on a standard 8.5 GPM hose, and 15,000 gallons takes 29.4 hours, so you need a timer with a long single-run limit or a plan to chain cycles. The Orbit B-hyve XD lists cycles from 1 minute to 24 hours, while the LinkTap models add volume cutoffs that make chained runs safer. Always verify the maximum cycle on the current listing.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic night-to-dawn transition scene of a backyard swimming pool being slowly filled by a garden hose over the coping, a smart hose timer with a softly glowing indicator on a spigot in the foreground, pale blue pre-dawn light with faint pink sky, low camera angle at deck level, no text, no words, no logos, no watermarks",
+    "alt": "Backyard pool filling overnight from a garden hose with a smart timer glowing on the spigot in pre-dawn light"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why the maximum single run matters" },
+    { "type": "p", "text": "A big pool fill is a long event. At 8.5 GPM, a 5/8\" hose delivers 510 gallons an hour. A 12,000-gallon pool takes 23.5 hours, a 15,000-gallon pool takes 29.4 hours, and a 30,000-gallon pool takes 58.8 hours. Many hose timers cap a single run at 2 to 6 hours because they were designed for irrigation. If the cap is lower than your fill, the timer will close the valve long before the pool is full." },
+    { "type": "p", "text": "This is a bigger problem than it looks. An overnight fill that stops at 4 a.m. leaves the pool half full, and a pool left below the skimmer can run the pump dry. The reverse risk is just as real: a timer with no cap at all, left on a long fill, can overflow if you lose track. The right design is a long maximum with a sensible cap and a second line of defense, such as a volume cutoff." },
+    { "type": "table", "caption": "Hours needed to fill by volume and flow", "headers": ["Gallons", "At 5.5 GPM", "At 8.5 GPM", "At 14.5 GPM", "At 20.0 GPM", "Water cost at $5.00 per 1,000 gal"], "rows": [
+      ["6,000", "18.2 hr", "11.8 hr", "6.9 hr", "5.0 hr", "$30"],
+      ["12,000", "36.4 hr", "23.5 hr", "13.8 hr", "10.0 hr", "$60"],
+      ["15,000", "45.5 hr", "29.4 hr", "17.2 hr", "12.5 hr", "$75"],
+      ["20,000", "60.6 hr", "39.2 hr", "23.0 hr", "16.7 hr", "$100"],
+      ["30,000", "90.9 hr", "58.8 hr", "34.5 hr", "25.0 hr", "$150"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "A 24-hour cap covers more than you think", "text": "At 14.5 GPM, a 24-hour run delivers 20,880 gallons (27.9 CCF). At 8.5 GPM, it delivers 12,240 gallons. So a timer with a true 24-hour single run handles most fills below about 12,000 gallons on a standard hose in a single cycle." },
+    { "type": "h2", "text": "How the four timers handle long runs" },
+    { "type": "p", "text": "The published spec for the Orbit B-hyve XD lists cycles from 1 minute to 24 hours, which makes it a natural fit for runs up to about 12,000 gallons at 8.5 GPM. The LinkTap G2S offers a volume and time cutoff and a built-in flow meter, so it can stop on gallons regardless of whether the run is 6 or 30 hours. The Q1 adds the same behavior across four zones. Confirm every figure on the live listing, because firmware updates can change limits." },
+    { "type": "table", "caption": "Spec comparison for long runs (verify current features)", "headers": ["Timer", "Thread / type", "Range / cutoff", "Long-run fit"], "rows": [
+      ["Orbit B-hyve XD Smart Timer", "3/4\" GHT + Wi-Fi hub", "1 min to 24 hr cycles", "Single run up to 24 hr, about 12,240 gal at 8.5 GPM"],
+      ["Orbit B-hyve 2-Zone Timer", "3/4\" GHT dual valve", "Independent 2-zone", "Schedule two back-to-back runs on one zone, or two zones for pool plus yard"],
+      ["LinkTap G2S Wireless Timer", "3/4\" GHT + gateway", "Volume and time cutoff", "Use a gallon target, such as 15,000, with a time backup"],
+      ["LinkTap Q1 4-Zone Timer", "3/4\" GHT 4-zone", "Volume cutoff per zone", "Chain zones or cycles with per-zone flow checks"]
+    ] },
+    { "type": "h2", "text": "What to do when the fill is longer than the limit" },
+    { "type": "p", "text": "If your fill is 29 hours and your timer allows 24, split it. Run 14.5 hours, rest, and run again. There is a benefit to rests. They give the pool a chance to settle, let you check the level, and let a well pump recover. On a private well averaging 9.0 GPM, the recommended cycle is 45 minutes of run and 25 minutes of rest, so a fill effectively takes about 1.55 times as long in elapsed time." },
+    { "type": "steps", "items": [
+      { "name": "Compute total hours", "text": "Gallons divided by measured GPM divided by 60. For 15,000 gallons at 8.5 GPM that is 29.4 hours." },
+      { "name": "Split into legs", "text": "Make two legs of 14.7 hours, or three legs of about 10 hours if you want to inspect between runs." },
+      { "name": "Place the gap in daylight", "text": "Schedule the break so you check the level and the hose in daylight, not at 3 a.m." },
+      { "name": "Set volume caps", "text": "On a LinkTap, set each leg's gallon cap to about 7,500 and the total to 15,000, plus 10 percent as a safety ceiling." },
+      { "name": "Reconcile with the meter", "text": "Compare the app totals with the meter delta, where 15,000 gallons is 20.05 CCF." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Skimmer and pump protection", "text": "Do not run the filter pump while the pool is below the skimmer throat during a long fill. Turn it off at the start, and restart only once the water covers the opening. A dry-running pump can fail in minutes." },
+    { "type": "h2", "text": "Reliability over a long run" },
+    { "type": "ul", "items": [
+      "Use fresh batteries. A 24-hour run is not the moment for a half-empty AA pair.",
+      "Keep the Wi-Fi hub or gateway powered and near the router, so you can monitor from your phone.",
+      "Inspect the hose connections after the first hour. Thread leaks often show up as drip and wet pavement.",
+      "Use a hose rated for continuous pressure. Cheap vinyl hoses can balloon and burst under steady 45 PSI.",
+      "Check local watering restrictions. Some utilities restrict filling at certain hours, so verify before an overnight run."
+    ] },
+    { "type": "p", "text": "The right timer for a long fill is the one that lets you stop by gallons, not hours. If you only need runs under 24 hours and prefer a simple schedule, the B-hyve XD fits. If you are filling a large pool or doing a multi-day refill, the LinkTap G2S is the better match, because the target is the gallon count itself." },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to compare a 29-hour hose fill against a truck delivery for your pool's exact gallons." }
+  ],
+  "faqs": [
+    { "q": "How long does it take to fill a 15,000-gallon pool with a garden hose?", "a": "At 8.5 GPM, it takes 29.4 hours. At 5.5 GPM it takes 45.5 hours, and at 14.5 GPM about 17.2 hours. The water is 20.05 CCF, roughly $75 at an illustrative $5.00 per 1,000 gallons." },
+    { "q": "Can a hose timer run for 24 hours straight?", "a": "Some can. The Orbit B-hyve XD lists cycles from 1 minute to 24 hours. Verify the exact maximum on the live listing, and use a volume cutoff or conservative cap, because a runaway hose at 8.5 GPM loses 12,240 gallons in a day." },
+    { "q": "Is it safe to fill a pool overnight?", "a": "It is safe if you have a hard cap, a volume cutoff, and a hose that is secured. Turn off the pump before the water falls below the skimmer, and plan to check the level at the start and end of the run." },
+    { "q": "When is a water truck better than a long hose fill?", "a": "When the fill would take more than about 40 hours or your well cannot sustain it. A 6,500-gallon load costs about $295 to $525 and unloads in around 45 minutes, so a 20,000-gallon fill is roughly $910 to $1,620 and finishes in an afternoon." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-anti-siphon-plus-smart-timer-combo-for-pools/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-manual-override-smart-valves-for-easy-poolside-use/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-4-zone-smart-controllers-for-pool-house-yards/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

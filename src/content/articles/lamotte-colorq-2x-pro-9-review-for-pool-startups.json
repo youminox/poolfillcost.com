@@ -1,0 +1,81 @@
+{
+  "slug": "lamotte-colorq-2x-pro-9-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/lamotte-colorq-2x-pro-9-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "lamotte colorq 2x pro 9-plus digital water analyzer review",
+  "title": "LaMotte ColorQ 2x PRO 9-Plus Digital Water Analyzer Review: Iron and Copper Testing Before You Chlorinate Well Water",
+  "seoTitle": "LaMotte ColorQ 2x PRO 9-Plus Review: Iron & Copper for Well Fills",
+  "metaDescription": "LaMotte ColorQ 2x PRO 9-Plus review: iron and copper photometry for well-water fills, 9 GPM timing, $0.25/1,000-gal pump cost, and a hose-vs-truck calculator.",
+  "excerpt": "This review focuses on the one thing the 9-Plus adds: digital iron and copper readings before chlorine turns well water into a stained pool. You will see well-pump fill math and thresholds for when metals testing is worth it.",
+  "quickAnswer": "The LaMotte ColorQ 2x PRO 9-Plus adds digital iron and copper photometry to the core pool tests, which matters for private-well fills. A 15,000-gallon well fill at about 9 GPM with rest cycles takes roughly 27.8 hours and about $3.75 of pump electricity, but untreated iron above 0.3 ppm can stain surfaces within hours of chlorination.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic scene of a rural backyard with a wellhead pressure tank and a hose running into a half-filled in-ground pool, a handheld digital water analyzer with glass sample vial on a stone wall in the foreground, faint rust tint on the shallow-end steps, soft afternoon light, no text, no words, no logos, no watermarks",
+    "alt": "Digital water analyzer on a stone wall beside a half-filled backyard pool fed by a private well hose"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why metals decide the first day of a well-water fill" },
+    { "type": "p", "text": "Municipal supplies are treated and monitored. Private wells are not. Dissolved iron in groundwater is invisible while the water is anoxic, but once it meets chlorine, it oxidizes to ferric hydroxide and precipitates as rust-colored particles. The U.S. EPA secondary standard for iron is 0.3 ppm, a threshold for staining and taste, and copper has an action level of 1.3 ppm in drinking water. Pool water at normal chlorine levels can show staining at levels well below what you would notice in a glass." },
+    { "type": "p", "text": "The ColorQ 2x PRO 9-Plus gives digital readings for iron and copper alongside the usual pool parameters, so you can test the hose output before a gallon enters the pool. If iron is above 0.3 ppm, you plan a sequestrant or filter before chlorinating instead of after the surface is stained." },
+    { "type": "h2", "text": "Well-fill math" },
+    { "type": "p", "text": "A 15,000-gallon pool filled from a well that delivers 9 GPM on average with rest cycles takes 15,000 / 9 / 60, or 27.8 hours. The recommended duty cycle is 45 minutes of pumping followed by 25 minutes of recovery, which is why average flow is lower than the pump's rated peak. Pump electricity is about 1.45 kWh per 1,000 gallons, so 15,000 gallons uses about 21.8 kWh, which at $0.17 per kWh is $3.70, in line with the $0.25 per 1,000 gallon benchmark of about $3.75. The expense that matters is not the electricity; it is stain removal, which can run hundreds of dollars for a professional acid wash." },
+    { "type": "table", "caption": "Well fill benchmarks for a 15,000-gallon pool", "headers": ["Item", "Value", "Notes"], "rows": [
+      ["Average flow with rest cycles", "9 GPM", "45 min run, 25 min recovery"],
+      ["Fill time", "27.8 hours", "Run during daylight hours when possible"],
+      ["Pump energy", "about 21.8 kWh", "At 1.45 kWh per 1,000 gallons"],
+      ["Pump cost", "about $3.75", "At $0.25 per 1,000 gallons"],
+      ["Comparable city water cost", "$82.50", "At $5.50 per 1,000 gallons"],
+      ["Truck delivery alternative", "about 3 loads", "$885 to $1,575 at $295 to $525 per 6,500-gallon load"]
+    ] },
+    { "type": "p", "text": "The cost gap is large. Well water is about $79 cheaper than city water for this fill, which is why many rural owners accept the added testing work. Metals testing protects that saving." },
+    { "type": "h2", "text": "What the 9-Plus adds" },
+    { "type": "ul", "items": [
+      "Digital iron reading, helpful for deciding whether a sequestrant or pre-filtration is required.",
+      "Digital copper reading, relevant if well piping or algaecides can introduce copper.",
+      "Core pool tests including free and total chlorine, pH, alkalinity, calcium hardness and CYA.",
+      "Bluetooth logging for before and after comparisons of source water and pool water.",
+      "A protective case suited to carrying the unit between a wellhead and a pool deck."
+    ] },
+    { "type": "p", "text": "The metals tests are the reason to pay for the 9-Plus over the 7. Without them, you are guessing at why water turns brown or green. With them, you know whether the problem is iron, copper or simply algae." },
+    { "type": "callout", "variant": "warning", "title": "Do not chlorinate before testing for iron", "text": "Chlorine oxidizes dissolved iron into insoluble particles that settle on plaster and liner, leaving rust-colored stains that are harder to remove than to prevent. Test hose water for iron before the pool is more than a foot deep, and add a sequestrant if the reading exceeds roughly 0.3 ppm." },
+    { "type": "h2", "text": "A well-water startup sequence" },
+    { "type": "steps", "items": [
+      { "name": "Test at the hose bib, not the pool", "text": "Run the hose for two minutes, then fill the cuvette. Read iron, copper, pH and alkalinity." },
+      { "name": "Decide on metals treatment", "text": "If iron is above 0.3 ppm, add a sequestering agent before any chlorine and consider a hose-end iron filter for the rest of the fill." },
+      { "name": "Monitor the pump duty cycle", "text": "Follow 45 minutes on and 25 minutes off to protect the pump, and note the actual GPM by timing a bucket fill." },
+      { "name": "Retest at the halfway point", "text": "Well chemistry can shift as the water table draws down during long pumping, so repeat iron and pH at hour 14." },
+      { "name": "Chlorinate gradually", "text": "Raise free chlorine in steps and retest, watching for color change within two hours." }
+    ] },
+    { "type": "h2", "text": "Limits and caveats" },
+    { "type": "p", "text": "A photometer measures what is dissolved and reactive in the reagent chemistry. Some forms of iron, such as organically bound iron, may not read fully, and very high iron needs dilution. A lab test is the right call when results look inconsistent or when the well also serves drinking water. The 9-Plus is a screening and monitoring tool, not a certified compliance test." },
+    { "type": "p", "text": "As with any photometer, cuvette cleanliness and strict reagent timing control accuracy. Metals tests often have contact-time requirements of several minutes, and cutting them short produces low readings that appear safe." },
+    { "type": "callout", "variant": "benchmark", "title": "Seasonal context", "text": "A typical DIY pool spends about $68 per month on chemicals, and a pool with persistent iron problems can exceed that by consuming extra shock and sequestrant. Catching metals at fill time is a one-time test, while ignoring them can create a recurring cost for the entire season." },
+    { "type": "h2", "text": "Do you need the 9-Plus or the 7?" },
+    { "type": "table", "caption": "Choosing between the ColorQ models by water source", "headers": ["Water source", "Metals risk", "Better fit"], "rows": [
+      ["City water, regular utility reports", "Low", "ColorQ 7 or a Taylor titration kit"],
+      ["Private well, no recent test", "Moderate to high", "ColorQ 9-Plus"],
+      ["Well with known iron treatment", "Moderate", "ColorQ 9-Plus to verify treatment"],
+      ["Copper algaecide or heater corrosion concerns", "Moderate", "ColorQ 9-Plus"]
+    ] },
+    { "type": "p", "text": "Confirm current kit contents and any included reagents on the product listing. For many owners the practical solution is a 9-Plus for the fill and a Taylor FAS-DPD kit for SLAM cross-checks." },
+    { "type": "cta", "text": "Run the Garden Hose vs. Water Truck Calculator with the private-well preset to compare your 9 GPM fill hours and pump cost with city water and bulk delivery." }
+  ],
+  "faqs": [
+    { "q": "How long does a well take to fill a 15,000-gallon pool?", "a": "About 27.8 hours at an average 9 GPM that accounts for rest cycles. The recommended duty cycle is 45 minutes of pumping and 25 minutes of recovery. Longer continuous running risks pump overheating and drawing down the well." },
+    { "q": "What does well water cost compared with city water?", "a": "Pump electricity is about $0.25 per 1,000 gallons at 1.45 kWh and $0.17 per kWh, so roughly $3.75 for 15,000 gallons. City water at $5.50 per 1,000 gallons would be $82.50, or about 20 CCF with no sewer credit." },
+    { "q": "Why test iron before adding chlorine?", "a": "Chlorine converts dissolved iron to insoluble rust-colored particles that stain surfaces. At roughly 0.3 ppm, iron can begin staining. Testing the hose water first lets you add a sequestrant before the stain forms." },
+    { "q": "Should I use a water truck to avoid well problems?", "a": "A truck at 6,500 gallons per load costs $295 to $525, so about $885 to $1,575 for three loads. It avoids well drawdown but delivers whatever water the hauler sources, which may also need testing, so keep the analyzer handy either way." }
+  ],
+  "amazonProductIds": ["lamotte-colorq-2x-pro-9", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-trutest-digital-reader-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-select-7in1-strips-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-colorq-2x-pro-7-review-for-pool-startups/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

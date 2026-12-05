@@ -1,0 +1,188 @@
+{
+  "slug": "cost-to-fill-a-pool-in-bakersfield-ca",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-bakersfield-ca/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in bakersfield ca",
+  "title": "Cost to Fill a Pool in Bakersfield, CA: Cal Water Tiers & Rates",
+  "seoTitle": "Bakersfield, CA Pool Fill Cost: Cal Water CCF Rates & Truck Math",
+  "metaDescription": "Bakersfield, CA pool fills cost $162.75 for 15,000 gal or $217.00 for 20,000 gal ($10.85/1k combined), taking 12.5 hrs via dual hoses. Run our calculator.",
+  "excerpt": "Bakersfield posts the lowest California pool-fill rates in our benchmark group at $10.85 per 1,000 gallons combined, putting a 15,000-gallon (20.05 CCF) fill at $162.75 and 20,000 gallons at $217.00. Learn how Cal Water commodity tiers, permit rules, hose GPM speeds, and Kern County evaporation affect your budget.",
+  "quickAnswer": "A 15,000-gallon (20.05 CCF) pool fill in Bakersfield, CA costs $162.75 ($89.25 water + $73.50 sewer at $10.85 per 1,000 gal combined), and a 20,000-gallon (26.74 CCF) fill costs $217.00. Filling 15,000 gallons takes 29.4 hours at 8.5 GPM (12.5 hours with dual 20.0 GPM hoses), whereas three 6,500-gallon water trucks average $1,230.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunny afternoon shot of a Bakersfield, California backyard vinyl-liner inground swimming pool with red brick coping, a heavy-duty brass Y-splitter and 3/4-inch fill hose at the shallow end, and a blue solar bubble cover rolled on a deck reel beside sparkling turquoise water, zero text or watermarks.",
+    "alt": "Bakersfield backyard pool with brick coping, solar cover reel, and 3/4-inch fill hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Bakersfield (Cal Water) CCF Rates & Outdoor Allowances"
+    },
+    {
+      "type": "p",
+      "text": "California Water Service (Cal Water) Bakersfield and local district meters bill residential water in **CCF** (`748.052 gallons` per 100 cubic feet). Our Bakersfield benchmark puts potable water at **$5.95 per 1,000 gallons** (`$4.45/CCF`) and wastewater at **$4.90 per 1,000 gallons** (`$3.67/CCF`), for a combined rate of **$10.85 per 1,000 gallons** (`$8.12/CCF`)."
+    },
+    {
+      "type": "p",
+      "text": "While Bakersfield lacks a dedicated pool-fill sewer rebate (`sewerPoolCreditAvailable: false`), its multi-tier commodity pricing includes **generous summer outdoor allowance tiers** tailored to southern San Joaquin Valley heat—making a **15,000-gallon (20.05 CCF)** fill **$162.75** (`$89.25` water + `$73.50` sewer) and a **20,000-gallon (26.74 CCF)** fill **$217.00** (`$119.00` water + `$98.00` sewer). That is roughly 45% to 48% less expensive than coastal Southern California rates in Los Angeles or San Diego."
+    },
+    {
+      "type": "table",
+      "caption": "Bakersfield Pool Fill Cost Breakdown: Cal Water Hose vs. Bulk Water Truck",
+      "headers": [
+        "Pool Volume",
+        "Cal Water Units (CCF)",
+        "Water ($5.95/1k)",
+        "Sewer ($4.90/1k)",
+        "Combined Hose Total",
+        "Water Truck (Avg $410/6,500 gal)",
+        "Hybrid (1 Truck + Hose)"
+      ],
+      "rows": [
+        ["10,000 gal", "13.37 CCF", "$59.50", "$49.00", "$108.50", "$820.00 (2 loads)", "$447.98"],
+        ["15,000 gal", "20.05 CCF", "$89.25", "$73.50", "$162.75", "$1,230.00 (3 loads)", "$502.23"],
+        ["20,000 gal", "26.74 CCF", "$119.00", "$98.00", "$217.00", "$1,640.00 (4 loads)", "$556.48"],
+        ["25,000 gal", "33.42 CCF", "$148.75", "$122.50", "$271.25", "$1,640.00 (4 loads)", "$610.73"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check Local Drain Permits & Multi-Tier Commodity Brackets",
+      "text": "Before draining a pool in Bakersfield, verify local municipal discharge and pool permit rules—never pump chlorinated water directly into storm drains without dechlorination. To stay within Cal Water's base outdoor allowance tiers, split 20,000-gallon refills across two meter-read dates whenever maintenance permits."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Pool Gallonage Formulas Before Filling"
+    },
+    {
+      "type": "p",
+      "text": "Whether you maintain a vinyl-liner pool in Rosedale or a gunite family pool in Seven Oaks, measure interior length, width, and average water depth (`(Shallow ft + Deep ft) / 2`) in feet to compute exact CCF:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Rectangular, L-shape, or spa:** `Length x Width x Avg Depth x 7.48052` (a 15x30 ft pool averaging 4.45 ft deep equals 15,000 gal or 20.05 CCF).",
+        "**Kidney or freeform pool:** `Length x Width x Avg Depth x 6.73247`.",
+        "**Oval pool:** `Length x Width x Avg Depth x 6.08`.",
+        "**Round above-ground pool:** `Diameter^2 x Avg Depth x 5.87519`."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hose GPM Flow Rates & Dual-Spigot Fill Times"
+    },
+    {
+      "type": "p",
+      "text": "Running a single **5/8-inch garden hose at 45 PSI (8.5 GPM)** takes **29.4 hours** for 15,000 gallons and **39.2 hours** for 20,000 gallons. Upgrading to a **3/4-inch contractor hose (14.5 GPM)** cuts a 15,000-gallon fill to **17.2 hours**, and combining two exterior spigots (**20.0 GPM**) completes 15,000 gallons in **12.5 hours** (`16.7 hours` for 20,000 gal)."
+    },
+    {
+      "type": "table",
+      "caption": "Bakersfield Garden Hose & Private Well Fill Time Matrix",
+      "headers": [
+        "Hose / Water Supply Setup",
+        "Flow Rate (GPM)",
+        "10,000 gal",
+        "15,000 gal",
+        "20,000 gal"
+      ],
+      "rows": [
+        ["Light 1/2\" Hose or 100 ft Run", "5.5 GPM", "30.3 hrs", "45.5 hrs", "60.6 hrs"],
+        ["Standard 5/8\" Hose (45 PSI)", "8.5 GPM", "19.6 hrs", "29.4 hrs", "39.2 hrs"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "11.5 hrs", "17.2 hrs", "23.0 hrs"],
+        ["Dual Spigots (Two Hoses Combined)", "20.0 GPM", "8.3 hrs", "12.5 hrs", "16.7 hrs"],
+        ["Private Well (45m Run / 25m Rest)", "9.0 GPM avg", "18.5 hrs", "27.8 hrs", "37.0 hrs"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Semi-rural Kern County homes on **private wells** average **$0.25 per 1,000 gallons** in pump electricity (`1.45 kWh/1,000 gal` at `$0.17/kWh`), or **$3.75** for 15,000 gallons. Enforce a **45-minute run / 25-minute recovery rest** cycle to protect submersible well motors."
+    },
+    {
+      "type": "h2",
+      "text": "Tap Hose vs. Bulk Water Trucks in Bakersfield"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water tankers in Kern County average **$410 per 6,500-gallon load**, unloading in **45 minutes** per truck. Three loads for 15,000 gallons cost **$1,230.00**, and four loads for 20,000 gallons cost **$1,640.00**—more than **7.5x the Cal Water hose cost** (`$162.75` / `$217.00`)."
+    },
+    {
+      "type": "p",
+      "text": "Full tankers only make sense when well yields cannot sustain a 20,000-gallon draw, whereas a **hybrid fill** (`$502.23` for 15,000 gal) covers fresh plaster quickly with one 6,500-gallon truck ($410) before finishing by hose."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Kern County Evaporation: 24,050 Gal/Year Without a Cover",
+      "text": "Bakersfield's 9.0-month swim season and dry 2.20 inches/week evaporation rate pull 617 gallons per week (24,050 gallons/season) from an uncovered 450 sq ft pool—costing $260.94/year combined ($143.10 water-only). A solar cover slashes evaporation by 78%, saving 18,759 gallons and $203.54 per year."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Bakersfield Pool Fill & Startup Routine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Permit Rules & Cal Water Read Date",
+          "text": "Confirm local Bakersfield drain/fill permit rules and time large fills across two Cal Water billing dates to maximize base outdoor allowance tiers."
+        },
+        {
+          "name": "Log Exact Gallons at the Hose Bibb",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** (`3/4\" GHT Brass`, `+/- 5% (0.3-12 GPM)`, `IPX6 Brass + CR2032`) onto your spigot to monitor live GPM and verify cumulative fill gallons."
+        },
+        {
+          "name": "Automate Multi-Hour Hose Shutoffs",
+          "text": "Connect an **Orbit B-hyve XD Smart Hose Watering Timer** (`3/4\" GHT + Wi-Fi Hub`, `1 min to 24 hr Cycles`, `2x AA + Wi-Fi Hub`) to pause overnight fills automatically or run 45-min/25-min well pump rest intervals."
+        },
+        {
+          "name": "Distinguish Evaporation from Plumbing Leaks",
+          "text": "Install a **Flume 2 Smart Home Water Monitor** (`Magnetic Meter Strap`, `0.01 gal/min sensitivity`, `Wi-Fi Bridge + Battery`) on your water meter to tell normal 617 gal/week Kern County evaporation apart from hidden leaks."
+        },
+        {
+          "name": "Balance Mineral-Rich Valley Water",
+          "text": "Run a complete **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (`FAS-DPD Drop Titration`, `0.2 or 0.5 ppm FC`, `2 oz Large Reagents`) test before dosing ~$145 in startup chlorine, acid, and stabilizer."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Bakersfield pool dimensions, dual-spigot GPM, and Cal Water rate into our calculators for an instant fill and seasonal evaporation breakdown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Bakersfield, CA?",
+      "a": "At benchmark Bakersfield rates ($5.95 water and $4.90 sewer per 1,000 gallons), filling a 15,000-gallon (20.05 CCF) pool costs $162.75 combined. A 20,000-gallon (26.74 CCF) pool costs $217.00 before upper multi-tier commodity adjustments."
+    },
+    {
+      "q": "Does Bakersfield offer a pool fill sewer credit?",
+      "a": "No. Bakersfield does not provide an automatic pool-fill sewer credit, and Cal Water charges multi-tier commodity rates. Check local city pool drain/fill permit rules before emptying and split large fills across two billing cycles when possible."
+    },
+    {
+      "q": "How fast can dual hoses fill a 15,000-gallon pool in Bakersfield?",
+      "a": "Running two hoses from separate exterior spigots at 20.0 GPM combined fills 15,000 gallons in 12.5 hours, compared with 29.4 hours on a single 5/8-inch hose (8.5 GPM) or 17.2 hours on a 3/4-inch contractor hose (14.5 GPM)."
+    },
+    {
+      "q": "How much water does a solar cover save in Bakersfield's 9-month swim season?",
+      "a": "An uncovered 450 sq ft pool in Bakersfield loses roughly 2.20 inches per week, totaling 24,050 gallons ($260.94 combined) across a 9.0-month season. A solar blanket cuts evaporation by 78%, saving 18,759 gallons and $203.54 annually."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-riverside-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-anaheim-ca/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fresno-ca/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

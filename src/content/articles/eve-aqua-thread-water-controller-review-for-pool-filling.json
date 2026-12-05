@@ -1,0 +1,186 @@
+{
+  "slug": "eve-aqua-thread-water-controller-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/eve-aqua-thread-water-controller-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "eve aqua smart water controller pool review",
+  "title": "Eve Aqua Smart Water Controller Review for Pool Filling: Thread, Matter, and Brass Flow Control",
+  "seoTitle": "Eve Aqua Thread Water Controller Pool Review: Specs & GPM Limits",
+  "metaDescription": "Eve Aqua Thread/Matter brass controller review for US pool fills: 8.5–14.5 GPM flow limits, well rest cycles, and overflow math. Check your fill cost now.",
+  "excerpt": "Learn how the Eve Aqua Smart Water Controller handles multi-hour US pool fills using local Thread and Matter scheduling without cloud lock-in. We break down brass 3/4-inch GHT flow limits, well pump duty cycles, and overflow prevention math.",
+  "quickAnswer": "The Eve Aqua Smart Water Controller (Thread / Matter, Brass) is a solid choice for smart-home pool owners who want local Apple Home or Matter automation on a 3/4\" GHT spigot without relying on a proprietary cloud server. At a standard 8.5 GPM (510 gallons per hour) from a 5/8-inch hose, a 15,000-gallon fill takes 29.4 hours—so you must pair Eve Aqua's time-based schedules with a verified hose GPM test or well-pump rest cycle (45 min on / 25 min off) rather than trusting its estimated volume counter alone.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a brushed brass smart hose water controller attached to a residential brick exterior spigot with a heavy-duty garden hose running toward a sunlit suburban inground swimming pool in the background, late afternoon golden light, crisp focus, shallow depth of field, zero text or logos",
+    "alt": "Brass smart hose water controller mounted on a residential exterior spigot connected to a pool fill hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Local Thread and Matter Control Matters at the Pool Spigot"
+    },
+    {
+      "type": "p",
+      "text": "When you leave a garden hose running into a 15,000-to-24,000-gallon residential pool, a dropped Wi-Fi cloud connection can turn a routine top-off into an expensive utility bill or a flooded coping deck. Most budget smart hose timers route every open and close command through a manufacturer's remote cloud server. If your home router reboots or the vendor's server stalls, the shutoff signal can miss its window."
+    },
+    {
+      "type": "p",
+      "text": "The Eve Aqua Smart Water Controller (Thread / Matter, Brass) avoids that cloud dependency by communicating over a local Thread mesh network paired with a Matter border router such as an Apple HomePod mini or Apple TV 4K. Schedules stored inside the valve continue executing on-device even if your internet service drops mid-fill. Its machined brass 3/4-inch GHT (Garden Hose Thread) swivel connector also resists the cross-threading and UV cracking common on all-plastic hose timers."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Hydraulics Reality Check: Estimated Flow vs. True Metered Gallons",
+      "text": "Eve Aqua calculates water usage by multiplying valve open duration against a user-calibrated flow rate—it does not contain an inline mechanical turbine meter like the LinkTap G2S. Always run a 5-gallon bucket timing test on your exact hose and spigot before programming a multi-hour pool fill."
+    },
+    {
+      "type": "h2",
+      "text": "Real-World Pool Fill Math: Hose GPM, CCF Billing, and Evaporation Top-Offs"
+    },
+    {
+      "type": "p",
+      "text": "Because municipal water utilities bill in either CCF (100 cubic feet = 748.052 gallons) or 1,000-gallon increments, knowing your exact flow rate in gallons per minute (GPM) is essential before setting any timed shutoff. A standard 5/8-inch garden hose at 45 PSI delivers roughly 8.5 GPM (510 gallons per hour), whereas a 3/4-inch high-flow contractor hose delivers 14.5 GPM (870 gallons per hour). A long 100-foot 1/2-inch hose drops to around 5.5 GPM (330 gallons per hour) due to friction loss."
+    },
+    {
+      "type": "table",
+      "caption": "Eve Aqua Timed Fill Scenarios Across Common US Hose Diameters (45 PSI Baseline)",
+      "headers": [
+        "Hose Setup",
+        "Typical Flow (GPM)",
+        "Gallons Added per Hour",
+        "Time for 2\" Top-Off (650 gal on 16x32 Pool)",
+        "Time for 15,000-Gal Full Fill"
+      ],
+      "rows": [
+        [
+          "1/2\" Light Hose or 100 ft Run",
+          "5.5 GPM",
+          "330 gal/hr",
+          "1 hr 58 min",
+          "45.5 hours"
+        ],
+        [
+          "5/8\" Standard Garden Hose",
+          "8.5 GPM",
+          "510 gal/hr",
+          "1 hr 16 min",
+          "29.4 hours"
+        ],
+        [
+          "3/4\" High-Flow Contractor Hose",
+          "14.5 GPM",
+          "870 gal/hr",
+          "0 hr 45 min",
+          "17.2 hours"
+        ],
+        [
+          "Private Well (45m On / 25m Rest)",
+          "9.0 GPM avg",
+          "540 gal/hr avg",
+          "1 hr 12 min",
+          "27.8 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a 16x32-foot rectangular pool (512 square feet of surface area), losing 2 inches of water to July heat equals 638 gallons (512 sq ft × 0.1667 ft × 7.48052 gal/cu ft). At $7.50 per 1,000 gallons (or $5.61 per CCF), that weekly top-off costs roughly $4.79 in municipal water. Over-running a 14.5 GPM hose by just two hours adds an extra 1,740 gallons—wasting $13.05 in water plus sewer charges and diluting your pool's free chlorine and stabilizer."
+    },
+    {
+      "type": "h2",
+      "text": "Private Well Duty Cycling and Overflow Protection"
+    },
+    {
+      "type": "p",
+      "text": "Rural homeowners filling from a submersible well pump face a different risk: running a pump continuously for 20 to 30 hours can overheat the motor or draw down the well casing's static water level. Using Eve Aqua's multi-schedule capability, you can program repeating 45-minute run blocks separated by 25-minute recovery rests."
+    },
+    {
+      "type": "p",
+      "text": "At an average electricity rate of $0.17 per kWh and 1.45 kWh consumed per 1,000 gallons pumped, well water costs roughly $0.25 per 1,000 gallons—dramatically cheaper than a $385 average 6,500-gallon bulk water truck load—provided you protect the pump with scheduled rest intervals."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install an ASSE 1011 Vacuum Breaker First",
+          "text": "Thread a brass anti-siphon vacuum breaker onto the exterior hose bib before attaching the Eve Aqua controller so pool water can never back-siphon into your home's potable plumbing during a pressure drop."
+        },
+        {
+          "name": "Run a 60-Second Bucket Flow Test",
+          "text": "Time how many seconds it takes your pool hose to fill a 5-gallon bucket with the Eve Aqua valve open. Divide 300 by that second count to get your exact GPM, then enter that flow rate into the Eve app."
+        },
+        {
+          "name": "Program Staggered Fill Windows",
+          "text": "Set daily or weekly top-off blocks (or 45-minute on / 25-minute off well cycles) with an automatic hard shutoff at least 15 minutes shy of your calculated skimmer-midpoint target."
+        },
+        {
+          "name": "Verify Water Chemistry After Every Top-Off",
+          "text": "Test free chlorine and pH using a Taylor FAS-DPD drop kit after adding more than 500 gallons of municipal or well water, as unbuffered fill water shifts total alkalinity and pH."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Eve Aqua Compares to Dedicated Pool-Fill Timers"
+    },
+    {
+      "type": "p",
+      "text": "Eve Aqua excels in Apple Home and Matter households where you want local Thread reliability and brass 3/4-inch GHT durability without adding another proprietary Wi-Fi bridge. However, it has two notable limitations compared to purpose-built pool-fill valves:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "No True Inline Flow Meter: Unlike the LinkTap G2S Wireless Water Timer, Eve Aqua estimates volume from open time rather than measuring real-time turbine revolutions—meaning a partially kinked hose will under-fill your pool while reporting normal gallons.",
+        "Single-Outlet Design: If you share one exterior spigot between a pool fill line and lawn irrigation, the Orbit B-hyve 2-Zone Smart Hose Timer gives you two independent 3/4-inch GHT outlets from a single faucet.",
+        "Thread Border Router Requirement: Remote away-from-home control requires an active Apple Home Hub or Matter Thread border router within wireless range of the backyard spigot.",
+        "AA Battery Power: Two AA alkaline or lithium cells power the internal solenoid; always swap in fresh cells before starting a 24-hour spring opening fill so low voltage never stalls the valve."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Best-Fit Scenarios and Bottom-Line Recommendation"
+    },
+    {
+      "type": "p",
+      "text": "Choose the Eve Aqua Smart Water Controller if your home already runs on Apple Home or Matter over Thread, you want brass 3/4-inch GHT threads that hold up to summer UV exposure, and you primarily need automated 30-to-90-minute evaporation top-offs or well-pump rest cycles. If you need exact-gallon auto-shutoff verified by an inline turbine regardless of pressure swings, step up to a metered Zigbee valve like the LinkTap G2S."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact pool gallons, hose fill hours, and municipal vs. water truck break-even cost using our Garden Hose vs. Water Truck Calculator before programming your timer."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Eve Aqua Smart Water Controller handle a full 20,000-gallon pool fill?",
+      "a": "Yes, mechanically its brass 3/4-inch GHT valve can pass continuous flow for full fills, but at 8.5 GPM on a 5/8-inch hose, 20,000 gallons requires 39.2 hours. Break the fill into supervised daytime blocks or pair it with a 3/4-inch high-flow hose (14.5 GPM, 23.0 hours) and check skimmer height manually before the final hours."
+    },
+    {
+      "q": "Does Eve Aqua measure exact gallons with an internal flow meter?",
+      "a": "No. Eve Aqua estimates water volume using valve open time multiplied by the flow rate you calibrate in the app. If your municipal water pressure fluctuates between 35 PSI and 60 PSI during peak neighborhood irrigation, actual gallons delivered can drift from the app estimate."
+    },
+    {
+      "q": "Should I still use a solar cover if I automate top-offs with Eve Aqua?",
+      "a": "Absolutely. A solar cover reduces pool evaporation by roughly 78%, cutting weekly summer water loss on a 16x32 pool from around 650 gallons down to roughly 143 gallons. Even with an automated timer, covering the pool saves water, sewer fees, and heating energy."
+    },
+    {
+      "q": "Do I need a backflow preventer with Eve Aqua when filling a pool?",
+      "a": "Yes. Most US municipal plumbing codes require an ASSE 1011 hose bib vacuum breaker whenever a garden hose is submerged in a swimming pool. Thread the vacuum breaker onto the spigot first, or use an air gap above the pool coping."
+    }
+  ],
+  "amazonProductIds": [
+    "eve-aqua-thread-water-controller",
+    "orbit-bhyve-xd-smart-timer",
+    "orbit-bhyve-2zone-timer",
+    "linktap-g2s-wireless-timer"
+  ],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/insink-hose-auto-shutoff-nozzle-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-vs-rachio-smart-hose-timer/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rainpoint-2zone-wifi-valve-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

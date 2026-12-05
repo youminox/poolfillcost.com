@@ -1,0 +1,183 @@
+{
+  "slug": "startup-chemical-cost-for-20000-gallon-pool",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/startup-chemical-cost-for-20000-gallon-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fresh fill startup chemical cost 20000 gallons",
+  "title": "Exact Startup Chemical Shopping List & Cost for a 20,000-Gallon Pool",
+  "seoTitle": "20,000-Gallon Pool Startup Chemical Cost & Exact Shopping List",
+  "metaDescription": "20,000-gallon fresh-fill chemical cost: $185–$220 for CYA, acid, chlorine, and calcium hardness. Compare 26.7 CCF fill costs and run our volume calculator.",
+  "excerpt": "A 20,000-gallon pool—26.74 CCF of water—requires $185 to $220 in startup chemicals for a chlorine fill and $310 to $365 for a saltwater plaster startup. Here is the exact pound-for-pound shopping list and 3/4-inch hose fill math.",
+  "quickAnswer": "The fresh fill startup chemical cost for 20,000 gallons averages $193 for a standard chlorinated pool and $325–$365 for a saltwater plaster pool requiring 520 pounds of pool salt and calcium hardness increaser. Filling 20,000 gallons (26.74 CCF) takes 39.2 hours on an 8.5 GPM 5/8\" hose, 23.0 hours on a 14.5 GPM 3/4\" hose, or three 6,500-gallon bulk water trucks.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard featuring a 20,000-gallon L-shaped swimming pool filled with clear blue tap water, a dual-spigot garden hose setup with a brass inline flow meter on the patio, and startup chemical bottles and a FAS-DPD drop-test kit arranged neatly on a stone bench, morning sunlight, zero text or logos.",
+    "alt": "20,000-gallon residential pool with dual fill hoses, brass flow meter, and startup test kit"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20,000-Gallon Volume Math: CCFs, Hose Hours, and Tiered Water Bills"
+    },
+    {
+      "type": "p",
+      "text": "At 20,000 gallons (2,673.6 cubic feet, or 26.74 CCF at 748.052 gallons per CCF), you cross into large-pool territory where a single 5/8\" garden hose at 8.5 GPM takes nearly two full days (39.2 hours). Running a 3/4\" contractor hose at 14.5 GPM trims the fill to 23.0 hours, and combining two spigots at 20.0 GPM completes the fill in 16 hours and 40 minutes. Because 26.74 CCF often pushes residential water accounts into Tier 3 or Tier 4 conservation pricing, logging your exact fill gallons with a RESTMO Brass Water Flow Meter (3/4\" GHT) is essential if your utility grants sewer-charge waivers."
+    },
+    {
+      "type": "table",
+      "caption": "20,000-Gallon Pool Startup Chemical Shopping List & Cost (2026 US Benchmarks)",
+      "headers": [
+        "Chemical / Supply",
+        "Target Dose (20,000 Gal)",
+        "Quantity Needed",
+        "Est. Cost (USD)",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Cyanuric Acid (CYA)",
+          "42 ppm (70 ppm for SWG)",
+          "7 lb bag (12 lb for SWG)",
+          "$32 – $52",
+          "Puri Tech 7 lb bag raises 20,000 gal ~42 ppm"
+        ],
+        [
+          "Liquid Chlorine (10–12.5%)",
+          "4–5 ppm FC + Week 1 burn-off",
+          "3–4 gallons",
+          "$24 – $34",
+          "Add in evening after CYA is dissolving"
+        ],
+        [
+          "Muriatic Acid (31.45%)",
+          "pH 7.4 & TA trim",
+          "2–3 gallons",
+          "$26 – $38",
+          "New plaster pools need 3–4 gallons over Month 1"
+        ],
+        [
+          "Baking Soda",
+          "TA 80–100 ppm",
+          "8–10 lb",
+          "$12 – $16",
+          "Only needed if tap TA is below 70 ppm"
+        ],
+        [
+          "Metal & Scale Sequestrant",
+          "Prevent iron/copper staining",
+          "2 quarts",
+          "$48 – $58",
+          "Jack's Magic The Purple Stuff (1 qt per 10,000+ gal)"
+        ],
+        [
+          "Calcium Hardness Increaser",
+          "275–325 ppm (plaster/gunite)",
+          "35 lb (if tap CH < 100 ppm)",
+          "$54 – $68",
+          "Optional for vinyl; check tap CH first"
+        ],
+        [
+          "Pool Salt (SWG only)",
+          "3,100–3,200 ppm",
+          "520 lb (13 x 40-lb bags)",
+          "$98 – $125",
+          "Turn salt cell OFF for 24 hrs after broadcasting"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "20,000-Gallon Startup Budget Benchmark",
+      "text": "Scaling our $145 15k-gallon baseline by 1.33x gives ~$193 for a standard 20,000-gallon chlorine startup. Adding 520 lb of salt and 35 lb of calcium chloride for a new saltwater plaster pool brings total startup chemicals to $325–$365."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Fill vs. Bulk Water Truck Economics at 20,000 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "If you are filling from a private well (9.0 GPM average with a 45-minute run / 25-minute rest cycle), 20,000 gallons takes 37 hours and costs $5.00 in pump electricity (1.45 kWh/1,000 gal at $0.17/kWh). On the other hand, three 6,500-gallon water trucks deliver 19,500 gallons in about 2.25 hours of unloading time for $885–$1,575 ($1,155 average at $385/load). Trucks make sense when well recovery is weak, plaster crews need an immediate fill to prevent crazing, or municipal drought tiers exceed $15 per 1,000 gallons."
+    },
+    {
+      "type": "h2",
+      "text": "Exact 5-Step Startup Order for 20,000 Gallons"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Pre-Test Tap Water With a Taylor K-2006C Kit",
+          "text": "Test your spigot water for pH, Total Alkalinity, and Calcium Hardness before the pool is even half full so you can buy the exact right amount of baking soda or calcium increaser."
+        },
+        {
+          "name": "Step 2: Dose 2 Quarts of Sequestering Agent Mid-Fill",
+          "text": "Pour 2 quarts of Jack's Magic The Purple Stuff into the basin around the 10,000-gallon mark. This prevents dissolved metals from precipitating as brown or green stains when chlorine hits."
+        },
+        {
+          "name": "Step 3: Balance Alkalinity and pH Before Stabilizer",
+          "text": "Once circulating, set TA to 80–90 ppm with baking soda, then lower pH to 7.4 with 31.45% muriatic acid. Pre-dilute acid in a 5-gallon bucket of pool water and pour slowly in front of a deep-end return."
+        },
+        {
+          "name": "Step 4: Dissolve 7 lb of Puri Tech Cyanuric Acid",
+          "text": "One full 7 lb bag of Puri Tech granular CYA raises 20,000 gallons by ~42 ppm—an exact match for a standard chlorine pool. Split into two skimmer socks or pantyhose legs in front of return jets."
+        },
+        {
+          "name": "Step 5: Chlorinate and Broadcast 520 lb of Salt (SWG)",
+          "text": "Add 1 gallon of 10% liquid chlorine (raises 20,000 gal by 5 ppm FC). For saltwater pools, broadcast thirteen 40-lb bags of pool salt with the salt cell OFF, brush completely, and wait 24 hours before energizing."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Saving Tips for 20,000-Gallon Pool Owners"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Use a 7 lb CYA bag: Puri Tech's 7 lb bag is calibrated almost identically to a 20,000-gallon pool's 42 ppm chlorine target—zero wasted leftovers.",
+        "Switch to a variable-speed pump: Running 20,000 gallons on a variable-speed pump (~135 kWh/month, $22.95 at $0.17/kWh) saves ~$48/month compared to a single-speed motor (~420 kWh/month, $71.40).",
+        "Cover the pool when idle: A solar cover reduces evaporation by 78%, saving 2,000–3,500 gallons of top-off water per month in hot US summers.",
+        "Buy liquid chlorine in 4-pack cases: Purchasing fresh 10–12.5% sodium hypochlorite from a high-turnover pool store or hardware chain avoids degraded, sun-baked jugs."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Verify your exact 20,000-gallon dimensions, CCF billing tiers, and hose fill duration in our Pool Volume & Fill Cost Calculator before turning on the spigot."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much stabilizer do I need for a 20,000-gallon fresh fill?",
+      "a": "Seven pounds of 100% cyanuric acid raises a 20,000-gallon pool by roughly 42 ppm, which is ideal for liquid-chlorine pools. Saltwater pools targeting 70 ppm CYA need about 11.5 to 12 pounds."
+    },
+    {
+      "q": "How many bags of salt does a 20,000-gallon pool take at startup?",
+      "a": "To reach 3,100–3,200 ppm from zero, a 20,000-gallon pool requires 520 to 535 pounds of pool salt—thirteen 40-pound bags."
+    },
+    {
+      "q": "How long does it take to fill 20,000 gallons with a 3/4-inch hose vs. a 5/8-inch hose?",
+      "a": "A 5/8\" hose at 8.5 GPM takes 39.2 hours, while a 3/4\" contractor hose at 14.5 GPM finishes in 23.0 hours. Running two spigots together at 20.0 GPM drops the fill time to 16.7 hours."
+    },
+    {
+      "q": "Can I get a sewer credit on my water bill for filling a 20,000-gallon pool?",
+      "a": "Many US municipal utilities waive sewer charges on 26.74 CCF pool fills if you submit pre- and post-fill meter photos or flow-meter gallon logs from a 3/4\" GHT inline meter. Call your utility billing office before you start filling."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/startup-chemical-cost-for-25000-gallon-pool/",
+    "/fresh-fill-water-chemistry-and-startup/what-happens-if-you-swim-before-balancing-fresh-water/",
+    "/fresh-fill-water-chemistry-and-startup/startup-chemical-cost-for-15000-gallon-pool/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

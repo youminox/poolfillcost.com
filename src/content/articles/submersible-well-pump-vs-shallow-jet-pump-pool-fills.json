@@ -1,0 +1,177 @@
+{
+  "slug": "submersible-well-pump-vs-shallow-jet-pump-pool-fills",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/submersible-well-pump-vs-shallow-jet-pump-pool-fills/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "submersible vs jet well pump continuous pool fill",
+  "title": "Submersible vs. Jet Well Pumps: Which Handles Multi-Hour Fills?",
+  "seoTitle": "Submersible vs. Jet Well Pump for Continuous Pool Fills",
+  "metaDescription": "Compare submersible vs. shallow jet well pumps for 15,000-gal pool fills. Check GPM curves, thermal limits, $0.25/1,000 gal power, and run/rest calculators.",
+  "excerpt": "Submersible deep-well pumps stay submerged in cool groundwater and sustain multi-hour pool fills far better than air-cooled shallow-well jet pumps. Understanding head pressure, cavitation thresholds, and 45/25 duty cycles prevents overheating a surface jet pump during a 10,000-to-20,000-gallon fill.",
+  "quickAnswer": "A submersible well pump handles multi-hour pool fills significantly better than a shallow-well jet pump because groundwater continuously cools its motor housing and pushes water upward without suction-lift cavitation. Surface jet pumps lose efficiency beyond 20 feet of lift, run hotter during continuous duty, and require stricter 45-minute run / 25-minute rest intervals, though both average roughly 1.45 kWh ($0.25 per 1,000 gallons at $0.17/kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic side-by-side technical backyard scene showing a cast-iron shallow-well jet pump mounted on a pressure tank inside an open well house with a 3/4-inch high-flow garden hose and brass water meter leading out to a residential inground swimming pool, crisp natural daylight, no text or logos",
+    "alt": "Shallow-well jet pump on a residential pressure tank feeding a 3/4-inch garden hose and brass flow meter toward a swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Hydraulic Differences: Pushing Water vs. Pulling Suction"
+    },
+    {
+      "type": "p",
+      "text": "The fundamental difference between a submersible well pump and a shallow-well jet pump is where the work happens. A submersible pump sits 50 to 400+ feet underground, completely submerged in the aquifer. Its multi-stage centrifugal impellers push water up the drop pipe under positive pressure. Because the motor is surrounded by 50°F–58°F groundwater, heat dissipation is constant even during a 3-hour continuous run."
+    },
+    {
+      "type": "p",
+      "text": "A shallow-well jet pump sits above ground in a basement, crawlspace, or pump house and relies on atmospheric pressure (14.7 PSI at sea level) to pull water up a single suction pipe from depths under 25 feet. Because you cannot pull a perfect vacuum, friction losses in the foot valve, elbow fittings, and suction pipe limit practical lift to about 20–22 feet. During a multi-hour pool fill, any drop in the water table increases suction vacuum, which lowers the boiling point of water inside the impeller eye and triggers destructive cavitation."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Continuous Duty Benchmark: 45 Min Run / 25 Min Rest",
+      "text": "Even with a healthy aquifer, residential well systems average 9.0 GPM effective delivery when you factor in thermal and aquifer recovery pauses. Following a 45-minute run / 25-minute rest cycle keeps jet pump motor windings under thermal trip limits and protects submersible wells from borehole drawdown."
+    },
+    {
+      "type": "h2",
+      "text": "Flow Rate, Energy Cost, and Fill Hours Compared"
+    },
+    {
+      "type": "p",
+      "text": "Using a standard 15,000-gallon rectangular pool (calculated at 7.48052 gal/ft³) as our benchmark, pump type and hose diameter dictate total fill duration. Upgrading from a 1/2-inch hose (5.5 GPM) or standard 5/8-inch hose (8.5 GPM) to a 3/4-inch contractor hose (14.5 GPM capacity) reduces friction head at the spigot so your pump operates near its best efficiency point rather than fighting backpressure."
+    },
+    {
+      "type": "table",
+      "caption": "15,000-Gallon Pool Fill Performance: Submersible vs. Shallow Jet Pump ($0.17/kWh)",
+      "headers": [
+        "Pump Configuration",
+        "Typical Spigot Output",
+        "Recommended Duty Cycle",
+        "Total Elapsed Hours (15k Gal)",
+        "Est. Electricity Cost"
+      ],
+      "rows": [
+        [
+          "Submersible (3/4 HP, 3/4\" Hose)",
+          "11.5 GPM",
+          "45 min run / 25 min rest",
+          "33.8 hours",
+          "$3.75 (1.45 kWh/1k gal)"
+        ],
+        [
+          "Submersible (1/2 HP, 5/8\" Hose)",
+          "8.5 GPM",
+          "45 min run / 25 min rest",
+          "45.7 hours",
+          "$3.75 (1.45 kWh/1k gal)"
+        ],
+        [
+          "Shallow Jet Pump (3/4 HP, 3/4\" Hose)",
+          "9.0 GPM",
+          "35 min run / 25 min rest",
+          "47.6 hours",
+          "$4.15 (higher amp draw)"
+        ],
+        [
+          "Shallow Jet Pump (1/2 HP, 1/2\" Hose)",
+          "5.5 GPM",
+          "30 min run / 30 min rest",
+          "90.9 hours",
+          "$4.40"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Shallow Jet Pumps Overheat and Lose Prime"
+    },
+    {
+      "type": "p",
+      "text": "Shallow jet pumps rely on a small internal venturi nozzle (the jet) that recirculates part of the discharge water to create suction lift. Only about 35% to 45% of the total water moved by the impeller actually exits to your garden hose; the rest circulates inside the pump housing. During a long summer pool fill inside a 95°F pump shed, that recirculated water warms up quickly."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Thermal overload trips: Open-drip-proof (ODP) jet pump motors can trip their internal thermal Klixon switch after 45 to 60 minutes of full-load amperage in hot ambient air.",
+        "Shaft seal damage: If the well's static level drops below 22 feet mid-fill, the jet pump loses prime and spins dry, melting the carbon-ceramic mechanical shaft seal within 2 minutes.",
+        "Hose backpressure matters: Running a narrow 1/2-inch or 100-foot kinked hose forces the jet pump to run higher on its pressure curve (45–55 PSI), increasing amp draw while dropping delivery to 5.5 GPM."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Optimizing Your Hose, Pre-Filter, and Timer Setup"
+    },
+    {
+      "type": "p",
+      "text": "Whether you run a submersible or a shallow jet pump, pairing the spigot with low-friction hardware maximizes every duty cycle. Connect a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) directly to the hose bibb to track exact gallons per cycle, followed by a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (3/4\" GHT inline, carbon + KDF media rated up to 40,000 gallons) to catch iron and sediment before they enter the pool."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Upgrade to a 3/4-inch high-flow hose",
+          "text": "Use a Flexzilla 3/4-inch x 50-ft heavy-duty high-flow garden hose (150 PSI working pressure, hybrid polymer) to cut friction loss and let the pump push maximum GPM during each open window."
+        },
+        {
+          "name": "Program automated rest intervals",
+          "text": "Install an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub (3/4\" GHT, 1 min to 24 hr cycles) to enforce 45-minute run and 25-minute rest blocks automatically."
+        },
+        {
+          "name": "Check pump housing temperature",
+          "text": "On a shallow jet pump, touch the cast-iron volute after 30 minutes. If it feels uncomfortably hot (>130°F), shorten run windows to 30 minutes and aim a box fan at the motor cooling fins."
+        },
+        {
+          "name": "Verify water chemistry after the fill",
+          "text": "Groundwater from both submersible and shallow wells often carries high calcium hardness or iron; test with a Taylor FAS-DPD kit and add sequestrant if metals exceed 0.3 ppm."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to Supplement Your Well Pump With a Water Truck"
+    },
+    {
+      "type": "p",
+      "text": "If you have an older 1/2 HP shallow-well jet pump and a 20,000-gallon pool, asking that surface pump to run 100+ hours over four days invites a $600–$1,100 pump replacement. Ordering a 6,500-gallon bulk water truck ($295–$525, averaging $385 for a 45-minute unload) for the bulk of the deep end and using your well pump only for the final top-off protects your domestic water supply."
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact pool dimensions and pump GPM through our Pool Volume & Fill Cost Calculator and Garden Hose vs. Water Truck Calculator to schedule safe well-fill cycles."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a shallow-well jet pump run continuously for 12 hours to fill a pool?",
+      "a": "No, continuous 12-hour runs are risky for shallow-well jet pumps. Because they are air-cooled and rely on suction lift, extended runs in warm weather can overheat the motor or cause loss of prime if the water table drops. Stick to 30-to-45-minute run cycles with 25-to-30-minute rest periods."
+    },
+    {
+      "q": "Why is a submersible well pump better for pool fills than a jet pump?",
+      "a": "A submersible pump sits underwater in 50°F–58°F groundwater, which cools the motor continuously, and it pushes water upward under positive pressure rather than pulling suction. That eliminates cavitation and allows steadier multi-hour duty."
+    },
+    {
+      "q": "How much does it cost in electricity to fill a 15,000-gallon pool with a well pump?",
+      "a": "At an average draw of 1.45 kWh per 1,000 gallons and $0.17/kWh electricity, a 15,000-gallon fill uses roughly 21.75 kWh, costing about $3.75 for a submersible pump and $4.00–$4.40 for a less efficient shallow jet pump."
+    },
+    {
+      "q": "Does a 3/4-inch garden hose help a well pump fill a pool faster?",
+      "a": "Yes. Upgrading from a 5/8-inch hose (8.5 GPM) to a 3/4-inch hose (up to 14.5 GPM capacity) reduces discharge friction, allowing your well pump to deliver closer to its full rated GPM without cycling against high backpressure."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-fill-pool-from-rainwater-harvesting-cistern/",
+    "/garden-hose-flow-rate-and-well-water-guides/pvc-temporary-fill-line-from-main-irrigation-manifold/",
+    "/garden-hose-flow-rate-and-well-water-guides/low-yield-artesian-well-deep-well-tank-protection/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

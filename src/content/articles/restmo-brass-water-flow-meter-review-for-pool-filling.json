@@ -1,0 +1,184 @@
+{
+  "slug": "restmo-brass-water-flow-meter-review-for-pool-filling",
+  "pillar": "water-flow-meters-and-smart-monitors",
+  "path": "/water-flow-meters-and-smart-monitors/restmo-brass-water-flow-meter-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "restmo brass water flow meter pool fill review",
+  "title": "RESTMO Brass Water Flow Meter Review for Pool Filling: Accuracy, GPM & Sewer Credits",
+  "seoTitle": "RESTMO Brass Water Flow Meter: Pool Fill Review & GPM Test",
+  "metaDescription": "RESTMO Brass Water Flow Meter review for US pool owners: +/- 5% accuracy at 0.3-12 GPM, 3/4\" GHT durability, sewer credit logging, and fill cost math.",
+  "excerpt": "We evaluate the RESTMO Brass Water Flow Meter (3/4\" GHT) for residential pool startups, weekly evaporation top-offs, and municipal sewer credit documentation. Learn how its 0.3-12 GPM turbine handles 8.5 GPM garden hoses and multi-hour fill cycles.",
+  "quickAnswer": "The RESTMO Brass Water Flow Meter (3/4\" GHT Brass, +/- 5% accuracy from 0.3 to 12 GPM) is a durable, non-Wi-Fi inline meter well suited for standard 5/8\" garden hoses running at 8.5 GPM (510 gal/hr). On a 15,000-gallon pool fill (20.05 CCF), its +/- 5% tolerance keeps readings within +/- 750 gallons—accurate enough for most municipal sewer credit claims while preventing stripped plastic threads on heavy brass hose bibs.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up photorealistic outdoor shot of a solid brass inline digital water flow meter connected between a residential exterior brass hose bibb and a green 5/8 inch garden hose on a sunlit brick house wall, with a sparkling backyard swimming pool blurred in the background, natural afternoon lighting, crisp focus, no text or watermarks.",
+    "alt": "Solid brass inline digital water flow meter attached to an outdoor house spigot with a garden hose leading toward a backyard swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Brass Threads Matter When Filling a 15,000-Gallon Pool"
+    },
+    {
+      "type": "p",
+      "text": "Filling an average US residential inground pool requires 15,000 to 24,000 gallons of water, which translates to 17 to 44 hours of continuous hose pressure depending on your spigot diameter and static PSI. Cheap polymer flow meters often crack at the female swivel nut when a heavy, water-filled 5/8\" or 3/4\" hose pulls downward for two straight days. The RESTMO Brass Water Flow Meter solves that mechanical weak point with solid brass 3/4\" GHT (Garden Hose Thread) inlet and outlet fittings."
+    },
+    {
+      "type": "p",
+      "text": "Beyond thread survival, the unit is sealed to IPX6 waterproof standards and powered by a single CR2032 coin cell battery. Its four-mode LCD—Flow (real-time GPM), Single (current session gallons), Avg (7-day daily average), and Total (cumulative gallons)—lets you isolate a single spring startup fill without wiping out your running seasonal total."
+    },
+    {
+      "type": "h2",
+      "text": "GPM Flow Range, Restriction, and Hose Hydraulics"
+    },
+    {
+      "type": "p",
+      "text": "RESTMO rates this brass meter for +/- 5% accuracy across a 0.3 to 12 GPM flow window. In US residential plumbing at 45 PSI, a standard 5/8\" garden hose delivers roughly 8.5 GPM (510 gallons per hour), which sits squarely in the sweet spot of the Hall-effect turbine's calibration curve. Even a long 100-foot 1/2\" hose dropping to 5.5 GPM (330 gal/hr) remains well above the 0.3 GPM minimum threshold."
+    },
+    {
+      "type": "p",
+      "text": "Where you need to watch the math is with high-flow 3/4\" contractor hoses (14.5 GPM) or dual-spigot Y-manifolds (20.0 GPM). Because the internal turbine housing narrows the bore slightly compared to a full-port 3/4\" ball valve, pushing 14.5 GPM through a single meter introduces roughly 1.0 to 1.5 GPM of friction loss and pushes the impeller past its 12 GPM rated ceiling. If you run two spigots to cut fill time in half, install one meter per spigot rather than combining them upstream of a single unit."
+    },
+    {
+      "type": "table",
+      "caption": "RESTMO Brass Flow Meter Performance Across Standard US Pool Fill Setups (15,000-Gal Pool)",
+      "headers": [
+        "Hose Setup",
+        "Expected Flow (GPM)",
+        "Fill Time (15,000 Gal)",
+        "Within 0.3-12 GPM Spec?",
+        "Expected Meter Variance (+/- 5%)"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose or 100ft Run",
+          "5.5 GPM (330 gal/hr)",
+          "45.5 hours",
+          "Yes (Optimal)",
+          "+/- 750 gal (+/- 1.0 CCF)"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM (510 gal/hr)",
+          "29.4 hours",
+          "Yes (Optimal)",
+          "+/- 750 gal (+/- 1.0 CCF)"
+        ],
+        [
+          "Private Well (45m run / 25m rest)",
+          "9.0 GPM avg",
+          "27.8 hours (pump time)",
+          "Yes (Optimal)",
+          "+/- 750 gal (+/- 1.0 CCF)"
+        ],
+        [
+          "3/4\" Contractor Hose",
+          "14.5 GPM (870 gal/hr)",
+          "17.2 hours",
+          "Exceeds 12 GPM ceiling",
+          "May under-read & add friction"
+        ],
+        [
+          "Dual Spigots (Combined)",
+          "20.0 GPM (1,200 gal/hr)",
+          "12.5 hours",
+          "Use 1 meter per spigot",
+          "Keep each branch under 12 GPM"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Municipal Sewer Credit Documentation Tip",
+      "text": "Most US water utilities bill sewer charges based on metered water consumption—often $6 to $12 per CCF (748.052 gallons). Before starting your fill, photograph your main street-side utility meter, reset the RESTMO Single mode to zero, and photograph the LCD Total/Single readout once the water reaches mid-skimmer. Pair those two timestamps with your utility's Pool Fill Credit form to waive wastewater fees on water that never enters the sanitary sewer."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Setup for Accurate Pool Volume & Cost Logging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush Sediment Before Threading",
+          "text": "Run your exterior hose bibb wide open for 10 seconds before attaching the RESTMO Brass Water Flow Meter. Pipe scale or grit from winterized copper lines can jam the internal impeller."
+        },
+        {
+          "name": "Seat the Filter Washer Firmly",
+          "text": "Check that the included rubber mesh gasket sits flat inside the female 3/4\" GHT brass swivel. Hand-tighten until snug, then give a quarter-turn with channel locks only if it weeps under static pressure."
+        },
+        {
+          "name": "Zero the Single-Session Counter",
+          "text": "Hold the mode button to reset the Single counter to 0.0 gallons while leaving the cumulative Total intact for seasonal evaporation tracking."
+        },
+        {
+          "name": "Verify GPM Against a 5-Gallon Bucket",
+          "text": "Time how many seconds it takes to fill a 5-gallon bucket with the meter attached (e.g., 35 seconds = 8.57 GPM) and confirm the LCD Flow readout matches within +/- 5%."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How RESTMO Brass Compares to Wi-Fi and Polymer Alternatives"
+    },
+    {
+      "type": "p",
+      "text": "Compared to the RESTMO Wi-Fi Smart Water Flow Meter with App Hub, the standalone brass LCD model lacks remote shutoff alerts and smartphone graphing. That means if you are filling a 20,000-gallon pool overnight at 8.5 GPM, you still need to set a kitchen timer or calculate your finish hour manually rather than relying on a phone notification. However, for homeowners whose outdoor spigots sit far outside 2.4GHz Wi-Fi hub range, the self-contained CR2032 LCD never drops a connection."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pros: Solid 3/4\" GHT brass swivel resists cross-threading and heavy hose torque; 4 distinct measurement modes separate single fills from seasonal totals; IPX6 housing handles rain and splashback.",
+        "Cons: No Wi-Fi app alerts for unattended overnight fills; 12 GPM ceiling restricts 3/4\" contractor hoses slightly; LCD has no backlight for nighttime checks.",
+        "Best Fit: Pool owners using standard 5/8\" garden hoses who want reliable gallon proof for sewer credits or confirming exact pool volume for chemical dosing."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Chemical Dosing & Evaporation Math After the Fill"
+    },
+    {
+      "type": "p",
+      "text": "Knowing whether your kidney-shaped pool actually holds 13,800 gallons or 16,200 gallons prevents expensive over-chlorination and calcium scaling. Once you log your exact fill volume on the RESTMO LCD, use a Taylor FAS-DPD drop test kit to dial in free chlorine, pH, and total alkalinity. Over the summer, leaving the meter inline on a dedicated top-off hose lets you track weekly evaporation—and verify how much a solar cover (which cuts evaporation by roughly 78%) saves on your monthly CCF water bill."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to estimate your total fill hours, CCF utility bill, and potential sewer credit before turning on the spigot? Run your exact dimensions in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is +/- 5% accuracy on the RESTMO Brass meter good enough for municipal sewer credits?",
+      "a": "Yes, for most US municipalities. On a 15,000-gallon fill (20.05 CCF at 748.052 gallons per CCF), +/- 5% equals +/- 750 gallons, or about 1 CCF. Most utility billing departments only require photo proof of a dedicated hose meter alongside your main street meter reading to approve a pool fill sewer credit."
+    },
+    {
+      "q": "How long does it take to fill a 15,000-gallon pool with the RESTMO Brass meter attached?",
+      "a": "With a standard 5/8\" garden hose delivering 8.5 GPM (510 gal/hr), a 15,000-gallon fill takes 29.4 hours. The RESTMO Brass meter causes negligible pressure drop at 8.5 GPM, though using a 3/4\" contractor hose above its 12 GPM rating will introduce minor internal friction."
+    },
+    {
+      "q": "Can I use the RESTMO Brass Water Flow Meter on a private well?",
+      "a": "Yes. If you fill from a private well using the recommended 45-minute run and 25-minute recovery rest cycle (averaging 9.0 GPM during active pumping), the flow rate stays comfortably inside the 0.3-12 GPM spec. Tracking gallons helps you avoid overworking your submersible pump, which uses about 1.45 kWh ($0.25 at $0.17/kWh) per 1,000 gallons."
+    },
+    {
+      "q": "Should I leave the RESTMO Brass meter connected all winter?",
+      "a": "No. Even though the housing is solid brass and IPX6 waterproof, trapped water inside the Hall-effect turbine chamber will expand and crack the internal sensor if temperatures drop below 32°F. Disconnect it, drain it dry, and store it indoors before the first freeze."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "restmo-wifi-smart-water-meter",
+    "restmo-o-flow-digital-meter",
+    "rainpoint-wifi-flow-meter"
+  ],
+  "related": [
+    "/water-flow-meters-and-smart-monitors/",
+    "/water-flow-meters-and-smart-monitors/restmo-wifi-smart-water-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/restmo-o-flow-digital-meter-review-for-pool-filling/",
+    "/water-flow-meters-and-smart-monitors/best-water-flow-meters-with-3-4-ght-standard-us-threads/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

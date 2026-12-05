@@ -1,0 +1,76 @@
+{
+  "slug": "superior-pump-91250-utility-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91250-utility-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "superior pump 91250 1/4 hp thermoplastic submersible utility pump review",
+  "title": "Superior Pump 91250 1/4 HP Submersible Utility Pump Review: The Budget Partial-Drain Pump",
+  "seoTitle": "Superior Pump 91250 Review: 1,800 GPH Budget Pool Drain Pump",
+  "metaDescription": "Superior Pump 91250 review: 1,800 GPH (~30 GPM) lowers a 20,000-gal pool by 30% in 3.3 hours. See the drain and refill cost math, then use the calculator.",
+  "excerpt": "This review tests the 91250's 1,800 GPH rating against real discharge head and counts the true cost of a budget partial drain. You will learn when a 1/4 HP unit is enough and when the refill, not the pump, is the expense that matters.",
+  "quickAnswer": "The Superior Pump 91250 moves up to 1,800 GPH (about 30 GPM), which drains 6,000 gallons, or 30% of a 20,000-gallon pool, in 3.3 hours at nameplate flow and about 5 hours at a more realistic 20 GPM. The refill on a 5/8-inch hose at 8.5 GPM is the longer job at 11.8 hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead three-quarter shot of a plain gray thermoplastic submersible utility pump sitting on a concrete paver in the shallow end of a clear inground pool, discharge hose looping over the coping onto a sunny suburban lawn, midday light, ripples on the surface, no text, no logos, no watermarks",
+    "alt": "Gray submersible utility pump on a paver in a shallow pool end with a discharge hose over the coping"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the 91250 offers on paper" },
+    { "type": "p", "text": "The Superior Pump 91250 is a 1/4 HP thermoplastic submersible utility pump with a copper-wound motor. The rating is up to 1,800 GPH, which is 30 GPM, and the outlet is 1-1/4-inch NPT with a 3/4-inch GHT adapter. It is not a pool-specific design. It is a sump and utility pump that happens to be cheap, light and easy to place in a pool, which is exactly why many owners use it for a once-a-year partial drain." },
+    { "type": "p", "text": "The question to ask is whether a 30 GPM nameplate is useful when the real discharge is 15 feet up and 40 feet out to a driveway. The short answer is yes for a partial drain, and no for anything that must finish in an hour." },
+    { "type": "h2", "text": "Partial-drain math at different heads" },
+    { "type": "p", "text": "Small utility pumps lose flow quickly as head rises. A typical 1/4 HP unit might deliver 100% of rated flow at zero head, around 70% at 10 feet of total head, and 40% at 15 feet. These are planning assumptions, not manufacturer claims, so verify against the pump curve on the box before you rely on them. For a 20,000-gallon pool, 6,000 gallons at 30 GPM is 200 minutes, at 21 GPM is 286 minutes, and at 12 GPM is 500 minutes." },
+    { "type": "table", "caption": "Superior 91250 time to remove 6,000 gallons (assumed derate by head)", "headers": ["Total head", "Assumed flow", "GPM", "Time"], "rows": [
+      ["0 ft (level, short hose)", "100%", "30", "3.3 hours"],
+      ["10 ft", "70%", "21", "4.8 hours"],
+      ["15 ft", "40%", "12", "8.3 hours"],
+      ["Typical pool to curb, 6 ft lift", "80%", "24", "4.2 hours"]
+    ] },
+    { "type": "h2", "text": "The 3/4-inch GHT trap" },
+    { "type": "p", "text": "The bundled garden hose adapter lets you connect a standard hose, which is convenient. But a 3/4-inch garden hose restricts a 30 GPM pump heavily. Garden hoses rated for 8.5 GPM at supply pressure will push perhaps 15 to 20 GPM when driven by a submersible over 50 feet. If you can, use the 1-1/4-inch NPT thread with a clamped lay-flat or corrugated discharge hose. That change alone can recover 30% of lost flow." },
+    { "type": "callout", "variant": "benchmark", "title": "Hose flow benchmarks for the refill", "text": "Standard 5/8-inch hose: 8.5 GPM. Light 1/2-inch or 100-foot run: 5.5 GPM. High-flow 3/4-inch: 14.5 GPM. Dual spigots: 20 GPM. Private well with rest cycles: 9 GPM average. Use these numbers, not the pump rating, to schedule the refill." },
+    { "type": "h2", "text": "Refill cost after the drain" },
+    { "type": "p", "text": "The pump costs about $0.10 to $0.15 per drain in electricity: 0.4 kW over four hours is 1.6 kWh, or $0.27 at $0.17 per kWh. The refill dominates. At an illustrative $5.50 per 1,000 gallons, 6,000 gallons is $33. In CCF terms that is 8.02 CCF. A single 6,500-gallon truck delivery at the $385 average is about $355 for the same volume, and a low-end quote of $295 is still nine times the municipal figure." },
+    { "type": "table", "caption": "Refill options for 6,000 gallons", "headers": ["Source", "Flow", "Fill hours", "Estimated cost"], "rows": [
+      ["Standard 5/8-inch hose", "8.5 GPM", "11.8", "$33"],
+      ["High-flow 3/4-inch hose", "14.5 GPM", "6.9", "$33"],
+      ["Dual spigots", "20 GPM", "5.0", "$33"],
+      ["Private well", "9.0 GPM", "11.1", "about $1.50 electric ($0.25 per 1,000 gal)"],
+      ["Water truck, one load", "45-minute unload", "0.75", "$295 to $525 per 6,500 gal"]
+    ] },
+    { "type": "h2", "text": "Why the pre-filter belongs in the plan" },
+    { "type": "p", "text": "A budget pump is for a budget project, but metal staining from a bad refill is a not-budget problem. Fresh fill water arriving from old galvanized pipes can carry rust flakes, and well water can carry dissolved iron. The 20,000-gallon metal-binding resin unit and the 40,000-gallon carbon plus KDF unit both thread on at the spigot with a 3/4-inch GHT connection, and the 45,000-gallon KDF-55 unit is the best fit for high-flow 3/4-inch hoses." },
+    { "type": "steps", "items": [
+      { "name": "Decide your drain percentage", "text": "Calculate from your CYA and calcium test. To cut CYA from 100 ppm to 70 ppm, you need to replace 30% of the water." },
+      { "name": "Place the pump on a paver", "text": "Keep it off plaster and vinyl so the base does not scratch." },
+      { "name": "Run the discharge hose downhill", "text": "Lower discharge elevation reduces head, so the pump moves more water." },
+      { "name": "Monitor and stop", "text": "Check hourly and stop at your marked waterline." },
+      { "name": "Refill with the filter on", "text": "Run overnight with a weighted clip so the hose stays below the surface." }
+    ] },
+    { "type": "h2", "text": "Who should buy the 91250" },
+    { "type": "ul", "items": [
+      "Owners of pools under 20,000 gallons who drain once a year for CYA or calcium control.",
+      "Anyone who wants a single utility pump that also handles a basement or window well.",
+      "Not ideal for full drains over 15,000 gallons; the 2,400 GPH 91330 or the 3,700 GPH 1 HP unit cuts the time by 25% to 50%.",
+      "Not a cover pump; it has no automatic switch in this configuration, so it needs supervision."
+    ] },
+    { "type": "cta", "text": "Run your pool volume and refill cost in the Garden Hose vs. Water Truck Calculator so you know whether the hose or a truck is cheaper for the gallons this pump removes." }
+  ],
+  "faqs": [
+    { "q": "How long does the 91250 take to drain 30% of a 20,000-gallon pool?", "a": "At the 30 GPM nameplate, 6,000 gallons takes 3.3 hours. At a realistic 21 to 24 GPM through a hose to the curb, plan for 4.2 to 4.8 hours." },
+    { "q": "Is a 1/4 HP pump enough for a full drain?", "a": "It can do it, but a 20,000-gallon pool would need 11 hours at 30 GPM and more like 16 hours at working flow. A 1/3 HP or 1 HP pump is a better fit for full drains." },
+    { "q": "What does the refill cost compared to the drain?", "a": "The drain costs under $0.50 in electricity. Refilling 6,000 gallons at an illustrative $5.50 per 1,000 gallons is $33, and a water truck load costs between $295 and $525." },
+    { "q": "Do I need a sewer credit for pool refill water?", "a": "No. Water that enters the pool does not return to the sewer, so ask your utility about a sewer-exempt or irrigation meter. Many only apply sewer charges to metered indoor use, and a hose bib on the exterior is often billed with sewer by default." }
+  ],
+  "amazonProductIds": ["superior-pump-91250-utility", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91330-heavy-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/sumpmarine-1hp-pool-drain-pump-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/wayne-wapc250-cover-pump-review-for-pool-owners/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

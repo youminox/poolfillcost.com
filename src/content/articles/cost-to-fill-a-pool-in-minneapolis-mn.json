@@ -1,0 +1,168 @@
+{
+  "slug": "cost-to-fill-a-pool-in-minneapolis-mn",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-minneapolis-mn/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in minneapolis mn",
+  "title": "Cost to Fill a Pool in Minneapolis, MN: Water & Sewer Rates",
+  "seoTitle": "Minneapolis, MN Pool Fill Cost: 2026 Water & Sewer Math",
+  "metaDescription": "Minneapolis, MN pool fill cost is $84.75 water-only ($5.65/1k gal) or $189.00 w/ sewer for 15,000 gal. See CCF & winter averaging math + calculator.",
+  "excerpt": "Filling a 15,000-gallon pool in Minneapolis costs $84.75 under winter sewer averaging or $189.00 if uncredited wastewater rates apply. Here is the exact CCF math, hose fill time breakdown, and tanker truck comparison.",
+  "quickAnswer": "In Minneapolis, MN, filling a 15,000-gallon pool costs $84.75 for water only ($5.65 per 1,000 gallons) because winter-quarter sewer averaging shields spring and summer fills from the $6.95/1,000-gallon sewer charge ($189.00 combined). A 20,000-gallon pool costs $113.00 water-only ($252.00 combined). A standard 5/8-inch hose at 8.5 GPM takes 29.4 hours for 15,000 gallons.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic Minneapolis Minnesota backyard with a sleek rectangular fiberglass swimming pool surrounded by bluestone pavers, a black 3/4-inch high-flow contractor hose hooked to a brass water flow meter on the deck, birch trees and blue sky in crisp summer light, no text or logos.",
+    "alt": "Fiberglass swimming pool in a Minneapolis backyard filling from a 3/4-inch hose with a brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Minneapolis Utility Billing: CCF Conversion and Rates"
+    },
+    {
+      "type": "p",
+      "text": "Minneapolis Utility Billing meters residential water in CCF (100 cubic feet = 748.052 US gallons). At benchmark rates of $5.65 per 1,000 gallons for water ($4.23 per CCF) and $6.95 per 1,000 gallons for sewer ($5.20 per CCF), the combined volumetric rate is $12.60 per 1,000 gallons ($9.43 per CCF)."
+    },
+    {
+      "type": "p",
+      "text": "A 15,000-gallon pool consumes 20.05 CCF, while a 20,000-gallon pool consumes 26.74 CCF. Fortunately, Minneapolis calculates residential sewer caps using your winter quarter water consumption—meaning spring openings and summer top-offs typically avoid the $6.95/1,000-gallon sewer surcharge automatically."
+    },
+    {
+      "type": "table",
+      "caption": "Minneapolis, MN Pool Fill Cost Breakdown (Water Only vs. Combined Sewer)",
+      "headers": [
+        "Pool Size (US Gallons)",
+        "CCF Volume (748 gal)",
+        "Water Only ($5.65/1k)",
+        "If Sewer Applied ($12.60/1k)",
+        "Winter-Cap Savings"
+      ],
+      "rows": [
+        ["10,000 gal (Above-Ground)", "13.37 CCF", "$56.50", "$126.00", "$69.50"],
+        ["15,000 gal (16'x32' Standard)", "20.05 CCF", "$84.75", "$189.00", "$104.25"],
+        ["20,000 gal (18'x36' Inground)", "26.74 CCF", "$113.00", "$252.00", "$139.00"],
+        ["25,000 gal (Large Custom)", "33.42 CCF", "$141.25", "$315.00", "$173.75"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Winter Quarter Averaging Protects Pool Owners"
+    },
+    {
+      "type": "p",
+      "text": "Because Minneapolis Utility Billing sets your annual residential sewer ceiling from indoor winter-quarter usage (when outdoor spigots are winterized), filling a 15,000-gallon pool in May or June adds $84.75 in water charges rather than $189.00. On a 20,000-gallon pool, winter averaging saves $139.00 without requiring a separate rebate form."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Watch Your Winter Baseline Before Closing Season",
+      "text": "Never schedule a late-fall pool drain-and-refill or fix a running toilet during your winter-quarter meter window. Inflating your winter CCF baseline raises your sewer cap for the entire following year."
+    },
+    {
+      "type": "h2",
+      "text": "Garden Hose Fill Hours vs. Twin Cities Tanker Trucks"
+    },
+    {
+      "type": "p",
+      "text": "With standard Minneapolis residential water pressure, a 5/8-inch garden hose at 8.5 GPM needs 29.4 hours to deliver 15,000 gallons and 39.2 hours for 20,000 gallons. Upgrading to a 3/4-inch contractor hose at 14.5 GPM cuts a 15,000-gallon fill to 17.2 hours, while running two hoses from separate spigots at 20.0 GPM completes the job in 12.5 hours."
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water delivery in the Twin Cities averages $375 per 6,500-gallon tanker load, unloading in 45 minutes. Filling 15,000 gallons by truck requires three loads ($1,125), while 20,000 gallons takes four loads ($1,500). Compared to $84.75–$113.00 via municipal hose, tankers are strictly for rapid vinyl-liner seating or urgent commercial turnarounds."
+    },
+    {
+      "type": "table",
+      "caption": "Minneapolis 15,000-Gallon & 20,000-Gallon Fill Speed Comparison",
+      "headers": [
+        "Fill Method",
+        "Flow Rate",
+        "15,000 Gal Duration",
+        "20,000 Gal Duration",
+        "Total Cost (15k Gal)"
+      ],
+      "rows": [
+        ["Light 1/2\" or 100-ft Hose", "5.5 GPM", "45.5 hours", "60.6 hours", "$84.75"],
+        ["Standard 5/8\" Garden Hose", "8.5 GPM", "29.4 hours", "39.2 hours", "$84.75"],
+        ["High-Flow 3/4\" Contractor Hose", "14.5 GPM", "17.2 hours", "23.0 hours", "$84.75"],
+        ["Dual Spigots (Two Hoses)", "20.0 GPM", "12.5 hours", "16.7 hours", "$84.75"],
+        ["Bulk Tanker (6,500 gal/load)", "45 min/load", "~2.3 hrs (3 loads)", "~3.0 hrs (4 loads)", "$1,125–$1,500"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Evaporation, Solar Covers, and Cold-Climate Startup"
+    },
+    {
+      "type": "p",
+      "text": "Minneapolis has a compact 4.0-month swim season (Memorial Day through mid-September) with an average evaporation rate of 1.05 inches per week. On a 16'x32' pool (512 sq ft), 1.05 inches equals 335 gallons lost weekly—about 5,800 gallons over the season. A solar bubble cover cuts evaporation by 78% (saving ~4,525 gallons) while trapping daytime heat so your heater runs far less."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Flush Winterized Lines Before Filling",
+          "text": "Run exterior sillcocks for 60 seconds to clear sediment before routing water into the pool."
+        },
+        {
+          "name": "Track Gallons and Prevent Overflows",
+          "text": "Use an inline brass flow meter and Wi-Fi shutoff timer so multi-day fills stop automatically at the skimmer midpoint."
+        },
+        {
+          "name": "Test Fresh City Water Immediately",
+          "text": "Measure pH, total alkalinity, calcium hardness, and free chlorine with a drop-count FAS-DPD kit before dosing startup chemicals (~$145 base for 15k gal)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Essential Metering and Testing Hardware"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "RESTMO Brass Water Flow Meter: 3/4\" GHT brass swivel fitting with +/- 5% accuracy (0.3–12 GPM) to log exact fill gallons.",
+        "Orbit B-hyve XD Smart Hose Watering Timer: 3/4\" GHT Wi-Fi hub timer offering 1-minute to 24-hour shutoff cycles for unattended fills.",
+        "Flume 2 Smart Home Water Monitor: Magnetic meter strap with 0.01 gal/min sensitivity that catches slow pool leaks versus normal evaporation.",
+        "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit: Pro-grade 2 oz reagent drop-titration kit (0.2 or 0.5 ppm FC accuracy) for balanced fresh-fill startup."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Use our Pool Volume & Fill Cost Calculator to plug in your exact Minneapolis pool dimensions, hose GPM, and CCF rate for a custom cost and fill-time printout."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a pool in Minneapolis, MN?",
+      "a": "At $5.65 per 1,000 gallons for water, a 15,000-gallon pool costs $84.75 and a 20,000-gallon pool costs $113.00 under Minneapolis winter-quarter sewer averaging. If full sewer rates ($6.95/1k) ever applied, those totals would rise to $189.00 and $252.00."
+    },
+    {
+      "q": "Do I need to call Minneapolis Utility Billing for a pool-fill sewer credit?",
+      "a": "Usually no. Minneapolis sets residential wastewater charges based on winter-quarter consumption, so spring and summer pool fills are naturally excluded from sewer billing."
+    },
+    {
+      "q": "How many CCF is a 15,000-gallon pool in Minneapolis?",
+      "a": "Dividing 15,000 gallons by 748.052 gallons per CCF equals 20.05 CCF. At $4.23 per CCF for water, your water-only charge is $84.75."
+    },
+    {
+      "q": "How much water evaporates from a Minneapolis pool each week?",
+      "a": "At 1.05 inches per week across a 16'x32' (512 sq ft) pool, you lose roughly 335 gallons per week. Using a solar cover cuts that loss by 78% to about 74 gallons weekly."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-st-paul-mn/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-kansas-city-mo/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-madison-wi/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

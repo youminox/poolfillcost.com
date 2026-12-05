@@ -1,0 +1,74 @@
+{
+  "slug": "best-4-zone-smart-controllers-for-pool-house-yards",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/best-4-zone-smart-controllers-for-pool-house-yards/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best 4 zone smart hose timer pool patio",
+  "title": "Best 4-Zone Smart Hose Controllers for Large Pool Backyards",
+  "seoTitle": "4 Zone Smart Hose Timer for Pool and Patio: One Spigot Plan",
+  "metaDescription": "4 zone smart hose timer for pool and patio: sequence a 19,000-gal pool, spa, and beds on one spigot at 8.5 GPM. Compare timers, then run the calculator.",
+  "excerpt": "Four zones on one spigot share a single flow, so sequencing matters more than zone count. This guide shows how to schedule a pool, spa, and yard without starving any of them.",
+  "quickAnswer": "A 4-zone smart hose timer splits one spigot among a pool top-off, a spa, and yard beds, but zones share the same 8.5 GPM, so they must run one at a time. The LinkTap Q1 4-zone adds per-zone volume cutoffs and flow monitoring, while the Orbit B-hyve 2-Zone suits a simpler pool-plus-yard layout. A typical morning sequence totals about 3,000 gallons, or roughly 5.9 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead-angled view of a large suburban backyard with a rectangular swimming pool, an adjacent hot tub, patio planters and garden beds, with four garden hoses fanning out from a single wall-mounted multi-outlet hose timer near a pool house, soft morning light, wide framing, no text, no words, no logos, no watermarks",
+    "alt": "Large backyard with pool, hot tub, and garden beds served by four hoses from one multi-outlet smart timer near a pool house"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Zones share flow; they do not multiply it" },
+    { "type": "p", "text": "A 4-zone controller is a manifold with four valves behind one inlet. It is a scheduling tool, not a way to move more water. If your spigot delivers 8.5 GPM, the sum of all open zones cannot exceed 8.5 GPM. Open two zones at once and each drops to roughly half, and a pool top-off that was 6 minutes becomes 12." },
+    { "type": "p", "text": "That makes sequencing the main design problem. A large backyard might have a 16 by 32 ft pool (19,149 gallons at 5 ft average depth, 16 x 32 x 5 x 7.48), a 450-gallon spa, planters, and a lawn strip. Each has a different volume and time of day when it needs water. A smart controller lets you stack those runs one after another without you standing at the spigot." },
+    { "type": "table", "caption": "A sample morning sequence on one 8.5 GPM spigot", "headers": ["Zone", "Purpose", "Target gallons", "Run time at 8.5 GPM", "Start time"], "rows": [
+      ["1", "Pool evaporation top-off", "100", "11.8 min", "5:00 a.m."],
+      ["2", "Spa top-off", "50", "5.9 min", "5:15 a.m."],
+      ["3", "Patio planters (drip)", "150", "17.6 min", "5:25 a.m."],
+      ["4", "Lawn strip and beds", "2,700", "5.3 hr", "5:45 a.m."]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "The sequence adds up fast", "text": "The sample day totals 3,000 gallons, 4.0 CCF, and about $15 at an illustrative $5.00 per 1,000 gallons. Zone 4 uses 90 percent of the water, which is why a pool and spa timer should run first, before irrigation drains the line." },
+    { "type": "h2", "text": "Two paths: one 4-zone unit or stacked 1- and 2-zone units" },
+    { "type": "p", "text": "The LinkTap Q1 offers four independent outlets on one body, each with its own volume cutoff and flow reading. The advantage is a single gateway and one app view of all zones, which makes diagnosis easier. A second route is to put a B-hyve 2-Zone on the pool-side bib and a B-hyve XD on the garden bib. This costs more bibs, but you can run both at once, because the flows come from different spigots." },
+    { "type": "ul", "items": [
+      "One spigot, four zones: simplest wiring, but all zones share 8.5 GPM and must run in sequence.",
+      "Two spigots, two timers: more flow, up to about 20 GPM combined, and redundancy if one valve sticks.",
+      "Hybrid: a 4-zone unit on the main bib and a single timer on the far bib for the pool-house yard.",
+      "Check hose lengths: a 100 ft run drops flow to about 5.5 GPM, which changes every zone's time."
+    ] },
+    { "type": "h2", "text": "Comparing the four listed timers" },
+    { "type": "table", "caption": "Spec comparison for multi-zone yards (verify listing details)", "headers": ["Timer", "Thread / type", "Zones / cutoff", "Power", "Best role"], "rows": [
+      ["LinkTap Q1 4-Zone Timer", "3/4\" GHT 4-zone", "4 zones, volume cutoff per zone", "Gateway + lithium", "Main controller for pool, spa, patio, and lawn"],
+      ["Orbit B-hyve 2-Zone Timer", "3/4\" GHT dual valve", "2 independent zones", "AA + Wi-Fi bridge", "Pool line plus one yard line on a bib"],
+      ["LinkTap G2S Wireless Timer", "3/4\" GHT + gateway", "Single outlet, volume and time cutoff", "Zigbee gateway + AA", "Dedicated exact-gallon pool or spa fill"],
+      ["Orbit B-hyve XD Smart Timer", "3/4\" GHT + Wi-Fi hub", "Single outlet, 1 min to 24 hr", "2x AA + hub", "Garden bib or yard run"]
+    ] },
+    { "type": "h2", "text": "Programming a backyard without conflicts" },
+    { "type": "steps", "items": [
+      { "name": "List the water needs", "text": "Write down gallons for each zone. Pool top-off 100, spa 50, planters 150, lawn 2,700." },
+      { "name": "Measure real GPM", "text": "Time a 5-gallon bucket at the spigot with the controller attached. Use that figure, not 8.5." },
+      { "name": "Order by priority", "text": "Run the pool and spa first, when pressure peaks and water is cool, then irrigation." },
+      { "name": "Add buffer minutes", "text": "Leave a 5-minute gap between zones so valves fully close and the line repressurizes." },
+      { "name": "Set per-zone caps", "text": "Volume caps at 115 percent of target, and an overall maximum so no zone runs past 6 hours." }
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Watch the household demand window", "text": "If your home also runs showers and a dishwasher at 6 a.m., spigot pressure can drop by a third. Move heavy irrigation to 9 or 10 p.m. in cooler months, and keep the pool top-off at dawn." },
+    { "type": "h2", "text": "Costs and the sewer question" },
+    { "type": "p", "text": "Most utilities bill sewer on winter averages or on a fixed share of water used. Pool and irrigation water often are not credited unless you have a separate irrigation meter. That means a pool and spa run that goes to the pool is billed, but a lawn run may be credited if the meter is separate. Check this before you decide where the lawn zone connects." },
+    { "type": "p", "text": "If you are on a private well, plan around 9.0 GPM and a 45-minute run, 25-minute rest cycle. A 2,700-gallon lawn zone at that duty cycle takes about 5 hours of run time plus rest, so schedule it to avoid midday and to leave the pump time to recover. Electricity is about $0.25 per 1,000 gallons, so the sequence costs roughly $0.75 in pump power." },
+    { "type": "cta", "text": "Open the Pool Volume & Fill Cost Calculator to size your pool and spa zones, then plan your hose sequence around the gallons and GPM it returns." }
+  ],
+  "faqs": [
+    { "q": "Do 4 zones give me 4 times the flow?", "a": "No. All zones share the supply from one spigot. If the spigot gives 8.5 GPM, the total across open zones stays at 8.5 GPM. Run zones in sequence, or add a second spigot for more total flow." },
+    { "q": "How long does a pool top-off take in a multi-zone schedule?", "a": "A 100-gallon pool top-off is 11.8 minutes at 8.5 GPM. A 50-gallon spa top-off is 5.9 minutes. These should run before irrigation to avoid pressure drops." },
+    { "q": "Is a 4-zone timer worth it for a pool alone?", "a": "Usually not. A single-zone timer with a volume cutoff handles a pool. Choose four zones when you also want to meter a spa, patio planters, and a lawn from the same bib." },
+    { "q": "Can I run a well on a 4-zone controller?", "a": "Yes, but respect the duty cycle. A typical pattern is 45 minutes of run and 25 minutes of rest, with about 9.0 GPM averaged. Stagger the zones so the pump is not running continuously for more than that." }
+  ],
+  "amazonProductIds": ["orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer", "linktap-q1-4zone-smart-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-timers-with-long-6-to-24-hour-single-run-limits/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-anti-siphon-plus-smart-timer-combo-for-pools/",
+    "/smart-hose-timers-and-auto-shutoff-valves/best-hot-tub-and-swim-spa-auto-shutoff-timers/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "winter-refill-startup-when-pool-water-is-below-55f",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/winter-refill-startup-when-pool-water-is-below-55f/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cold water pool startup chemistry below 55f",
+  "title": "Cold-Water Startup Chemistry (<55°F): Why Salt Cells Won't Run",
+  "seoTitle": "Cold-Water Pool Startup Below 55°F: Salt Cell & LSI Chemistry Guide",
+  "metaDescription": "Cold-water pool startup below 55°F: why salt cells shut off, LSI calcium math for 15,000-gal fills at 8.5 GPM, and $145 dosing in our Maintenance Estimator.",
+  "excerpt": "Understand why saltwater chlorine generators automatically shut down below 55°F and how cold tap water shifts your Langelier Saturation Index (LSI) toward aggressive plaster etching. Follow these exact winter refill dosing adjustments to protect surfaces and heaters.",
+  "quickAnswer": "When you refill a pool with winter tap water below 55°F, two critical shifts occur: saltwater chlorine generators (SWGs) trigger a cold-water shutoff to protect their titanium plates (requiring liquid chlorine dosing instead), and your Langelier Saturation Index (LSI) drops by roughly -0.3 to -0.4 units compared to 80°F summer water. For a 15,000-gallon winter refill—which takes 29.4 hours at 8.5 GPM on a 5/8\" hose—raising Calcium Hardness (CH) to 300–350 ppm or holding pH near 7.6–7.8 prevents aggressive water from etching plaster and corroding copper heat exchangers.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential US backyard swimming pool in crisp winter morning light with slight mist rising off clear cold water, an inline brass flow meter attached to a garden hose filling from the deck, and a digital thermometer floating near the steps, natural lighting, zero text or watermarks",
+    "alt": "Cold winter residential swimming pool refilling with garden hose and floating thermometer"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Saltwater Chlorine Generators Shut Down Below 55°F"
+    },
+    {
+      "type": "p",
+      "text": "Many homeowners who drain and refill a saltwater pool in late fall, winter, or early spring panic when the salt cell flashes a 'Low Salt' or 'Cold Water' fault after dumping in 400+ lbs of pool salt. Most US residential saltwater chlorine generators—including Pentair IntelliChlor, Hayward AquaRite, and Jandy TruClear—use an internal thermistor to disable chlorine production once water temperature drops below 50°F–55°F (some units throttle output starting at 60°F)."
+    },
+    {
+      "type": "p",
+      "text": "Cold water reduces electrical conductivity, forcing the cell's power supply to work harder and accelerating wear on the expensive ruthenium-iridium oxide plate coating (which averages $48/month amortized over a cell's lifespan). Even if you add salt to 3,200 ppm on a 15,000-gallon fill, the cell will stay dormant until spring temperatures cross 55°F–60°F. During this window, you must sanitize manually with 10% or 12.5% liquid sodium hypochlorite."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Cold-Water Fill Rate & Chlorine Advantage",
+      "text": "While cold water disables salt cells, it dramatically slows algae growth and UV chlorine loss. A 15,000-gallon pool at 50°F typically holds 2–4 ppm Free Chlorine for 7 to 10 days on a single dose, keeping off-season chemical costs well below the $68/month peak summer DIY average."
+    },
+    {
+      "type": "h2",
+      "text": "The Langelier Saturation Index (LSI) Shift in Cold Tap Water"
+    },
+    {
+      "type": "p",
+      "text": "Water chemistry guidelines written for 82°F July swimming will actively damage a pool filled with 48°F municipal tap water. In the Langelier Saturation Index (LSI), cold water can hold more dissolved calcium carbonate before precipitating, which shifts the LSI formula negative (corrosive). If your LSI drops below -0.30, the water becomes calcium-hungry and pulls calcium hydroxide directly out of plaster, pebble, and grout—or attacks copper heater cores."
+    },
+    {
+      "type": "table",
+      "caption": "How Water Temperature Shifts LSI Balance (Assuming pH 7.4, TA 80 ppm, CH 250 ppm, CYA 30 ppm, TDS 500 ppm)",
+      "headers": [
+        "Fill Water Temp (°F)",
+        "Temperature Factor (Tf)",
+        "Resulting LSI Value",
+        "Water Behavior",
+        "Recommended Cold-Fill Adjustment"
+      ],
+      "rows": [
+        [
+          "80°F (Summer)",
+          "0.63",
+          "-0.02 (Balanced)",
+          "Neutral; safe for plaster & heaters",
+          "Maintain standard 7.4–7.6 pH"
+        ],
+        [
+          "60°F (Spring/Fall)",
+          "0.43",
+          "-0.22 (Borderline)",
+          "Mildly aggressive over weeks",
+          "Hold pH at 7.5–7.6; CH at 275 ppm"
+        ],
+        [
+          "50°F (Winter Tap)",
+          "0.33",
+          "-0.32 (Corrosive)",
+          "Actively etches plaster & copper",
+          "Raise CH to 325 ppm or hold pH 7.7"
+        ],
+        [
+          "42°F (Northern Well)",
+          "0.25",
+          "-0.40 (Aggressive)",
+          "Rapid surface & metal corrosion",
+          "Raise CH to 350–400 ppm; TA 90 ppm"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Granular CYA and Salt Dissolve Slowly Below 55°F"
+    },
+    {
+      "type": "p",
+      "text": "Dissolution kinetics drop sharply in cold water. Granular Puri Tech Cyanuric Acid (7 lb bag, enough to raise 20,000 gallons by ~42 ppm) can sit undissolved in a skimmer sock for 4 to 7 days in 48°F water, compared to 12–24 hours in 80°F water. Similarly, pool-grade sodium chloride crystals poured into the shallow end take hours of brushing to dissolve and can stain plaster if left piled on the floor."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pre-dissolve granular CYA in a 5-gallon bucket of warm tap water from an indoor laundry sink before pouring it into the pool or placing it in a skimmer sock.",
+        "Wait until water temperature exceeds 55°F before dumping 400+ lbs of salt, or brush vigorously for 20 minutes after adding salt in batches of two 40-lb bags at a time.",
+        "Measure Free Chlorine, pH, Total Alkalinity, and Calcium Hardness with a Taylor K-2006C FAS-DPD Test Kit (0.2/0.5 ppm FC accuracy) rather than test strips, which give notoriously sluggish color reads below 55°F."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cold-Water Startup Checklist for a 15,000-Gallon Refill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter the Fill Volume for Utility Credits",
+          "text": "Attach a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy across 0.3–12 GPM) to your outdoor spigot. At 8.5 GPM on a 5/8\" hose, 15,000 gallons takes 29.4 hours (or 17.2 hours at 14.5 GPM with a 3/4\" contractor hose)."
+        },
+        {
+          "name": "Sequester Metals Before Adding Chlorine",
+          "text": "Cold municipal and well water often carries dissolved iron or manganese. Add Jack's Magic The Purple Stuff (1 quart treats 10,000+ gallons) as the pool finishes filling to lock metals in solution."
+        },
+        {
+          "name": "Balance Calcium Hardness and pH for Cold LSI",
+          "text": "Test your fill water and dose calcium chloride to reach 300–350 ppm CH, then allow pH to sit comfortably at 7.6–7.8 instead of forcing it down to 7.2."
+        },
+        {
+          "name": "Dose Liquid Chlorine Instead of Running the Salt Cell",
+          "text": "Leave your salt cell powered off or unplugged until spring temperatures cross 55°F. Add 10% or 12.5% liquid chlorine to maintain 3–4 ppm FC, and cover the pool with a solar blanket if sunlight is strong to cut evaporation by 78%."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Protecting Variable-Speed Pumps and Heaters During Winter Refills"
+    },
+    {
+      "type": "p",
+      "text": "If you have a gas pool heater, keep the bypass valve open (routing water around the heat exchanger) during the first 48 hours of a cold refill until pH is confirmed above 7.4 and LSI is at least -0.15. Running 48°F, low-pH tap water through a copper heat exchanger causes condensation inside the flue and accelerates pinhole corrosion. Meanwhile, keep your variable-speed pump running 6–8 hours daily at low RPM (~135 kWh/month, or ~$23/month at $0.17/kWh) to circulate chemicals and prevent freeze damage."
+    },
+    {
+      "type": "cta",
+      "text": "Estimate your cold-season pump electricity, winter chemical spend, and off-season savings in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I add salt to my pool when the water is 50°F even if the salt cell is off?",
+      "a": "Yes, you can add salt at 50°F, but it dissolves much more slowly and requires thorough brushing so crystals do not sit on plaster or vinyl seams. Because the salt cell will not generate chlorine below 55°F anyway, many technicians wait until spring water warms to 60°F before adding the bulk of the salt charge."
+    },
+    {
+      "q": "How long does it take to refill a 15,000-gallon pool in winter using a garden hose?",
+      "a": "At 8.5 GPM through a standard 5/8\" garden hose (45 PSI), a 15,000-gallon refill takes 29.4 hours. Upgrading to a 3/4\" contractor hose (14.5 GPM) cuts fill time to 17.2 hours, while running dual spigots at 20 GPM finishes the job in 12.5 hours."
+    },
+    {
+      "q": "Why does my Taylor test kit show a different pH when I warm the sample indoors?",
+      "a": "Water pH shifts slightly with temperature, and phenol red reagent reacts more slowly in 45°F–50°F water. Collect your sample 18 inches below the surface, let it warm to room temperature (~70°F) in a sealed bottle for 15 minutes before testing, and use the actual pool temperature when calculating your LSI."
+    },
+    {
+      "q": "Is it cheaper to fill a pool with a water truck in winter?",
+      "a": "Usually not. A 6,500-gallon water truck averages $385 per load ($295–$525), meaning 15,000 gallons requires 2.3 loads (~$885–$950). Unless your municipal utility charges winter peak surcharges or you have a low-yield private well that risks burning out on continuous 29-hour runs, a metered garden hose is far less expensive."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+    "/fresh-fill-water-chemistry-and-startup/de-filter-startup-powder-coating-amount-on-fresh-fill/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

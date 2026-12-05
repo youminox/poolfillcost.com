@@ -1,0 +1,179 @@
+{
+  "slug": "adding-chlorine-to-fresh-fill-tap-water-first-day",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/adding-chlorine-to-fresh-fill-tap-water-first-day/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "first chlorine shock dose freshly filled pool",
+  "title": "Day-1 Chlorine Dose for Fresh Tap Water (Before & After CYA)",
+  "seoTitle": "Day-1 Chlorine Dose for Fresh Tap Water: Exact Fl Oz Chart",
+  "metaDescription": "Calculate your Day-1 chlorine shock dose for a freshly filled pool (77 fl oz 10% bleach for 15,000 gal = 4 ppm), avoid UV burn-off + Maintenance Estimator.",
+  "excerpt": "Municipal tap water enters your pool with only 0.5 to 1.5 ppm of chlorine—or chloramines—and zero stabilizer to shield it from sunlight. Learn whether to shock or dose normally on Day 1, exact fluid-ounce targets by pool gallonage, and how to prevent metal staining.",
+  "quickAnswer": "A freshly filled pool rarely needs an aggressive 10+ ppm shock dose on Day 1. Instead, sequester dissolved metals first, balance pH to 7.4–7.6, start dissolving CYA stabilizer (30–40 ppm), and dose 10% liquid chlorine to 3–5 ppm Free Chlorine (77 fl oz for a 15,000-gallon pool at 20.05 CCF)—adding it after sunset if CYA is not yet dissolved.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic dusk scene beside a residential US swimming pool as a homeowner slowly pours liquid chlorine from a jug into the water directly in front of a bubbling return jet, underwater pool light glowing softly, travertine deck, natural twilight, zero text or logos on jug",
+    "alt": "Pouring liquid chlorine in front of a return jet into a freshly filled residential pool at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Do You Actually Need to 'Shock' Brand-New Tap Water?"
+    },
+    {
+      "type": "p",
+      "text": "Many pool owners assume every fresh fill requires dumping three bags of calcium hypochlorite shock on Day 1. In reality, potable municipal water and clean 6,500-gallon bulk water truck deliveries contain zero algae and minimal organic load. Dumping 12 to 15 ppm of chlorine into unstabilized fresh tap water does two counterproductive things: it drives pH sharply upward if you use cal-hypo, and if iron or copper is present in the pipes, a massive oxidation spike precipitates brown or green metal stains onto your liner or plaster."
+    },
+    {
+      "type": "p",
+      "text": "The smarter Day-1 protocol is a controlled baseline chlorination of 3 to 5 ppm Free Chlorine using 10% or 12.5% unstabilized liquid sodium hypochlorite—only after metal sequestration and pH adjustment. The one exception is a pool filled from an unchlorinated pond, dirty well, or a pool that sat half-filled for days in summer heat; those require a full SLAM-level shock guided by a FAS-DPD drop test."
+    },
+    {
+      "type": "h2",
+      "text": "Day-1 Liquid Chlorine Dosing Chart (10% and 12.5% Strength)"
+    },
+    {
+      "type": "table",
+      "caption": "Exact Fluid Ounces of Liquid Chlorine Needed for a 4 ppm Day-1 Startup Dose",
+      "headers": [
+        "Pool Volume (US Gal)",
+        "CCF Equivalent",
+        "10% Liquid Chlorine (to 4 ppm)",
+        "12.5% Liquid Chlorine (to 4 ppm)",
+        "Post-Dusk UV Loss (0 ppm CYA)"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "51 fl oz (0.40 gal)",
+          "41 fl oz (0.32 gal)",
+          "Holds overnight until sunrise"
+        ],
+        [
+          "12,500 gal",
+          "16.71 CCF",
+          "64 fl oz (0.50 gal)",
+          "51 fl oz (0.40 gal)",
+          "Holds overnight until sunrise"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "77 fl oz (0.60 gal)",
+          "61 fl oz (0.48 gal)",
+          "Holds overnight until sunrise"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "102 fl oz (0.80 gal)",
+          "82 fl oz (0.64 gal)",
+          "Holds overnight until sunrise"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "128 fl oz (1.00 gal)",
+          "102 fl oz (0.80 gal)",
+          "Holds overnight until sunrise"
+        ],
+        [
+          "30,000 gal",
+          "40.11 CCF",
+          "154 fl oz (1.20 gal)",
+          "123 fl oz (0.96 gal)",
+          "Holds overnight until sunrise"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Add Day-1 Chlorine at Dusk If CYA Isn't Dissolved Yet",
+      "text": "In 0 ppm CYA tap water, midday sunlight destroys up to 75% of Free Chlorine within two to three hours. Adding your initial 4 ppm dose after sunset lets chlorine sanitize overnight while your skimmer-sock CYA finishes dissolving for the next morning's sun."
+    },
+    {
+      "type": "h2",
+      "text": "Municipal Chloramines vs. Free Chlorine in Fresh Tap Water"
+    },
+    {
+      "type": "p",
+      "text": "Roughly one in five US municipal water utilities disinfects tap water with monochloramine (chlorine bonded to ammonia) rather than free chlorine. When you test fresh tap water with a Taylor K-2006C FAS-DPD kit, chloramines show up as Combined Chlorine (CC) rather than Free Chlorine (FC). Adding a modest initial dose of liquid chlorine breaks apart that chloramine bond—known as breakpoint chlorination—which is why testing both FC and CC on Day 1 tells you whether your 4 ppm dose held or got consumed neutralizing tap-water chloramines."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Day-1 Chlorination Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Fill Volume and Sequester Metals First",
+          "text": "Read your 3/4-inch GHT brass flow meter or calculate gallons via 7.48052 gal/ft³. If filling from a private well (9.0 GPM average with 45-min run / 25-min rest cycles) or older city mains, circulate Jack's Magic The Purple Stuff for 4 hours before adding chlorine."
+        },
+        {
+          "name": "Dial pH Between 7.4 and 7.6",
+          "text": "Hypochlorous acid—the active sanitizing form of chlorine—is nearly twice as effective at pH 7.4 as at pH 8.0. Balance Total Alkalinity and pH before pouring chlorine."
+        },
+        {
+          "name": "Hang Granular CYA in a Skimmer Sock",
+          "text": "Suspend your measured granular CYA (5.0 lbs for 15,000 gallons targeting 40 ppm) in a skimmer sock so stabilizer begins entering the water column."
+        },
+        {
+          "name": "Pour Liquid Chlorine Slowly in Front of a Return Jet",
+          "text": "Measure your exact fluid ounces, pour slowly into a deep-end return stream with the pump running, and test FC and CC 45 minutes later with a FAS-DPD drop kit."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Liquid Chlorine Beats Dichlor or Cal-Hypo on Day One"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Liquid sodium hypochlorite adds zero calcium and zero CYA, keeping your startup math clean while granular CYA dissolves separately.",
+        "Calcium hypochlorite ('cal-hypo' shock) adds ~7 ppm Calcium Hardness for every 10 ppm of chlorine—helpful in soft-water cities, but risky in hard municipal fills above 300 ppm CH.",
+        "Dichlor shock adds 9 ppm of CYA for every 10 ppm of chlorine, which quickly pushes CYA past 50 ppm if you already added granular stabilizer."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Budget your ongoing liquid chlorine, salt cell amortization, and seasonal chemical expenses in our Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I add chlorine while the garden hose is still filling the pool?",
+      "a": "Wait until the water reaches mid-skimmer and the main circulation pump is running. Pouring concentrated liquid chlorine into stagnant water while a 5/8-inch hose (8.5 GPM) takes 29.4 hours to fill 15,000 gallons allows heavy bleach to settle on the floor and bleach vinyl liners or etch plaster."
+    },
+    {
+      "q": "What if my pool is brand-new plaster—can I add chlorine on Day 1?",
+      "a": "Under NPC 28-day traditional startup rules, Day 1 and Day 2 focus strictly on sequestering metals, brushing plaster dust twice daily, and controlling pH. Most plaster startup schedules introduce liquid chlorine around Day 3 or Day 4 at a gentle 1.5 to 3.0 ppm."
+    },
+    {
+      "q": "Why did my chlorine drop from 4 ppm to 0.5 ppm in one afternoon?",
+      "a": "Two culprits: either your CYA stabilizer has not finished dissolving yet (0 ppm CYA loses up to 75% of Free Chlorine in 2–3 hours of direct sun), or municipal chloramines in your tap water consumed the initial dose. Re-test CC with a FAS-DPD kit and dose back to 4 ppm at dusk."
+    },
+    {
+      "q": "Can a solar cover help keep my Day-1 chlorine from burning off?",
+      "a": "Yes—once your water is balanced and you are past any new-plaster acid-washing window, an opaque or UV-filtering solar cover cuts water evaporation by 78% and dramatically slows daytime UV chlorine degradation."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/testing-tap-water-ph-ta-calcium-before-filling-pool/",
+    "/fresh-fill-water-chemistry-and-startup/adjusting-total-alkalinity-first-on-fresh-filled-pool/",
+    "/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

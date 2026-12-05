@@ -1,0 +1,175 @@
+{
+  "slug": "verifying-gallons-delivered-by-a-water-truck",
+  "pillar": "water-truck-delivery-vs-garden-hose",
+  "path": "/water-truck-delivery-vs-garden-hose/verifying-gallons-delivered-by-a-water-truck/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "verify gallons delivered pool water truck meter",
+  "title": "How to Verify You Received All 6,500 Gallons From a Water Truck",
+  "seoTitle": "Verify Water Truck Gallons Delivered: Pool Math & Meter Check",
+  "metaDescription": "Paying $385-$525 for a 6,500-gal water truck? Use exact pool surface-area depth math (7.48 gal/ft3) and sight-glass checks to verify every gallon.",
+  "excerpt": "Most residential bulk water trucks do not carry certified retail discharge meters on the rear hose, leaving homeowners guessing whether a $385 load was 6,500 gallons or 5,500. Simple pool depth-rise math using 7.48 gallons per cubic foot lets you verify delivered volume within a few percent.",
+  "quickAnswer": "To verify a 6,500-gallon water truck delivery, measure the exact vertical water-line rise in inches on a straight-walled section of your pool and multiply surface area (sq ft) by depth rise (ft) by 7.48052. On a 16x32-foot rectangular pool (512 sq ft), a full 6,500-gallon load raises the water level by exactly 20.37 inches—while 17.2 inches means you were shorted roughly 1,000 gallons.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a metal tape measure held vertically against blue ceramic waterline tiles inside a partially filled backyard swimming pool, clear water line visible against the tile grout, bright natural daylight, zero text or logos.",
+    "alt": "Tape measure checking vertical water depth rise against pool waterline tile"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Most Pool Water Trucks Lack Rear Discharge Meters"
+    },
+    {
+      "type": "p",
+      "text": "When a bulk hauler fills at a municipal hydrant, the city's hydrant meter bills the company for exact gallons drawn. However, once that truck arrives in your driveway, most residential tankers do not have a Weights-and-Measures-certified digital totalizer on the 2.5-inch discharge manifold. Drivers rely on tank capacity ratings (commonly 6,000, 6,500, or 7,000 gallons) and exterior sight-glass tubes."
+    },
+    {
+      "type": "p",
+      "text": "If a truck arrived from a multi-stop route or only filled to the 5,800-gallon baffle mark to stay under a bridge weight limit, you could pay $385 to $525 for a short load without realizing it. Fortunately, geometry inside your own pool is an exact, tamper-proof flow meter."
+    },
+    {
+      "type": "h2",
+      "text": "The Exact Depth-Rise Formula (7.48052 Gal/Ft³)"
+    },
+    {
+      "type": "p",
+      "text": "Once water rises above the sloped hopper of the deep end and covers the entire pool footprint (shallow and deep ends alike), every vertical inch adds an identical volume of water. You can calculate delivered gallons with three measurements: Length, Width (or Diameter), and vertical Rise in inches."
+    },
+    {
+      "type": "p",
+      "text": "For rectangular pools, multiply Length (ft) × Width (ft) × (Rise in inches ÷ 12) × 7.48052. For round pools, multiply Diameter² × (Rise in inches ÷ 12) × 5.87519. For oval pools, use Length × Width × (Rise in inches ÷ 12) × 6.08."
+    },
+    {
+      "type": "table",
+      "caption": "Expected Water-Level Rise From One Full 6,500-Gallon Truckload",
+      "headers": [
+        "Pool Footprint",
+        "Surface Area (Sq Ft)",
+        "Gallons Per 1 Inch of Rise",
+        "Expected Rise for 6,500 Gal",
+        "Rise If Shorted 1,000 Gal (5,500 Gal)"
+      ],
+      "rows": [
+        [
+          "12' × 24' Rectangular",
+          "288 sq ft",
+          "179.5 gal/in",
+          "36.2 inches",
+          "30.6 inches"
+        ],
+        [
+          "15' × 30' Rectangular",
+          "450 sq ft",
+          "280.5 gal/in",
+          "23.2 inches",
+          "19.6 inches"
+        ],
+        [
+          "16' × 32' Rectangular",
+          "512 sq ft",
+          "319.2 gal/in",
+          "20.4 inches",
+          "17.2 inches"
+        ],
+        [
+          "18' × 36' Rectangular",
+          "648 sq ft",
+          "403.9 gal/in",
+          "16.1 inches",
+          "13.6 inches"
+        ],
+        [
+          "24' Round",
+          "452 sq ft",
+          "282.0 gal/in",
+          "23.0 inches",
+          "19.5 inches"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four-Step Verification Protocol Before the Driver Leaves"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inspect the Tank Sight Glass and Baffle Level at Arrival",
+          "text": "Before the driver couples the hose, walk to the side of the tanker and ask to see the clear sight-glass tube or top hatch mark showing a full 6,500-gallon load."
+        },
+        {
+          "name": "Mark the Starting Waterline With Painter's Tape",
+          "text": "If the pool already covers the shallow floor, stick a strip of blue painter's tape at the exact starting waterline on a vertical tile or wall."
+        },
+        {
+          "name": "Confirm Complete Tank Drain at Shutoff",
+          "text": "Listen for the PTO pump cavitation/air-suck sound and verify the sight glass drops to zero (minus normal 20–30 gallons of hose drain-back)."
+        },
+        {
+          "name": "Measure the Vertical Inch Rise Immediately",
+          "text": "Measure from your tape mark to the new waterline with a rigid tape measure and multiply by your pool's gallons-per-inch figure before signing the delivery ticket."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why You Can't Use Depth Rise on the Very First Load of an Empty Pool",
+      "text": "If an inground pool starts bone-dry, the first 6,500 gallons fills the sloped deep-end hopper whose surface area changes every inch. Use depth-rise math on Load #2 and Load #3 once water covers the flat shallow floor, or check the driver's municipal hydrant fill receipt for Load #1."
+    },
+    {
+      "type": "h2",
+      "text": "Using a Garden Hose Flow Meter to Cross-Check Final Volume"
+    },
+    {
+      "type": "p",
+      "text": "When you finish the final 1,000 to 2,000 gallons with a garden hose, thread a RESTMO brass water flow meter onto your spigot and pass the water through a Pleatco PureStart inline pre-filter. Recording the exact metered top-off gallons—combined with your pool's total calculated volume—gives you hard proof of total water delivered and provides documentation if your utility offers a one-time pool-fill sewer credit."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Keep a copy of the hauler's municipal hydrant fill slip if your quote was priced per gallon rather than flat-rate per load.",
+        "Always test the completed fill with a Taylor K-2006C FAS-DPD kit so your exact gallonage feeds accurate acid, stabilizer, and Jack's Magic The Purple Stuff dosing."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your pool's exact gallons per inch and total volume in the Pool Volume & Fill Cost Calculator before your truck arrives."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How accurate is pool depth-rise math for checking a 6,500-gallon truck?",
+      "a": "On any straight-walled rectangular, round, or oval pool once water covers the entire floor, measuring rise to the nearest 1/4 inch is accurate within +/- 1.5%—far tighter than visual guesses."
+    },
+    {
+      "q": "What if my water truck driver says the tank holds 6,500 gallons but only 5,500 showed up?",
+      "a": "Politely show the driver your starting tape mark, the measured inch rise, and the surface-area calculation before signing the invoice, and call dispatch immediately to request a pro-rated credit or top-off."
+    },
+    {
+      "q": "Can I attach my own 3/4-inch flow meter to a water truck hose?",
+      "a": "No. A residential 3/4-inch flow meter like the RESTMO handles 0.3 to 12 GPM and will restrict or burst under a 2.5-inch truck hose pumping 144 GPM. Use residential flow meters strictly on garden-hose top-offs."
+    },
+    {
+      "q": "How many gallons are in 1 inch of water in a 15x30 oval pool?",
+      "a": "Using the oval multiplier (6.08 gal per sq ft per ft of depth), a 15x30 oval holds 15 × 30 × (1/12) × 6.08 = 228 gallons per vertical inch."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "jacks-magic-purple-stuff",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/water-truck-delivery-vs-garden-hose/",
+    "/water-truck-delivery-vs-garden-hose/emergency-water-truck-after-pool-repair-or-acid-wash/",
+    "/water-truck-delivery-vs-garden-hose/can-hoa-block-pool-water-delivery-trucks/",
+    "/water-truck-delivery-vs-garden-hose/water-truck-delivery-for-intex-and-frame-pools/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "annual-water-cost-for-pool-refills-and-backwashing",
+  "pillar": "seasonal-pool-maintenance-costs",
+  "path": "/seasonal-pool-maintenance-costs/annual-water-cost-for-pool-refills-and-backwashing/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "annual water bill increase from swimming pool",
+  "title": "How Much Does a Swimming Pool Add to Your Annual Water Bill?",
+  "seoTitle": "Annual Water Bill Increase From a Pool: Evaporation & Backwash Math",
+  "metaDescription": "Annual water bill increase from swimming pool refills, splash-out, and backwashing: CCF = 748 gal math, sewer fees, and solar cover ROI. Try our Calculator.",
+  "excerpt": "Calculate the exact annual gallon and dollar impact of a residential swimming pool on your US municipal water and sewer bill. See how evaporation, filter backwashing, and CYA dilution refills add up across a 150-day swim season.",
+  "quickAnswer": "A typical 15,000-gallon uncovered pool in the US loses 14,000 to 24,000 gallons per year (18.7 to 32.1 CCF at 748 gal/CCF) to evaporation, splash-out, and sand/DE filter backwashing—adding $140 to $420 annually to a combined municipal water-and-sewer bill. Installing a 12-mil solar cover cuts evaporation by 78%, while claiming a municipal sewer credit or switching to a cartridge filter can trim annual water charges by another 30% to 50%.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard swimming pool with a brass digital water flow meter connected to a 3/4-inch garden hose resting on a concrete coping edge, water streaming gently into clear blue pool water, bright morning sunlight, shallow depth of field, zero text, zero logos, zero watermarks.",
+    "alt": "Garden hose with a brass water flow meter topping off a residential swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Three Hidden Drains on Your Annual Pool Water Bill"
+    },
+    {
+      "type": "p",
+      "text": "Most homeowners budget for the initial spring fill or opening top-off, then get blindsided by their July and August municipal utility statements. A swimming pool rarely stays full on its own; it loses water continuously through three distinct mechanisms: surface evaporation, filter backwashing, and intentional dilution drains to reset Cyanuric Acid (CYA) or Total Dissolved Solids (TDS)."
+    },
+    {
+      "type": "p",
+      "text": "Surface area—not pool depth—dictates evaporation. A 16x32-foot rectangular pool has 512 square feet of water surface. Multiply 512 sq ft by 7.48052 gallons per cubic foot, and every 1 inch of water depth equals 319.2 gallons. During peak summer heat and low humidity, an uncovered pool loses 1/4 inch per day (80 gallons/day) in humid regions and up to 3/8 inch per day (120 gallons/day) in arid or windy states. Over a 150-day swim season, evaporation alone consumes 12,000 to 18,000 gallons."
+    },
+    {
+      "type": "h2",
+      "text": "Annual Water Loss Breakdown by Pool Size & Filter Type"
+    },
+    {
+      "type": "p",
+      "text": "Backwashing is the second major water consumer. A sand or Diatomaceous Earth (DE) filter typically requires a 2-to-3-minute backwash plus a 30-second rinse every 2 weeks. At a standard pump backwash flow of 45 to 60 GPM, each cycle sends 135 to 180 gallons straight down the waste line—totaling 1,600 to 2,200 gallons across a 24-week season. Cartridge filters eliminate backwashing entirely, saving nearly 2,000 gallons per year."
+    },
+    {
+      "type": "table",
+      "caption": "Annual Pool Water Consumption & Municipal Bill Impact (150-Day Swim Season, Uncovered vs. Solar Cover)",
+      "headers": [
+        "Pool Size & Surface Area",
+        "Evaporation (Uncovered)",
+        "Backwash & Splash-Out",
+        "Total Annual Makeup (Gal / CCF)",
+        "Est. Annual Water+Sewer ($11/1,000 gal)"
+      ],
+      "rows": [
+        [
+          "10,000 Gal (12x24 ft, 288 sq ft)",
+          "8,600 gal",
+          "1,800 gal",
+          "10,400 gal (13.9 CCF)",
+          "$114.40 / year"
+        ],
+        [
+          "15,000 Gal (16x32 ft, 512 sq ft)",
+          "14,400 gal",
+          "2,600 gal",
+          "17,000 gal (22.7 CCF)",
+          "$187.00 / year"
+        ],
+        [
+          "15,000 Gal (With 12-Mil Solar Cover)",
+          "3,168 gal (-78%)",
+          "2,600 gal",
+          "5,768 gal (7.7 CCF)",
+          "$63.45 / year"
+        ],
+        [
+          "20,000 Gal (18x36 ft, 648 sq ft)",
+          "18,200 gal",
+          "3,200 gal",
+          "21,400 gal (28.6 CCF)",
+          "$235.40 / year"
+        ],
+        [
+          "25,000 Gal (20x40 ft, 800 sq ft)",
+          "22,500 gal",
+          "3,800 gal",
+          "26,300 gal (35.2 CCF)",
+          "$289.30 / year"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for Tiered Summer Rates & Sewer Multipliers",
+      "text": "Many US water utilities bill in CCF (1 CCF = 748.052 gallons) using inclining block tiers. Adding 22.7 CCF of summer pool refills on top of household lawn irrigation can push your meter into Tier 3 or Tier 4, where water jumps from $4.50/CCF to $12.00+/CCF—and if your sewer fee is tied to metered water consumption, you pay wastewater charges on water that evaporated into the sky."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Flow Rates, Fill Times & Private Well Costs"
+    },
+    {
+      "type": "p",
+      "text": "When topping off 600 gallons after a dry week or 5,000 gallons following a spring drain-and-clean, your hose diameter dictates how long the spigot stays open. A standard 5/8\" garden hose at 45 PSI delivers roughly 8.5 GPM (510 gallons/hour), taking 70 minutes for a 600-gallon top-off or 9.8 hours for a 5,000-gallon partial refill. Upgrading to a high-flow 3/4\" contractor hose at 14.5 GPM (870 gallons/hour) cuts that 5,000-gallon refill down to 5.7 hours, while dual spigots (20.0 GPM) finish in 4.2 hours."
+    },
+    {
+      "type": "p",
+      "text": "Homeowners on a private well avoid municipal CCF charges altogether, paying only for submersible pump electricity. At the US benchmark of 1.45 kWh per 1,000 gallons and $0.17/kWh, pumping 17,000 gallons of annual makeup water costs just $4.19 in electricity ($0.25 per 1,000 gallons). However, large well refills still require strict duty/rest cycles—typically 45 minutes running followed by 25 minutes of recovery rest—yielding an effective 9.0 GPM average so you never burn out the pump or draw down the casing."
+    },
+    {
+      "type": "h2",
+      "text": "Four Ways to Cut Your Pool Water Bill by 40% to 75%"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Deploy a 12-mil thermal blanket: A Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover trims daily evaporation by 78% (and up to 90% in calm yards), saving over 11,200 gallons per season on a 15,000-gallon pool.",
+        "Document refills for sewer credits: Attach a RESTMO Brass Water Flow Meter (3/4\" GHT brass, +/- 5% accuracy across 0.3–12 GPM) to your hose bib. Many cities waive the 50%–65% sewer surcharge on documented pool fills.",
+        "Prevent CYA lockup before you have to drain: Use a Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz bottles, 0.2/0.5 ppm FC accuracy) and switch from trichlor pucks to liquid chlorine or salt once CYA hits 40–50 ppm, avoiding 7,500-gallon mid-summer dilution drains.",
+        "Use a dedicated utility pump for targeted drains: If heavy rain or high calcium forces a partial drain, a Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump (1,745 GPH or ~29 GPM, 1\" NPT + 3/4\" adapter) removes exact volumes without stressing your main pool pump."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Want to see what 1,000 gallons or 10 CCF costs at your local water tier? Open our Pool Volume & Fill Cost Calculator to compute exact refill bills and hose fill hours."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons per day does a swimming pool lose to evaporation?",
+      "a": "An uncovered 16x32-foot (512 sq ft) residential pool typically loses 1/4 inch of water per day in moderate humidity, which equals 80 gallons per day or 560 gallons per week (based on 7.48052 gallons per cubic foot). In dry, windy climates like Arizona or West Texas, evaporation can reach 3/8 to 1/2 inch per day (120 to 160 gallons daily)."
+    },
+    {
+      "q": "Can I get a sewer credit on my water bill for filling my pool?",
+      "a": "Many US municipalities offer a once-per-year pool fill credit or allow homeowners to install a dedicated irrigation/deduct meter so they are not billed wastewater charges on water that never enters the sanitary sewer. Most utilities require proof of volume—such as photos of a 3/4\" GHT inline digital water flow meter reading or a bulk water truck delivery receipt."
+    },
+    {
+      "q": "How much does a bulk water truck cost compared to a garden hose for a full refill?",
+      "a": "A standard 6,500-gallon bulk water delivery truck in the US averages $385 per load (ranging from $295 to $525) and unloads in about 45 minutes. By comparison, 6,500 gallons (8.69 CCF) through a garden hose costs $45 to $110 on most municipal water bills, though a 5/8\" hose at 8.5 GPM takes 12.7 hours to deliver the same volume."
+    },
+    {
+      "q": "Does backwashing a pool filter really use that much water?",
+      "a": "Yes. Because a pool pump pushes 45 to 60 GPM during a backwash cycle, running a 3-minute backwash and 30-second rinse dumps 155 to 210 gallons to waste each time. Over a 24-week season with biweekly backwashes, that adds 1,860 to 2,520 gallons (2.5 to 3.4 CCF) to your annual water consumption."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "taylor-k2006c-fas-dpd-kit",
+    "little-giant-apcp-1700-pump",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/seasonal-pool-maintenance-costs/",
+    "/seasonal-pool-maintenance-costs/gunite-plaster-pool-10-year-maintenance-and-resurface-budget/",
+    "/seasonal-pool-maintenance-costs/vinyl-liner-pool-10-year-maintenance-and-liner-cost/",
+    "/seasonal-pool-maintenance-costs/how-much-electricity-does-a-pool-heater-or-heat-pump-use/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

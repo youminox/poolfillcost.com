@@ -1,0 +1,242 @@
+{
+  "slug": "cost-to-fill-a-pool-in-mesa-az",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-mesa-az/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in mesa az",
+  "title": "Cost to Fill a Pool in Mesa, AZ: Mesa Water Resources Rates, Sewer Caps & Fill Math",
+  "seoTitle": "Mesa, AZ Pool Fill Cost: Water Resources Rates & Sewer Caps",
+  "metaDescription": "Mesa, AZ pool fill cost runs $89.25-$165.75 for 15,000 gal or $119-$221 for 20,000 gal at 8.5 GPM. Learn sewer cap rules and run our calculator.",
+  "excerpt": "Filling a backyard pool in Mesa costs $89.25 to $221.00 through Mesa Water Resources depending on basin size and wastewater cap approval. Explore 1,000-gallon billing math, hose GPM fill times, tanker truck costs, and summer evaporation savings.",
+  "quickAnswer": "In Mesa, AZ, filling a 15,000-gallon pool costs $165.75 at the combined water-and-sewer benchmark ($11.05 per 1,000 gal) or $89.25 for water only ($5.95 per 1,000 gal) after a verified sewer cap adjustment. A 20,000-gallon fill runs $221.00 combined or $119.00 water-only, taking 29.4 to 39.2 hours on a standard 5/8-inch hose at 8.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic crisp morning photograph of an oval residential swimming pool in Mesa, Arizona surrounded by cool-deck concrete and citrus trees, a magnetic smart water monitor beside a solid brass hose flow meter running into the deep end, Superstition Mountains faintly visible in the distance, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Oval residential pool in Mesa, Arizona with cool-deck patio, citrus trees, and hose flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mesa Water Resources Rates per 1,000 Gallons (10k to 25k Pools)"
+    },
+    {
+      "type": "p",
+      "text": "Mesa Water Resources bills residential utility accounts in **1,000-gallon units**, making pool-fill math straightforward without CCF conversions. At benchmark rates of **$5.95 per 1,000 gallons** for potable water and **$5.10 per 1,000 gallons** for wastewater, the combined rate is **$11.05 per 1,000 gallons**."
+    },
+    {
+      "type": "p",
+      "text": "Watch seasonal timing closely: Mesa's summer consumption spikes push single-family accounts into higher conservation tiers when a 15,000- to 25,000-gallon refill stacks on top of regular landscape irrigation and indoor demand. Planning your drain-and-refill during mild spring or autumn months prevents punitive upper-tier water charges."
+    },
+    {
+      "type": "table",
+      "caption": "Mesa, AZ Pool Fill Cost by Volume (1,000-Gallon Billing)",
+      "headers": [
+        "Pool Size",
+        "Gallons / CCF Equiv.",
+        "Water Only ($5.95/1k)",
+        "With Sewer ($11.05/1k)",
+        "Water Truck ($390/6.5k load)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Small Cocktail Pool)",
+          "10,000 gal (13.37 CCF)",
+          "$59.50",
+          "$110.50",
+          "$780 (2 loads billed)"
+        ],
+        [
+          "15,000 gal (Standard 15x30)",
+          "15,000 gal (20.05 CCF)",
+          "$89.25",
+          "$165.75",
+          "$1,170 (3 loads billed)"
+        ],
+        [
+          "20,000 gal (Family 16x36)",
+          "20,000 gal (26.74 CCF)",
+          "$119.00",
+          "$221.00",
+          "$1,560 (4 loads; or 3 loads + 500 gal hose)"
+        ],
+        [
+          "25,000 gal (Oversized Custom)",
+          "25,000 gal (33.42 CCF)",
+          "$148.75",
+          "$276.25",
+          "$1,560 (4 loads = 26,000 gal max)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Mesa Sewer Cap Adjustments & East Valley Drain Rules"
+    },
+    {
+      "type": "p",
+      "text": "Mesa Water Resources offers a **sewer cap adjustment** after a verified pool refill, keeping that non-sewer gallon spike from permanently inflating your wastewater charge. Securing the adjustment eliminates **$76.50** in sewer billing on a 15,000-gallon fill and **$102.00** on a 20,000-gallon pool."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Mesa Sewer Cap & Storm Drain Compliance",
+      "text": "Record your meter dial or inline **3/4\" GHT** flow total before and after refilling so Mesa Water Resources can verify your pool sewer cap adjustment. Remember that East Valley municipal code forbids pumping chlorinated or salt-treated pool water into streets or storm drains—route your submersible pump hose strictly to your residential sanitary sewer cleanout."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Fill before summer conservation tiers trigger:** Avoid draining in June, July, or August when hot-weather lawn watering already consumes your lower-cost water blocks.",
+        "**Verify irregular pool shapes:** Oval pools common in older Mesa neighborhoods multiply length x width x average depth by **6.08**, whereas rectangular pools use **7.48052** and kidney shells use **6.73247**.",
+        "**Watch evaporative TDS buildup:** Mesa's hard water concentrates calcium and cyanuric acid rapidly; partial drain-and-refills every 3 to 5 years restore water clarity without exceeding normal chemical budgets."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Mesa Garden Hose Fill Times vs. Bulk Water Trucks"
+    },
+    {
+      "type": "p",
+      "text": "A typical Mesa spigot running a **5/8-inch garden hose at 8.5 GPM** requires **29.4 hours** for 15,000 gallons and **39.2 hours** for 20,000 gallons. Upgrading to a **high-flow 3/4-inch contractor hose at 14.5 GPM** drops a 15,000-gallon fill to **17.2 hours**, while **dual spigots running simultaneously (20.0 GPM)** finish 15,000 gallons in **12.5 hours** and 20,000 gallons in **16.7 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Mesa Hose Flow Presets & Tanker Truck Comparison",
+      "headers": [
+        "Fill Option",
+        "Flow Rate",
+        "15,000 Gal Time",
+        "20,000 Gal Time",
+        "Cost (15k / 20k)"
+      ],
+      "rows": [
+        [
+          "1/2\" Hose or 100 ft Run",
+          "5.5 GPM",
+          "45.5 hr",
+          "60.6 hr",
+          "$89.25-$165.75 / $119.00-$221.00"
+        ],
+        [
+          "Standard 5/8\" Hose (45 PSI)",
+          "8.5 GPM",
+          "29.4 hr",
+          "39.2 hr",
+          "$89.25-$165.75 / $119.00-$221.00"
+        ],
+        [
+          "High-Flow 3/4\" Contractor Hose",
+          "14.5 GPM",
+          "17.2 hr",
+          "23.0 hr",
+          "$89.25-$165.75 / $119.00-$221.00"
+        ],
+        [
+          "Dual Spigots Combined",
+          "20.0 GPM",
+          "12.5 hr",
+          "16.7 hr",
+          "$89.25-$165.75 / $119.00-$221.00"
+        ],
+        [
+          "Private Well (45m run / 25m rest)",
+          "9.0 GPM avg",
+          "27.8 hr",
+          "37.0 hr",
+          "$3.75 / $5.00 electricity ($0.25/1k)"
+        ],
+        [
+          "Bulk Tanker Truck (6,500 gal/load)",
+          "~144 GPM unload",
+          "~1.7 hr (3 loads)",
+          "~2.3 hr (4 loads)",
+          "$1,170 / $1,560 ($390/load avg)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "East Valley water tankers average **$390 per 6,500-gallon load** with a **45-minute unload per truck**. Three loads total **$1,170** for a 15,000-gallon pool—over 13x higher than Mesa's $89.25 water-only hose cost. Unless you own a rural East Mesa horse property on a low-recovery well (where pump longevity demands a **45-minute run / 25-minute recovery rest cycle** at **$0.25/1,000 gal** in electricity) or face a strict new-plaster deadline, dual garden hoses win easily."
+    },
+    {
+      "type": "h2",
+      "text": "Metered Refill & Hard-Water Startup Guide for Mesa Pools"
+    },
+    {
+      "type": "p",
+      "text": "Mesa blends Salt River, Verde River, CAP canal water, and local wells, producing tap water with high **alkalinity and calcium hardness**. Expect roughly **$145** in startup chemicals for a 15,000-gallon basin and follow these four field steps."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Capture Proof of Non-Sewer Gallons",
+          "text": "Thread a **RESTMO Brass Water Flow Meter** (**3/4\" GHT brass swivel**, 0.3-12 GPM, +/- 5% accuracy) onto your spigot, or install a **Flume 2 Smart Water Monitor** (0.01 gal/min sensitivity magnetic strap) on your municipal meter so you have exact gallon logs for Mesa's sewer cap adjustment."
+        },
+        {
+          "name": "Automate Multi-Day Fill Shutoffs",
+          "text": "Schedule an **Orbit B-hyve XD Smart Hose Watering Timer** (1 min to 24 hr cycles via Wi-Fi hub) to cut water automatically before overflowing cool-deck concrete or wasting metered gallons overnight."
+        },
+        {
+          "name": "Prevent Plaster Ringing During Fill",
+          "text": "Wrap hose fittings in a clean rag inside the deep end and keep flow continuous once water rises onto sloped walls so desert minerals do not leave a permanent bathtub line."
+        },
+        {
+          "name": "Dial In Startup Chemistry With Drop Titration",
+          "text": "Test Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA with a **Taylor K-2006C Complete FAS-DPD Pool Water Test Kit** (0.2 or 0.5 ppm precision, 2 oz reagents) before dosing acid, chlorine, and stabilizer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Mesa Evaporation Math, Solar Covers & Monthly Running Costs"
+    },
+    {
+      "type": "p",
+      "text": "During Mesa's **10.0-month swim season** (43.33 weeks), dry East Valley air evaporates roughly **2.35 inches of water per week**. On a 15x30 rectangular pool (450 sq ft, 280.5 gal/inch), you lose **659 gallons every week**, adding up to **28,564 gallons per season**—costing **$169.96/year** at Mesa's base water rate, or **$315.63/year** if combined with volumetric sewer."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Mesa Solar Cover & Equipment Payback Benchmark",
+      "text": "A solar cover cuts Mesa evaporation by **78%**, saving **22,280 gallons per year** ($132.57 water-only or $246.19 combined). Upgrading a single-speed pump (420 kWh/mo, ~$71.40/mo at $0.17/kWh) to a variable-speed pump (135 kWh/mo, ~$22.95/mo) saves **$48.45 monthly**, helping offset **$68/month** DIY chemical expenses ($48/month amortized salt cell, or $215/month pro service)."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Mesa pool geometry, hose GPM, and tanker delivery quote into our interactive calculators to see your exact fill cost and seasonal evaporation budget."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Mesa, AZ?",
+      "a": "Filling 15,000 gallons in Mesa costs $165.75 at the combined water-and-sewer benchmark ($11.05 per 1,000 gal) or $89.25 for water only ($5.95 per 1,000 gal) after Mesa Water Resources approves a sewer cap adjustment."
+    },
+    {
+      "q": "Does Mesa Water Resources offer a sewer credit for pool refills?",
+      "a": "Yes. Mesa Water Resources provides a sewer cap adjustment after a verified pool refill, preventing the one-time fill volume from inflating your wastewater charges. Keep meter readings or flow-meter logs to document the refill."
+    },
+    {
+      "q": "When is the cheapest time of year to drain and refill a pool in Mesa?",
+      "a": "March, April, and October through November are ideal because mild temperatures reduce startup chlorine loss and keep your household water usage below summer conservation tier spikes triggered by peak lawn irrigation."
+    },
+    {
+      "q": "How much faster is a 3/4-inch hose than a 5/8-inch hose for a Mesa pool fill?",
+      "a": "At 8.5 GPM, a standard 5/8-inch hose takes 29.4 hours for 15,000 gallons and 39.2 hours for 20,000 gallons. A high-flow 3/4-inch contractor hose at 14.5 GPM cuts those fill times to 17.2 hours and 23.0 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chandler-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-gilbert-az/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsdale-az/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "slug": "checking-pool-heater-copper-exchanger-after-low-ph-fill",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/checking-pool-heater-copper-exchanger-after-low-ph-fill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "low ph tap water corroding pool heater copper",
+  "title": "How Unbalanced Low-pH Fill Water Damages Copper Pool Heaters",
+  "seoTitle": "Low-pH Tap Water & Pool Heater Copper Heat Exchanger Corrosion Check",
+  "metaDescription": "Protect copper pool heater exchangers from low-pH fresh fills (<7.0 pH), plus 15,000-gal fill costs and $145 startup chemistry in our Maintenance Estimator.",
+  "excerpt": "Learn why acidic tap or well water (pH below 7.0) rapidly dissolves copper heat exchangers inside residential gas pool heaters—and how to spot early copper staining, bypass the heater during startup, and rebalance your fill.",
+  "quickAnswer": "Running a gas pool heater while circulating unbalanced, low-pH fill water (pH < 7.0 and Total Alkalinity < 50 ppm) strips protective copper oxide from the heat exchanger tubes within days, leaching dissolved copper into your pool (causing teal stains and green hair) and eventually causing $1,200+ pinhole leaks. Always route water through an external heater bypass during your initial 48-hour startup until pH sits at 7.4–7.6 and TA reaches 80+ ppm.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential US backyard pool equipment pad showing a modern gas pool heater with PVC bypass valve plumbing, copper header pipes, and a pool water test kit resting on a clean concrete pad in natural daylight, zero text or logos",
+    "alt": "Residential gas pool heater with PVC bypass plumbing and water test kit on equipment pad"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Low-pH Fresh Fills Attack Copper Heat Exchangers So Fast"
+    },
+    {
+      "type": "p",
+      "text": "In regions with naturally soft, acidic tap or well water—such as the Pacific Northwest, New England, and parts of the Southeast—water can leave the hose at pH 6.4 to 6.9 with Total Alkalinity under 40 ppm. While that water is perfectly safe to drink, pumping 15,000 gallons of it (29.4 hours at 8.5 GPM) straight through a 250,000–400,000 BTU gas pool heater creates immediate galvanic and acidic corrosion."
+    },
+    {
+      "type": "p",
+      "text": "Copper heat exchangers rely on a microscopic passive oxide film to resist flowing water. Once pH drops below 7.0—especially when combined with high flow velocity or high Free Chlorine—acidic water strips that oxide layer away, exposing raw copper. Every 0.5 pH drop below 7.0 multiplies copper dissolution rates exponentially, turning a $3,500 heater into a leaking liability."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Warranty Void Alert on Unbalanced Startups",
+      "text": "Pentair, Hayward, and Jandy heater warranties explicitly exclude heat exchanger corrosion caused by low pH (<7.2) or improper chemical feeding. Most service techs can spot acid-etched copper headers immediately upon opening the manifold."
+    },
+    {
+      "type": "h2",
+      "text": "Copper Corrosion Thresholds & Early Warning Signs"
+    },
+    {
+      "type": "p",
+      "text": "You do not have to wait for water to puddle under your heater to know your fresh fill is attacking the copper core. Watch for these measurable water chemistry and physical indicators during your first week of startup."
+    },
+    {
+      "type": "table",
+      "caption": "Pool Water pH & Alkalinity Risk Zones for Copper Heat Exchangers",
+      "headers": [
+        "Fresh-Fill pH Range",
+        "Total Alkalinity (TA)",
+        "Copper Exchanger Risk",
+        "Visual / Pool Symptoms",
+        "Immediate Startup Action"
+      ],
+      "rows": [
+        [
+          "Below 6.8 pH",
+          "< 40 ppm",
+          "Severe (Active Etching)",
+          "Teal/blue stains on steps; green hair; metallic taste",
+          "Open heater bypass; raise TA & pH immediately"
+        ],
+        [
+          "6.8 – 7.1 pH",
+          "40 – 60 ppm",
+          "High (Accelerated Wear)",
+          "Faint turquoise tint in water when chlorine added",
+          "Add baking soda + borax/soda ash before heating"
+        ],
+        [
+          "7.2 – 7.6 pH",
+          "80 – 120 ppm",
+          "Safe (Protected)",
+          "Clear water; stable copper oxide film",
+          "Safe to open heater flow & fire burners"
+        ],
+        [
+          "Above 7.8 pH",
+          "> 140 ppm (High CH)",
+          "Scale Risk (Not Acid)",
+          "White calcium flaking inside hot tubes; banging noise",
+          "Lower pH to 7.4–7.5 with muriatic acid"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Inspect and Protect Your Heater After a Low-pH Fill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test Tap Water Before Turning On the Pump",
+          "text": "Use a Taylor K-2006C FAS-DPD Test Kit (2 oz reagents) to test a sample straight from your garden hose. If pH reads 7.0 or lower (bright yellow in the phenol red tube), keep the heater bypassed."
+        },
+        {
+          "name": "Open Your External Heater Bypass Valve",
+          "text": "If your pad has a 3-way Jandy-style bypass valve, rotate it to route 100% of pump flow around the heater while you circulate and balance your $145 startup chemicals."
+        },
+        {
+          "name": "Raise Total Alkalinity First, Then pH",
+          "text": "Add sodium bicarbonate (baking soda) at 1.5 lbs per 10,000 gallons per 10 ppm TA needed to reach 80 ppm. Once TA is buffered, raise pH to 7.4–7.6 using pre-dissolved soda ash or borax."
+        },
+        {
+          "name": "Sequester Dissolved Copper Before Chlorinating",
+          "text": "If low-pH water already circulated through the heater for 24+ hours, add Jack's Magic The Purple Stuff (1 quart treats 10,000+ gallons) to lock dissolved copper in solution before raising Free Chlorine."
+        },
+        {
+          "name": "Check the Heater Drain Plug and Header for Leaks",
+          "text": "Once water is balanced and heater flow is restored, run the heater for 20 minutes and inspect underneath the cabinet for dripping water or green verdigris patina on the copper header."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Additional Fresh-Fill Mistakes That Destroy Copper Cores"
+    },
+    {
+      "type": "p",
+      "text": "Low-pH tap water is not the only fresh-fill hazard for your heater. Two common startup shortcuts cause even faster copper failure:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Putting trichlor chlorine pucks (pH ~2.8) in the skimmer basket: When the pump shuts off overnight, hyper-acidic chlorinated water sits stagnant inside the copper heat exchanger and eats straight through the tubes.",
+        "Pouring muriatic acid or granular Puri Tech Cyanuric Acid directly into the skimmer without a sock: Concentrated acid slugging through the pump hits the copper manifold at pH < 2.0.",
+        "Running cold 50°F refill water through a firing gas heater without a bypass: Cold return water causes acidic flue gas condensation to drip onto the outside of the copper fins, rotting them from the outside in."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cupronickel vs. Copper Heat Exchangers on Saltwater & Low-pH Fills"
+    },
+    {
+      "type": "p",
+      "text": "If you ever have to replace a corroded copper heat exchanger ($1,100–$1,800 installed), consider upgrading to a cupronickel (copper-nickel alloy) exchanger. Cupronickel resists acidic water, high flow velocities, and saltwater chemistry far better than pure copper, protecting your investment even if municipal tap water swings below 7.0 pH during spring top-offs."
+    },
+    {
+      "type": "cta",
+      "text": "Budget your annual heating, variable-speed pump electricity, and startup chemical costs in the Seasonal Pool Maintenance Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I test for copper in my pool water using a Taylor K-2006C kit?",
+      "a": "No. The Taylor K-2006C measures Free Chlorine, Combined Chlorine, pH, Total Alkalinity, Calcium Hardness, and CYA, which tells you whether your water is corrosive (low LSI/low pH). To measure exact copper ppm (0.0 to 1.0+ ppm), bring a sample to a pool store or use a dedicated copper colorimetric test."
+    },
+    {
+      "q": "How long does it take low-pH water to ruin a copper pool heater?",
+      "a": "Severe corrosion can cause visible copper staining in the pool within 48 to 72 hours at pH 6.4–6.8, and sustained operation below pH 7.0 can perforate copper heat exchanger tubes in a single swim season."
+    },
+    {
+      "q": "Why did my pool turn green after a fresh fill even though there is no algae?",
+      "a": "Clear emerald-green water right after adding chlorine to a fresh fill is almost always dissolved copper (often stripped from a heater by low-pH tap water) oxidizing in the presence of high chlorine and high pH. Adding a phosphonic sequestrant and lowering pH to 7.4 usually clears the tint."
+    },
+    {
+      "q": "How much does a 15,000-gallon fresh fill cost if I have to drain due to severe copper staining?",
+      "a": "Draining and refilling 15,000 gallons costs $90 to $210 on typical municipal water tiers ($6–$14 per 1,000 gallons, or $4.49–$10.47 per CCF at 748 gallons), plus $145 in baseline startup chemicals—or ~$770–$1,150 if refilling with 6,500-gallon water trucks. Sequestering the copper is almost always cheaper."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/fresh-fill-chemistry-differences-arizona-vs-pacific-northwest/",
+    "/fresh-fill-water-chemistry-and-startup/printable-7-day-fresh-pool-fill-startup-log/",
+    "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

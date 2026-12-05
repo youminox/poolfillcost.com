@@ -1,0 +1,79 @@
+{
+  "slug": "jacks-magic-purple-stuff-review-for-pool-upkeep",
+  "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+  "path": "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-stuff-review-for-pool-upkeep/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "jack's magic the purple stuff metal & scale sequestering agent review",
+  "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt) Review for Well and Saltwater Fills",
+  "seoTitle": "Jack's Magic Purple Stuff Review: Metal Control for Well Fills",
+  "metaDescription": "Jack's Magic Purple Stuff review: 1 qt treats 10,000+ gal. Dose math for a 15,000-gallon well or salt fill and its truck cost. Use the fill calculator.",
+  "excerpt": "Fresh fill water is when dissolved iron and copper do the most damage. This review runs the Jack's Magic Purple Stuff dose, fill time, and water-source math for a 15,000-gallon pool so you know what you are buying and when to add it.",
+  "quickAnswer": "Purple Stuff is a phosphonic acid blend sold as a 1 quart bottle that treats 10,000+ gallons, so a 15,000-gallon pool needs about 1.5 quarts and a 20,000-gallon pool about 2 quarts for the initial dose. It is aimed at saltwater and well or high-TDS fresh fills, and it must go into the water before chlorine, ideally as the fill begins. A 15,000-gallon fill takes about 29.4 hours at 8.5 GPM, so add the sequestrant early and in stages.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close shot of a quart-sized plastic bottle with plain unlabeled purple liquid beside a metal test kit and a clear sample vial of well water on pool coping, new plaster pool with a garden hose filling it in the background, bright natural daylight, no text, no logos, no watermarks",
+    "alt": "Purple liquid sequestrant bottle and a water sample vial on pool coping beside a pool being filled with a garden hose"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the Purple Stuff Is Actually For" },
+    { "type": "p", "text": "Jack's Magic The Purple Stuff is a sequestering agent built on a phosphonic acid blend. It ships as a 1 quart bottle with a stated treatment of 10,000+ gallons and is positioned for saltwater pools and for well or other high total dissolved solids (TDS) fresh fills. Its job is to hold dissolved iron, copper, and calcium in solution so they do not oxidize and plate out on plaster, steps, or the salt cell when chlorine arrives." },
+    { "type": "p", "text": "Sequestrants do not remove metals. They bind them so the metals stay dissolved and can be filtered or diluted out over time. That is why timing matters: if chlorine or shock reaches water with free iron before the sequestrant is in, the iron oxidizes within minutes and the pool turns brown or green. The Purple Stuff has to be in the water first." },
+    { "type": "h2", "text": "The Metal Load in Your Fill Water" },
+    { "type": "p", "text": "Municipal fills usually carry little iron, but private wells can run from 0.3 to 3 ppm or more. The mass is small but the staining is not. A 15,000-gallon pool holds 15,000 x 8.34 = 125,100 lb of water. At 0.3 ppm iron that is only 0.0375 lb, about 17 grams, spread through the whole pool, yet it is enough to visibly stain white plaster once oxidized and concentrated at the waterline and steps." },
+    { "type": "table", "caption": "Initial sequestrant dose by pool volume using the stated 1 quart per 10,000+ gallons (always confirm against the bottle label)", "headers": ["Pool volume (gal)", "Typical pool", "Quarts for initial dose", "Iron at 0.5 ppm (grams)"], "rows": [
+      ["10,000", "Small plunge or 18 ft round", "1.0", "19"],
+      ["13,536", "24 ft round, 4 ft deep", "1.4", "26"],
+      ["15,000", "Startup benchmark pool", "1.5", "28"],
+      ["17,233", "16x32 ft, 4.5 ft avg depth", "1.7", "33"],
+      ["24,237", "18x36 ft, 5 ft avg depth", "2.4", "46"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Chemistry before the heater and the chlorine", "text": "A well fill of 15,000 gallons at 9 GPM with rest cycles takes about 27.8 hours and costs about $3.75 in pump electricity. Add the first portion of sequestrant within the first hour of filling so every gallon that enters is already protected." },
+    { "type": "h2", "text": "Fill Time Determines How You Dose" },
+    { "type": "p", "text": "You do not pour the whole bottle into an empty pool and walk away. For a 15,000-gallon fill, a 5/8-inch hose at 8.5 GPM needs 29.4 hours, a 3/4-inch high-flow hose at 14.5 GPM needs 17.2 hours, and dual spigots at 20 GPM need 12.5 hours. During that time new water continues to bring metals in. Splitting the dose, with half added at the start and the rest once the water is above the skimmer, keeps protection even." },
+    { "type": "table", "caption": "15,000-gallon fill: time and cost by water source (water at $5.00 per 1,000 gallons)", "headers": ["Source", "Flow", "Fill time", "Cost"], "rows": [
+      ["Municipal, 5/8-inch hose", "8.5 GPM", "29.4 hours", "$75.00"],
+      ["Municipal, 3/4-inch hose", "14.5 GPM", "17.2 hours", "$75.00"],
+      ["Municipal, dual spigots", "20 GPM", "12.5 hours", "$75.00"],
+      ["Private well with rest cycles", "9 GPM avg", "27.8 hours", "$3.75 electricity"],
+      ["Water truck, 6,500-gal loads", "45 min unload each", "3 loads (2.3 needed)", "$1,155 at $385 average"]
+    ] },
+    { "type": "h2", "text": "Why Saltwater and Well Fills Get This Product" },
+    { "type": "ul", "items": [
+      "Saltwater systems run electrolytic cells where copper from heaters or iron from fill water can foul plates and scale the cell.",
+      "High-TDS water carries more calcium, which raises scaling tendency at higher pH and temperature.",
+      "A phosphonic acid blend binds divalent metals over a wide pH range during startup, when pH often drifts upward on new plaster.",
+      "The heavier formulation is meant for continuous dosing in tough water, while the standard chlorine-pool counterpart is the Pink Stuff, covered in our companion review."
+    ] },
+    { "type": "h2", "text": "How to Use It Step by Step" },
+    { "type": "steps", "items": [
+      { "name": "Test the fill water first", "text": "Use a metals test (iron and copper) on a sample from the hose. Record the numbers so you can tell if a stain is from the fill or from equipment." },
+      { "name": "Add the first dose as filling starts", "text": "Pour about half of the calculated amount into the pool or directly in front of the incoming hose. Do not add chlorine yet." },
+      { "name": "Run the pump when water reaches the skimmer", "text": "Circulate for several hours so the sequestrant disperses, then add the remaining portion." },
+      { "name": "Balance before you chlorinate", "text": "Adjust pH and alkalinity, then add chlorine. Confirm free chlorine with a Taylor FAS-DPD test rather than test strips, since sequestrants and high TDS can confuse color readings." },
+      { "name": "Retest metals after one week", "text": "If iron or copper reads high again, add a maintenance dose per the label and consider filter backwashing." }
+    ] },
+    { "type": "h2", "text": "Limits and Cautions" },
+    { "type": "p", "text": "Phosphonate sequestrants can slowly degrade under heavy chlorination, which is why they are re-dosed periodically instead of once. If your fill water has more than about 1 ppm iron, a sequestrant alone is not a complete fix; consider a pre-filter or iron filter on the hose line. Never mix concentrated chemicals together in a bucket, and keep the bottle sealed and out of reach of children and pets." },
+    { "type": "callout", "variant": "warning", "title": "Do not shock a high-iron fill before sequestering", "text": "Shocking water that carries free iron can produce rust-colored stains within minutes. Sequester first, balance second, chlorinate third." },
+    { "type": "h2", "text": "Where It Fits in the Startup Budget" },
+    { "type": "p", "text": "The site's startup chemicals base for a 15,000-gallon pool is $145 for the full opening kit. A sequestrant is not a luxury line item if your source is a well or you operate a salt system, because one stained plaster surface costs far more to treat than the prevention. Pair it with a solar cover to hold the water in once it is balanced, since the cover keeps your water chemistry stable between top-offs." },
+    { "type": "cta", "text": "Run your pool volume and fill cost in the Seasonal Maintenance Estimator to see how startup chemicals fit your yearly budget." }
+  ],
+  "faqs": [
+    { "q": "How much Purple Stuff does a 15,000-gallon pool need?", "a": "The listed treatment is 10,000+ gallons per 1 quart bottle, so a 15,000-gallon pool needs about 1.5 quarts for an initial dose. Always follow the bottle label for the exact amount, and plan maintenance doses based on later metal tests." },
+    { "q": "When should I add it during a fill?", "a": "As soon as the fill starts. A 15,000-gallon fill takes about 29.4 hours on a 5/8-inch hose at 8.5 GPM, and metals enter with every gallon. Add roughly half at the start and the rest once the pump is circulating, and delay chlorine until after dosing." },
+    { "q": "Is it a good choice for well water?", "a": "Yes for modest iron and copper levels. A 15,000-gallon well fill takes about 27.8 hours and costs about $3.75 in electricity at 1.45 kWh per 1,000 gallons, but heavily iron-rich wells may need a pre-filter. Test the source and retest after a week." },
+    { "q": "How does it differ from a water truck fill?", "a": "Truck water is usually municipal-source and low in metals, but tanks and hoses can introduce them. A 15,000-gallon fill is about 2.3 loads of 6,500 gallons, so order three, at roughly $1,155 at the $385 average. Test the delivered water before deciding whether to dose." }
+  ],
+  "amazonProductIds": ["jacks-magic-purple-stuff", "sun2solar-12mil-rect-16x32", "sun2solar-12mil-round-24ft", "sun2solar-16mil-heavy-cover"],
+  "related": [
+    "/solar-covers-startup-chemicals-and-maintenance-gear/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-pink-stuff-review-for-pool-upkeep/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/natural-chemistry-metal-free-review-for-pool-upkeep/",
+    "/solar-covers-startup-chemicals-and-maintenance-gear/rockys-above-ground-solar-reel-review-for-pool-upkeep/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

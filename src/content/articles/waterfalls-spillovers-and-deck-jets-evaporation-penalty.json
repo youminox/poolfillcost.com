@@ -1,0 +1,170 @@
+{
+  "slug": "waterfalls-spillovers-and-deck-jets-evaporation-penalty",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/waterfalls-spillovers-and-deck-jets-evaporation-penalty/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool waterfall fountain evaporation water loss",
+  "title": "How Waterfalls, Bubblers & Spillovers Spike Weekly Refill Bills",
+  "seoTitle": "Pool Waterfalls & Spillovers: Extra Evaporation & Refill Cost",
+  "metaDescription": "Pool waterfall fountain evaporation water loss math: running rock waterfalls or deck jets 8 hrs/day adds 900–2,100 gal/month in refill water and pH acid costs.",
+  "excerpt": "Quantify how much extra water rock waterfalls, raised spa spillovers, and deck jets evaporate compared to a calm pool surface. Learn how to schedule water features on a variable-speed pump to cut monthly refill bills without losing backyard ambiance.",
+  "quickAnswer": "Running a 6-foot rock waterfall, raised spa spillover, or four deck jets for 8 hours daily increases pool evaporation by 25% to 55%, adding 750 to 2,100 extra gallons per month on a 500 sq ft pool. At $12.50 per 1,000 gallons ($9.35 per CCF), that aeration penalty costs $9 to $26 monthly in extra refill water—plus higher muriatic acid demand from CO2 off-gassing and up to 4°F in daytime water cooling.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunlit backyard residential swimming pool featuring a natural stacked stone waterfall spilling into clear turquoise water alongside two arching laminar deck jets, travertine patio, lush palm and shrub landscaping, shot at 35mm eye level in bright afternoon sun, zero text or watermarks",
+    "alt": "Residential swimming pool with a stacked stone waterfall and arching deck jets in bright afternoon sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Falling Water Acts Like an Evaporative Cooling Tower"
+    },
+    {
+      "type": "p",
+      "text": "A calm 16x32-foot pool exposes 512 square feet of flat water to the air. The moment you open the valve to a raised spa spillover, sheer descent, or four arching deck jets, you multiply that air-to-water contact area by sending thousands of fine droplets and thin sheets of water flying through dry summer air."
+    },
+    {
+      "type": "p",
+      "text": "Because each airborne droplet is surrounded 360 degrees by moving air, it evaporates far faster than water resting inside the pool basin. Commercial cooling towers use this exact principle to dump heat. In your backyard, running a 40 GPM rock waterfall during peak afternoon heat turns your pool into a giant swamp cooler—accelerating water loss, driving up pH via carbon dioxide outgassing, and dropping water temperature by 2°F to 4°F."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Water Loss by Feature Type (500 sq ft Pool, 8 Hrs/Day Runtime)"
+    },
+    {
+      "type": "p",
+      "text": "Assume a 500 sq ft backyard pool in a warm US summer climate with a baseline calm evaporation rate of 75 gallons per day (2,250 gallons per 30-day month). Adding active water features for 8 hours daily during peak pump filtration shifts your monthly refill requirement dramatically:"
+    },
+    {
+      "type": "table",
+      "caption": "30-Day Extra Evaporation & Refill Cost by Water Feature (8 Hrs/Day Runtime)",
+      "headers": [
+        "Water Feature Configuration",
+        "Typical Flow Rate",
+        "Evaporation Penalty",
+        "Extra Gallons Lost / Month",
+        "Extra Refill Cost ($12.50 / 1,000 Gal)",
+        "Extra 5/8\" Hose Time (8.5 GPM)"
+      ],
+      "rows": [
+        [
+          "Calm Pool (No Features Active)",
+          "0 GPM",
+          "0% (Baseline)",
+          "0 gal (2,250 gal base)",
+          "$0.00 ($28.13 base)",
+          "0 hours"
+        ],
+        [
+          "Raised Spa Spillway (24\" Wide)",
+          "25–35 GPM",
+          "+25%",
+          "+563 gal (+0.75 CCF)",
+          "+$7.04",
+          "+1.10 hours"
+        ],
+        [
+          "2 Tanning-Ledge Bubblers (6\" Plume)",
+          "20–30 GPM",
+          "+30%",
+          "+675 gal (+0.90 CCF)",
+          "+$8.44",
+          "+1.32 hours"
+        ],
+        [
+          "4 Arching Deck Jets (6 ft Arc)",
+          "20–28 GPM",
+          "+40%",
+          "+900 gal (+1.20 CCF)",
+          "+$11.25",
+          "+1.76 hours"
+        ],
+        [
+          "6-ft Stacked Rock Waterfall (Multi-Tier)",
+          "45–75 GPM",
+          "+55%",
+          "+1,238 gal (+1.66 CCF)",
+          "+$15.48",
+          "+2.43 hours"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Splash-Out and Wind Drift Multiply Feature Losses",
+      "text": "When backyard wind exceeds 8 mph, fine spray from deck jets and rock waterfalls blows completely onto the surrounding travertine or concrete deck rather than landing back in the pool. Wind-blown overspray can easily double the water loss shown above, pushing feature losses past 2,100 extra gallons per month."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Pump Electricity and Muriatic Acid Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Water features rarely run at low variable-speed RPMs. While a variable-speed pump circulating through main returns might draw 180 watts at 1,400 RPM (roughly 135 kWh per month, or $22.95 at $0.17/kWh), pushing 50 GPM over a rock waterfall often forces the pump up to 2,600–3,000 RPM—consuming 1,100 to 1,600 watts."
+    },
+    {
+      "type": "p",
+      "text": "At the same time, vigorous aeration strips dissolved carbon dioxide from the water, pushing pH upward from 7.4 toward 7.9+ every few days. Higher pH reduces chlorine sanitizing strength and forces you to buy more muriatic acid, while every 1,000 gallons of hard municipal makeup water adds fresh calcium hardness that risks scaling along the waterfall spillway stone."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Waterfall Evaporation by 75% Without Giving Up Ambiance"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Program a 45-Minute Evening Spillover Window: Instead of running your spa spillover or waterfall for all 8 hours of daily filtration, set an automated actuator valve to run features for 30 to 45 minutes in the evening when you are actually on the patio—saving over 80% of feature evaporation.",
+        "Throttle Deck Jet Valves Slightly: Lowering deck jet arc height from 6 feet to 3 feet cuts droplet breakup and wind-drift overspray by roughly half.",
+        "Pair Calm-Hour Coverage with a 12-Mil Blanket: When features are off, a Sun2Solar 12-mil bubble cover cuts main-basin evaporation by 75% to 90%, offsetting weekend waterfall use.",
+        "Track Feature vs. Non-Feature Days: Attach a RESTMO Brass Water Flow Meter (3/4\" GHT) to your refill hose and log gallons added during a week with waterfalls on versus a week with waterfalls off."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Checking for Structural Waterfall Plumbing Leaks"
+    },
+    {
+      "type": "p",
+      "text": "Raised rock waterfalls and sheer descents are notorious for hidden leaks behind stone mortar or cracked PVC manifolds—and those leaks only lose water while the feature pump is running. If your pool drops noticeably faster on days the waterfall runs, perform a two-part isolation test: run the main circulation pump for 24 hours with the waterfall valve closed, then run 24 hours with the waterfall open, measuring top-off gallons with a hose flow meter or watching your Flume 2 Smart Home Water Monitor. If you use a Pool Sentry M-3000 Automatic Pool Water Leveler, shut off its supply valve during the 48-hour test so automatic top-offs do not hide a leaking waterfall manifold."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to calculate how much your pool's surface area and water features cost to top off each month? Run your numbers in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons per day does a pool waterfall evaporate?",
+      "a": "On a typical 500 sq ft pool, running a medium-to-large rock waterfall for 8 hours daily adds 30 to 60 extra gallons of evaporation per day (900 to 1,800 gallons per month), depending on wind speed and air humidity."
+    },
+    {
+      "q": "Should I run my pool waterfall in the afternoon or evening?",
+      "a": "Running waterfalls in the evening—when air temperatures cool and afternoon winds subside—cuts wind-blown overspray and daytime evaporative loss. If your pool is heated, however, running a waterfall at night will cool the water faster, so limit runtime to 30–60 minutes while entertaining."
+    },
+    {
+      "q": "Why does my pool lose water only when the waterfall is turned on?",
+      "a": "If water loss spikes dramatically only while the waterfall runs, suspect either wind blowing spray off the spillway stones, a cracked PVC manifold behind the rockwork, or water wicking behind loose coping mortar. Isolate the waterfall valve for 24 hours to confirm."
+    },
+    {
+      "q": "How long does a garden hose take to replace 1,000 gallons lost to deck jets?",
+      "a": "At 8.5 GPM from a standard 5/8-inch garden hose, replacing 1,000 gallons takes 1 hour and 58 minutes. Using a 3/4-inch contractor hose at 14.5 GPM reduces that refill to 1 hour and 9 minutes."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/automatic-pool-autofill-pros-cons-hidden-leak-risk/",
+    "/pool-evaporation-and-refill-cost-guides/how-much-water-does-sand-filter-backwashing-waste/",
+    "/pool-evaporation-and-refill-cost-guides/heated-pool-nighttime-evaporation-heat-loss-cost/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

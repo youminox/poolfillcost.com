@@ -1,0 +1,79 @@
+{
+  "slug": "little-giant-apcp-1700-pump-review-for-pool-owners",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-pump-review-for-pool-owners/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "little giant apcp-1700 automatic pool cover & utility drain pump review",
+  "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump Review: 29 GPM Math for a Partial Drain",
+  "seoTitle": "Little Giant APCP-1700 Pool Cover Pump Review: 29 GPM Drain Math",
+  "metaDescription": "Little Giant APCP-1700 review: 1,745 GPH (~29 GPM) drains 6,000 gal in 3.4 hours at best. See real-head math, refill cost, then run the calculator.",
+  "excerpt": "This review converts the APCP-1700's 1,745 GPH rating into real drain hours for a 30% partial drain and shows what the matching refill costs. You will also learn where the float switch helps, where it does not, and which hose pre-filter belongs on the refill.",
+  "quickAnswer": "The Little Giant APCP-1700 is rated at 1,745 GPH, about 29 GPM, so a 6,000-gallon partial drain (30% of a 20,000-gallon pool) takes roughly 3.4 hours at the nameplate rate and closer to 5.7 hours once discharge head cuts flow by about 40%. The refill through a standard 5/8-inch hose at 8.5 GPM then takes about 11.8 hours, so plan a two-day swap.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic low-angle view of a small thermoplastic submersible cover pump with a built-in float switch resting on a taut mesh safety cover of a backyard inground pool, a green discharge hose running across a stone patio toward a lawn, soft overcast morning light, wet leaves on the cover, no text, no logos, no watermarks",
+    "alt": "Compact submersible cover pump sitting on a pool safety cover with a discharge hose running across a patio"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the APCP-1700 actually is" },
+    { "type": "p", "text": "The Little Giant APCP-1700 is a 1/3 HP thermoplastic submersible pump with an integrated float switch. It is built for the job that most pool owners have two or three times a year: pulling rain and snowmelt off a cover, then occasionally lowering the pool by a foot or so. The listed connections are a 1-inch NPT outlet plus a 3/4-inch adapter, which means you can run a standard garden hose or a larger lay-flat discharge line." },
+    { "type": "p", "text": "The rating that matters is 1,745 GPH, which is 29.1 GPM. That figure is measured at zero vertical lift. Every foot of lift and every foot of hose friction pulls the real number down, so treat the nameplate as a ceiling rather than a forecast. Where this pump earns its place is as the middle option: faster than a basic 1,200 GPH cover pump, far cheaper to run than a 1 HP unit, and small enough to drop through a gap in a safety cover." },
+    { "type": "h2", "text": "Drain-time math for a 30% partial drain" },
+    { "type": "p", "text": "High cyanuric acid and high calcium hardness are the two reasons owners drain 30% to 50% of a pool before refilling. For a 20,000-gallon pool, a 30% drain removes 6,000 gallons. At 29.1 GPM the nameplate time is 6,000 divided by 29.1, or 206 minutes (3.4 hours). Add a 40% derate for a 12 to 15 foot run of hose uphill to a street or lawn and the working flow drops to about 17.5 GPM, which stretches the job to 343 minutes (5.7 hours)." },
+    { "type": "table", "caption": "APCP-1700 drain time for a 20,000-gallon pool (planning values)", "headers": ["Drain target", "Gallons removed", "Nameplate 29.1 GPM", "Derated 17.5 GPM"], "rows": [
+      ["Lower 3 inches (rectangular 16 x 32 ft)", "about 960", "33 min", "55 min"],
+      ["30% partial drain", "6,000", "3.4 hours", "5.7 hours"],
+      ["50% partial drain", "10,000", "5.7 hours", "9.5 hours"],
+      ["Full drain (not recommended for DIY)", "20,000", "11.5 hours", "19 hours"]
+    ] },
+    { "type": "p", "text": "The 3-inch row uses the 7.48 gallons per cubic foot conversion: 16 x 32 x 0.25 ft = 128 cubic feet, or 957 gallons. If you want the exact figure for your shape, the volume multipliers in the calculator handle round, oval and kidney pools." },
+    { "type": "h2", "text": "Float switch behavior and the dry-run question" },
+    { "type": "p", "text": "The integrated float switch lets the pump start when water rises and stop when it falls. On a cover, that is exactly what you want. For a partial drain it is only half useful: the switch will shut the pump off while a thin layer of water is still above the intake, so a cover pump cannot empty a pool and should not be asked to. For a deliberate 30% drain the better habit is to hold the float up with a zip tie while you watch the waterline, then cut power when you reach your target mark." },
+    { "type": "callout", "variant": "warning", "title": "Do not run it unattended on a plaster pool", "text": "Draining an inground pool too far can let groundwater pressure lift the shell. A 30% partial drain is generally safe in most soils, but if your water table is high, check with a local pool builder before you go below the midpoint of the shallow end. Always set a marked stop level before you leave the pump." },
+    { "type": "h2", "text": "Where the water goes: discharge rules" },
+    { "type": "p", "text": "Pool water is not free to dump anywhere. Many municipalities prohibit discharge of chlorinated water to storm drains, and some require dechlorination to below 0.1 ppm first. Discharge to a sanitary sewer cleanout may be allowed but can add sewer charges if your utility meters it. Lawn discharge is usually fine for short periods when chlorine is near zero and the water is not salty, but high salt and high CYA water can damage plants. Check your city's pool discharge page before the pump goes in." },
+    { "type": "h2", "text": "The refill is where the cost lives" },
+    { "type": "p", "text": "Removing 6,000 gallons costs a little electricity: a 1/3 HP pump draws roughly 0.5 kW, so six hours is about 3 kWh, or $0.51 at $0.17 per kWh. The refill is the real bill. At an illustrative $5.50 per 1,000 gallons, 6,000 gallons is $33. A water truck at the $385 average for 6,500 gallons works out to about $355 for the same volume, which is why a hose refill wins whenever your spigots can keep up." },
+    { "type": "table", "caption": "Refill time and cost for 6,000 gallons", "headers": ["Source", "Flow", "Hours", "Cost"], "rows": [
+      ["Light 1/2-inch hose", "5.5 GPM", "18.2", "$33 at $5.50 per 1,000 gal"],
+      ["Standard 5/8-inch hose", "8.5 GPM", "11.8", "$33"],
+      ["High-flow 3/4-inch hose", "14.5 GPM", "6.9", "$33"],
+      ["Two hoses, dual spigots", "20.0 GPM", "5.0", "$33"],
+      ["Private well (rest cycles)", "9.0 GPM", "11.1", "about $1.50 electricity"]
+    ] },
+    { "type": "h2", "text": "Pre-filter the refill, not just the drain" },
+    { "type": "p", "text": "A partial drain resets your metals along with your CYA. If your tap water carries dissolved iron or copper, a fresh refill can stain plaster within days once chlorine hits it. The three companion filters in this batch cover different problems. The 3/4-inch GHT carbon plus KDF cartridge is rated for up to 40,000 gallons and handles general fills. The metal-binding resin unit is rated for 20,000 gallons and targets iron and copper on well water. The dual KDF-55 and catalytic carbon unit is rated for 45,000 gallons and is the one to pick if you are running a 3/4-inch hose at high flow." },
+    { "type": "steps", "items": [
+      { "name": "Mark your stop level", "text": "Put a strip of painter's tape on the tile at your target waterline. A 30% drop on a pool with a 5-foot average depth is about 18 inches." },
+      { "name": "Test before you drain", "text": "Run a Taylor FAS-DPD free chlorine test and a CYA test so you know what you are replacing and can calculate the post-refill dilution." },
+      { "name": "Position and secure the pump", "text": "Set it on a flat paver or brick in the deep end or on the cover, keep the float free, and tie off the cord so it cannot pull the pump over." },
+      { "name": "Run and watch", "text": "Check the waterline every hour. Expect 5 to 6 hours for a 30% drain through a long hose." },
+      { "name": "Refill through a pre-filter", "text": "Attach a 3/4-inch GHT inline filter at the spigot and run the hose overnight with a weighted clip below the waterline." }
+    ] },
+    { "type": "h2", "text": "Verdict: who should buy it" },
+    { "type": "ul", "items": [
+      "Buy it if you need one pump for cover duty plus a 30% to 50% partial drain on a pool under 25,000 gallons.",
+      "Skip it if you plan a full drain for resurfacing; a 1 HP unit at about 61 GPM roughly halves the time.",
+      "Pair it with a 1.5-inch lay-flat hose if the discharge runs more than 25 feet or uphill.",
+      "Keep a garden-hose adapter on hand; the 3/4-inch connection is convenient but limits flow versus the 1-inch outlet."
+    ] },
+    { "type": "cta", "text": "Enter your pool shape and dimensions in the Pool Volume & Fill Cost Calculator to see the exact gallons a partial drain removes and what the refill will cost on your water rate." }
+  ],
+  "faqs": [
+    { "q": "How long will the APCP-1700 take to drain 10,000 gallons?", "a": "At the nameplate 29.1 GPM it takes about 5.7 hours. With a long, uphill discharge hose the working flow is usually closer to 17.5 GPM, which means about 9.5 hours. Plan for the longer figure and check the waterline hourly." },
+    { "q": "Can the float switch drain a pool completely?", "a": "No. The switch shuts the pump off while water still sits above the intake, so you will always have residual water. For a controlled partial drain, hold the float up and stop the pump manually at your marked level." },
+    { "q": "How much does a 6,000-gallon refill cost after the drain?", "a": "At an illustrative $5.50 per 1,000 gallons it is $33 on municipal water, versus roughly $355 prorated from a 6,500-gallon water truck at the $385 average load price. Sewer credits do not usually apply because the water stays in the pool." },
+    { "q": "Do I need a pre-filter on the refill hose?", "a": "If your water has more than a trace of dissolved iron or copper, yes. A 3/4-inch GHT carbon and KDF unit rated for 40,000 gallons costs far less than treating a metal stain, and it adds no meaningful restriction on a 5/8-inch hose running 8.5 GPM." }
+  ],
+  "amazonProductIds": ["little-giant-apcp-1700-pump", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter", "boogie-blue-plus-hose-filter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/wayne-wapc250-cover-pump-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91250-utility-review-for-pool-owners/",
+    "/hose-pre-filters-hoses-and-draining-pumps/zero-g-pro-3-4-hose-review-for-pool-owners/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

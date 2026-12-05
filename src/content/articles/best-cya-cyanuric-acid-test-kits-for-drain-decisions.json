@@ -1,0 +1,71 @@
+{
+  "slug": "best-cya-cyanuric-acid-test-kits-for-drain-decisions",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/best-cya-cyanuric-acid-test-kits-for-drain-decisions/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "best cya cyanuric acid pool test kit",
+  "title": "Best CYA Stabilizer Test Kits to Know When to Drain & Refill",
+  "seoTitle": "CYA Cyanuric Acid Test Kit: Know When to Drain a 20,000-Gal Pool",
+  "metaDescription": "CYA test kit guide: read stabilizer accurately, then price a drain and refill of 20,000 gallons at about $110 before you dump water. Use the fill calculator.",
+  "excerpt": "Cyanuric acid builds up silently in chlorine-stabilized pools, and the only fix is replacing water. This guide explains which test kits read CYA reliably and how to turn a reading into gallons drained and dollars spent.",
+  "quickAnswer": "Use a drop-count or turbidity CYA test that resolves 10 ppm steps, such as the one in a Taylor K-2006C, then calculate the drain with dilution math: drain fraction equals one minus target CYA divided by current CYA. Taking a 20,000-gallon pool from 120 to 50 ppm means draining about 58 percent, or 11,667 gallons, which costs about $64 to refill at $5.50 per 1,000 gallons and takes about 23 hours on a 5/8-inch hose.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a hand holding a clear CYA test vial with a black dot visible through cloudy water, a backyard in-ground pool and a garden hose coiled on pavers behind, bright midday light, shot at eye level over the pool edge, no text, no logos, no watermarks",
+    "alt": "Clear test vial with a black dot used for cyanuric acid testing held beside a residential backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Why CYA readings decide whether you drain" },
+    { "type": "p", "text": "Cyanuric acid protects free chlorine from sunlight, but it never evaporates and chlorine does not break it down. Every pound of trichlor or dichlor tablets adds stabilizer, so a pool on trichlor can climb 10 to 15 ppm per month in summer. Above roughly 80 to 100 ppm, chlorine effectiveness falls enough that algae can grow at a free chlorine level that would be safe at 30 ppm. The only practical remedy for a conventional pool is partial replacement of the water, which makes the accuracy of your CYA test a money question." },
+    { "type": "p", "text": "Most pool owners read CYA with a clear tube and a black dot. You add reagent that turns the sample cloudy, pour from the tube until the dot disappears, and read the scale. The result is accurate only if the reagent is fresh, the sample is at room temperature, and your eyes are not tricked by sun glare. Mixed-up samples cause errors of 20 to 30 ppm, which at 20,000 gallons changes the drain volume by thousands of gallons." },
+    { "type": "h2", "text": "The dilution math that turns a reading into gallons" },
+    { "type": "p", "text": "Draining and refilling with source water that has no CYA follows a simple ratio. Drain fraction equals 1 minus (target CYA divided by current CYA). Gallons to drain equals pool volume times that fraction. For a 20,000-gallon pool at 120 ppm with a target of 50 ppm, the fraction is 1 minus 50/120, or 0.583, so you replace 11,667 gallons. At $5.50 per 1,000 gallons the refill water is about $64, equal to about 15.6 CCF at 748 gallons per CCF." },
+    { "type": "table", "caption": "Drain volume and refill cost for a 20,000-gallon pool (target CYA 50 ppm)", "headers": ["Current CYA", "Drain fraction", "Gallons replaced", "Water cost at $5.50 per 1,000 gal", "Hours at 8.5 GPM"], "rows": [
+      ["70 ppm", "29%", "5,714", "$31", "11.2"],
+      ["90 ppm", "44%", "8,889", "$49", "17.4"],
+      ["120 ppm", "58%", "11,667", "$64", "22.9"],
+      ["150 ppm", "67%", "13,333", "$73", "26.1"],
+      ["200 ppm", "75%", "15,000", "$83", "29.4"]
+    ] },
+    { "type": "p", "text": "The numbers show something counterintuitive: the water itself is cheap compared with how much chemistry you lose. Replacing 11,667 gallons also removes the salt, calcium, and chlorine in that water, so budget for rebalancing. At the seasonal benchmark of about $68 per month in DIY chemicals, a drain at CYA 120 effectively costs a month of chemicals plus the $64 water." },
+    { "type": "h2", "text": "Which listed kits read CYA and how" },
+    { "type": "p", "text": "The Taylor K-2006C Complete FAS-DPD kit with 2 oz reagent bottles includes a CYA test along with free chlorine, combined chlorine, pH, alkalinity, and calcium hardness. Its 2 oz bottles last longer if you test often, which matters because stabilizer testing matters most when you suspect a problem. The Taylor K-2006 delivers the same type of readings with 0.75 oz reagents and 0.2 ppm chlorine resolution, which is enough for a pool tested weekly. The Taylor K-2005 uses DPD color comparison for nine parameters and works for both pools and spas, but the color comparator is less precise for chlorine at high CYA. The Taylor K-1766 is a salt titration kit, not a CYA test, so it belongs on the list only if you run a salt chlorine generator." },
+    { "type": "table", "caption": "Kit comparison for stabilizer decisions", "headers": ["Kit", "Method", "Reagent size", "Best for"], "rows": [
+      ["Taylor K-2006C", "FAS-DPD drop titration plus CYA tube", "2 oz", "Frequent testing, SLAM, drain decisions"],
+      ["Taylor K-2006", "FAS-DPD drop titration plus CYA tube", "0.75 oz", "Weekly single-pool checks"],
+      ["Taylor K-2005", "DPD color comparator, nine parameters", "0.75 oz", "Pool and spa combined use"],
+      ["Taylor K-1766", "Silver nitrate salt titration", "30+ tests", "Salt cell dosing, not CYA"]
+    ] },
+    { "type": "callout", "variant": "tip", "title": "Retest before you open the drain valve", "text": "Run the CYA test three times with a fresh sample each time and use the average. A swing of 10 ppm is normal. A swing of 30 ppm means expired reagent or a dirty tube, and you should not drain yet." },
+    { "type": "h2", "text": "Check local rules before you discharge" },
+    { "type": "p", "text": "Many municipalities forbid draining pool water to the street because chlorine and stabilizer reach storm drains. Others allow draining to a sanitary sewer cleanout, which may add a sewer charge on the metered water used for the refill. Ask whether your utility offers a credit for pool fill water so the 11,667 gallons does not also carry a sewer charge. If you pay sewer on every 1,000 gallons, a fill at $5.50 water and $7.00 sewer is $12.50 per 1,000 gallons, which turns a $64 refill into $146." },
+    { "type": "h2", "text": "A drain decision workflow" },
+    { "type": "steps", "items": [
+      { "name": "Test three times", "text": "Take samples from elbow depth away from returns, run the CYA test three times, and average the results." },
+      { "name": "Compute the fraction", "text": "Apply drain fraction equals 1 minus target over current, and multiply by pool gallons." },
+      { "name": "Price the refill", "text": "Multiply gallons by your water and sewer rate per 1,000 gallons, and divide by 748 for CCF." },
+      { "name": "Pick the fill source", "text": "At 8.5 GPM a 11,667-gallon refill takes 22.9 hours. Dual spigots at 20 GPM take 9.7 hours. A 6,500-gallon truck at an average of $385 would cost about $770 for two loads, so truck delivery rarely makes sense for a partial refill." },
+      { "name": "Retest after mixing", "text": "Run the pump for 24 hours and test again. Adjust with the remaining chlorine form, switching to liquid chlorine or a salt cell to stop CYA growth." }
+    ] },
+    { "type": "cta", "text": "Plug your pool size and local water rate into the Seasonal Maintenance Estimator to compare a partial drain with another season of stabilized tablets." },
+    { "type": "h2", "text": "Stop the buildup so you do not drain again" },
+    { "type": "p", "text": "Switching from trichlor tablets to liquid chlorine adds zero CYA. A 20,000-gallon pool needs roughly 1 gallon of 10 percent liquid chlorine to raise free chlorine by about 5 ppm, so the cost is higher per ppm but there is no stabilizer accumulation. Salt systems also add only the CYA you pour in. Backwash and splash-out reduce CYA slowly, about 1 to 3 percent of volume per week in a busy pool, which is why some owners notice their readings plateau." }
+  ],
+  "faqs": [
+    { "q": "How accurate is the black dot CYA test?", "a": "It is usually good to about 10 ppm when the reagent is fresh and the sample is room temperature. Cold water gives low readings. Always repeat the test, because a drain decision that moves 5,000 gallons deserves more than one reading." },
+    { "q": "How many gallons do I drain to go from 100 ppm to 40 ppm?", "a": "Use 1 minus 40/100, or 60 percent of the pool. In a 15,000-gallon pool that is 9,000 gallons, which costs about $49.50 at $5.50 per 1,000 gallons and takes about 17.6 hours through a 5/8-inch hose at 8.5 GPM." },
+    { "q": "Does my sewer bill go up when I refill?", "a": "Only if your utility bills sewer on metered water and you have no irrigation or pool credit. Ask for a separate irrigation meter or a one-time credit, because sewer charges often exceed water rates and can double a refill cost." },
+    { "q": "Is it ever cheaper to use a water truck for a CYA partial drain?", "a": "Rarely. A 6,500-gallon truck costs about $295 to $525, an average of $385 per load. Municipal water at $5.50 per 1,000 gallons runs about $36 for the same 6,500 gallons, so trucks only help when your tap flow is too slow or the water is restricted." }
+  ],
+  "amazonProductIds": ["taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/best-pool-test-strips-for-quick-mid-week-checks/",
+    "/pool-water-test-kits-and-digital-testers/best-calcium-hardness-test-kits-for-gunite-and-vinyl/",
+    "/pool-water-test-kits-and-digital-testers/best-digital-ph-meters-for-new-plaster-pool-cures/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

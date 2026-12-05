@@ -1,0 +1,149 @@
+{
+  "slug": "testing-well-water-for-hydrogen-sulfide-rotten-egg-odor",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "pillarName": "Hose Flow Rate & Well Water Guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/testing-well-water-for-hydrogen-sulfide-rotten-egg-odor/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "well water sulfur smell pool fill treatment",
+  "title": "Testing & Treating Well Water for Hydrogen Sulfide ('Rotten Egg' Odor) During a Pool Fill",
+  "seoTitle": "Well Water Sulfur Smell in Pool Fill: Testing & Treatment Guide",
+  "metaDescription": "Hydrogen sulfide gas causes rotten-egg well water odors and eats chlorine fast. Learn how to test ppm levels, aerate, pre-filter, and use our calculator.",
+  "excerpt": "Hydrogen sulfide gas in well water creates an unmistakable rotten-egg odor and rapidly consumes free chlorine as it oxidizes into elemental sulfur. Testing your source water before filling—and pairing aeration with KDF/carbon pre-filtration—keeps your pool clear and odor-free.",
+  "quickAnswer": "Hydrogen sulfide (H2S) in well water is detectable by nose at just 0.5 ppm and requires roughly 2.1 ppm of chlorine per 1 ppm of H2S to neutralize. Before filling a pool, run a cold-water sample test to confirm whether the odor comes from your aquifer or your water heater, then aerate the fill stream over the surface and filter through KDF + catalytic carbon media.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a garden hose spraying aerated well water through a fan nozzle into the surface of a clear US residential swimming pool while a person holds a clear glass water sample bottle beside a Taylor-style pool test kit on a patio table, natural daylight, zero text or logos",
+    "alt": "Aerating well water into a residential US swimming pool while testing source water quality"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 'Rotten Egg' Well Water Wrecks Pool Startup Chemistry"
+    },
+    {
+      "type": "p",
+      "text": "Hydrogen sulfide (H2S) is a dissolved gas produced by sulfate-reducing bacteria in deep groundwater aquifers. Even at concentrations as low as 0.5 parts per million (ppm), it produces a sharp rotten-egg smell. When you pump H2S-laden well water into a swimming pool, two things happen immediately: the gas off-gasses into your backyard air, and any remaining dissolved sulfide reacts aggressively with chlorine."
+    },
+    {
+      "type": "p",
+      "text": "Chemically, oxidizing 1 ppm of hydrogen sulfide into harmless sulfate consumes roughly 8.3 ppm of free chlorine—or 2.1 ppm of chlorine if it only oxidizes partially into cloudy, milky-white elemental sulfur. That is why pool owners who fill from sulfur wells often dump 4 gallons of liquid chlorine into a fresh 15,000-gallon pool only to read 0.0 ppm free chlorine an hour later."
+    },
+    {
+      "type": "table",
+      "caption": "Hydrogen Sulfide (H2S) Severity, Chlorine Demand & Pre-Fill Strategy",
+      "headers": [
+        "H2S Level in Well Water",
+        "Odor & Visual Cue",
+        "Chlorine Consumed (15,000 Gal)",
+        "Recommended Fill Treatment"
+      ],
+      "rows": [
+        ["< 0.5 ppm (Trace)", "Faint odor only when hose starts", "~1 - 2 gal 10% liquid chlorine", "Single carbon/KDF pre-filter + normal startup"],
+        ["0.5 - 2.0 ppm (Moderate)", "Clear rotten-egg smell at spigot", "~3 - 6 gal 10% liquid chlorine", "KDF/carbon pre-filter + surface spray aeration"],
+        ["2.0 - 5.0 ppm (High)", "Strong odor + dark tarnish on brass", "~7 - 15 gal 10% liquid chlorine", "Parallel pre-filters + vigorous aeration + shock"],
+        ["> 5.0 ppm (Severe / Brackish)", "Overpowering odor + cloudy sulfur", "15+ gal (extreme demand)", "Order 6,500-gal bulk water trucks instead"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Test Your Well Water for Hydrogen Sulfide Before Filling"
+    },
+    {
+      "type": "p",
+      "text": "Because hydrogen sulfide escapes rapidly as a gas once water hits open air, standard mail-order lab kits often underreport it unless you use a preserved sample bottle. Fortunately, a quick field check at your exterior spigot tells you everything you need to know before you commit 15,000 gallons."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run the exterior cold spigot for 3 minutes",
+          "text": "Make sure you are testing raw groundwater from the pressure tank, not stagnant water sitting in a warm hose or a hot water heater (anode rods often create fake sulfur smells indoors)."
+        },
+        {
+          "name": "Perform the half-full jar shake test",
+          "text": "Fill a clean glass mason jar halfway with cold well water, cap it, shake vigorously for 10 seconds, and uncap near your nose. If you smell rotten eggs, H2S gas is present."
+        },
+        {
+          "name": "Use an H2S test strip or methylene blue kit",
+          "text": "Dip a dedicated hydrogen sulfide test strip immediately at the spigot (before gas escapes) to bracket whether you are at 0.5 ppm, 2 ppm, or 5+ ppm."
+        },
+        {
+          "name": "Check for co-occurring iron and manganese",
+          "text": "Sulfur wells frequently carry dissolved iron. Add a few drops of bleach to a white bucket of well water—if it turns rusty orange or black, you must filter for metals too."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Free Physics Fix: Spray-Aerate Into the Pool",
+      "text": "Instead of submerging the hose at the bottom of the deep end, attach a wide fan-spray nozzle and angle it across the pool surface. Breaking the water into fine droplets strips 50% to 75% of dissolved H2S gas into the atmosphere before it ever consumes a drop of your chlorine."
+    },
+    {
+      "type": "h2",
+      "text": "Combining KDF Pre-Filtration With Post-Fill Oxidation"
+    },
+    {
+      "type": "p",
+      "text": "An inline hose pre-filter packed with KDF-55/KDF-85 copper-zinc media and catalytic activated carbon physically converts hydrogen sulfide into insoluble copper sulfide inside the cartridge, trapping the odor before it reaches your pool. If your well has both H2S above 1.5 ppm and iron, plumb two pre-filters in parallel so the water slows down enough for complete media reaction."
+    },
+    {
+      "type": "p",
+      "text": "Once the pool is full, run your main circulation pump continuously, add a non-metal sequestrant if iron was detected, and bring free chlorine up in staged doses while testing with a Taylor FAS-DPD kit until your pool holds a steady 3 to 5 ppm free chlorine residual overnight."
+    },
+    {
+      "type": "h2",
+      "text": "When Sulfur Well Water Makes Bulk Water Trucks Worth It"
+    },
+    {
+      "type": "p",
+      "text": "Pumping 15,000 gallons from a private well costs only ~$3.70 in electricity ($0.25 per 1,000 gallons at $0.17/kWh), so well fills usually win on price. However, if your H2S exceeds 5 ppm or your well also carries heavy iron and tannin, you can easily spend $150 to $250 on extra liquid chlorine, pre-filter cartridges, and clarifiers—plus days of cloudy sulfur turbidity. In severe cases, ordering two 6,500-gallon municipal water truckloads ($295 to $525 per load, $385 average) delivers odor-free, balanced water in 45 minutes per truck."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Gear for Sulfur Well-Water Pool Fills"
+    },
+    {
+      "type": "p",
+      "text": "Thread a Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000-gallon carbon + KDF media, 3/4-inch GHT) onto your exterior spigot to capture hydrogen sulfide and dissolved metals at the source. Pair it with a Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose to preserve flow, a RESTMO Brass Water Flow Meter to track gallons against your well's recovery schedule, and an Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub to automate 45-minute run / 25-minute rest well-pump cycles."
+    },
+    {
+      "type": "cta",
+      "text": "Weighing well-fill chemical and filter costs against local bulk water delivery? Compare both options side by side in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will chlorine remove the rotten-egg smell from well water in a pool?",
+      "a": "Yes. Chlorine oxidizes hydrogen sulfide gas into odorless sulfate, eliminating the smell. However, high H2S levels consume large amounts of chlorine—up to 8.3 ppm of chlorine per 1 ppm of H2S—so you must test and dose until a steady chlorine residual holds."
+    },
+    {
+      "q": "Is hydrogen sulfide gas in pool fill water dangerous to swim in?",
+      "a": "Once diluted, aerated, and oxidized by chlorine in an outdoor pool, trace H2S levels are harmless. Do not swim while strong rotten-egg odors persist or before free chlorine stabilizes at 2 to 4 ppm."
+    },
+    {
+      "q": "Why does my pool water turn milky white after shocking sulfur well water?",
+      "a": "Partial oxidation of hydrogen sulfide creates microscopic particles of elemental sulfur, turning the water cloudy or milky. Running your pool filter 24/7 and maintaining shock-level chlorine clears it within 24 to 48 hours."
+    },
+    {
+      "q": "Can a standard carbon hose filter remove hydrogen sulfide?",
+      "a": "Standard activated carbon alone saturates quickly with H2S. Look for a pool pre-filter combining catalytic carbon with KDF-55/KDF-85 media, which chemically binds sulfide far more effectively."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/low-yield-artesian-well-deep-well-tank-protection/",
+    "/garden-hose-flow-rate-and-well-water-guides/submersible-well-pump-vs-shallow-jet-pump-pool-fills/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-two-pre-filters-in-parallel-for-well-fills/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

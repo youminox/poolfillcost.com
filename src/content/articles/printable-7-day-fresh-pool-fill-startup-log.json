@@ -1,0 +1,195 @@
+{
+  "slug": "printable-7-day-fresh-pool-fill-startup-log",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/printable-7-day-fresh-pool-fill-startup-log/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "7 day pool fill chemical startup schedule",
+  "title": "Day-1 to Day-7 Fresh Pool Fill Startup Schedule: Printable Log & Target Ranges",
+  "seoTitle": "7-Day Pool Fill Chemical Startup Schedule & Target Ranges",
+  "metaDescription": "7-day pool fill chemical startup schedule for 15,000-gal fills: daily Taylor FAS-DPD targets, 8.5 GPM fill math, $145 budget & Water Truck Calculator.",
+  "excerpt": "Follow a structured Day-1 through Day-7 chemical startup schedule engineered for newly filled US residential pools, complete with daily test intervals, circulation run times, and Langelier balance checkpoints. Use the printable log table to prevent plaster dust, algae blooms, and wasted chemical spend.",
+  "quickAnswer": "A proper 7 day pool fill chemical startup schedule sequences metal sequestration and Total Alkalinity (80–100 ppm) on Day 1, Calcium Hardness (200–350 ppm) and Cyanuric Acid (30–50 ppm) on Day 2, and stabilized Free Chlorine (2.0–4.0 ppm) maintenance through Day 7. For a standard 15,000-gallon pool filled at 8.5 GPM (29.4 hours), budgeting $145 for base startup chemicals and running 24-hour filtration for the first 72 hours locks in water clarity without scale or etching.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic overhead shot of a residential swimming pool deck in soft afternoon daylight featuring a FAS-DPD drop-count test kit open beside a clipboard startup log, liquid chlorine jug, and clear turquoise pool water in the background, zero readable text or logos",
+    "alt": "Pool water test kit and startup log on residential pool deck beside clear water"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pre-Fill Hydraulics: Logging Exact Gallons Before Day 1 Begins"
+    },
+    {
+      "type": "p",
+      "text": "Every accurate 7 day pool fill chemical startup schedule starts before the first ounce of acid or baking soda touches the water, because chemical dosing errors scale directly with volume errors. A rectangular 16×32-foot pool with a 4.5-foot average depth holds 17,235 gallons (16 × 32 × 4.5 × 7.48052), whereas a 15,000-gallon pool equals 20.05 CCF (748.052 gallons per CCF). Guessing your volume off by 3,000 gallons shifts Cyanuric Acid and Calcium Hardness doses by 20%."
+    },
+    {
+      "type": "p",
+      "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy from 0.3 to 12 GPM) onto your outdoor bibb before turning on the spigot. At a typical residential 5/8\" garden hose flow rate of 8.5 GPM (45 PSI), filling 15,000 gallons takes 29.4 hours; upgrading to a 3/4\" contractor hose at 14.5 GPM cuts fill time to 17.2 hours, and dual spigots at 20.0 GPM finish in 12.5 hours. Recording the exact total gallon readout also gives you documented proof if your municipal utility offers a one-time pool-fill sewer credit."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Base 15,000-Gallon Startup Cost & Energy Benchmarks",
+      "text": "Plan on $145 for base startup chemicals (sequestering agent, alkalinity/pH adjusters, granular CYA, and liquid chlorine). Running a variable-speed pump continuously for the first 72 hours uses roughly 13.5 kWh (~$2.30 at $0.17/kWh), compared to 42 kWh (~$7.14) on an older single-speed pump."
+    },
+    {
+      "type": "h2",
+      "text": "Complete Day-1 to Day-7 Fresh-Fill Chemical Startup Log"
+    },
+    {
+      "type": "p",
+      "text": "Print or save the table below beside your equipment pad and log every Taylor K-2006C FAS-DPD reading at the same time each morning. Never dump calcium chloride, sodium bicarbonate, and muriatic acid simultaneously—allow at least 4 to 6 hours of full circulation between opposing chemical additions so minerals stay dissolved rather than clouding the water."
+    },
+    {
+      "type": "table",
+      "caption": "Printable 7-Day Fresh Pool Fill Startup Schedule & Target Parameters",
+      "headers": [
+        "Day",
+        "Primary Tasks & Chemical Order",
+        "Target Test Readings",
+        "Pump & Brushing Action"
+      ],
+      "rows": [
+        [
+          "Day 1 (Fill Complete)",
+          "Record metered gallons; test raw tap pH, TA, CH; add Jack's Magic Purple Stuff sequestering agent; adjust TA toward 80–100 ppm.",
+          "pH 7.4–7.6 | TA 80–100 ppm | FC 0 ppm (pre-chlorine)",
+          "Run pump 24 hrs; brush walls and floor twice; clean startup debris."
+        ],
+        [
+          "Day 2",
+          "Adjust Calcium Hardness (200–350 ppm); hang Puri Tech granular CYA in skimmer sock (30–50 ppm target); add initial 12.5% liquid chlorine.",
+          "CH 200–350 ppm | FC 2.0–3.0 ppm | pH 7.4–7.6",
+          "Keep pump running 24 hrs; squeeze CYA sock every 4 hrs; brush pool."
+        ],
+        [
+          "Day 3",
+          "Re-test pH, TA, and FC with Taylor K-2006C; top up liquid chlorine if FC < 2.0 ppm; verify CYA sock is dissolving cleanly.",
+          "FC 2.0–4.0 ppm | CC < 0.5 ppm | pH 7.4–7.6",
+          "Check filter pressure (PSI); backwash or rinse cartridge if PSI rises 8–10 PSI above clean baseline."
+        ],
+        [
+          "Day 4",
+          "Transition pump to normal 8–12 hr daily schedule; test FC and pH; fine-tune muriatic acid or baking soda if pH drifted.",
+          "FC 2.0–4.0 ppm | pH 7.4–7.6 | TA 80–100 ppm",
+          "Brush steps and benches; empty skimmer and pump baskets."
+        ],
+        [
+          "Day 5",
+          "Verify CYA concentration via turbidity tube once sock is empty; adjust liquid chlorine to match CYA ratio (7.5% of CYA).",
+          "CYA 30–50 ppm | FC 3.0–4.0 ppm | pH 7.4–7.6",
+          "Run vacuum or robotic cleaner; inspect heater bypass if plaster is curing."
+        ],
+        [
+          "Day 6",
+          "For saltwater pools only: verify water temperature > 65°F, add pool-grade salt to manufacturer ppm target (typically 3,000–3,400 ppm) with SWG off.",
+          "Salt 3,000–3,400 ppm (SWG off 24 hrs) | FC 3.0–4.0 ppm",
+          "Run pump 24 hrs continuously to dissolve salt completely before energizing cell."
+        ],
+        [
+          "Day 7",
+          "Full 6-parameter Taylor K-2006C audit (FC, CC, pH, TA, CH, CYA); power on SWG if applicable; install solar cover to cut evaporation 78%.",
+          "FC 3.0–5.0 ppm | CC 0.0 ppm | LSI -0.3 to +0.3",
+          "Log baseline filter PSI and weekly maintenance rhythm ($68/mo DIY avg)."
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Chemical Order Matters: Avoiding Cloudiness and CYA Burn-Off"
+    },
+    {
+      "type": "p",
+      "text": "Fresh municipal water contains zero Cyanuric Acid (CYA), meaning unstabilized Free Chlorine loses over 75% of its strength within 2 hours of direct midday UV exposure. Homeowners who shock a fresh fill on Day 1 before adding stabilizer waste liquid chlorine while still leaving the pool unprotected by dusk. Conversely, adding CYA before balancing Total Alkalinity and pH forces you to run aggressive acid or bicarbonate doses while acidic stabilizer is slowly dissolving."
+    },
+    {
+      "type": "p",
+      "text": "Sequestering dissolved iron, copper, and excess calcium on Day 1 is equally critical, especially for private well fills or high-TDS Southwest tap water. If you chlorinate first, dissolved iron oxidizes instantly into rust-colored ferric hydroxide, staining white plaster steps or turning the water emerald green. Using 1 quart of Jack's Magic The Purple Stuff per 10,000+ gallons binds those ions before chlorine enters the water on Day 2."
+    },
+    {
+      "type": "h2",
+      "text": "Special Rules for New Plaster vs. Vinyl and Fiberglass Surfaces"
+    },
+    {
+      "type": "p",
+      "text": "Your pool finish dictates whether you can swim on Day 2 or must follow a strict 28-day curing protocol. Vinyl-liner and fiberglass pools do not cure underwater; once Free Chlorine sits at 2.0–4.0 ppm and pH reads 7.4–7.6 on Day 2 or Day 3, swimmers can safely enter. In contrast, newly plastered gunite or quartz pools leach calcium hydroxide (plaster dust) continuously during the first 14 to 28 days, pushing pH upward every 12 hours."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "New Plaster Rule 1 (No Salt for 28–30 Days): Never add salt on Day 6 to a freshly plastered pool; wait a full 28–30 days until the Portland cement matrix finishes surface hydration.",
+        "New Plaster Rule 2 (No Wheeled Vacuums): Use a nylon wall brush—never a wheeled vacuum head or robotic tracks—during the first 14 days to avoid permanent wheel marks in soft plaster.",
+        "Heater Protection Rule: Bypass gas copper-core heaters until pH is locked at 7.4–7.6 and plaster dust has cleared, preventing acidic corrosion or scale buildup inside the heat exchanger.",
+        "Solar Cover Savings: Once Day-7 chemistry stabilizes, deploying a solar cover reduces water evaporation by 78%, cutting both makeup water bills and monthly chemical loss ($68/mo DIY average)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Well Water and Bulk Water Truck Adjustments to the 7-Day Log"
+    },
+    {
+      "type": "p",
+      "text": "If you fill from a private well using the standard 45-minute run / 25-minute recovery rest cycle (averaging 9.0 GPM, 1.45 kWh per 1,000 gallons or $0.25 per 1,000 gallons at $0.17/kWh), a 15,000-gallon fill takes roughly 43 hours of total wall-clock time including rest intervals. Start your sequestering agent dose halfway through the fill once the deep end holds 4,000 gallons, then add a second maintenance dose at full pool level to handle higher iron levels."
+    },
+    {
+      "type": "p",
+      "text": "If you hire bulk water trucks—typically delivering 6,500-gallon loads at $295–$525 per load (averaging $385 and unloading in 45 minutes)—your fill completes in hours rather than days, allowing you to compress Day 1 and Day 2 tasks into the first 24 hours. Still, never assume trucked water is pre-balanced for a swimming pool: municipal hydrant water and spring-fed tanker loads vary widely in hardness and chlorine residual, so always run a full Taylor K-2006C baseline test before dosing."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Morning 5-Minute Routine (Days 1–7)",
+          "text": "Collect a sample 18 inches below the surface away from return jets, run FAS-DPD Free Chlorine and phenol red pH drops, and record values in your log."
+        },
+        {
+          "name": "Midday Circulation & Basket Check",
+          "text": "Verify skimmer weir doors swing freely, squeeze any CYA stabilizer sock hanging in the skimmer, and note filter pressure PSI."
+        },
+        {
+          "name": "Evening Dosing Window",
+          "text": "Add liquid chlorine after sunset to prevent UV loss, spacing any muriatic acid additions at least 30 minutes apart with the pump running."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your spigot fill hours against 6,500-gallon deliveries in the Garden Hose vs. Water Truck Calculator, or forecast ongoing monthly chemical and pump electricity expenses in the Seasonal Maintenance Estimator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is it safe to swim after a fresh pool fill startup?",
+      "a": "In vinyl-liner, fiberglass, or existing replastered pools, you can swim as soon as Free Chlorine registers 2.0–4.0 ppm, Combined Chlorine is 0.5 ppm or lower, pH sits between 7.2 and 7.8, and the main drain is clearly visible—typically by Day 2 or Day 3. For brand-new plaster, follow your builder's 14-to-28-day brushing schedule before heavy swimmer loads."
+    },
+    {
+      "q": "How much Cyanuric Acid (CYA) does a 15,000-gallon fresh fill need on Day 2?",
+      "a": "A 7 lb bag of 100% granular Cyanuric Acid (such as Puri Tech Stabilizer) raises 20,000 gallons by roughly 42 ppm. For a 15,000-gallon non-salt pool targeting 35–40 ppm CYA, dissolve approximately 4.5 to 5.0 lbs inside a skimmer sock over 24 to 48 hours."
+    },
+    {
+      "q": "Why should I use a FAS-DPD drop-count kit instead of test strips during startup?",
+      "a": "Test strips struggle to distinguish between 2.0 ppm and 5.0 ppm Free Chlorine and often misread Total Alkalinity when high chlorine bleaches the pad. A Taylor K-2006C FAS-DPD kit measures Free and Combined Chlorine to 0.2 or 0.5 ppm precision and provides exact titration endpoints for Calcium Hardness and CYA."
+    },
+    {
+      "q": "How much does a 15,000-gallon fresh fill cost in water plus startup chemicals?",
+      "a": "Base startup chemicals average $145 for 15,000 gallons. Municipal water costs vary by city rate tiers (measured in CCF = 748.052 gallons or per 1,000 gallons), while a private well costs roughly $3.70 in electricity ($0.25 per 1,000 gallons at $0.17/kWh) and 6,500-gallon water trucks average $385 per load."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/fresh-fill-pool-startup-order-of-chemicals/",
+    "/fresh-fill-water-chemistry-and-startup/how-much-stabilizer-cya-to-add-to-fresh-filled-pool/",
+    "/fresh-fill-water-chemistry-and-startup/fresh-fill-chemistry-differences-arizona-vs-pacific-northwest/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

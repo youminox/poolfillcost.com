@@ -1,0 +1,73 @@
+{
+  "slug": "taylor-k2006-standard-kit-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k2006-standard-kit-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k-2006 complete fas-dpd pool test kit review",
+  "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit Review: The 0.75 oz Kit for Weekly and Startup Testing",
+  "seoTitle": "Taylor K-2006 0.75 oz FAS-DPD Kit Review for Standard Backyard Pools",
+  "metaDescription": "Taylor K-2006 0.75 oz FAS-DPD kit review: reagent life on a 12,000-gal pool, $66 fill math at $5.50/1,000 gal, 8.5 GPM timing, and calculator link.",
+  "excerpt": "This review shows how many tests the compact Taylor K-2006 realistically delivers on a 12,000-gallon backyard pool and where its smaller reagent bottles run out first. You will also see fill cost and timing math so you can plan the first week of testing around the actual hose schedule.",
+  "quickAnswer": "The Taylor K-2006 is the compact version of the K-2006C: same FAS-DPD drop titration at 0.2 ppm resolution, but with 0.75 oz reagent bottles that suit weekly testing on pools under about 15,000 gallons. A 12,000-gallon pool filling at 8.5 GPM takes 23.5 hours and costs about $66 in water at $5.50 per 1,000 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up of a compact drop-count pool test kit with small reagent bottles and a sample vial held over the edge of a vinyl-liner backyard pool at golden hour, ripples on blue water, garden hose coiled nearby, no text, no words, no logos, no watermarks",
+    "alt": "Compact drop-count pool test kit with small reagent bottles and sample vial beside a vinyl-liner backyard pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What separates the K-2006 from the K-2006C" },
+    { "type": "p", "text": "The K-2006 uses the same chemistry as its bigger sibling. FAS-DPD titration reports free chlorine, combined chlorine, pH, total alkalinity, calcium hardness and CYA, and the 0.2 ppm resolution means each drop of titrant moves the chlorine reading by one-fifth of a ppm. The one real difference is the reagent bottle size: 0.75 oz instead of 2 oz. Accuracy is not reduced, only the number of tests you get before reordering." },
+    { "type": "p", "text": "That tradeoff suits a specific buyer. If you test once or twice a week on a 10,000 to 15,000 gallon pool, the compact bottles cover most of a swim season. If you plan to test daily during startup or run a SLAM, you will empty the chlorine reagents faster, and the larger kit is a better match." },
+    { "type": "h2", "text": "Pool size math: what a compact kit has to cover" },
+    { "type": "p", "text": "Take a 12,000-gallon rectangular pool. Volume in cubic feet is 12,000 divided by 7.48, about 1,604 ft³. Filling at 8.5 GPM from a standard 5/8-inch hose takes 12,000 / 8.5 / 60, or 23.5 hours. At $5.50 per 1,000 gallons the water bill is $66, which equals 16 CCF at about $4.11 each. A 3/4-inch contractor hose at 14.5 GPM shortens that to 13.8 hours. The kit does not change those numbers, but you should test during fill, not after it, because source water chemistry is known before the pool is full." },
+    { "type": "table", "caption": "Fill timing for a 12,000-gallon pool at $5.50 per 1,000 gallons", "headers": ["Flow source", "GPM", "Hours to fill", "Cost"], "rows": [
+      ["1/2-inch hose or long run", "5.5", "36.4", "$66.00"],
+      ["Standard 5/8-inch hose", "8.5", "23.5", "$66.00"],
+      ["3/4-inch contractor hose", "14.5", "13.8", "$66.00"],
+      ["Dual spigots", "20.0", "10.0", "$66.00"],
+      ["Water truck, two 6,500-gal loads", "unload 45 min per load", "about 1.5 hours on site", "$590 to $770 at $295 to $385 per load"]
+    ] },
+    { "type": "p", "text": "The water truck row illustrates why testing equipment is a small line item. Two loads of 6,500 gallons cover 13,000 gallons, which exceeds this pool, and at the average $385 per load the delivery is $770. Whether you pay $66 or $770 for water, a mis-tested startup that forces a partial drain costs far more." },
+    { "type": "h2", "text": "How the reagents hold up" },
+    { "type": "p", "text": "Chlorine titration uses the most reagent per test, followed by calcium and alkalinity. On soft source water, calcium and alkalinity tests take few drops. On hard water they take many, so bottle life shortens. Expect the compact bottles to last noticeably shorter in regions with hard tap water. DPD indicator is the most perishable component, since oxidation turns it pink or brown. Replace it if the powder or liquid has darkened." },
+    { "type": "ul", "items": [
+      "Best bottle-life scenario: soft water, weekly tests, vinyl or fiberglass pool with low calcium demand.",
+      "Shorter bottle-life scenario: hard source water above 250 ppm calcium, daily testing in the first two weeks.",
+      "Storage: indoors, capped, away from sunlight and temperatures above about 90°F.",
+      "Replacement trigger: color shift in indicator, sediment in titrant, or readings that disagree with a second test."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not store the kit at the pool", "text": "A kit left in a pool shed or on a sun-baked deck in July can see internal temperatures well above 110°F. Reagents degrade invisibly, so readings drift low or high before any color change appears. Keep it in a cool closet." },
+    { "type": "h2", "text": "A startup workflow built for the compact kit" },
+    { "type": "steps", "items": [
+      { "name": "Sample hose water at the start", "text": "Run the hose for 30 seconds, then fill the vial. Record alkalinity and calcium. This is your preview of final water chemistry." },
+      { "name": "Skip daily full panels", "text": "In the first week, test chlorine and pH daily and run alkalinity and calcium only on days 1, 3 and 7. This conserves the small bottles." },
+      { "name": "Use the 0.5 ppm option for routine checks", "text": "When chlorine is above 3 ppm, use the larger-increment option to conserve titrant without losing useful accuracy." },
+      { "name": "Pair with a second test for borderline calls", "text": "If a calcium endpoint looks ambiguous, have someone else confirm. The method is accurate but the endpoint is visual." },
+      { "name": "Reorder at one-third remaining", "text": "Running out of reagent in the middle of a green-to-clear recovery is the most common failure of compact kits." }
+    ] },
+    { "type": "h2", "text": "Limits the compact kit shares with the full-size one" },
+    { "type": "p", "text": "The K-2006 does not test salt, phosphates, copper, iron or bromine. For a saltwater startup, you need a separate salt test, and for well water you should have a lab or photometer check for iron. CYA is a turbidity reading, so it is accurate only to the nearest 10 ppm or so, enough to guide stabilizer dosing but not to define a precise target." },
+    { "type": "p", "text": "Sample handling matters more than most owners expect. Always rinse the vial, hold the dropper vertical, and swirl at a steady rate. Inconsistent swirling is the largest user-controlled error source, which is why a magnetic stirrer is a popular add-on for people who test often." },
+    { "type": "callout", "variant": "benchmark", "title": "Chlorine dose reference", "text": "For 12,000 gallons, a 1 ppm increase needs about 0.1 lb of available chlorine, or roughly 15 fluid ounces of 10 percent liquid chlorine. A retest 30 minutes later should show most of that rise. Less rise means chlorine demand from organics, metals or ammonia." },
+    { "type": "h2", "text": "Who should buy it" },
+    { "type": "p", "text": "Buy the K-2006 if you own a standard backyard pool under 15,000 gallons, will test weekly, and want accurate titration without paying for reagent volume you will not use. Move to the K-2006C if you run a salt cell and test frequently, own a larger pool, or expect SLAM cycles. Choose a comparator kit only if you want the simplest possible color check. Confirm the current listing specifications on Amazon, since bundled contents can change." },
+    { "type": "cta", "text": "Enter your pool dimensions in the Garden Hose vs. Water Truck Calculator to see fill hours and cost, then plan your first-week testing schedule around the time the pool will actually take to fill." }
+  ],
+  "faqs": [
+    { "q": "Is the 0.75 oz K-2006 as accurate as the 2 oz K-2006C?", "a": "Yes. Both use FAS-DPD titration with the same indicator chemistry and the same drop-to-ppm relationship. The difference is only bottle volume, so the compact kit gives fewer tests, not less precise ones." },
+    { "q": "How long does a 12,000-gallon pool take to fill with a garden hose?", "a": "At 8.5 GPM from a 5/8-inch hose, about 23.5 hours. A 1/2-inch hose or 100-foot run at 5.5 GPM takes around 36 hours, and two hoses at a combined 20 GPM take 10 hours. Water cost is about $66 at $5.50 per 1,000 gallons regardless of speed." },
+    { "q": "Do sewer credits apply when I fill a pool?", "a": "Many utilities charge sewer on metered water use, so a pool fill can be billed at the combined water and sewer rate unless you apply for a seasonal or irrigation meter credit. Ask your utility before you fill. If the rate includes sewer, the $5.50 per 1,000 gallon example may be too low." },
+    { "q": "Should I test hose water if I am on a private well?", "a": "Yes. Well water can contain iron, manganese or high alkalinity, and a well pump rated near 9 GPM average with rest cycles may take 22 to 24 hours to fill 12,000 gallons. Electricity costs about $0.25 per 1,000 gallons, so about $3 for the fill, but treating metals after the fact is far more expensive." }
+  ],
+  "amazonProductIds": ["taylor-k2006-standard-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k2005-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2005-dpd-kit-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k1766-salt-test-kit-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-fas-dpd-kit-review-for-pool-startups/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

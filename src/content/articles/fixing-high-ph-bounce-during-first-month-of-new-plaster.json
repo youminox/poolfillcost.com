@@ -1,0 +1,162 @@
+{
+  "slug": "fixing-high-ph-bounce-during-first-month-of-new-plaster",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/fixing-high-ph-bounce-during-first-month-of-new-plaster/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "new plaster high ph bounce muriatic acid",
+  "title": "Fixing High pH Bounce During Month 1 of New Plaster With Muriatic Acid",
+  "seoTitle": "Fixing High pH Bounce During Month 1 of New Plaster: Acid Math",
+  "metaDescription": "Why new plaster drives daily pH bounce above 7.8 and how much 31.45% muriatic acid a 15,000-gal pool needs in Month 1. Verify exact gallons in our calculator.",
+  "excerpt": "During the first 28 days of a new plaster cure, hydrating Portland cement releases alkaline calcium hydroxide that pushes pH above 8.0 every single day. Here is the exact muriatic acid dosing math to stop pH bounce before it scales your walls.",
+  "quickAnswer": "To control new plaster high pH bounce with muriatic acid, test pH daily with a FAS-DPD drop kit and dose 16–32 fl oz of 31.45% muriatic acid per 15,000 gallons (20.05 CCF) whenever pH climbs above 7.6. Expect to use 3 to 5 gallons of muriatic acid over Month 1 as curing plaster releases calcium hydroxide, gradually tapering down by Day 28.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic close-up on a US residential pool deck showing a homeowner holding a Taylor drop-titration pH comparator tube with bright pink-red high pH reading against the sunlit white plaster pool water in the background, alongside a measuring cup and muriatic acid jug, zero text or logos.",
+    "alt": "Taylor pH test comparator tube showing high pH reading beside a newly plastered pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why New Plaster Drives Relentless pH Bounce for 28 Days"
+    },
+    {
+      "type": "p",
+      "text": "If you just filled a freshly plastered 15,000-gallon pool—whether via an 8.5 GPM 5/8\" hose (29.4 hours) or a 14.5 GPM 3/4\" contractor hose (17.2 hours)—and noticed your pH jumping from 7.4 to 8.0+ within 24 hours, nothing is broken. You are witnessing Portland cement hydration in real time. As water reacts with tricalcium silicate in white marcite, quartz, or pebble finishes, it produces calcium hydroxide (Ca(OH)2), a strong alkaline compound with a saturated pH of 12.4."
+    },
+    {
+      "type": "p",
+      "text": "Every time you brush the walls twice daily, you liberate microscopic calcium hydroxide dust into the water column, which immediately consumes acidity and drives pH upward. Left unchecked above pH 7.8, that dissolved calcium combines with carbonate alkalinity and plates back onto your steps, tile line, and heater core as permanent calcium carbonate scale."
+    },
+    {
+      "type": "table",
+      "caption": "31.45% Muriatic Acid Dosing Table for New Plaster pH Control (Target: Drop 7.8 to 7.4)",
+      "headers": [
+        "Pool Volume",
+        "Water Volume (CCF)",
+        "Acid Dose (TA ~80 ppm)",
+        "Acid Dose (TA ~120 ppm)",
+        "Est. Month-1 Total Acid"
+      ],
+      "rows": [
+        [
+          "10,000 gal",
+          "13.37 CCF",
+          "12 fl oz",
+          "18 fl oz",
+          "2.0 – 3.0 gallons"
+        ],
+        [
+          "15,000 gal",
+          "20.05 CCF",
+          "18 fl oz",
+          "27 fl oz",
+          "3.0 – 4.5 gallons"
+        ],
+        [
+          "20,000 gal",
+          "26.74 CCF",
+          "24 fl oz",
+          "36 fl oz",
+          "4.0 – 6.0 gallons"
+        ],
+        [
+          "25,000 gal",
+          "33.42 CCF",
+          "30 fl oz",
+          "45 fl oz",
+          "5.0 – 7.5 gallons"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Dump Undiluted Acid Into a Newly Plastered Pool",
+      "text": "31.45% muriatic acid is denser than water and sinks straight to the floor if poured rapidly. Always pre-dilute your measured dose in a 5-gallon bucket of pool water (acid into water, never water into acid) and walk it slowly around the deep-end perimeter in front of return jets."
+    },
+    {
+      "type": "h2",
+      "text": "The Relationship Between Total Alkalinity and pH Bounce"
+    },
+    {
+      "type": "p",
+      "text": "Total Alkalinity (TA) acts as your water's pH buffer, but high TA also accelerates carbon dioxide outgassing—especially if you have spillovers, deck jets, or a waterfall running. During Month 1 of a new plaster cure, keep TA right around 80 to 90 ppm (not 120+ ppm). Every time you add muriatic acid to knock pH down from 7.8 to 7.4, you also nudge TA down slightly by 5 to 8 ppm. Once TA settles near 70–80 ppm and the plaster surface carbonates, your daily pH bounce slows dramatically."
+    },
+    {
+      "type": "h2",
+      "text": "Daily Month-1 Testing and Acid Dosing Protocol"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Step 1: Know Your Exact Pool Volume First",
+          "text": "Use a RESTMO Brass Water Flow Meter (3/4\" GHT) during the fill or measure length x width x average depth x 7.48052. Guessing 15,000 gallons on a 12,000-gallon pool leads to acid over-dosing that etches soft plaster."
+        },
+        {
+          "name": "Step 2: Run the Taylor K-2006C Acid-Demand Test",
+          "text": "Instead of guessing how many ounces of acid you need, use the Taylor K-2006C R-0005 acid-demand drops on your pH sample. It tells you the exact fluid ounces of 31.45% muriatic acid required for your specific TA level."
+        },
+        {
+          "name": "Step 3: Maintain Sequestrant Protection",
+          "text": "Keep a phosphonic-acid sequestrant like Jack's Magic The Purple Stuff active in the water during Weeks 1–4 so suspended calcium stays dissolved while you manage pH."
+        },
+        {
+          "name": "Step 4: Dose Acid After Your Evening Brushing",
+          "text": "Brush the plaster dust into suspension, wait 15 minutes, then pour pre-diluted muriatic acid in front of return jets with the pump running 24/7."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Does New Plaster pH Bounce Finally Stop?"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Days 1–14 (Peak Cure): Expect daily acid additions; pH rises 0.3–0.5 units every 24 hours.",
+        "Days 15–28 (Tapering): Acid demand drops to every 2–3 days as surface pores seal with calcium carbonate.",
+        "Days 30–90 (Stabilization): Weekly pH checks and small 8–12 oz acid trims become the norm unless a saltwater chlorine generator or water feature is running.",
+        "Stabilizer timing: Once past Day 4, dissolve Puri Tech Cyanuric Acid (7 lb bag raises 20,000 gallons ~42 ppm) in a skimmer sock; CYA itself is mildly acidic and slightly buffers chlorine efficiency."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Lock in your exact pool gallonage and forecast Month-1 chemical and pump-electricity costs in our Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use dry acid (sodium bisulfate) instead of muriatic acid on new plaster?",
+      "a": "Muriatic acid is strongly preferred for new plaster—especially if you plan to run a saltwater chlorine generator—because it adds only chloride ions, whereas dry acid adds sulfates that can attack concrete/plaster over time and coat salt cell plates."
+    },
+    {
+      "q": "How low should I drop pH during a new plaster pH bounce?",
+      "a": "Target 7.2 to 7.4 after each dose—never crash pH below 7.0. Dropping pH too low makes water aggressive, which can etch uncured plaster and leave rough, sandy spots."
+    },
+    {
+      "q": "Why does my pH bounce faster when my spa spillover or waterfall is running?",
+      "a": "Aeration strips dissolved carbon dioxide (CO2) out of the water, which immediately raises pH without changing Total Alkalinity. Turning off decorative spillovers during Month 1 reduces your muriatic acid consumption by 25–40%."
+    },
+    {
+      "q": "How long after adding muriatic acid can I test pH again?",
+      "a": "Wait at least 30 to 45 minutes with the main pump running at full speed before re-testing pH with your Taylor K-2006C kit."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/using-muriatic-acid-vs-dry-acid-in-saltwater-pools/",
+    "/fresh-fill-water-chemistry-and-startup/baking-soda-vs-soda-ash-for-raising-ta-vs-ph/",
+    "/fresh-fill-water-chemistry-and-startup/what-happens-if-you-swim-before-balancing-fresh-water/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

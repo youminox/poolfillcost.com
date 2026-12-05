@@ -1,0 +1,177 @@
+{
+  "slug": "comparing-stormwater-fees-vs-metered-sewer-fees",
+  "pillar": "utility-sewer-credits-and-drought-rules",
+  "path": "/utility-sewer-credits-and-drought-rules/comparing-stormwater-fees-vs-metered-sewer-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "stormwater fee vs metered sewer fee water bill",
+  "title": "Metered Sewer Charges vs. Flat Stormwater Fees on Pool Bills",
+  "seoTitle": "Stormwater Fee vs. Metered Sewer Fee on US Pool Water Bills",
+  "metaDescription": "Stormwater fee vs metered sewer fee on a 15,000-gal pool fill: see why CCF sewer charges add $140+ while flat ERU fees stay fixed. Run our calculator.",
+  "excerpt": "Most US pool owners confuse flat stormwater fees with volume-based metered sewer charges when auditing a post-fill utility bill. Understanding how municipal utilities separate impervious-area drainage fees from CCF wastewater rates reveals exactly which charges qualify for a pool-fill credit.",
+  "quickAnswer": "A metered sewer fee scales directly with every 748-gallon CCF or 1,000-gallon block you run through your spigot—adding $105 to $210 on a 15,000-gallon pool fill—while a stormwater fee is a flat monthly assessment ($5 to $18) based on your lot's impervious surface area (roof, driveway, and pool deck). Because stormwater charges are tied to Equivalent Residential Units (ERUs) rather than water meter flow, pool-fill sewer credits only waive the metered wastewater portion of your bill.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up outdoor photo of a solid brass 3/4-inch garden hose water flow meter attached to a residential brick wall spigot with a blue hose running toward a sparkling rectangular US backyard swimming pool, bright afternoon sunlight, shallow depth of field, no text or logos",
+    "alt": "Brass garden hose flow meter connected to an outdoor residential spigot beside a backyard swimming pool"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How US Utilities Separate Metered Sewer and Stormwater Billing"
+    },
+    {
+      "type": "p",
+      "text": "When a municipal water bill jumps after filling an 18,000-gallon inground pool, homeowners often spot two unfamiliar wastewater lines: a volumetric sewer charge and a stormwater management fee. Although both fund underground pipe networks, they measure completely different things and obey different billing rules."
+    },
+    {
+      "type": "p",
+      "text": "Metered sewer fees—also labeled sanitary sewer, wastewater treatment, or sewer volume charges—assume that every gallon passing through your potable water meter eventually enters the sanitary drain. Utilities bill this line by the CCF (100 cubic feet, equal to 748.052 US gallons) or per 1,000 gallons. By contrast, stormwater fees fund storm drains, retention basins, and street gutters that handle rainfall runoff. Because rain does not pass through your house meter, cities assess stormwater as a fixed monthly rate per Equivalent Residential Unit (ERU), calculated from aerial measurements of your roof, driveway, patio, and concrete pool deck."
+    },
+    {
+      "type": "table",
+      "caption": "Metered Sewer Fee vs. Stormwater Fee on a 15,000-Gallon (20.05 CCF) Pool Fill",
+      "headers": [
+        "Bill Line Item",
+        "Billing Basis",
+        "Typical US Rate Range",
+        "Impact of 15,000-Gal Fill",
+        "Eligible for Pool Credit?"
+      ],
+      "rows": [
+        [
+          "Potable Water Supply",
+          "Metered (per CCF or 1,000 gal)",
+          "$4.20 - $8.90 per 1,000 gal",
+          "$63.00 - $133.50",
+          "No (water was consumed)"
+        ],
+        [
+          "Metered Sanitary Sewer",
+          "Metered (per CCF or 1,000 gal)",
+          "$7.00 - $14.00 per 1,000 gal",
+          "$105.00 - $210.00",
+          "Yes, in cities with pool-credit programs"
+        ],
+        [
+          "Stormwater / Drainage Fee",
+          "Flat monthly ERU (sq ft impervious)",
+          "$5.00 - $18.00 per month",
+          "$0.00 extra (fixed fee)",
+          "No (unaffected by hose usage)"
+        ],
+        [
+          "Base Meter Service Charge",
+          "Flat monthly by meter size (5/8\" or 3/4\")",
+          "$12.00 - $28.00 per month",
+          "$0.00 extra (fixed fee)",
+          "No (fixed account fee)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Metered Sewer Costs More Than Water Supply",
+      "text": "Across most US metro utilities, metered sanitary sewer rates run 1.4x to 2.1x higher per 1,000 gallons than incoming drinking water. On a 20,000-gallon (26.74 CCF) fill, a $10.50 per 1,000-gallon sewer rate adds $210.00 to your bill even though zero gallons entered the sanitary drain."
+    },
+    {
+      "type": "h2",
+      "text": "Why Your Pool Deck Can Raise Stormwater Fees—Even When the Hose Is Off"
+    },
+    {
+      "type": "p",
+      "text": "Even though filling a pool with a 5/8-inch garden hose at 8.5 GPM (29.4 hours for 15,000 gallons) never triggers an extra stormwater charge, building a new pool can permanently bump your monthly stormwater tier. Most municipal stormwater utilities define 1 ERU as 2,000 to 3,500 square feet of impervious surface."
+    },
+    {
+      "type": "p",
+      "text": "While the water surface of the pool itself is often treated as pervious or semi-pervious (because an open pool captures rainfall up to its skimmer overflow), a 600-square-foot stamped concrete deck or travertine patio counts as 100% impervious hardscape. If your city uses tiered residential ERU brackets, crossing from Tier 2 to Tier 3 impervious coverage can add $4 to $9 per month permanently—$48 to $108 per year—regardless of how many gallons you put in the pool."
+    },
+    {
+      "type": "h2",
+      "text": "Sewer Volume Caps, Winter Averaging, and Pool-Fill Credits"
+    },
+    {
+      "type": "p",
+      "text": "Because metered sewer fees represent the single largest avoidable cost during a spring startup or liner replacement, you need to know which of three municipal sewer billing models your utility uses:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Winter Quarter Averaging (WQA): Cities such as Austin, Dallas, and Denver set your residential sewer cap using your lowest winter water months (typically November through February). If you refill your pool in May, your sewer charge stays capped at your winter baseline, saving you the entire $105 to $210 sewer surcharge automatically.",
+        "Year-Round 100% Metered Sewer with Pool Credit: Utilities in Phoenix, Columbus, and many Midwest suburbs bill sewer on every metered gallon year-round, but grant a one-time annual adjustment if you submit meter readings, before-and-after photos, or an inline flow meter log proving 5,000+ gallons went into a swimming pool.",
+        "Combined Sewer Overflow (CSO) Districts: Older East Coast and Great Lakes utilities often charge higher metered sewer rates ($12 to $16 per 1,000 gallons) plus an impervious-area stormwater fee to fund federal EPA consent decrees. Some CSO districts restrict pool credits to once every three years for major repairs."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Draining and Backwashing: When Pool Water Actually Triggers Sewer Rules"
+    },
+    {
+      "type": "p",
+      "text": "Filling a pool does not load the sewer, but draining a pool—whether a 30% to 50% partial drain to drop cyanuric acid (CYA) below 50 ppm or a full pump-out—directly involves municipal sanitary and storm sewer ordinances. Discharging chlorinated or saltwater pool water onto the street sends sanitizer straight into the storm drain, which empties untreated into local creeks and violates municipal stormwater codes."
+    },
+    {
+      "type": "p",
+      "text": "Most cities require you to either dechlorinate to 0.0 ppm free chlorine and route water across your own lawn at a slow rate, or pump into your home's sanitary sewer cleanout. Using a Little Giant APCP-1700 submersible utility pump (rated at 1,745 GPH or roughly 29 GPM with a 1-inch NPT and 3/4-inch adapter) paired with a 1.5-inch by 50-foot reinforced PVC lay-flat backwash hose (90 PSI burst rating) lets you move 5,000 gallons cleanly into an approved sanitary cleanout in under 3 hours without flooding your neighbor's yard or risking a stormwater violation."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware That Protects Your Sewer Credit and Prevents Overfills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log Exact Gallons With a Brass Inline Flow Meter",
+          "text": "Thread a RESTMO Brass Water Flow Meter (3/4\" GHT solid brass swivel, +/- 5% accuracy across 0.3 to 12 GPM, IPX6 waterproof LCD with CR2032 battery) onto your outdoor spigot. Photograph the total-gallon readout before and after filling so you have timestamped proof if your utility requires documentation for a sewer credit."
+        },
+        {
+          "name": "Automate Multi-Hour Fills With a Smart Shutoff Timer",
+          "text": "A 15,000-gallon fill through a standard 5/8-inch hose at 8.5 GPM takes 29.4 hours, while a 3/4-inch contractor hose at 14.5 GPM takes 17.2 hours. Using an Orbit B-hyve XD Smart Hose Watering Timer (3/4\" GHT with Wi-Fi hub, 1-minute to 24-hour cycles) prevents overnight overflows that waste both water and metered sewer dollars."
+        },
+        {
+          "name": "Compare Hose vs. Water Truck When Tiered Rates Spike",
+          "text": "If your city charges steep drought tiers ($11+ per 1,000 gallons) plus an unwaivable $12 per 1,000-gallon metered sewer fee ($23+ combined per 1,000 gallons), a 15,000-gallon hose fill hits $345+. At that point, two 6,500-gallon bulk water truck loads averaging $385 per load (45 minutes unload time per load) may be competitive if sewer credits are unavailable."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your pool dimensions, local CCF or 1,000-gallon water rate, and metered sewer rate into our Pool Volume & Fill Cost Calculator or Garden Hose vs. Water Truck Calculator to see your exact fill cost and potential sewer credit savings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I get a pool-fill credit for the stormwater fee on my water bill?",
+      "a": "No. Stormwater fees are flat monthly charges based on your property's impervious surface area (Equivalent Residential Units, typically $5 to $18 per month), not how many gallons flow through your water meter. Pool-fill credits only apply to the metered sanitary sewer volume charge billed per CCF (748 gallons) or per 1,000 gallons."
+    },
+    {
+      "q": "Why did my metered sewer fee double even though I filled my pool from an outside spigot?",
+      "a": "Unless you have a dedicated sub-meter on your outdoor irrigation line, your utility assumes 100% of the water passing through your main residential meter enters the sanitary sewer. A 15,000-gallon fill (20.05 CCF) at a combined $10 per 1,000-gallon sewer rate adds $150 to your sewer line item unless your city uses Winter Quarter Averaging or grants a pool-fill adjustment."
+    },
+    {
+      "q": "Is it legal to drain my pool into the street storm drain if I pay a stormwater fee?",
+      "a": "In most US municipalities, no. Paying a monthly stormwater fee funds storm drain maintenance, not chemical treatment. Storm drains empty directly into local rivers and lakes, so cities prohibit discharging chlorinated, brominated, or saltwater pool water into gutters. Most codes require dechlorinating to 0 ppm and draining slowly onto turf or into a sanitary sewer cleanout."
+    },
+    {
+      "q": "How do I prove how many gallons went into my pool for a metered sewer credit?",
+      "a": "Check your utility's pool-credit form before turning on the hose. Most cities ask for your account number, pool dimensions (length x width x average depth x 7.48 gal/ft³ for rectangular pools), before-and-after photos of your main water meter, or readings from a 3/4-inch GHT inline brass flow meter showing total gallons delivered."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "little-giant-apcp-1700-pump",
+    "backwash-discharge-hose-1-5in-50ft",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/utility-sewer-credits-and-drought-rules/",
+    "/utility-sewer-credits-and-drought-rules/fire-hydrant-filling-illegal-without-utility-meter-permit/",
+    "/utility-sewer-credits-and-drought-rules/pool-fill-water-conservation-tips-that-satisfy-city-rules/",
+    "/utility-sewer-credits-and-drought-rules/why-sewer-rates-exceed-water-rates-in-most-us-cities/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

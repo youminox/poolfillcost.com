@@ -1,0 +1,81 @@
+{
+  "slug": "aquachek-select-7in1-strips-review-for-pool-startups",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/aquachek-select-7in1-strips-review-for-pool-startups/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "aquachek select 7-in-1 pool & spa test strips review",
+  "title": "AquaChek Select 7-in-1 Pool & Spa Test Strips Review for Fresh-Fill Startups",
+  "seoTitle": "AquaChek Select 7-in-1 Strips Review: Fresh-Fill Startup Testing",
+  "metaDescription": "AquaChek Select 7-in-1 strips reviewed for a 15,000-gal fresh fill: where 15-second checks help, where they drift, and a calculator link to budget the fill.",
+  "excerpt": "AquaChek Select 7-in-1 strips are the fastest way to spot-check a new fill, but they read in coarse color steps. This review shows where strips earn their place next to a FAS-DPD kit and what a 15,000-gallon startup really costs.",
+  "quickAnswer": "AquaChek Select 7-in-1 strips test hardness, total chlorine, free chlorine, bromine, pH, total alkalinity, and CYA in about 15 seconds, which makes them a good daily screen on a 15,000-gallon fill that took roughly 29 hours on a 5/8-inch hose at 8.5 GPM. For decisions that cost money, such as shock dosing or draining to dilute CYA, confirm with a FAS-DPD drop kit like the Taylor K-2006C.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Close-up photorealistic photo of a hand dipping a single multi-pad test strip into a clear backyard pool at the steps, strip vial with desiccant cap resting on the stone coping, morning sunlight, shallow depth of field, rectangular pool with turquoise water behind, no text, no logos, no watermarks",
+    "alt": "Pool owner dipping a seven-pad test strip into freshly filled backyard pool water beside a strip vial on the coping"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the AquaChek Select 7-in-1 actually measures" },
+    { "type": "p", "text": "The AquaChek Select 7-in-1 Pool & Spa Test Strips (50 count) carry seven reagent pads on one plastic handle: total hardness, total chlorine, free chlorine, bromine, pH, total alkalinity, and cyanuric acid (CYA). You dip for a second, hold level for about 15 seconds, and match each pad to a printed color chart on the vial. The vial includes a desiccant, which matters because moisture is what kills strips." },
+    { "type": "p", "text": "That coverage is the reason strips show up in startup kits. A new fill is a moving target. Fresh municipal water arrives with 0.5 to 4 ppm of combined disinfectant residual, hardness anywhere from 40 to 400 ppm depending on your source, and zero CYA. Seven readings in a quarter minute let you decide whether the next move is acid, bicarbonate, stabilizer, or simply waiting for the hose to finish." },
+    { "type": "h2", "text": "Why a fresh fill is a hard test for strips" },
+    { "type": "p", "text": "A 15,000-gallon rectangular pool filled from a standard 5/8-inch hose at about 8.5 GPM needs 15,000 ÷ 8.5 = 1,765 minutes, or 29.4 hours. During that time, the shallow water is chemically different from the deep water, and pH can move 0.3 units as aeration and degassing occur. A strip tells you what is at the elbow where you dipped, not what the finished 15,000 gallons will be. Test only after the pump has circulated the full volume for at least one turnover, which is roughly 8 hours at 30 GPM of flow." },
+    { "type": "p", "text": "Strips are also reading raw color. The pads for free chlorine and CYA are particularly coarse. The CYA pad is a turbidity-style or color step reading with typical increments of 30, 50, 100 ppm on many charts, so a result of 'between 30 and 50' leaves a 20 ppm window. On 15,000 gallons, 20 ppm of CYA is about 2.5 pounds of stabilizer, which is not trivial." },
+    { "type": "table", "caption": "Strip result versus the decision it should drive on a 15,000-gallon fresh fill", "headers": ["Parameter", "Typical startup target", "Strip resolution (chart steps)", "Safe to act on strip alone?"], "rows": [
+      ["pH", "7.4 to 7.6", "About 0.2 to 0.4 pH per step", "Yes for small acid doses"],
+      ["Total alkalinity", "80 to 100 ppm", "20 to 40 ppm per step", "Yes for a first bicarbonate dose"],
+      ["Free chlorine", "3 to 5 ppm after shock", "Steps of 1 to 5 ppm at high end", "No, confirm with FAS-DPD"],
+      ["CYA", "30 to 50 ppm", "Wide steps (e.g., 0, 30, 50, 100)", "No, confirm before dosing stabilizer"],
+      ["Total hardness", "200 to 400 ppm", "Steps of 50 to 100 ppm", "Yes for plaster pools as a screen"],
+      ["Bromine", "Not applicable for chlorine pools", "Shown for spa use", "Ignore on chlorine pools"]
+    ] },
+    { "type": "h2", "text": "Where the strips earn their place" },
+    { "type": "ul", "items": [
+      "Daily spot-checks during the 28-day plaster cure period, where you mainly want to catch pH creeping above 7.8 or alkalinity falling below 70 ppm.",
+      "Quick verification that the municipal source water has hardness in the expected range before you add calcium chloride to a plaster pool.",
+      "A fast second opinion when the FAS-DPD kit says free chlorine is 4.0 and the water looks cloudy, so you know whether chlorine or filtration is the issue.",
+      "Guest and kid-friendly testing, since there are no reagent bottles, titrations, or drop counting involved."
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not dose stabilizer or drain based on a strip CYA pad", "text": "A strip that reads 'about 50' could be 40 or 70. If you overshoot CYA, the only fix is dilution, and replacing 3,000 gallons of a 15,000-gallon pool costs roughly 3,000 ÷ 1,000 × $5.50 = $16.50 in water at a typical $5.50 per 1,000 gallons plus sewer if billed. That is cheap, but lost time and chemistry rebalance are not. Use a Taylor K-2006C turbidity CYA test for the final call." },
+    { "type": "h2", "text": "Storage, reagent life, and accuracy drift" },
+    { "type": "p", "text": "Strip pads oxidize from humidity and heat. Keep the cap tight, store the vial indoors rather than in a pool shed that hits 110°F, and never pour strips out onto a wet hand. Even a well-kept vial of 50 strips is best used within the printed expiration, and strips that show pre-colored pads should be discarded. Because each strip is single use, 50 strips at one test per day is a bit over seven weeks of daily testing, which roughly covers a startup plus the first month of stable maintenance." },
+    { "type": "p", "text": "By comparison, FAS-DPD reagents such as those in the Taylor K-2006 and K-2006C are drop-counted, giving 0.2 ppm resolution on free chlorine for the smaller kit and either 0.2 or 0.5 ppm on the larger 2 oz version. They are refillable. The Taylor K-2005 DPD comparator kit covers more parameters, including bromine, but it relies on matching a color to a comparator block, which is closer to strip logic than to titration." },
+    { "type": "h2", "text": "A startup testing routine that uses both tools" },
+    { "type": "steps", "items": [
+      { "name": "Test the source water before you start", "text": "Fill a clean bucket from the hose and run a strip. Note hardness, alkalinity, and pH so you know what you are starting with before 15,000 gallons dilute it." },
+      { "name": "Wait for one full turnover after filling", "text": "At a 30 GPM pump flow, 15,000 gallons takes 500 minutes to turn over once, about 8.3 hours. Test after that, not mid-fill." },
+      { "name": "Balance pH and alkalinity with strip guidance", "text": "Make small adjustments and retest after 4 hours of circulation. Strips are adequate for these two parameters." },
+      { "name": "Set chlorine and stabilizer with FAS-DPD", "text": "Use a drop kit to measure free chlorine and CYA. About 1 gallon of 12.5 percent liquid chlorine raises 15,000 gallons by roughly 10 ppm." },
+      { "name": "Return to strips for daily checks", "text": "Once numbers are verified, strips serve as the quick tripwire. Anything off-chart triggers a drop-kit test." }
+    ] },
+    { "type": "h2", "text": "What a 15,000-gallon startup costs around the strips" },
+    { "type": "p", "text": "The test method matters less than the water bill that comes first. At a combined water-plus-sewer rate of $5.50 per 1,000 gallons, a 15,000-gallon fill costs 15 × $5.50 = $82.50. That is the same as 20.05 CCF at about $4.11 per CCF, since 1 CCF equals 748 gallons. If you fill by water truck instead, 15,000 gallons needs 2.31 loads of 6,500 gallons, and at the $385 average load that is about $889 if the hauler prorates, or $1,155 if you pay for three full loads." },
+    { "type": "table", "caption": "Fill cost and time for a 15,000-gallon rectangular pool", "headers": ["Fill method", "Flow", "Fill time", "Approx. cost"], "rows": [
+      ["Standard 5/8-inch hose", "8.5 GPM", "29.4 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Dual spigots", "20 GPM", "12.5 hours", "$82.50 at $5.50 per 1,000 gal"],
+      ["Private well with rest cycles", "9 GPM", "27.8 hours", "About $3.75 pump electricity"],
+      ["Water truck, 3 loads", "6,500 gal per load, 45 min unload", "About 2.3 hours of unloading", "$885 to $1,575 depending on hauler"]
+    ] },
+    { "type": "h2", "text": "Verdict: a screen, not a standard" },
+    { "type": "p", "text": "The AquaChek Select 7-in-1 is a good tool for what it is: a cheap, quick, consumable screen. It belongs in the startup bag next to a FAS-DPD kit, not in place of one. If you run a saltwater pool, pair it with a conductivity meter for salt. If you run a well, pair it with an iron and copper test before you shock. For a standard city-water 15,000-gallon pool, strips plus a Taylor K-2006C is a complete and defensible testing setup." },
+    { "type": "callout", "variant": "tip", "title": "Buy by spec, check the expiration", "text": "Look for the 50-count vial with the desiccant intact and an expiration date at least 12 months out. Store it at room temperature, cap it immediately, and replace it at the start of each season." },
+    { "type": "cta", "text": "Run your own gallons and fill hours in the Pool Volume & Fill Cost Calculator so you know exactly when your fresh fill is ready for its first strip test." }
+  ],
+  "faqs": [
+    { "q": "Are AquaChek Select 7-in-1 strips accurate enough for a new plaster pool?", "a": "They are accurate enough to track pH and alkalinity trends during the first 28 days, but not for precise chlorine or CYA decisions. Use strips for daily screening and confirm free chlorine and CYA with a FAS-DPD drop kit before dosing shock or stabilizer." },
+    { "q": "How soon should I test after filling 15,000 gallons?", "a": "Wait for one turnover after the fill finishes. On a 5/8-inch hose at 8.5 GPM the fill itself takes about 29.4 hours, and at 30 GPM of pump flow a turnover takes about 8.3 hours. Testing earlier reads layered water, not the finished pool." },
+    { "q": "Why does my strip show free chlorine but the FAS-DPD kit shows less?", "a": "Strip pads are color-matched in coarse steps and can read high at the top of the scale. FAS-DPD titration counts drops to a clear endpoint with 0.2 ppm resolution on the small K-2006 and 0.2 or 0.5 ppm on the K-2006C, which is why it is the reference method." },
+    { "q": "Does it matter whether I fill from city water or a well when using strips?", "a": "Yes. City water is billed per 1,000 gallons or CCF (748 gallons), and may carry a chloramine residual. Well water can carry iron or copper that interferes with chlorine readings and stains plaster, so screen a well source with a dedicated iron and copper test before you shock." }
+  ],
+  "amazonProductIds": ["aquachek-select-7in1-strips", "taylor-k2006c-fas-dpd-kit", "taylor-k2006-standard-kit", "taylor-k2005-dpd-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/apera-ph20-waterproof-tester-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/apera-salt20-digital-salinity-review-for-pool-startups/",
+    "/pool-water-test-kits-and-digital-testers/aquachek-trutest-digital-reader-review-for-pool-startups/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

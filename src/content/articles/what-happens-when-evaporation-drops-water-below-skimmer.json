@@ -1,0 +1,156 @@
+{
+  "slug": "what-happens-when-evaporation-drops-water-below-skimmer",
+  "pillar": "pool-evaporation-and-refill-cost-guides",
+  "path": "/pool-evaporation-and-refill-cost-guides/what-happens-when-evaporation-drops-water-below-skimmer/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pool water drops below skimmer pump damage",
+  "title": "What Happens If Evaporation Drops Water Below the Skimmer Throat?",
+  "seoTitle": "Pool Water Drops Below Skimmer: Pump Damage & Cost Timeline",
+  "metaDescription": "When pool water drops below skimmer, pump damage starts in minutes: cavitation, melted shaft seals ($150-$400), and warped PVC ($800+). See the timeline.",
+  "excerpt": "Letting summer evaporation drop your pool waterline below the skimmer throat turns a $5 top-up into a $200 to $1,200 equipment failure. Here is the exact hydraulic timeline from air vortexing to melted pump seals, plus how to protect your circulation system.",
+  "quickAnswer": "When pool water drops below the skimmer throat, the pump sucks air, loses prime, and runs dry. Within 5 to 15 minutes of dry running, friction heats the waterless mechanical shaft seal past 200°F—melting the seal ($150–$400 repair), warping PVC suction fittings ($250–$500), and potentially burning out the motor or wet end ($700–$1,400 replacement). Top up immediately or isolate the skimmer valve to the main drain.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential swimming pool equipment pad showing a variable-speed pool pump with a clear strainer lid half-empty with air bubbles and dry PVC suction pipes beside a cartridge filter, bright outdoor daylight, zero text or logos",
+    "alt": "Residential pool pump strainer basket with low water and air bubbles caused by a low pool skimmer level"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Mechanical Failure Timeline When a Skimmer Runs Dry"
+    },
+    {
+      "type": "p",
+      "text": "A residential centrifugal pool pump depends on the water flowing through it for two critical jobs: maintaining hydraulic prime and cooling the mechanical shaft seal and volute housing. When evaporation or splash-out drops the waterline below the bottom sill of the skimmer throat—or even within 1.25 inches of the sill—the suction pipe pulls a spinning vortex of air."
+    },
+    {
+      "type": "p",
+      "text": "If your pool lacks a functioning main drain or your three-way suction valve is set 100% to the skimmer, the pump basket drains within seconds. From that moment, pool water drops below skimmer pump damage escalates along a predictable, expensive timeline."
+    },
+    {
+      "type": "table",
+      "caption": "Dry-Running Pool Pump Damage Timeline & Repair Costs",
+      "headers": [
+        "Time Without Skimmer Water",
+        "Hydraulic & Thermal Event",
+        "Typical US Repair / Replacement Cost"
+      ],
+      "rows": [
+        [
+          "0 – 2 Minutes (Vortexing)",
+          "Air entrainment, loud gravel-like cavitation noise, impeller micro-pitting, filter air buildup.",
+          "$0 if caught immediately and refilled"
+        ],
+        [
+          "2 – 5 Minutes (Loss of Prime)",
+          "Pump basket empties; remaining water in volute begins boiling from impeller friction.",
+          "$0–$50 (check O-rings & re-prime)"
+        ],
+        [
+          "5 – 15 Minutes (Seal Overheat)",
+          "Mechanical shaft seal runs dry, rubber bellows melts/deforms; pump leaks water under motor.",
+          "$150 – $400 (pro shaft seal + gasket kit)"
+        ],
+        [
+          "15 – 45 Minutes (PVC & Housing Warp)",
+          "Volute heat exceeds 140°F–180°F; Schedule 40 PVC male adapters shrink, deform, and lose thread seal.",
+          "$300 – $650 (re-plumb unions + seal + impeller)"
+        ],
+        [
+          "60+ Minutes (Wet-End / Motor Failure)",
+          "Melted diffuser/impeller, tripped thermal overload, or warped pump housing requiring full replacement.",
+          "$750 – $1,600 (new variable-speed pump + install)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Pour Cold Hose Water Into a Scorching Hot Pump",
+      "text": "If you discover a dry-running pump whose housing is too hot to touch, shut off the breaker first and let the pump cool for 30 to 45 minutes before priming with a garden hose. Dumping cold 65°F tap water into a 200°F+ cast or thermoplastic volute can thermally shock and crack the pump housing or ceramic seal face."
+    },
+    {
+      "type": "h2",
+      "text": "Secondary Risks: Filter Pressure, Heaters, and Trichlor Pucks"
+    },
+    {
+      "type": "p",
+      "text": "The pump is not the only component at risk when evaporation drops water below the skimmer:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Pressurized Air in the Filter Tank: A cavitating pump compresses air into the sand, DE, or cartridge tank. While modern tanks include manual air relief valves, trapped air pockets cause violent return-jet bursts and stress tank clamps.",
+        "Heater Flow-Switch Lockouts: Gas heaters and heat pumps rely on pressure or flow switches to cut burners when flow drops, preventing dry-fire heat-exchanger burnout—provided those safety switches are not corroded shut.",
+        "Acidic Chlorine Pockets in Skimmers: If you keep 3-inch trichlor tablets in the skimmer basket, stagnant low water concentrates chlorine and drops pH below 3.0, etching nearby plaster and corroding pump seals the moment flow resumes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Emergency Recovery Steps If You Catch It Low"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Kill Pump Power at the Breaker or Timer",
+          "text": "Immediately turn off the pump so it stops pulling air and generating friction heat."
+        },
+        {
+          "name": "Shift Suction to the Main Drain (If Equipped)",
+          "text": "If your equipment pad has a 3-way Jandy/Pentair valve separating the skimmer and main drain, rotate it 100% to the main drain once the pump has cooled—allowing safe circulation while you refill."
+        },
+        {
+          "name": "Refill to Mid-Skimmer & Check for Leaks",
+          "text": "Drop a garden hose into the pool. On a 16x32 ft pool (319.2 gal/inch), raising water 2.5 inches (798 gal) takes 94 minutes at 8.5 GPM (5/8\" hose) or 55 minutes at 14.5 GPM (3/4\" hose). Once primed, inspect beneath the pump seal plate for drips."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Bulletproof Your Pool Against Dry-Skimmer Events"
+    },
+    {
+      "type": "p",
+      "text": "Most dry-skimmer pump burnouts happen during a 5-to-7-day summer heatwave or a family vacation when evaporation accelerates to 0.30–0.45 inches per day. Three inexpensive safeguards eliminate the risk: first, set your equipment pad suction valve to draw 70% from the skimmer and 30% from the main drain (when safe and compliant with VGB anti-entrapment covers) so the pump stays wet if the skimmer gulps air. Second, install a Pool Sentry M-3000 Automatic Pool Water Leveler (3/4\" GHT float valve) on the deck before traveling. Third, cover the pool with a Sun2Solar Clear/Blue 12-Mil 16x32 ft Solar Pool Cover to slash daily evaporation by 75% to 90%, and monitor unusual water usage with a Flume 2 Smart Home Water Monitor."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate how many gallons your pool loses per week in peak summer and how long your hose takes to recover it in the Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long can a pool pump run without water before breaking?",
+      "a": "A pool pump running completely dry can overheat and melt its mechanical shaft seal in as little as 5 to 15 minutes. After 15 to 45 minutes, heat often warps PVC suction fittings and internal diffusers, turning a $25 seal into a $400 to $1,200+ repair."
+    },
+    {
+      "q": "Will a variable-speed pool pump shut off automatically if water drops below the skimmer?",
+      "a": "Only some modern variable-speed pumps (such as Pentair IntelliFlo3 or Hayward TriStar VS models with dry-prime detection enabled) shut down on loss of prime. Older single-speed and standard VS pumps will keep spinning until the motor trips thermal overload or burns out."
+    },
+    {
+      "q": "How do I know if my pump shaft seal melted after running dry?",
+      "a": "Check directly underneath the pump where the wet-end housing bolts to the electric motor. If you see water dripping steadily from the bottom weep slot while the pump is running (or resting), the mechanical shaft seal has failed and must be replaced before motor bearings rust."
+    },
+    {
+      "q": "Can I leave my pool pump running on the main drain while refilling?",
+      "a": "Yes, as long as your pool has a dedicated, unobstructed main drain line controlled by a 3-way valve at the pad. Close the skimmer port 100%, open the main drain 100%, prime the pump, and circulate normally while your garden hose restores mid-skimmer height."
+    }
+  ],
+  "amazonProductIds": [
+    "sun2solar-12mil-rect-16x32",
+    "pool-sentry-m3000-leveler",
+    "flume-2-smart-water-monitor",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/pool-evaporation-and-refill-cost-guides/",
+    "/pool-evaporation-and-refill-cost-guides/phoenix-and-las-vegas-annual-pool-evaporation-gallons/",
+    "/pool-evaporation-and-refill-cost-guides/florida-rainy-season-vs-dry-winter-evaporation-balance/",
+    "/pool-evaporation-and-refill-cost-guides/how-many-inches-should-pool-water-sit-on-skimmer/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

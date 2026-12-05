@@ -1,0 +1,183 @@
+{
+  "slug": "step-by-step-first-fill-checklist-for-new-homeowners",
+  "pillar": "garden-hose-flow-rate-and-well-water-guides",
+  "path": "/garden-hose-flow-rate-and-well-water-guides/step-by-step-first-fill-checklist-for-new-homeowners/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "first time filling swimming pool homeowner checklist",
+  "title": "First-Time Pool Owner's Complete Hose-Fill Setup Checklist",
+  "seoTitle": "First-Time Pool Fill Checklist: GPM, Pre-Filters, & Sewer Credits",
+  "metaDescription": "Follow our first-time pool fill checklist: measure 5.5-14.5 GPM hose flow, strip metals, log CCF for sewer credits, and run our Pool Fill Calculator.",
+  "excerpt": "Filling a swimming pool for the first time involves more than tossing a garden hose over the wall: unmeasured flow rates cause overnight overflows, unfiltered tap or well water stains fresh surfaces, and missing meter photos forfeit hundreds of dollars in municipal sewer credits. Follow this sequential checklist from spigot prep to your first Taylor FAS-DPD water test.",
+  "quickAnswer": "A safe first-time pool fill follows five sequential steps: (1) verify your pool volume using 7.48 gal/ft³ and call your utility about sewer-credit rules; (2) test your hose GPM with a 5-gallon bucket (8.5 GPM for 5/8\" vs. 14.5 GPM for 3/4\"); (3) connect a 3/4\" leader hose, smart timer, brass flow meter, and carbon/KDF pre-filter; (4) pad the coping and fill continuously to the skimmer midpoint; and (5) balance alkalinity, pH, calcium, and stabilizer.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic sunny US suburban backyard swimming pool partially filled with crystal-clear water, showing a 3/4-inch lime green garden hose padded with a white towel over concrete coping, with a brass flow meter and inline hose pre-filter connected to a short leader hose on the patio, natural daylight, zero text, zero logos, zero watermarks",
+    "alt": "First-time pool fill setup with padded 3/4-inch hose, inline pre-filter, and brass flow meter on patio"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Phase 1: Pre-Fill Volume Math, Sewer Credits, and Source Check"
+    },
+    {
+      "type": "p",
+      "text": "Before you crack open the outdoor spigot, lock down three numbers: your exact pool gallonage, your municipal billing unit (CCF = 748.052 gallons or per 1,000 gallons), and whether your city offers a sewer-credit adjustment for pool fills."
+    },
+    {
+      "type": "p",
+      "text": "Many US utilities charge both a water rate and a wastewater/sewer rate on every CCF metered at the curb—meaning sewer charges can double your fill bill unless you file an adjustment form. Call your water department first: some require you to notify them 48 hours ahead, while others ask for timestamped photos of your curb meter and an inline RESTMO brass flow meter before and after the fill. If you are on a private well, plan for 45-minute run / 25-minute recovery rest cycles (roughly 9.0 GPM averaged over time) and an electricity cost near $0.25 per 1,000 gallons (1.45 kWh x $0.17/kWh)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check HOA & Drought Rules Before Multi-Day Fills",
+      "text": "In drought-regulated municipalities, unattended outdoor hose runs can trigger citations or require a temporary variance permit. For 20,000+ gallon fills under strict watering bans, a 6,500-gallon bulk water truck ($295–$525 per load, averaging $385) may be your only compliant option."
+    },
+    {
+      "type": "h2",
+      "text": "Phase 2: Hardware Setup & Real-World Fill-Time Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "A standard 5/8-inch garden hose delivers roughly 8.5 GPM at 45 PSI, while a light 1/2-inch or 100-foot hose drops to 5.5 GPM. Upgrading to a true 3/4-inch high-flow hose like the 50-foot Flexzilla pushes delivery toward 14.5 GPM—or ~20.0 GPM if you run dual hoses from two separate spigots—cutting 12 to 20 hours off a full fill."
+    },
+    {
+      "type": "table",
+      "caption": "First-Time Pool Fill Time & Startup Chemical Cost Benchmarks",
+      "headers": [
+        "Pool Size (Gallons / CCF)",
+        "5/8\" Hose (8.5 GPM)",
+        "3/4\" Hose (14.5 GPM)",
+        "Dual Spigots (20.0 GPM)",
+        "Well w/ Rest Cycles (9.0 GPM Avg)",
+        "Est. Startup Chemicals"
+      ],
+      "rows": [
+        [
+          "10,000 gal (13.37 CCF)",
+          "19.6 hrs",
+          "11.5 hrs",
+          "8.3 hrs",
+          "18.5 hrs",
+          "~$97 base startup"
+        ],
+        [
+          "15,000 gal (20.05 CCF)",
+          "29.4 hrs",
+          "17.2 hrs",
+          "12.5 hrs",
+          "27.8 hrs",
+          "~$145 base startup"
+        ],
+        [
+          "20,000 gal (26.74 CCF)",
+          "39.2 hrs",
+          "23.0 hrs",
+          "16.7 hrs",
+          "37.0 hrs",
+          "~$193 base startup"
+        ],
+        [
+          "25,000 gal (33.42 CCF)",
+          "49.0 hrs",
+          "28.7 hrs",
+          "20.8 hrs",
+          "46.3 hrs",
+          "~$242 base startup"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Phase 3: Sequential First-Fill Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "1. Photograph your main water meter and shut off the pool breaker",
+          "text": "Record the starting curb meter digits for sewer-credit proof. Flip the pool pump and heater breakers OFF at the subpanel so no automated schedule can dry-run the pump during the fill."
+        },
+        {
+          "name": "2. Run a 5-gallon bucket GPM test and build a ground-supported manifold",
+          "text": "Attach a 2-to-3-foot 3/4\" leader hose to the spigot so heavy hardware rests on the ground, not hanging off copper pipes. Connect an Orbit B-hyve XD smart timer, a RESTMO brass flow meter, and a Pleatco PureStart inline pre-filter (rated up to 40,000 gallons to strip iron, copper, and sediment)."
+        },
+        {
+          "name": "3. Pad the coping and place the hose in the deep end",
+          "text": "Never insert the fill hose into the skimmer throat. Lay a folded towel under the hose at the coping edge, wrap the brass discharge tip in a clean rag to protect vinyl or fresh plaster, and aim it into the deepest bowl."
+        },
+        {
+          "name": "4. Set a smart-timer safety shutoff 2 hours short of full",
+          "text": "Using your bucket-verified GPM, program the Orbit B-hyve XD timer to pause about 1,000 gallons before your target skimmer midpoint. Finish the final 2 inches supervised so you never flood the deck or wash out landscaping."
+        },
+        {
+          "name": "5. Stop at the skimmer midpoint and photograph final meter totals",
+          "text": "Shut the water off when the surface sits halfway up the skimmer faceplate opening. Snap your final curb meter and RESTMO LCD totalizer photos, then prime the pump and verify smooth circulation."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Phase 4: First-Day Water Testing & Chemical Startup Order"
+    },
+    {
+      "type": "p",
+      "text": "Once the pump is circulating, test your fresh fill water with a drop-based Taylor FAS-DPD kit (avoiding guesswork test strips) before adding any chemicals. Tap and well water vary dramatically across US regions: Midwest well water often starts with 300+ ppm calcium hardness and dissolved iron, while Pacific Northwest municipal water can arrive soft at 40 ppm calcium."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "1. Add metal sequestrant if well-fed: Even after a carbon/KDF pre-filter, add a phosphonic-acid sequestrant before shocking if your source water has trace iron or copper.",
+        "2. Balance Total Alkalinity (80–120 ppm) and pH (7.4–7.6): Use sodium bicarbonate to raise alkalinity, then muriatic acid or soda ash to lock pH.",
+        "3. Adjust Calcium Hardness (200–400 ppm for plaster; 150–250 ppm for vinyl/fiberglass): Add calcium chloride gradually so fresh water does not leach calcium from plaster.",
+        "4. Add Cyanuric Acid (30–50 ppm for liquid chlorine; 60–80 ppm for saltwater pools) and initial chlorine: Without stabilizer, midday US sun burns off unstabilized free chlorine in under 2 hours."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ongoing Efficiency: Cutting First-Season Costs"
+    },
+    {
+      "type": "p",
+      "text": "Your first fill is only the start of water and energy management. Adding a bubble solar cover reduces daily evaporation by roughly 78%, saving thousands of makeup gallons and keeping chemical levels steady. Likewise, running a variable-speed pump (~135 kWh/month, ~$23 at $0.17/kWh) instead of a single-speed pump (~420 kWh/month, ~$71) saves nearly $50 every month."
+    },
+    {
+      "type": "cta",
+      "text": "Ready to map out your exact gallon volume, hose fill hours, and local water bill? Run your dimensions through our Pool Volume & Fill Cost Calculator now."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many gallons are in a standard rectangular swimming pool?",
+      "a": "Multiply Length (ft) x Width (ft) x Average Depth (ft) x 7.48052. For example, a 16x32-foot rectangular pool with a 3.5-foot shallow end and 6.5-foot deep end (5.0-foot average depth) holds 16 x 32 x 5.0 x 7.48052 = 19,150 gallons (25.60 CCF)."
+    },
+    {
+      "q": "Should I fill my pool continuously or turn the hose off overnight?",
+      "a": "For plaster pools, fill continuously without stopping—pausing mid-fill leaves a permanent waterline ring in curing plaster. For vinyl or fiberglass pools on municipal water, you can pause overnight if needed, or use a smart timer with a calculated gallon cutoff."
+    },
+    {
+      "q": "How long should I rest my private well pump when filling a pool for the first time?",
+      "a": "Follow a conservative 45-minute run / 25-minute recovery rest cycle (averaging about 9.0 GPM over the total elapsed time) so the well casing can recharge and the submersible motor stays cool."
+    },
+    {
+      "q": "Why should I use a Taylor FAS-DPD test kit instead of test strips on a first fill?",
+      "a": "Drop-based FAS-DPD titration measures free chlorine to 0.2 or 0.5 ppm precision and reads total alkalinity and calcium hardness accurately without strip color-bleed, which is essential when dosing ~$145+ in startup chemicals on a 15,000-gallon fill."
+    }
+  ],
+  "amazonProductIds": [
+    "flexzilla-3-4-garden-hose-50ft",
+    "pleatco-purestart-hose-prefilter",
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer"
+  ],
+  "related": [
+    "/garden-hose-flow-rate-and-well-water-guides/",
+    "/garden-hose-flow-rate-and-well-water-guides/how-to-measure-garden-hose-gpm-with-5-gallon-bucket/",
+    "/garden-hose-flow-rate-and-well-water-guides/5-8-vs-3-4-garden-hose-pool-fill-time-difference/",
+    "/garden-hose-flow-rate-and-well-water-guides/using-inline-pressure-regulator-on-soaker-or-autofill/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool",
+  "pillar": "pool-volume-and-fill-time-by-size",
+  "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many gallons in a 10 ft x 30 in round frame pool",
+  "title": "How Many Gallons in a 10 ft x 30 in Round Frame Pool? Fill Time & Cost",
+  "seoTitle": "10 ft x 30 in Round Frame Pool: 1,175 Gallons, Fill Time & Cost",
+  "metaDescription": "10 ft x 30 in round frame pool holds about 1,175 gallons: 2.3 hours on a 5/8-inch hose, roughly $9 of city water. Run your own fill numbers in our calculator.",
+  "excerpt": "A 10 ft x 30 in frame pool holds about 1,175 US gallons at a 24-inch water depth, which is a short hose fill and a single-digit-dollar water bill. This guide shows the math, the hose timing, the dump-and-refill economics, and the startup chemistry for a pool this small.",
+  "quickAnswer": "A 10 ft x 30 in round frame pool filled to a 2.0 ft water depth holds about 1,175 US gallons (1.57 CCF). A standard 5/8-inch hose at 8.5 GPM fills it in about 2.3 hours, a 3/4-inch high-flow hose at 14.5 GPM in about 1.4 hours, and the water costs roughly $4.70 to $14.10 depending on your utility's combined rate of $4 to $12 per 1,000 gallons.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a small 10 foot round metal-frame pool with a blue vinyl liner being filled by a green garden hose draped over the top rail, low morning sun on a trimmed lawn, shot from a three-quarter angle at waist height, no text, no logos, no watermarks",
+    "alt": "Small 10 foot round frame pool on a backyard lawn being filled with a garden hose in morning light"
+  },
+  "blocks": [
+    { "type": "h2", "text": "The volume math for a 10 ft x 30 in frame pool" },
+    { "type": "p", "text": "The 30 in in the name is the wall height, not the water depth. Frame pools are filled to a marked line well below the top rail, and for this size that works out to about 24 inches, or 2.0 ft, of water. The volume of a cylinder is pi x radius squared x depth, so with a 5 ft radius the footprint is 78.54 square feet and the water column is 157.08 cubic feet. Multiply by 7.48052 gallons per cubic foot and you get 1,175 US gallons." },
+    { "type": "p", "text": "That is the number to use for hose timing, chemical dosing, and billing. Manufacturer capacity labels are usually computed at a slightly different fill line, so expect your own measured volume to land within a few percent of 1,175. If you want to be exact, install a flow meter on the first fill and write the true figure on the pool's equipment tag." },
+    { "type": "table", "caption": "How the 1,175-gallon figure is built", "headers": ["Step", "Calculation", "Result"], "rows": [
+      ["Wall height", "30 in frame wall", "2.5 ft of liner"],
+      ["Water depth at fill line", "24 in", "2.0 ft"],
+      ["Surface area", "3.1416 x 5 ft x 5 ft", "78.54 sq ft"],
+      ["Water volume", "78.54 sq ft x 2.0 ft", "157.08 cu ft"],
+      ["US gallons", "157.08 x 7.48052", "1,175 gal"],
+      ["Billing units", "1,175 / 748.052", "1.57 CCF"],
+      ["Gallons per inch of depth", "78.54 x 7.48052 / 12", "about 49 gal/in"],
+      ["Water weight", "1,175 x 8.34 lb", "about 9,800 lb"]
+    ] },
+    { "type": "p", "text": "The gallons-per-inch figure is the most useful number on the table. A quarter inch of summer evaporation costs you about 12 gallons, and a heavy one-inch rain adds 49. Both are small enough that a frame pool this size rarely needs a refill, only the occasional top-off." },
+    { "type": "h2", "text": "Garden hose fill time at every realistic flow rate" },
+    { "type": "p", "text": "Fill time is gallons divided by GPM, divided by 60. Your hose's real flow depends on household pressure, hose length, and the diameter of the spigot, so the presets below bracket what most US homes see." },
+    { "type": "table", "caption": "Fill time for 1,175 gallons by supply type", "headers": ["Supply", "Flow (GPM)", "Fill time"], "rows": [
+      ["Light 1/2-inch hose or 100 ft run", "5.5", "3.6 hours"],
+      ["Standard 5/8-inch hose at about 45 PSI", "8.5", "2.3 hours"],
+      ["Private well with rest cycles (average)", "9.0", "2.2 hours"],
+      ["High-flow 3/4-inch contractor hose", "14.5", "1.4 hours"],
+      ["Two spigots / two hoses combined", "20.0", "1.0 hour"]
+    ] },
+    { "type": "p", "text": "At 8.5 GPM each inch of depth takes about 5.8 minutes. That makes the 10 ft x 30 in pool the one size in this series you can realistically fill during a lunch break and an afternoon, with a single check halfway through. Test your actual flow by timing a 5-gallon bucket: 35 seconds to fill it means 8.6 GPM." },
+    { "type": "h2", "text": "What 1,175 gallons costs on a municipal bill" },
+    { "type": "p", "text": "Utilities bill in 1,000-gallon units or CCF (hundred cubic feet, 748 gallons). The pool uses 1.57 CCF. The scenarios below use a low water-only rate, a mid combined water-plus-sewer rate, and a high combined rate typical of higher-cost metros." },
+    { "type": "table", "caption": "City water cost to fill 1,175 gallons", "headers": ["Scenario", "Rate per 1,000 gal", "Equivalent per CCF", "Fill cost"], "rows": [
+      ["Low (water only)", "$4", "$2.99", "$4.70"],
+      ["Mid (water + sewer)", "$8", "$5.98", "$9.40"],
+      ["High (water + sewer)", "$12", "$8.98", "$14.10"]
+    ] },
+    { "type": "p", "text": "The big variable is sewer. If your utility charges sewer on metered water use in the billing month, the pool fill is billed as if it went down the drain. Some utilities offer a one-time sewer deduction or a separate irrigation meter; ask before you fill, and use a brass flow meter on the spigot to document the gallons if they want proof." },
+    { "type": "h2", "text": "Dump-and-refill economics for a very small pool" },
+    { "type": "p", "text": "At $9.40 per fill on a mid-range rate, a 10 ft pool changes the usual maintenance math. Many owners of kid-sized pools drain and refill every two to three weeks instead of running a chlorine program, and at this volume that is defensible. The comparison is simple: a refill costs roughly $5 to $14 in water plus about 3 hours of unattended hose time, while a month of chlorine tablets, pH adjusters, and test reagents typically runs more than that." },
+    { "type": "p", "text": "There are two caveats. First, local rules often restrict discharge of chlorinated water to storm drains, so drain onto your lawn only after dechlorinating or letting free chlorine decay to zero. Second, a fresh fill pulls in about 1,175 gallons of cold tap water; in spring, expect water in the low 60s °F that takes several sunny days to reach comfortable swimming temperature." },
+    { "type": "ul", "items": [
+      "Tanker delivery is almost never rational here: 1,175 gallons is only 18% of a 6,500-gallon load, and minimum charges of roughly $295 to $525 per load dwarf the $9 hose cost.",
+      "A well pump uses about 1.45 kWh per 1,000 gallons, so this fill costs roughly $0.29 in electricity at $0.17 per kWh.",
+      "Wells that recover slowly should follow a 45 minutes on, 25 minutes rest cycle; at this volume you will likely finish in one or two run periods.",
+      "Cover the pool during the fill if pollen or leaves are falling; a clean fill avoids a day-one filtration load."
+    ] },
+    { "type": "h2", "text": "Startup chemistry for 1,175 gallons" },
+    { "type": "p", "text": "Fresh fills start with zero cyanuric acid (CYA), which means unstabilized chlorine burns off in sunlight within hours. To reach 40 ppm CYA in 1,175 gallons you need about 0.4 lb of stabilizer, dissolved in a sock in front of the return and not poured directly onto the liner. Saltwater chlorinators are rare on pools this size, but if you add one, a single 40-lb bag brings the water to the 2,700 ppm low end for most cells." },
+    { "type": "callout", "variant": "warning", "title": "Do not exceed the fill line", "text": "Frame pool walls are a flexible liner held by a steel frame. Overfilling past the printed fill line or the skimmer mid-point loads the legs and seams beyond their design and is the most common cause of a sudden collapse. Shut the water off with a timer, not memory." },
+    { "type": "callout", "variant": "tip", "title": "Set the timer for 85% of the math", "text": "At 8.5 GPM the pool is full in about 2.3 hours. Schedule the first run for 2.0 hours, look at the water line against the marker, and top up the last few inches by hand. A smart timer with a 1-minute increment makes this easy and prevents an overnight overflow." },
+    { "type": "h2", "text": "A clean first-fill procedure" },
+    { "type": "steps", "items": [
+      { "name": "Prep the ground", "text": "Level the footprint within 1 inch across 10 ft, lay a ground cloth, and set the frame so the legs sit on solid pads." },
+      { "name": "Meter the water", "text": "Thread a 3/4-inch GHT flow meter on the spigot, zero the total, and note the starting reading for sewer-credit paperwork." },
+      { "name": "Add the first 2 inches", "text": "Run the hose until the liner floor has about 2 inches of water, smooth wrinkles by hand, then continue." },
+      { "name": "Set the shutoff", "text": "Program the timer for about 2.0 hours at 8.5 GPM and check at the one-hour mark." },
+      { "name": "Test and dose", "text": "Run the pump, then measure free chlorine, pH, alkalinity, and CYA with an FAS-DPD kit before adding stabilizer and sanitizer." }
+    ] },
+    { "type": "cta", "text": "Plug your own hose flow and local water rate into the Pool Volume & Fill Cost Calculator, or compare a hose fill with a tanker delivery in the Garden Hose vs. Water Truck Calculator." }
+  ],
+  "faqs": [
+    { "q": "How many gallons is a 10 ft x 30 in frame pool if I fill it to the top?", "a": "Filling to the top rail would mean 2.5 ft of depth and about 1,470 gallons, but frame pools are not designed for that. The printed fill line, around 24 inches of water, gives the 1,175-gallon figure. Always follow the line on the liner rather than the wall height." },
+    { "q": "Is a 5/8-inch or 3/4-inch hose better for this pool?", "a": "A 5/8-inch hose at about 8.5 GPM fills the pool in roughly 2.3 hours, which is already short. A 3/4-inch hose at 14.5 GPM saves about 55 minutes. It is worth buying only if you will use it for other jobs; for one fill a year, the standard hose is fine." },
+    { "q": "Does my sewer charge apply to a pool this small?", "a": "If your sewer is billed on metered water usage in the month, yes. The 1.57 CCF pool fill adds roughly $5 to $14 to the bill depending on your combined rate. If your utility bases sewer on winter-average use, a summer fill is typically not charged for sewer at all." },
+    { "q": "How much does a solar cover save on a 10 ft pool?", "a": "A solar cover cuts evaporation by about 78%. With only 49 gallons per inch, you will lose perhaps 12 gallons per day uncovered in summer. Savings in water are tiny, but the heat retention and debris protection matter more than the water." }
+  ],
+  "amazonProductIds": ["restmo-brass-water-flow-meter", "flexzilla-3-4-garden-hose-50ft", "taylor-k2006c-fas-dpd-kit", "orbit-bhyve-xd-smart-timer"],
+  "related": [
+    "/pool-volume-and-fill-time-by-size/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground/",
+    "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-2000-gallon-16ft-swim-spa/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

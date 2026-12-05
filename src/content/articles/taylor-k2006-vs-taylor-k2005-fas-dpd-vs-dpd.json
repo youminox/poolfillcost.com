@@ -1,0 +1,77 @@
+{
+  "slug": "taylor-k2006-vs-taylor-k2005-fas-dpd-vs-dpd",
+  "pillar": "pool-water-test-kits-and-digital-testers",
+  "path": "/pool-water-test-kits-and-digital-testers/taylor-k2006-vs-taylor-k2005-fas-dpd-vs-dpd/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "taylor k2006 vs k2005 fas dpd vs dpd",
+  "title": "Taylor K-2006 vs. K-2005: FAS-DPD Drop Count vs. DPD Color Matching",
+  "seoTitle": "Taylor K-2006 vs K-2005: FAS-DPD Drop Count vs DPD Color Matching",
+  "metaDescription": "Taylor K-2006 vs K-2005 FAS-DPD vs DPD: 0.2 ppm drop count vs color comparator, SLAM accuracy, and 15,000-gal chlorine cost. Run your pool numbers.",
+  "excerpt": "The K-2006 counts drops to a colorless endpoint while the K-2005 matches a pink sample against a comparator. This comparison shows where each method helps or misleads when you are dosing a fresh fill.",
+  "quickAnswer": "The Taylor K-2006 uses FAS-DPD drop titration at 0.2 ppm resolution and the K-2005 uses a DPD color comparator covering nine parameters. For a 15,000-gallon pool, a 1 ppm chlorine misread is about 16 fluid ounces of 12.5% liquid chlorine, so the K-2006 is the better choice for dosing and SLAM while the K-2005 suits quick checks and spas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic split scene on a wooden pool deck: on the left a hand counting drops of titrant into a clear sample vial turning from pink to clear, on the right a comparator block with pink sample vials, sunlit residential backyard pool with a fence and lounge chair in soft focus, side angle, natural daylight, no text, no words, no logos, no watermarks",
+    "alt": "Pool test kit titration vial turning clear next to a color comparator block on a backyard pool deck"
+  },
+  "blocks": [
+    { "type": "h2", "text": "Two ways to read the same pink" },
+    { "type": "p", "text": "Both kits start with DPD reagent, which turns pink in the presence of chlorine. They split on what happens next. In the K-2005 DPD comparator, you match the pink color to a printed scale. In the K-2006 FAS-DPD kit, you add FAS titrant one drop at a time until the pink disappears and count drops, with each drop corresponding to a set amount of chlorine, such as 0.2 ppm." },
+    { "type": "p", "text": "The difference is subjective versus quantitative. Matching color depends on lighting, eyesight, and sample cell cleanliness. Counting drops depends on the number of drops you add, which is much more repeatable." },
+    { "type": "h2", "text": "Where each method fails" },
+    { "type": "p", "text": "DPD color matching has one well-known failure: bleaching at high chlorine. At very high free chlorine, such as during a SLAM at 10 to 20 ppm, the DPD color can flash and bleach to clear, so the sample appears to contain no chlorine. A drop-count FAS-DPD kit avoids that problem because it counts rather than compares, and Taylor sells the kit with a high-range scale for that reason." },
+    { "type": "p", "text": "FAS-DPD has its own failure: user error in drop counting, typically from holding the dropper at an angle or failing to swirl. That produces a repeatable error, which is easier to catch than a variable color judgment." },
+    { "type": "table", "caption": "K-2006 vs K-2005 by verified specification", "headers": ["Spec", "Taylor K-2006", "Taylor K-2005"], "rows": [
+      ["Method", "FAS-DPD drop titration", "DPD color comparator"],
+      ["Chlorine resolution", "0.2 ppm", "Color step"],
+      ["Reagent bottle size", "0.75 oz", "0.75 oz"],
+      ["Parameters", "FC, CC, pH, TA, CH, CYA", "9 water parameters including bromine"],
+      ["High chlorine reading", "Drop count holds up", "Risk of DPD bleaching"],
+      ["Best use", "Weekly and startup testing", "Chlorine and bromine spas and pools"]
+    ] },
+    { "type": "h2", "text": "What a misread costs in chlorine" },
+    { "type": "p", "text": "A standard rule of thumb is that about 10.7 fluid ounces of 12.5% liquid chlorine raises free chlorine by 1 ppm in 10,000 gallons. For a 15,000-gallon pool, a 1 ppm shift is about 16 fluid ounces. A color-comparator reading that is off by 1 to 2 ppm is common in poor light, and a 2 ppm error is 32 fluid ounces of dose, or about a quarter gallon." },
+    { "type": "table", "caption": "Dose error from a chlorine misread in a 15,000-gallon pool (12.5% liquid chlorine)", "headers": ["Misread", "Approx. liquid chlorine", "Fill gallons per hour of lost sanitizer effect"], "rows": [
+      ["0.2 ppm (drop count step)", "3 fl oz", "Negligible"],
+      ["0.5 ppm", "8 fl oz", "Minor"],
+      ["1.0 ppm", "16 fl oz", "Visible in demand"],
+      ["2.0 ppm", "32 fl oz", "Chlorine waste or algae window"]
+    ] },
+    { "type": "callout", "variant": "benchmark", "title": "Fill-time algae window", "text": "A 15,000-gallon fresh fill at 8.5 GPM takes 29.4 hours. A pool left with an unmeasured chlorine level for 29 hours of fill plus the first night is the most common algae start. A reliable drop count at the 50% fill mark is worth more than perfect reading at day 7." },
+    { "type": "h2", "text": "Which kit fits which owner" },
+    { "type": "ul", "items": [
+      "Choose the K-2006 if you SLAM, test combined chlorine, or run a salt cell where chlorine hovers near 3 ppm and you want exact numbers.",
+      "Choose the K-2005 if you run a bromine spa, test mainly for go or no-go, and prefer fast color matching.",
+      "Choose the K-2006C if your pool is larger than 20,000 gallons and you need 2 oz reagent bottles.",
+      "Add the K-1766 salt titration kit if you convert to salt, because neither chlorine kit reads salt."
+    ] },
+    { "type": "h2", "text": "Test technique that tightens results" },
+    { "type": "steps", "items": [
+      { "name": "Sample at elbow depth", "text": "Collect water at 12 to 18 inches below the surface and away from returns, with cap closed until it is submerged." },
+      { "name": "Read in shade over white", "text": "For color-comparator reads, keep the sample out of direct sun. Use a white background for both kits to see the endpoint." },
+      { "name": "Swirl after each drop", "text": "Hold droppers vertical and swirl after every drop in titration. Rushing adds drops past the endpoint." },
+      { "name": "Run duplicates for high-stakes decisions", "text": "Before a SLAM end or a major dose, run the test twice and average." }
+    ] },
+    { "type": "callout", "variant": "warning", "title": "Do not use DPD comparator readings during a SLAM", "text": "If free chlorine is held at SLAM levels, a bleached color can read as zero. Use FAS-DPD drop count, which is built for that range, or dilute the sample first." },
+    { "type": "h2", "text": "The cost view" },
+    { "type": "p", "text": "Testing accuracy is a cost control. At $5.50 per 1,000 gallons, a 15,000-gallon pool costs $82.50 to fill. If a SLAM goes wrong because a color comparator misled you, an extra 7,500-gallon partial drain is $41.25 in water and 14.7 hours of hose time at 8.5 GPM. Over a season, one avoided drain pays for the more precise kit." },
+    { "type": "cta", "text": "Use the Garden Hose vs. Water Truck Calculator to see what a corrective partial drain costs on your hose, well, or truck, and decide whether precision testing is worth it." }
+  ],
+  "faqs": [
+    { "q": "Is FAS-DPD more accurate than DPD color matching?", "a": "In practice, yes. Counting drops at 0.2 ppm per drop is more repeatable than judging pink shades, particularly under uneven light or at high free chlorine." },
+    { "q": "Why does DPD read zero at SLAM levels?", "a": "At very high chlorine, DPD oxidizes past the pink stage and bleaches colorless. A sample reading as zero in a freshly shocked pool is a classic false negative, which FAS-DPD avoids." },
+    { "q": "Does the K-2005 test cyanuric acid?", "a": "Yes, as part of its nine parameters, using the same style of turbidity test. For a 100 ppm CYA reading, plan a 60% replacement to reach 40 ppm, which is 9,000 gallons on a 15,000-gallon pool." },
+    { "q": "Can I use either kit on well water?", "a": "Yes for chlorine, pH, TA, CH, and CYA. Well water can have iron or manganese that tint samples, so test a blank first. A well averaging 9.0 GPM on a 45 minute run, 25 minute rest cycle gives you plenty of time between fills to test." }
+  ],
+  "amazonProductIds": ["taylor-k2006-standard-kit", "taylor-k2005-dpd-kit", "taylor-k2006c-fas-dpd-kit", "taylor-k1766-salt-test-kit"],
+  "related": [
+    "/pool-water-test-kits-and-digital-testers/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-vs-lamotte-colorq-2x-pro-7/",
+    "/pool-water-test-kits-and-digital-testers/lamotte-colorq-pro-7-vs-pro-9-plus/",
+    "/pool-water-test-kits-and-digital-testers/taylor-k2006c-vs-taylor-k2006-which-size-to-buy/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

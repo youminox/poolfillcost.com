@@ -1,0 +1,178 @@
+{
+  "slug": "cost-to-fill-a-pool-in-portland-or",
+  "pillar": "pool-fill-cost-by-city",
+  "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-portland-or/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fill a pool in portland or",
+  "title": "Cost to Fill a Pool in Portland, OR: Water & Sewer Rates",
+  "seoTitle": "Portland, OR Pool Fill Cost: $122.25–$475 Water & Sewer Rates",
+  "metaDescription": "Portland, OR pool fill cost runs $122.25–$356.25 for 15,000 gal ($8.15 water + $15.60 sewer per 1k gal) and 29.4 hrs at 8.5 GPM. Check winter-cap math.",
+  "excerpt": "Filling a swimming pool in Portland, OR costs $122.25 to $475.00 depending on pool volume and whether your fill falls under Portland Water Bureau's winter-averaged sewer cap. This analysis details CCF billing conversions, sewer credit documentation, hose GPM fill times, and water truck breakeven math.",
+  "quickAnswer": "Filling a 15,000-gallon pool in Portland, OR costs $122.25 for water alone ($8.15 per 1,000 gallons) or $356.25 if charged the combined water-and-sewer rate of $23.75 per 1,000 gallons. A 20,000-gallon pool runs $163.00 with a sewer credit or $475.00 with sewer included, taking 29.4 to 39.2 hours on a 5/8-inch hose at 8.5 GPM.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic residential backyard in Portland Oregon in late June, a rectangular plaster swimming pool surrounded by lush green ferns and Japanese maples, a garden hose connected to a brass digital water flow meter filling the pool, dappled afternoon sunlight, crisp detail, zero text or logos",
+    "alt": "Backyard swimming pool in Portland, OR surrounded by lush greenery filling from a metered garden hose"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Portland Water Bureau Rates and CCF Pool Math"
+    },
+    {
+      "type": "p",
+      "text": "The Portland Water Bureau (PWB) bills residential water and stormwater/sewer volume in CCF (748.052 US gallons). When converted to 1,000-gallon increments, Portland's potable water rate averages $8.15 per 1,000 gallons, while municipal sewer volume charges average $15.60 per 1,000 gallons. That creates a combined volumetric rate of $23.75 per 1,000 gallons—one of the highest sewer-to-water spreads in the country."
+    },
+    {
+      "type": "p",
+      "text": "Because wastewater accounts for nearly two-thirds of the combined rate, filling a 20,000-gallon pool (26.74 CCF) without a winter-averaged sewer cap or pool credit adds $312.00 in sewer fees alone."
+    },
+    {
+      "type": "table",
+      "caption": "Portland, OR Pool Fill Cost by Volume and Sewer Billing Status",
+      "headers": [
+        "Pool Size (US Gal)",
+        "CCF Equivalent",
+        "Water Only ($8.15/1k gal)",
+        "Combined Water + Sewer ($23.75/1k gal)",
+        "5/8\" Hose Time (8.5 GPM)"
+      ],
+      "rows": [
+        [
+          "10,000 gal (Compact / Above-Ground)",
+          "13.37 CCF",
+          "$81.50",
+          "$237.50",
+          "19.6 hours"
+        ],
+        [
+          "15,000 gal (Standard Inground)",
+          "20.05 CCF",
+          "$122.25",
+          "$356.25",
+          "29.4 hours"
+        ],
+        [
+          "20,000 gal (Large Rectangular)",
+          "26.74 CCF",
+          "$163.00",
+          "$475.00",
+          "39.2 hours"
+        ],
+        [
+          "25,000 gal (Deep-End Pool)",
+          "33.42 CCF",
+          "$203.75",
+          "$593.75",
+          "49.0 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Portland Sewer Winter-Cap Rules and Pool Credits"
+    },
+    {
+      "type": "p",
+      "text": "Portland Water Bureau bases residential sewer charges on your winter water average (the lowest-use months when outdoor irrigation is off) or a documented pool fill credit. If your winter baseline is already established, a summer pool fill stays under the cap and you pay only the $8.15 per 1,000-gallon water rate."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Confirm Winter-Cap Status Before Filling a 20,000-Gallon Pool",
+      "text": "If you recently moved in, lacked a winter billing history, or are filling during a shoulder month outside the summer cap window, Portland's $15.60/1,000-gallon sewer rate can push a 20,000-gallon fill to $475.00. Call PWB customer service to confirm your sewer cap and record exact gallons with an inline flow meter or strap-on meter monitor."
+    },
+    {
+      "type": "h2",
+      "text": "Hose Flow Rates and Hardware for Portland Backyards"
+    },
+    {
+      "type": "p",
+      "text": "At a typical Portland residential pressure of 45 PSI, a standard 5/8-inch garden hose flows at 8.5 GPM (510 gallons per hour), requiring 29.4 hours for 15,000 gallons and 39.2 hours for 20,000 gallons. If you use a 1/2-inch hose or a 100-foot run, friction loss drops flow to 5.5 GPM—stretching a 15,000-gallon fill to 45.5 hours."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "High-Flow Hose Upgrade: A 3/4-inch contractor hose delivers 14.5 GPM (870 GPH), cutting a 20,000-gallon fill from 39.2 hours down to 23.0 hours.",
+        "Dual-Hose Setup: Splitting across two independent exterior spigots hits 20.0 GPM (1,200 GPH), completing a 15,000-gallon fill in 12.5 hours.",
+        "Proof of Volume: A RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) or Flume 2 Smart Home Water Monitor (0.01 gal/min magnetic meter strap) gives you exact gallon logs for PWB credit reviews.",
+        "Automated Shutoff & Chemistry: Pair an Orbit B-hyve XD Smart Hose Watering Timer to prevent overnight overflows, then balance Portland's soft Bull Run surface water (typically low alkalinity and low calcium hardness) using a Taylor K-2006C FAS-DPD test kit."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bulk Water Truck vs. Municipal Hose in Portland"
+    },
+    {
+      "type": "p",
+      "text": "Bulk potable water delivery in the Portland metro area averages $465 per 6,500-gallon tanker load, with each load unloading in roughly 45 minutes. A 15,000-gallon pool requires two full loads ($930 for 13,000 gallons) plus a 2,000-gallon hose top-off ($16.30 water-only), totaling $946.30—or $1,395 for three full loads."
+    },
+    {
+      "type": "p",
+      "text": "Compare that to $122.25 for 15,000 gallons of PWB water with a sewer cap, or even $356.25 at the full combined water-and-sewer rate. Unless you have a brand-new vinyl liner requiring instant ballast or a rural property outside PWB's service area on a slow well, municipal tap water saves $590 to $824."
+    },
+    {
+      "type": "h2",
+      "text": "Portland Swim Season Evaporation and Maintenance Costs"
+    },
+    {
+      "type": "p",
+      "text": "Portland's Willamette Valley summers provide a 3.5-month swim season with an average evaporation rate of 1.05 inches per week. On a 16-by-32-foot pool (512 square feet, 319 gallons per inch), weekly evaporation totals about 335 gallons—or roughly 5,025 gallons across a 15-week season."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Price your uncovered evaporation",
+          "text": "Replacing 5,025 gallons at $8.15 per 1,000 gallons costs $40.95 per season water-only, or $119.34 if sewer charges apply."
+        },
+        {
+          "name": "Cut makeup water 78% with a solar cover",
+          "text": "A solar blanket reduces weekly loss to 0.23 inches (~1,105 gallons per season, or $9.01), saving $31.94 in water and keeping pool temperatures 5–8 °F warmer during cool Oregon nights."
+        },
+        {
+          "name": "Optimize pump and chemical budgets",
+          "text": "Running a variable-speed pump (135 kWh/month vs. 420 kWh/month single-speed) saves $48.45/month at $0.17/kWh, while DIY chemical maintenance averages $68/month versus $215/month for pro weekly service."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact Portland pool volume, seasonal evaporation, and pump electricity in our Seasonal Maintenance Estimator or Pool Volume & Fill Cost Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fill a 15,000-gallon pool in Portland, OR?",
+      "a": "Filling a 15,000-gallon pool (20.05 CCF) in Portland costs $122.25 for potable water alone at $8.15 per 1,000 gallons. Without a winter-averaged sewer cap or pool credit, the combined water-and-sewer rate ($23.75/1,000 gal) brings the bill to $356.25."
+    },
+    {
+      "q": "Does Portland Water Bureau give a sewer credit for filling a pool?",
+      "a": "Portland Water Bureau bases residential sewer charges on your winter water average or a documented pool credit. If your fill occurs during summer under an established winter cap, you generally avoid the $15.60/1,000-gallon sewer charge, but new accounts should verify cap status first."
+    },
+    {
+      "q": "How long does it take to fill a pool in Portland with a garden hose?",
+      "a": "A 5/8-inch garden hose at 8.5 GPM fills a 15,000-gallon pool in 29.4 hours and a 20,000-gallon pool in 39.2 hours. Upgrading to a 3/4-inch hose at 14.5 GPM cuts those times to 17.2 hours and 23.0 hours."
+    },
+    {
+      "q": "What should I test first after filling a pool with Portland city water?",
+      "a": "Portland's Bull Run water is notably soft with low calcium hardness and low total alkalinity. Use a Taylor K-2006C FAS-DPD kit immediately after filling to test pH, Total Alkalinity, Calcium Hardness, and Free Chlorine so your plaster or heater is protected from aggressive water."
+    }
+  ],
+  "amazonProductIds": [
+    "restmo-brass-water-flow-meter",
+    "orbit-bhyve-xd-smart-timer",
+    "flume-2-smart-water-monitor",
+    "taylor-k2006c-fas-dpd-kit"
+  ],
+  "related": [
+    "/pool-fill-cost-by-city/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-eugene-or/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-honolulu-hi/",
+    "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tacoma-wa/",
+    "/seasonal-pool-maintenance-cost-calculator/"
+  ]
+}

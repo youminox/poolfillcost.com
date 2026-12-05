@@ -1,0 +1,59 @@
+{
+  "slug": "rachio-smart-hose-timer-kit-review-for-pool-filling",
+  "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+  "path": "/smart-hose-timers-and-auto-shutoff-valves/rachio-smart-hose-timer-kit-review-for-pool-filling/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "rachio smart hose timer with wi-fi hub & flow monitoring pool review",
+  "title": "Rachio Smart Hose Timer with Wi-Fi Hub & Flow Monitoring: Pool Filling Review",
+  "seoTitle": "Rachio Smart Hose Timer Pool Review: Flow-Monitored Fills",
+  "metaDescription": "Rachio Smart Hose Timer pool review: a 15,000-gal fill at 8.5 GPM runs 29.4 hours and about $82 at $5.50 per 1,000 gal. Check your math in our calculator.",
+  "excerpt": "This review tests the Rachio Smart Hose Timer with Wi-Fi Hub and flow monitoring against real pool-fill math: gallons, GPM, run hours, and overflow risk. You will learn where a flow-aware timer earns its place on a pool hose and where it does not.",
+  "quickAnswer": "The Rachio Smart Hose Timer is a 3/4\" GHT valve with a Wi-Fi hub, runs from 1 minute to 12 hours, and adds flow monitoring so you can confirm water actually moved. A 15,000-gallon pool filled at 8.5 GPM needs about 29.4 hours, so plan three or four timed runs and expect roughly $82 at $5.50 per 1,000 gallons.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard scene of a smart hose timer with a small white Wi-Fi hub on a stucco wall beside an outdoor spigot, green garden hose running across pavers into a clear blue inground pool, low-angle camera, soft morning sunlight, no text, no logos, no watermarks",
+    "alt": "Smart hose timer on an outdoor spigot feeding a garden hose into a residential inground swimming pool"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What the Rachio kit actually is on a pool hose" },
+    { "type": "p", "text": "The Rachio Smart Hose Timer with Wi-Fi Hub & Flow Monitoring is a battery-powered valve that screws onto a standard 3/4\" GHT hose bib. Two AA cells drive the valve, and the hub bridges the valve to your home Wi-Fi so you can start, stop, and schedule runs from a phone. Programmable runs span 1 minute to 12 hours, which covers every evaporation top-off and most staged fills." },
+    { "type": "p", "text": "The feature that matters for pool owners is flow detection. A plain mechanical timer tells you it opened for 90 minutes. It cannot tell you whether the hose was kinked, the spigot was half closed, or the hose was disconnected at the far end. A flow-aware valve reports whether water moved and how much, which turns a guess about gallons into a record." },
+    { "type": "h2", "text": "Fill math: how long a pool actually runs on one hose" },
+    { "type": "p", "text": "Start with volume. A rectangular pool holds length x width x average depth x 7.48 gallons per cubic foot. A 16 x 32 ft pool averaging 5 ft deep is 2,560 ft³, or about 19,150 gallons. For planning below, we use a 15,000-gallon pool because it matches the common mid-size inground." },
+    { "type": "p", "text": "Fill time is gallons divided by GPM, divided by 60. At a standard 5/8\" hose and 45 PSI (8.5 GPM), 15,000 gallons takes 29.4 hours. A long or thin hose drops flow toward 5.5 GPM and stretches the job to 45.5 hours. A 3/4\" contractor hose at 14.5 GPM cuts it to 17.2 hours." },
+    { "type": "table", "caption": "15,000-gallon fill by hose type at $5.50 per 1,000 gallons (illustrative municipal rate)", "headers": ["Hose setup", "GPM", "Fill hours", "Water cost", "Timer runs needed (12 hr max)"], "rows": [["Light 1/2\" or 100 ft run", "5.5", "45.5", "$82.50", "4"], ["Standard 5/8\" hose, 45 PSI", "8.5", "29.4", "$82.50", "3"], ["High-flow 3/4\" hose", "14.5", "17.2", "$82.50", "2"], ["Two spigots combined", "20.0", "12.5", "$82.50", "2"], ["Private well with rest cycles", "9.0", "27.8", "about $3.75 in pump power", "3"]] },
+    { "type": "p", "text": "Notice that the water bill does not change with hose speed; only the clock does. At $5.50 per 1,000 gallons, which equals about $4.11 per CCF (748 gallons), the fill costs $82.50 whichever hose you use. If your utility bills sewer on the same meter, the true cost can double, so check for an outdoor or irrigation sewer credit before you fill." },
+    { "type": "h2", "text": "Where flow monitoring pays for itself" },
+    { "type": "p", "text": "A timer is cheap insurance against the single most expensive pool-fill mistake: forgetting the hose. Leaving an 8.5 GPM hose running overnight for 10 hours delivers 5,100 gallons, which is about $28 at our sample rate and a flooded yard if the pool was already near the skimmer. Flow reporting also catches the quiet failures." },
+    { "type": "ul", "items": ["Kinked or crushed hose: the app shows little or no volume after a run that should have moved 500 gallons per hour.", "Half-open spigot: measured gallons come in well below the 8.5 GPM expectation, so you know to open the bib fully.", "Pressure sag at peak demand: evening runs deliver fewer gallons than morning runs on the same schedule.", "Leaking hose coupling: a run that logs full volume while the pool level barely moves points to water going somewhere else.", "Verification for utility disputes: logged gallons give you a number to compare against a spike on the CCF bill."] },
+    { "type": "callout", "variant": "warning", "title": "A timer is not a level sensor", "text": "The Rachio valve closes on time or schedule, not on pool water level. Rain, a leaking skimmer line, or a wrong run length can still overfill the pool. For unattended topping off, pair timed runs with a visual check or a float-type leveler, and keep the water line at the mid-skimmer mark." },
+    { "type": "h2", "text": "Using it with a private well" },
+    { "type": "p", "text": "A residential well pump is built for intermittent duty. Our benchmark is 45 minutes of run time followed by 25 minutes of recovery rest, with average delivered flow near 9.0 GPM. Electric cost is about 1.45 kWh per 1,000 gallons at $0.17 per kWh, or about $0.25 per 1,000 gallons, so a 15,000-gallon well fill costs near $3.75 in power." },
+    { "type": "p", "text": "The Rachio timer can schedule several shorter runs per day, which suits that duty cycle. For example, a 6-hour morning run and a 6-hour evening run, repeated across three days, gives 36 hours of valve time. Compare that with the 27.8 hours of net flow needed. Check the well's static recovery first: if the pressure tank cycles every few minutes or the water turns cloudy, shorten the runs." },
+    { "type": "h2", "text": "Setup steps for a safe first fill" },
+    { "type": "steps", "items": [{ "name": "Measure before you schedule", "text": "Calculate volume with 7.48 gallons per cubic foot and decide how many gallons you actually need. Many top-offs are only 1 to 3 inches, or about 280 gallons per inch on a 450 sq ft surface." }, { "name": "Run a bucket test", "text": "Time a 5-gallon bucket at the end of the hose with the timer open. Ten seconds equals 30 GPM, thirty-five seconds equals about 8.6 GPM. Use the result as your real GPM." }, { "name": "Set conservative run lengths", "text": "Program no more than 70 percent of the calculated hours on the first day, then inspect the water line and adjust." }, { "name": "Protect the hose end", "text": "Secure the hose with a paver or hose anchor so it cannot slip out of the pool and spray the deck." }, { "name": "Review the flow log", "text": "After each run compare logged gallons to hours multiplied by your bucket-test GPM. A gap larger than 15 percent means a leak, a kink, or a pressure change." }] },
+    { "type": "h2", "text": "Alternatives worth comparing" },
+    { "type": "p", "text": "The Orbit B-hyve XD runs from 1 minute to 24 hours with a Wi-Fi hub and brass swivel, which suits long staged fills. The Orbit B-hyve 2-Zone splits one faucet between the pool line and the lawn. The LinkTap G2S closes on an exact gallon target through its built-in flow meter and a Zigbee gateway, which is the closest match for a fill that must stop at a specific volume even if Wi-Fi drops." },
+    { "type": "table", "caption": "Timer specifications from the listings in this batch", "headers": ["Model", "Thread", "Run range or control", "Power", "Best pool use"], "rows": [["Rachio Smart Hose Timer + Hub", "3/4\" GHT + Hub", "1 min to 12 hr", "2x AA + Wi-Fi Hub", "Weekly evaporation top-offs"], ["Orbit B-hyve XD", "3/4\" GHT + Wi-Fi Hub", "1 min to 24 hr", "2x AA + Wi-Fi Hub", "Timed auto-shutoff"], ["Orbit B-hyve 2-Zone", "3/4\" GHT dual valve", "Independent 2-zone", "AA + Wi-Fi Bridge", "Pool fill plus yard on one spigot"], ["LinkTap G2S", "3/4\" GHT + Gateway", "Volume and time cutoff", "Zigbee Gateway + AA", "Exact-gallon shutoff"]] },
+    { "type": "h2", "text": "Verdict for pool owners" },
+    { "type": "p", "text": "Buy the Rachio kit if your hose bib has reliable Wi-Fi coverage, you top off weekly, and you value a logged record of gallons. Skip it if you want hard volume cutoff with no internet dependency, because a volume-based valve fits that better. For a one-time 15,000-gallon fill, any reliable timer works; the extra value here is verification." },
+    { "type": "cta", "text": "Enter your pool dimensions and hose GPM in the Garden Hose vs. Water Truck Calculator to see your exact fill hours, timer runs, and cost before you set a schedule." }
+  ],
+  "faqs": [
+    { "q": "How many timer runs does a 15,000-gallon fill need with a 12-hour maximum?", "a": "At 8.5 GPM the fill needs 29.4 hours, so three runs of about 10 hours each. At 14.5 GPM it needs 17.2 hours, so two runs. Add a buffer for pressure drops and inspect the water line between runs." },
+    { "q": "Does flow monitoring reduce my water bill?", "a": "It does not lower the per-gallon rate, but it catches wasted gallons. Ten hours of an unattended 8.5 GPM hose is 5,100 gallons, about 6.8 CCF. At $4.11 per CCF that is roughly $28 you can avoid." },
+    { "q": "Can I use it on a private well?", "a": "Yes, with conservative scheduling. Match the benchmark of 45 minutes of running and 25 minutes of rest, and expect about $0.25 per 1,000 gallons in pump electricity. Split long fills into several shorter runs." },
+    { "q": "Will it stop the fill when the pool is full?", "a": "No. It stops on time, not level. If rain is forecast or the pool is already high, shorten the run. A float-type leveler is the right tool for automatic level control." }
+  ],
+  "amazonProductIds": ["rachio-smart-hose-timer-kit", "orbit-bhyve-xd-smart-timer", "orbit-bhyve-2zone-timer", "linktap-g2s-wireless-timer"],
+  "related": [
+    "/smart-hose-timers-and-auto-shutoff-valves/",
+    "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/melnor-hydrologic-4zone-timer-review-for-pool-filling/",
+    "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-smart-timer-review-for-pool-filling/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}

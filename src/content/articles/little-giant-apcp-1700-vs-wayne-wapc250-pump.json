@@ -1,0 +1,59 @@
+{
+  "slug": "little-giant-apcp-1700-vs-wayne-wapc250-pump",
+  "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+  "path": "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-vs-wayne-wapc250-pump/",
+  "isPillar": false,
+  "isTransactional": true,
+  "primaryKeyword": "little giant apcp 1700 vs wayne wapc250",
+  "title": "Little Giant APCP-1700 vs. WAYNE WAPC250 Automatic Pool Pump",
+  "seoTitle": "Little Giant APCP-1700 vs WAYNE WAPC250: Drain Hours Compared",
+  "metaDescription": "APCP-1700 (29 GPM) vs WAPC250 (50 GPM): hours to drain 10,000 gal, real head-loss math, and refill cost. Run your numbers in our calculator.",
+  "excerpt": "The Little Giant APCP-1700 and the WAYNE WAPC250 are both automatic cover pumps, but they move very different volumes. You will learn how their rated GPH converts into real drain hours for a partial pool drain and the refill bill that follows.",
+  "quickAnswer": "On paper the WAYNE WAPC250 (3,000 GPH, about 50 GPM) drains 10,000 gallons in roughly 3.3 hours, while the Little Giant APCP-1700 (1,745 GPH, about 29 GPM) needs about 5.7 hours. After 1 inch of discharge hose and 8 feet of lift, expect roughly 65-75% of those numbers, so plan on about 4.8 hours versus 8.2 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic backyard inground swimming pool in late afternoon sun, two submersible utility pumps resting on the shallow step with discharge hoses running over the coping toward a lawn, low three-quarter camera angle, ripples on the surface, no text, no logos, no watermarks",
+    "alt": "Two submersible cover pumps sitting on a pool step with discharge hoses running over the coping to a backyard lawn"
+  },
+  "blocks": [
+    { "type": "h2", "text": "What these two pumps are actually built to do" },
+    { "type": "p", "text": "Both pumps are marketed as automatic pool cover pumps. That means a float or electronic sensor starts them when water collects on a winter cover and shuts them off when it drops. Pool owners also borrow them for the job that really matters to a fill-cost budget: lowering the water level 6 to 18 inches to dilute high cyanuric acid or calcium hardness before a fresh refill." },
+    { "type": "p", "text": "The Little Giant APCP-1700 is a 1/3 HP thermoplastic unit rated at 1,745 GPH, which is about 29 GPM, with a 1-inch NPT outlet and a 3/4-inch adapter. The WAYNE WAPC250 is a 1/4 HP sealed-motor pump rated at 3,000 GPH, about 50 GPM, with a 1-1/4-inch outlet and a 3/4-inch adapter. The smaller motor on the WAYNE produces the bigger number because it is rated at near-zero lift, which is exactly the condition of a cover pump sitting a few inches below a discharge point." },
+    { "type": "callout", "variant": "benchmark", "title": "Convert GPH to GPM before you compare", "text": "Divide rated GPH by 60. 1,745 GPH is 29.1 GPM and 3,000 GPH is 50 GPM. Garden hose fill benchmarks on this site use 8.5 GPM for a standard 5/8-inch hose, so either pump drains three to six times faster than your hose can refill." },
+    { "type": "h2", "text": "Rated flow versus real flow" },
+    { "type": "p", "text": "Manufacturer curves are measured at zero or very low head. In a backyard, the pump sits in the deep end or on a step, and the water has to rise over the coping and travel down a hose. Every foot of vertical lift and every 25 feet of 3/4-inch hose subtracts flow. For the two models here, a realistic planning factor is 65 to 75 percent of rated flow when you lift 6 to 8 feet through 50 feet of hose." },
+    { "type": "p", "text": "The WAYNE loses proportionally more because its 1/4 HP motor has less shutoff head than the 1/3 HP Little Giant. If you must pump uphill to a street storm drain or a fence-line swale, the gap between the two narrows. Always check local rules first, because many US municipalities prohibit discharging chlorinated or salted pool water directly to a storm drain." },
+    { "type": "table", "caption": "Estimated hours to drain 10,000 gallons (rated vs. 70% real-world flow)", "headers": ["Pump", "Rated GPM", "Hours at rated flow", "Real GPM (70%)", "Hours at real flow"], "rows": [["Little Giant APCP-1700", "29.1", "5.7", "20.4", "8.2"], ["WAYNE WAPC250", "50.0", "3.3", "35.0", "4.8"], ["Difference", "+20.9 GPM", "-2.4 h", "+14.6 GPM", "-3.4 h"]] },
+    { "type": "h2", "text": "The refill bill that follows a drain" },
+    { "type": "p", "text": "The drain is cheap. A 1/3 HP pump draws roughly 0.6 kW, so eight hours costs about 4.8 kWh, or about $0.82 at the benchmark rate of $0.17 per kWh. The refill is where the money goes. Using 748 gallons per CCF and an illustrative $5.00 per 1,000 gallons combined water rate, 10,000 gallons costs about $50. If your sewer charge is waived through a pool-fill credit, you pay only the water side; if not, the same 10,000 gallons may cost $90 or more." },
+    { "type": "p", "text": "Time matters too. Refilling 10,000 gallons through a standard 8.5 GPM hose takes 19.6 hours. A 3/4-inch contractor hose at 14.5 GPM takes 11.5 hours, and two spigots at 20 GPM take 8.3 hours. So the pump that finishes draining in 3.3 hours does not save you a day; the refill is the long pole." },
+    { "type": "table", "caption": "Drain-and-refill for a 10,000-gallon partial change", "headers": ["Step", "Equipment", "Time", "Approximate cost"], "rows": [["Drain", "APCP-1700 at 20.4 GPM", "8.2 h", "$0.82 power"], ["Drain", "WAPC250 at 35 GPM", "4.8 h", "$0.50 power"], ["Refill", "5/8-inch hose at 8.5 GPM", "19.6 h", "$50 at $5.00 per 1,000 gal"], ["Refill", "Dual spigots at 20 GPM", "8.3 h", "$50 at $5.00 per 1,000 gal"], ["Water truck", "One 6,500-gal load plus part of a second", "About 90 min unload", "$385 average per load"]] },
+    { "type": "h2", "text": "Automatic switching: a convenience and a trap" },
+    { "type": "p", "text": "The APCP-1700 uses an integrated float switch, while the WAYNE uses iSwitch electronic sensing. Both are designed to leave a thin film of water behind, typically a fraction of an inch to roughly an inch depending on the model. That is ideal for a cover, but when you drain a pool to a set level you want the opposite: a pump that will not run dry and will not stop early." },
+    { "type": "ul", "items": ["Use the pump in its automatic mode only while you are watching it. A float can hang up on a hose, a skimmer basket, or a pool light cord.", "Set the pump on a paver, a flat step, or a bucket with the intake clear of debris, since both intakes clog on leaves and plaster dust.", "Keep a GFCI-protected outlet for the cord and never run an extension cord through standing water.", "Do not lower an in-ground vinyl or fiberglass pool more than a few inches below the skimmer unless you know your groundwater level, since hydrostatic pressure can lift an empty shell."] },
+    { "type": "h2", "text": "Which one fits which pool" },
+    { "type": "p", "text": "For a 15x30 rectangular pool at 4.5 feet average depth, each inch of depth equals about 280 gallons, calculated as 15 x 30 x 7.48 / 12. A 6-inch drain is therefore about 1,683 gallons and a 12-inch drain is about 3,366 gallons. At the APCP-1700 real flow of 20.4 GPM, that 12-inch drain takes 2.75 hours. At the WAYNE real flow of 35 GPM, it takes 1.6 hours." },
+    { "type": "p", "text": "At those volumes, the saving is about 1.2 hours of pump time and about $0.20 of electricity. The Little Giant is a sensible, sturdier-feeling choice if the pump will also live on a cover all winter. The WAYNE makes sense if you plan a deeper drain of 5,000 gallons or more, or if you also use the pump for storm cleanup and basement water." },
+    { "type": "callout", "variant": "warning", "title": "Check discharge rules before you pump", "text": "Chlorinated water, salt water, and high-CYA water may be restricted from storm drains. Many utilities want pool discharge to go to the sanitary sewer cleanout or to a lawn with enough area to soak in. Test for zero free chlorine with a Taylor FAS-DPD kit before discharging to landscaping." },
+    { "type": "h2", "text": "Protect the fresh fill with a pre-filter" },
+    { "type": "p", "text": "Once the pump finishes, the refill water should be treated as a clean start. If you are on a well or an older copper or galvanized plumbing system, a 3/4-inch GHT inline filter such as the Pleatco PureStart (carbon plus KDF media, rated up to 40,000 gallons) or the CuLator metal-binding resin filter (rated up to 20,000 gallons) can reduce dissolved iron, copper, and manganese before they oxidize into stains. Mind the filter's flow rating, since an undersized cartridge can cut a 14.5 GPM contractor hose back toward 8 GPM." },
+    { "type": "steps", "items": [{ "name": "Measure the drop you need", "text": "Multiply length by width by 7.48 and divide by 12 to get gallons per inch for a rectangular pool. Round pools use diameter squared times 0.49 divided by 12 per inch." }, { "name": "Pick the pump by hours", "text": "Divide the gallons by 60 times 70 percent of the rated GPM. Choose the pump that finishes inside a daylight window you can supervise." }, { "name": "Check where the water goes", "text": "Confirm your local rules on pool discharge and run the hose well away from the foundation." }, { "name": "Refill through a filter", "text": "Attach a 3/4-inch GHT pre-filter if iron or copper is a concern and monitor the hose for flow loss." }] },
+    { "type": "cta", "text": "Plug your pool dimensions and local water rate into the Pool Volume & Fill Cost Calculator to see the exact refill gallons, cost, and hose hours after your drain." }
+  ],
+  "faqs": [
+    { "q": "Which pump is faster, the Little Giant APCP-1700 or the WAYNE WAPC250?", "a": "The WAYNE WAPC250 is faster. At 3,000 GPH (about 50 GPM) versus 1,745 GPH (about 29 GPM), it moves roughly 72 percent more water at rated conditions. In real installations with lift and hose, expect around 35 GPM versus 20 GPM, which cuts a 10,000-gallon drain from about 8.2 hours to about 4.8 hours." },
+    { "q": "How much does the electricity for draining actually cost?", "a": "Very little. A 1/3 HP or 1/4 HP submersible typically draws 0.4 to 0.7 kW. Eight hours at 0.6 kW is 4.8 kWh, or about $0.82 at $0.17 per kWh. The water to refill, at $5.00 per 1,000 gallons, is about $50 for 10,000 gallons, which is roughly 60 times larger." },
+    { "q": "Can I use a standard garden hose as the discharge line?", "a": "You can screw on the 3/4-inch adapter, but a garden hose restricts flow. A 3/4-inch hose at 30 GPM runs well above its comfortable velocity, so expect the pump to deliver closer to 15 to 20 GPM. A larger lay-flat discharge hose lets either pump reach its real-world flow." },
+    { "q": "Does a drain-and-refill qualify for a sewer credit?", "a": "Often it does not. A sewer charge is usually billed on water metered into the house, and the refill gallons come through that meter. Some utilities offer a sewer credit or a separate irrigation meter, but the drained water itself is not billed. Ask for the pool-fill credit, because 10,000 gallons is 13.4 CCF at 748 gallons per CCF." }
+  ],
+  "amazonProductIds": ["little-giant-apcp-1700-pump", "wayne-wapc250-cover-pump", "pleatco-purestart-hose-prefilter", "culator-metal-eliminator-prefilter"],
+  "related": [
+    "/hose-pre-filters-hoses-and-draining-pumps/",
+    "/hose-pre-filters-hoses-and-draining-pumps/superior-pump-91250-vs-91330-pool-drain/",
+    "/hose-pre-filters-hoses-and-draining-pumps/little-giant-apcp-1700-vs-aquastrong-cover-pump/",
+    "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-50ft-vs-100ft-3-4-hose-gpm-test/",
+    "/pool-volume-and-fill-cost-calculator/"
+  ]
+}

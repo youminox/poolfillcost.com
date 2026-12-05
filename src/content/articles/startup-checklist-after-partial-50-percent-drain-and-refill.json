@@ -1,0 +1,185 @@
+{
+  "slug": "startup-checklist-after-partial-50-percent-drain-and-refill",
+  "pillar": "fresh-fill-water-chemistry-and-startup",
+  "path": "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "rebalancing pool after 50 percent drain refill",
+  "title": "Chemical Rebalancing Math After a 50% Partial Drain & Refill",
+  "seoTitle": "50% Partial Drain & Refill Pool Startup Checklist: Dilution Math",
+  "metaDescription": "50% partial drain and refill dilution math for CYA, CH, and salt, plus 7,500-gal fill hours at 8.5 GPM vs 6,500-gal trucks in our Fill Calculator.",
+  "excerpt": "Use exact 50/50 blending math to predict your post-refill CYA, Calcium Hardness, and Salt levels after a half-drain. Save hours of guesswork and protect your liner or plaster with this sequenced partial-refill startup checklist.",
+  "quickAnswer": "A 50% drain and refill cuts your pool's existing cyanuric acid (CYA), Calcium Hardness (CH), and salt levels by exactly half of the difference between your old pool water and your incoming tap water: New Level = (0.5 × Old Pool) + (0.5 × Tap Water). On a 15,000-gallon pool, replacing 7,500 gallons takes 14.7 hours at 8.5 GPM on a 5/8\" hose (or 8.6 hours at 14.5 GPM with a 3/4\" hose), and typically cuts startup chemical costs to ~$75 compared to $145 for a 100% full refill.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "image": {
+    "prompt": "Photorealistic US residential backyard swimming pool half-filled with clear blue water, showing a garden hose with a brass water flow meter resting on the coping refilling the pool back toward the tile line, sunny afternoon light, crisp detail, zero text or logos",
+    "alt": "Half-drained residential swimming pool refilling with a garden hose and brass flow meter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact 50% Dilution Formula (Why Tap Water Chemistry Matters)"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners across the US routinely perform a 50% partial drain and refill to knock down sky-high cyanuric acid (CYA) from stabilized chlorine pucks, cure runaway Calcium Hardness (CH > 500 ppm) in Sunbelt cities, or reset Total Dissolved Solids (TDS). Unlike a 100% drain—which risks floating a vinyl liner or popping a gunite shell out of high groundwater—a 50% drain keeps enough hydraulic weight in the basin while delivering immediate dilution."
+    },
+    {
+      "type": "p",
+      "text": "To predict your post-refill chemistry before you even turn on the spigot, you cannot simply divide old readings by 2—you have to average them with your tap water. While tap water contains 0 ppm CYA, it often carries 100 to 250 ppm Calcium Hardness and 80 to 160 ppm Total Alkalinity. The exact blending formula for a 50% water exchange is: Final Concentration = (0.50 × Pre-Drain Pool Level) + (0.50 × Tap Water Level)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Document Your 7,500-Gallon Refill for Sewer Credits",
+      "text": "Many municipal utilities offer a once-per-year swimming pool fill sewer credit if you can prove the water did not enter the sanitary sewer. Attach a RESTMO Brass Water Flow Meter (3/4\" GHT, +/- 5% accuracy) to your hose and photograph the start and finish gallon totals."
+    },
+    {
+      "type": "h2",
+      "text": "50% Partial Refill Blending Table (15,000-Gallon Pool Example)"
+    },
+    {
+      "type": "p",
+      "text": "Below is a real-world blending calculation for a 15,000-gallon pool (draining 7,500 gallons and refilling 7,500 gallons) starting with over-stabilized, calcium-heavy pool water and refilling with typical US municipal tap water (0 ppm CYA, 140 ppm CH, 110 ppm TA, 50 ppm Salt)."
+    },
+    {
+      "type": "table",
+      "caption": "Predicted Chemistry After a 50% (7,500-Gallon) Drain & Refill on a 15,000-Gallon Pool",
+      "headers": [
+        "Water Parameter",
+        "Pre-Drain Pool Water",
+        "Incoming Tap Water",
+        "Predicted 50/50 Blend",
+        "Startup Action Needed"
+      ],
+      "rows": [
+        [
+          "Cyanuric Acid (CYA)",
+          "100 ppm",
+          "0 ppm",
+          "50 ppm",
+          "Ideal for liquid chlorine; add 0 lbs CYA"
+        ],
+        [
+          "Calcium Hardness (CH)",
+          "520 ppm",
+          "140 ppm",
+          "330 ppm",
+          "Locked in sweet spot (250–350 ppm)"
+        ],
+        [
+          "Total Alkalinity (TA)",
+          "130 ppm",
+          "110 ppm",
+          "120 ppm",
+          "Dose 52 fl oz 31.45% acid to drop ~20 ppm"
+        ],
+        [
+          "Salt (SWG Pools)",
+          "3,400 ppm",
+          "50 ppm",
+          "1,725 ppm",
+          "Add ~185 lbs pool salt to reach 3,200 ppm"
+        ],
+        [
+          "Free Chlorine (FC)",
+          "2.0 ppm",
+          "1.0 ppm (chloramine)",
+          "1.5 ppm",
+          "Dose liquid chlorine to 4–6 ppm per CYA"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Time and Cost Math for Replacing 7,500 Gallons"
+    },
+    {
+      "type": "p",
+      "text": "Replacing 7,500 gallons is half the time and cost of a full 15,000-gallon fill, making it much easier to complete in a single day without baking empty plaster in direct sun:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Standard 5/8\" garden hose (8.5 GPM at 45 PSI): 14.7 hours to refill 7,500 gallons.",
+        "High-flow 3/4\" contractor hose (14.5 GPM): 8.6 hours to refill 7,500 gallons.",
+        "Dual spigots combined (20.0 GPM): 6.25 hours to refill 7,500 gallons.",
+        "Bulk water truck: A single 6,500-gallon load ($295–$525, averaging $385 and unloading in 45 minutes) covers 87% of a 7,500-gallon refill, leaving just 1,000 gallons to top off via hose."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step 50% Partial Drain & Refill Startup Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Shut Off Power to Pump, Heater, and Salt Cell",
+          "text": "Flip the circuit breakers before dropping water below the skimmer throat so the pump cannot run dry or burn out its shaft seal."
+        },
+        {
+          "name": "Measure Depth Drop Rather Than Guessing Volume",
+          "text": "In a uniform-depth pool, dropping the water halfway down the wall equals 50%. In a pool with a 3.5-ft shallow end and 8-ft deep end, dropping 50% of total volume usually means draining about 28 to 32 inches down from the tile line."
+        },
+        {
+          "name": "Refill Rapidly and Sequester Metals if on Well Water",
+          "text": "If refilling from a private well (9.0 GPM average with 45 min run / 25 min rest cycles), add Jack's Magic The Purple Stuff (1 quart treats 10,000+ gallons) as the water rises past the skimmer."
+        },
+        {
+          "name": "Circulate 4 Hours Before Testing and Balancing",
+          "text": "Cold tap water stratifies at the bottom of the deep end. Run your pump and brush the walls for 4 hours to mix old and new water thoroughly, then test every parameter with a Taylor K-2006C FAS-DPD Test Kit."
+        },
+        {
+          "name": "Re-Dose Salt or Stabilizer Only After Final Test",
+          "text": "Confirm your post-blend CYA before adding any Puri Tech Cyanuric Acid (7 lb bag raises 20,000 gal by ~42 ppm), and verify salt with a drop test before adding 40-lb bags."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why You Should Never Run a Salt Cell While Refilling"
+    },
+    {
+      "type": "p",
+      "text": "Even after you turn the circulation pump back on, keep your saltwater chlorine generator switched off for 24 hours after adding replacement pool salt. Undissolved salt slugs passing through the cell plates can spike amperage and trip the board's breaker. Sanitize with liquid chlorine until salt is fully dissolved and verified."
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact 50% drain-and-refill gallonage, hose fill hours, and water truck vs. tap savings in the Garden Hose vs. Water Truck Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If my CYA is 120 ppm, will a 50% drain and refill bring it down to 60 ppm?",
+      "a": "Yes—because municipal and well tap water contain 0 ppm CYA, a true 50% volume exchange cuts your CYA concentration exactly in half, from 120 ppm down to 60 ppm. Just remember that draining halfway down the deep end wall is often more than 50% of total volume."
+    },
+    {
+      "q": "Can I drain and refill 50% of my pool in one day using a 5/8\" garden hose?",
+      "a": "Yes. Draining 7,500 gallons with a 1/3 HP submersible utility pump (~25–35 GPM) takes about 4 hours, and refilling 7,500 gallons at 8.5 GPM takes 14.7 hours—so you can drain in the morning and finish refilling overnight."
+    },
+    {
+      "q": "Do I need to re-coat my DE filter after a 50% partial drain and refill?",
+      "a": "Only if you backwash or open the filter tank during the process. If the pump stayed off while you drained with a submersible pump and you did not backwash, your existing DE cake remains intact on the grids."
+    },
+    {
+      "q": "How much does a 50% refill cost on a municipal utility bill?",
+      "a": "At 7,500 gallons (roughly 10 CCF at 748 gallons per CCF), a municipal water rate of $6.00 to $12.00 per 1,000 gallons puts your water bill between $45 and $90—or roughly half that if your utility grants a sewer credit."
+    }
+  ],
+  "amazonProductIds": [
+    "taylor-k2006c-fas-dpd-kit",
+    "puri-tech-stabilizer-cya-7lb",
+    "jacks-magic-purple-stuff",
+    "restmo-brass-water-flow-meter"
+  ],
+  "related": [
+    "/fresh-fill-water-chemistry-and-startup/",
+    "/fresh-fill-water-chemistry-and-startup/checking-pool-heater-copper-exchanger-after-low-ph-fill/",
+    "/fresh-fill-water-chemistry-and-startup/fresh-fill-chemistry-differences-arizona-vs-pacific-northwest/",
+    "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+    "/garden-hose-vs-water-truck-calculator/"
+  ]
+}
