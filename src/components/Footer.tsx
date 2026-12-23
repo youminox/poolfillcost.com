@@ -24,12 +24,20 @@ export default function Footer() {
           <p className="mt-3 text-sm leading-relaxed text-white/65">
             Independent US swimming pool volume, municipal water &amp; sewer fill cost, garden hose GPM vs. water truck, and seasonal maintenance guide.
           </p>
-          <div className="mt-4 rounded-xl border border-white/10 bg-white/5 p-3.5 text-xs text-white/75 space-y-1">
-            <p className="font-bold text-white">{LEGAL_OWNER}</p>
-            <p>Domiciled in {LEGAL_LOCATION}</p>
-            <p>
-              Email:{" "}
-              <a href={`mailto:${LEGAL_EMAIL}`} className="text-[#67e8f9] underline">
+          <div className="mt-4 rounded-xl border border-white/10 bg-white/5 p-3.5 text-xs text-white/80 space-y-1.5">
+            <p className="leading-relaxed">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-bold text-[#67e8f9] underline decoration-[#67e8f9]/60 underline-offset-2 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p className="text-white/65">
+              {LEGAL_LOCATION} ·{" "}
+              <a href={`mailto:${LEGAL_EMAIL}`} className="text-[#67e8f9] underline hover:text-white">
                 {LEGAL_EMAIL}
               </a>
             </p>
@@ -98,7 +106,7 @@ export default function Footer() {
       <div className="wrap mt-10 border-t border-white/10 pt-6 text-xs text-white/55 space-y-2">
         <p>{AFFILIATE_DISCLOSURE}</p>
         <p>
-          © {new Date().getFullYear()} PoolFillCost.com — Operated by {LEGAL_OWNER} ({LEGAL_LOCATION}) · {LEGAL_EMAIL}. All water cost, fill time, and chemical benchmarks are informational estimates.
+          © {new Date().getFullYear()} PoolFillCost.com ({LEGAL_LOCATION}) · {LEGAL_EMAIL}. All water cost, fill time, and chemical benchmarks are informational estimates.
         </p>
       </div>
     </footer>

@@ -73,6 +73,7 @@ export default function HtmlSitemapPage() {
               </h2>
               <ul className="mt-4 grid grid-cols-2 gap-2 text-sm font-semibold text-pfccyandeep">
                 <li><Link href="/about/" className="hover:underline">About Us</Link></li>
+                <li><Link href="/carlos-eden-lingan-borja/" className="hover:underline">Owner Profile (Carlos Eden Lingan Borja)</Link></li>
                 <li><Link href="/contact/" className="hover:underline">Contact</Link></li>
                 <li><Link href="/editorial-policy/" className="hover:underline">Editorial Policy</Link></li>
                 <li><Link href="/affiliate-disclosure/" className="hover:underline">Affiliate Disclosure</Link></li>

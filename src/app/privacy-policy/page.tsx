@@ -5,7 +5,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 export const metadata: Metadata = {
   title: "Privacy Policy | PoolFillCost.com",
   description:
-    "Privacy Policy for PoolFillCost.com operated by CARLOS LINGAN BORJA (Lima, Peru · info@charlielingan.com).",
+    "Privacy Policy for PoolFillCost.com operated by CARLOS EDEN LINGAN BORJA (Lima, Peru · info@charlielingan.com).",
   alternates: { canonical: `${SITE_URL}/privacy-policy/` },
 };
 

@@ -5,7 +5,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 export const metadata: Metadata = {
   title: "Affiliate Disclosure | PoolFillCost.com",
   description:
-    "Amazon Associates Affiliate Disclosure for PoolFillCost.com operated by CARLOS LINGAN BORJA (Lima, Peru).",
+    "Amazon Associates Affiliate Disclosure for PoolFillCost.com operated by CARLOS EDEN LINGAN BORJA (Lima, Peru).",
   alternates: { canonical: `${SITE_URL}/affiliate-disclosure/` },
 };
 

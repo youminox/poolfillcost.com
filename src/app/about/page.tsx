@@ -4,9 +4,9 @@ import SimplePage from "@/components/SimplePage";
 import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "About PoolFillCost.com | CARLOS LINGAN BORJA",
+  title: "About PoolFillCost.com | CARLOS EDEN LINGAN BORJA",
   description:
-    "About PoolFillCost.com — US swimming pool fill cost & maintenance guide owned by CARLOS LINGAN BORJA (Lima, Peru).",
+    "About PoolFillCost.com — US swimming pool fill cost & maintenance guide owned by CARLOS EDEN LINGAN BORJA (Lima, Peru).",
   alternates: { canonical: `${SITE_URL}/about/` },
 };
 

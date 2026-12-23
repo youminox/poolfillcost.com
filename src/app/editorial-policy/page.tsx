@@ -5,7 +5,7 @@ import { LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_URL } from "@/lib/conten
 export const metadata: Metadata = {
   title: "Editorial Policy | PoolFillCost.com",
   description:
-    "Editorial standards and engineering methodology for PoolFillCost.com by CARLOS LINGAN BORJA.",
+    "Editorial standards and engineering methodology for PoolFillCost.com by CARLOS EDEN LINGAN BORJA.",
   alternates: { canonical: `${SITE_URL}/editorial-policy/` },
 };
 
