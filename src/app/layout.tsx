@@ -11,6 +11,7 @@ import {
 import PoolFillCostChatWidget from "@/components/PoolFillCostChatWidget";
 import SmoothScroll from "@/components/SmoothScroll";
 import { JsonLd } from "@/components/Breadcrumbs";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = localFont({
   src: "../fonts/Outfit-Variable-latin.woff2",
@@ -109,6 +110,7 @@ export default function RootLayout({
         {children}
         <PoolFillCostChatWidget />
         <SmoothScroll />
+              <AmazonClickTracker />
       </body>
     </html>
   );
