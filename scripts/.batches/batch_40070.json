@@ -1,0 +1,718 @@
+{
+  "batchId": 40070,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "aquachek-select-7in1-strips-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/aquachek-select-7in1-strips-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "aquachek select 7-in-1 pool & spa test strips review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "AquaChek Aquachek Select 7In1 Strips: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating AquaChek Select 7-in-1 Pool & Spa Test Strips (50 Count) for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "aquachek-select-7in1-strips",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "aquachek-select-7in1-strips",
+          "title": "AquaChek Select 7-in-1 Pool & Spa Test Strips (50 Count)",
+          "brand": "AquaChek",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Fast 15-second check for Total Hardness, Total Chlorine, Free Chlorine, Bromine, pH, TA, and CYA.",
+          "specs": {
+            "threadOrType": "7-Way Test Strips",
+            "accuracyOrRange": "7 Water Parameters",
+            "powerOrMaterial": "Desiccant Vial",
+            "bestUseCase": "Daily quick spot-checks"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/apera-ph20-waterproof-tester-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/apera-salt20-digital-salinity-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/aquachek-trutest-digital-reader-review-for-pool-startups/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "apera-ph20-waterproof-tester-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/apera-ph20-waterproof-tester-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "apera instruments ai209 ph20 value waterproof ph tester review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Apera Instruments Apera Ph20 Waterproof Tester: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating Apera Instruments AI209 PH20 Value Waterproof pH Tester for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "apera-ph20-waterproof-tester",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "apera-ph20-waterproof-tester",
+          "title": "Apera Instruments AI209 PH20 Value Waterproof pH Tester",
+          "brand": "Apera Instruments",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Lab-accurate +/-0.1 pH pocket meter for dialing in fresh-fill pH and 28-day new plaster cures.",
+          "specs": {
+            "threadOrType": "Glass Bulb pH Probe",
+            "accuracyOrRange": "+/- 0.1 pH (0-14)",
+            "powerOrMaterial": "IP67 Waterproof",
+            "bestUseCase": "New plaster pH control"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/apera-salt20-digital-salinity-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/waterguru-sense2-smart-monitor-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/aquachek-select-7in1-strips-review-for-pool-startups/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "apera-salt20-digital-salinity-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/apera-salt20-digital-salinity-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "apera instruments ai212 salt20 waterproof salinity tester review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Apera Instruments Apera Salt20 Digital Salinity: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating Apera Instruments AI212 Salt20 Waterproof Salinity Tester for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "apera-salt20-digital-salinity",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "apera-salt20-digital-salinity",
+          "title": "Apera Instruments AI212 Salt20 Waterproof Salinity Tester",
+          "brand": "Apera Instruments",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Direct digital ppm/ppt readout for saltwater pools and startup salt bag dosing.",
+          "specs": {
+            "threadOrType": "Conductivity Probe",
+            "accuracyOrRange": "0-10.0 ppt (0-10,000 ppm)",
+            "powerOrMaterial": "IP67 + Buffers",
+            "bestUseCase": "Saltwater startup & refills"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/waterguru-sense2-smart-monitor-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/apera-ph20-waterproof-tester-review-for-pool-startups/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "waterguru-sense2-smart-monitor-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/waterguru-sense2-smart-monitor-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "waterguru sense series 2 smart skimmer pool monitor review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "WaterGuru Waterguru Sense2 Smart Monitor: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating WaterGuru SENSE Series 2 Smart Skimmer Pool Monitor for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "waterguru-sense2-smart-monitor",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "waterguru-sense2-smart-monitor",
+          "title": "WaterGuru SENSE Series 2 Smart Skimmer Pool Monitor",
+          "brand": "WaterGuru",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Drops into your skimmer to run automated daily Wi-Fi testing of Free Chlorine, pH, CYA, TA, and Hardness.",
+          "specs": {
+            "threadOrType": "Skimmer Cartridge Lab",
+            "accuracyOrRange": "Optical Cassette",
+            "powerOrMaterial": "Wi-Fi + C Batteries",
+            "bestUseCase": "Hands-off daily monitoring"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/apera-salt20-digital-salinity-review-for-pool-startups/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "sutro-smart-water-monitor-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "sutro smart pool & spa water chemistry monitor review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Sutro Sutro Smart Water Monitor: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating Sutro Smart Pool & Spa Water Chemistry Monitor for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sutro-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "sutro-smart-water-monitor",
+          "title": "Sutro Smart Pool & Spa Water Chemistry Monitor",
+          "brand": "Sutro",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Floating LaMotte-reagent analyzer tests Free Chlorine, pH, and Alkalinity 3x daily via Wi-Fi.",
+          "specs": {
+            "threadOrType": "Floating Reagent Hub",
+            "accuracyOrRange": "3x Daily Tests",
+            "powerOrMaterial": "Rechargeable + Hub",
+            "bestUseCase": "Automated sanitizer tracking"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/waterguru-sense2-smart-monitor-review-for-pool-startups/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "lamotte-iron-copper-test-kit-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "lamotte pool & well water iron & copper test strips / kit review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "LaMotte Lamotte Iron Copper Test Kit: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating LaMotte Pool & Well Water Iron & Copper Test Strips / Kit for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "lamotte-iron-copper-test-kit",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "lamotte-iron-copper-test-kit",
+          "title": "LaMotte Pool & Well Water Iron & Copper Test Strips / Kit",
+          "brand": "LaMotte",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Checks raw well or hose fill water for dissolved iron and copper before adding chlorine shock.",
+          "specs": {
+            "threadOrType": "Metal Reagent Strips",
+            "accuracyOrRange": "0-5 ppm Fe / 0-3 ppm Cu",
+            "powerOrMaterial": "Sealed Vial",
+            "bestUseCase": "Pre-chlorine well screening"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-r0870-r0871-refill-pack-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/sutro-smart-water-monitor-review-for-pool-startups/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "taylor-k1004-trouble-shooter-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "taylor k-1004 trooper dpd chlorine, ph & alkalinity kit review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Taylor Taylor K1004 Trouble Shooter: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating Taylor K-1004 Trooper DPD Chlorine, pH & Alkalinity Kit for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k1004-trouble-shooter",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "taylor-k1004-trouble-shooter",
+          "title": "Taylor K-1004 Trooper DPD Chlorine, pH & Alkalinity Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact residential drop kit for daily pH, Total Alkalinity, and DPD chlorine accuracy.",
+          "specs": {
+            "threadOrType": "DPD Drop Titration",
+            "accuracyOrRange": "0.5-10 ppm Cl",
+            "powerOrMaterial": "Hard Travel Case",
+            "bestUseCase": "Simple above-ground upkeep"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/taylor-r0870-r0871-refill-pack-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-r0013-cya-refill-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/lamotte-iron-copper-test-kit-review-for-pool-startups/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "taylor-r0870-r0871-refill-pack-review-for-pool-startups",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/taylor-r0870-r0871-refill-pack-review-for-pool-startups/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "taylor fas-dpd chlorine refill pack review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Taylor Taylor R0870 R0871 Refill Pack: Test Kit Review",
+      "angleBrief": "Amazon US review evaluating Taylor FAS-DPD Chlorine Refill Pack (R-0870 Powder + 2oz R-0871) for fresh-fill chemistry testing, reagent life, and accuracy.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-r0870-r0871-refill-pack",
+        "taylor-k2006c-fas-dpd-kit",
+        "taylor-k2006-standard-kit",
+        "taylor-k2005-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "taylor-r0870-r0871-refill-pack",
+          "title": "Taylor FAS-DPD Chlorine Refill Pack (R-0870 Powder + 2oz R-0871)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Fresh reagent refill for K-2006 / K-2006C owners preparing for spring pool opening or fresh-fill startup.",
+          "specs": {
+            "threadOrType": "Fresh Reagent Refill",
+            "accuracyOrRange": "0.2/0.5 ppm FC",
+            "powerOrMaterial": "2 oz R-0871 + 10g",
+            "bestUseCase": "Annual kit reagent refresh"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "taylor-k2006-standard-kit",
+          "title": "Taylor K-2006 Complete FAS-DPD Pool Test Kit (0.75 oz)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Compact version of the K-2006C giving exact FAS-DPD chlorine and CYA readings for standard backyard pools.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 ppm Resolution",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Weekly & startup testing"
+          }
+        },
+        {
+          "id": "taylor-k2005-dpd-kit",
+          "title": "Taylor K-2005 Complete High-Range DPD Pool & Spa Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "9-parameter DPD color-comparator kit covering bromine, chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "DPD Color Comparator",
+            "accuracyOrRange": "9 Water Parameters",
+            "powerOrMaterial": "0.75 oz Reagents",
+            "bestUseCase": "Chlorine & bromine spas/pools"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/",
+        "/pool-water-test-kits-and-digital-testers/taylor-r0013-cya-refill-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/phosphate-test-kit-taylor-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-k1004-trouble-shooter-review-for-pool-startups/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    }
+  ]
+}

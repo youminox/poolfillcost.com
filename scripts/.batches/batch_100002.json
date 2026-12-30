@@ -1,0 +1,718 @@
+{
+  "batchId": 100002,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "best-2-zone-smart-timers-for-pool-and-lawn-on-1-spigot",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-2-zone-smart-timers-for-pool-and-lawn-on-1-spigot/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best 2 zone smart hose timer pool and yard",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best 2-Zone Smart Timers for Sharing 1 Spigot With Your Pool",
+      "angleBrief": "Amazon US buying guide for best 2 zone smart hose timer pool and yard.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-brass-inlet-hose-timers-that-wont-crack-at-70-psi/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-mechanical-no-battery-timers-for-quick-top-offs/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-brass-inlet-hose-timers-that-wont-crack-at-70-psi",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-brass-inlet-hose-timers-that-wont-crack-at-70-psi/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best brass swivel hose timer high water pressure",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Brass-Swivel Hose Timers Built for High City Water PSI",
+      "angleBrief": "Amazon US buying guide for best brass swivel hose timer high water pressure.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-2-zone-smart-timers-for-pool-and-lawn-on-1-spigot/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-high-flow-timers-that-preserve-3-4-inch-gpm",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best high flow hose timer minimum pressure loss",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best High-Flow Hose Timers That Won't Choke 3/4\" Fill Speed",
+      "angleBrief": "Amazon US buying guide for best high flow hose timer minimum pressure loss.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-brass-inlet-hose-timers-that-wont-crack-at-70-psi/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-wireless-autofill-systems-with-no-deck-hoses",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best wireless pool autofill no hose on deck",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Wireless Skimmer-Mounted Autofills (No Hose Across Deck)",
+      "angleBrief": "Amazon US buying guide for best wireless pool autofill no hose on deck.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-hose-vacuum-breakers-for-submerged-pool-fills/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-high-flow-timers-that-preserve-3-4-inch-gpm/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-replacement-float-valves-for-inground-autofill-pots",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best replacement valve pool autofill canister",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Replacement Diaphragm Valves for Pool Autofill Canisters",
+      "angleBrief": "Amazon US buying guide for best replacement valve pool autofill canister.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-hose-vacuum-breakers-for-submerged-pool-fills/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-wireless-autofill-systems-with-no-deck-hoses/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-hose-vacuum-breakers-for-submerged-pool-fills",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-hose-vacuum-breakers-for-submerged-pool-fills/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best brass hose bib vacuum breaker pool fill",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Brass Backflow Preventers for Code-Safe Pool Filling",
+      "angleBrief": "Amazon US buying guide for best brass hose bib vacuum breaker pool fill.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-apple-home-and-matter-water-valves-for-pools/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-replacement-float-valves-for-inground-autofill-pots/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best bluetooth hose timer no wifi required",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Bluetooth Hose Timers When Home Wi-Fi Misses Your Spigot",
+      "angleBrief": "Amazon US buying guide for best bluetooth hose timer no wifi required.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-apple-home-and-matter-water-valves-for-pools/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-smart-timers-with-burst-hose-and-fall-off-alerts/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-hose-vacuum-breakers-for-submerged-pool-fills/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-apple-home-and-matter-water-valves-for-pools",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/best-apple-home-and-matter-water-valves-for-pools/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best apple homekit matter smart hose timer",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Apple Home & Matter Smart Hose Valves for Pool Owners",
+      "angleBrief": "Amazon US buying guide for best apple homekit matter smart hose timer.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer",
+        "linktap-g2s-wireless-timer",
+        "linktap-q1-4zone-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "linktap-q1-4zone-smart-timer",
+          "title": "LinkTap Q1 4-Zone Smart Hose Timer & Flow Sensor",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Industrial-grade multi-zone wireless controller with real-time flow rate monitoring per outlet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 4-Zone",
+            "accuracyOrRange": "Volume Cutoff / Zone",
+            "powerOrMaterial": "Gateway + Lithium",
+            "bestUseCase": "Pool fill + spa + yard"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-smart-timers-with-burst-hose-and-fall-off-alerts/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-dual-spigot-timer-kits-for-20000-gallon-fills/",
+        "/smart-hose-timers-and-auto-shutoff-valves/best-bluetooth-tap-timers-when-wifi-doesnt-reach-yard/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}

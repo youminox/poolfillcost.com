@@ -1,0 +1,232 @@
+{
+  "batchId": 37,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "does-home-insurance-cover-accidental-pool-overflow-or-well-burnout",
+      "pillar": "water-truck-delivery-vs-garden-hose",
+      "pillarName": "Water Truck Delivery vs. Garden Hose",
+      "path": "/water-truck-delivery-vs-garden-hose/does-home-insurance-cover-accidental-pool-overflow-or-well-burnout/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "homeowners insurance well pump burnout pool fill",
+      "intent": "truck-vs-hose",
+      "targetTitle": "Does Homeowners Insurance Cover a Well Pump Burned Filling a Pool?",
+      "angleBrief": "Analytical cost, speed, and risk guide covering homeowners insurance well pump burnout pool fill.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "jacks-magic-purple-stuff",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-truck-delivery-vs-garden-hose/",
+        "/water-truck-delivery-vs-garden-hose/annual-water-truck-contract-for-rural-pool-top-offs/",
+        "/water-truck-delivery-vs-garden-hose/water-truck-vs-garden-hose-cost-comparison/",
+        "/water-truck-delivery-vs-garden-hose/can-hoa-block-pool-water-delivery-trucks/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "annual-water-truck-contract-for-rural-pool-top-offs",
+      "pillar": "water-truck-delivery-vs-garden-hose",
+      "pillarName": "Water Truck Delivery vs. Garden Hose",
+      "path": "/water-truck-delivery-vs-garden-hose/annual-water-truck-contract-for-rural-pool-top-offs/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "rural bulk water delivery summer top off plan",
+      "intent": "truck-vs-hose",
+      "targetTitle": "Rural Summer Top-Off Water Deliveries When Wells Run Dry",
+      "angleBrief": "Analytical cost, speed, and risk guide covering rural bulk water delivery summer top off plan.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "jacks-magic-purple-stuff",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-truck-delivery-vs-garden-hose/",
+        "/water-truck-delivery-vs-garden-hose/water-truck-vs-garden-hose-cost-comparison/",
+        "/water-truck-delivery-vs-garden-hose/bulk-pool-water-delivery-cost-per-gallon/",
+        "/water-truck-delivery-vs-garden-hose/does-home-insurance-cover-accidental-pool-overflow-or-well-burnout/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    }
+  ]
+}

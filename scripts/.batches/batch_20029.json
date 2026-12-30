@@ -1,0 +1,718 @@
+{
+  "batchId": 20029,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "does-city-water-pressure-drop-during-peak-morning-hours",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/does-city-water-pressure-drop-during-peak-morning-hours/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "best time of day to fill pool highest water pressure",
+      "intent": "hose-and-well",
+      "targetTitle": "Best Time of Day to Fill a Pool for Maximum Municipal Water Pressure",
+      "angleBrief": "Practical hydraulic and water-source guide covering best time of day to fill pool highest water pressure.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/lead-free-drinking-water-safe-hoses-for-kids-pools/",
+        "/garden-hose-flow-rate-and-well-water-guides/chlorine-demand-of-municipal-chloramines-vs-free-chlorine/",
+        "/garden-hose-flow-rate-and-well-water-guides/kink-free-hose-routing-around-brick-walls-and-coping/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "lead-free-drinking-water-safe-hoses-for-kids-pools",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/lead-free-drinking-water-safe-hoses-for-kids-pools/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "lead free drinking water hose for swimming pool",
+      "intent": "hose-and-well",
+      "targetTitle": "Why Drinking-Water-Safe Hoses Matter When Filling Family Pools",
+      "angleBrief": "Practical hydraulic and water-source guide covering lead free drinking water hose for swimming pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/chlorine-demand-of-municipal-chloramines-vs-free-chlorine/",
+        "/garden-hose-flow-rate-and-well-water-guides/high-alkalinity-well-water-acid-demand-guide/",
+        "/garden-hose-flow-rate-and-well-water-guides/does-city-water-pressure-drop-during-peak-morning-hours/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "chlorine-demand-of-municipal-chloramines-vs-free-chlorine",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/chlorine-demand-of-municipal-chloramines-vs-free-chlorine/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "city water chloramines vs pool startup chlorine",
+      "intent": "hose-and-well",
+      "targetTitle": "City Chloramines in Fill Water: Extra Startup Shock Math",
+      "angleBrief": "Practical hydraulic and water-source guide covering city water chloramines vs pool startup chlorine.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/high-alkalinity-well-water-acid-demand-guide/",
+        "/garden-hose-flow-rate-and-well-water-guides/low-calcium-soft-well-water-plaster-etching/",
+        "/garden-hose-flow-rate-and-well-water-guides/lead-free-drinking-water-safe-hoses-for-kids-pools/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "high-alkalinity-well-water-acid-demand-guide",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/high-alkalinity-well-water-acid-demand-guide/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "high alkalinity well water fill ph rise",
+      "intent": "hose-and-well",
+      "targetTitle": "High-Alkalinity Well Water: Why pH Keeps Climbing After Refilling",
+      "angleBrief": "Practical hydraulic and water-source guide covering high alkalinity well water fill ph rise.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/low-calcium-soft-well-water-plaster-etching/",
+        "/garden-hose-flow-rate-and-well-water-guides/high-calcium-hard-arizona-texas-fill-water/",
+        "/garden-hose-flow-rate-and-well-water-guides/chlorine-demand-of-municipal-chloramines-vs-free-chlorine/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "low-calcium-soft-well-water-plaster-etching",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/low-calcium-soft-well-water-plaster-etching/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "soft low calcium well water plaster damage",
+      "intent": "hose-and-well",
+      "targetTitle": "Soft Fill Water Danger: How Low Calcium Etches Plaster & Grout",
+      "angleBrief": "Practical hydraulic and water-source guide covering soft low calcium well water plaster damage.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/high-calcium-hard-arizona-texas-fill-water/",
+        "/garden-hose-flow-rate-and-well-water-guides/nitrates-and-phosphates-in-agricultural-well-water/",
+        "/garden-hose-flow-rate-and-well-water-guides/high-alkalinity-well-water-acid-demand-guide/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "high-calcium-hard-arizona-texas-fill-water",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/high-calcium-hard-arizona-texas-fill-water/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "hard fill water high calcium scaling pool",
+      "intent": "hose-and-well",
+      "targetTitle": "Hard Fill Water (350+ ppm CH): Preventing Scale From Day One",
+      "angleBrief": "Practical hydraulic and water-source guide covering hard fill water high calcium scaling pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/nitrates-and-phosphates-in-agricultural-well-water/",
+        "/garden-hose-flow-rate-and-well-water-guides/sediment-sand-in-well-water-protecting-pool-filter/",
+        "/garden-hose-flow-rate-and-well-water-guides/low-calcium-soft-well-water-plaster-etching/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "nitrates-and-phosphates-in-agricultural-well-water",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/nitrates-and-phosphates-in-agricultural-well-water/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "agricultural well water nitrates phosphates algae",
+      "intent": "hose-and-well",
+      "targetTitle": "Agricultural Well Water: Screening Nitrates & Phosphates Early",
+      "angleBrief": "Practical hydraulic and water-source guide covering agricultural well water nitrates phosphates algae.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/sediment-sand-in-well-water-protecting-pool-filter/",
+        "/garden-hose-flow-rate-and-well-water-guides/how-to-calibrate-a-digital-hose-flow-meter/",
+        "/garden-hose-flow-rate-and-well-water-guides/high-calcium-hard-arizona-texas-fill-water/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "sediment-sand-in-well-water-protecting-pool-filter",
+      "pillar": "garden-hose-flow-rate-and-well-water-guides",
+      "pillarName": "Hose Flow Rate & Well Water Guides",
+      "path": "/garden-hose-flow-rate-and-well-water-guides/sediment-sand-in-well-water-protecting-pool-filter/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "well sand sediment in fresh filled pool",
+      "intent": "hose-and-well",
+      "targetTitle": "Trapping Well Sand & Silt Before It Clogs Your New Cartridge Filter",
+      "angleBrief": "Practical hydraulic and water-source guide covering well sand sediment in fresh filled pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "flexzilla-3-4-garden-hose-50ft",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/garden-hose-flow-rate-and-well-water-guides/",
+        "/garden-hose-flow-rate-and-well-water-guides/how-to-calibrate-a-digital-hose-flow-meter/",
+        "/garden-hose-flow-rate-and-well-water-guides/quick-connect-fittings-and-gpm-flow-restriction-test/",
+        "/garden-hose-flow-rate-and-well-water-guides/nitrates-and-phosphates-in-agricultural-well-water/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "batchId": 60033,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "average-annual-cost-to-maintain-an-inground-pool-us",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-an-inground-pool-us/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "average annual cost to maintain inground pool us",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "Average Annual Cost to Maintain an Inground Pool in the US (2026)",
+      "angleBrief": "Complete US pool cost analysis covering average annual cost to maintain inground pool us.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-above-ground-pool/",
+        "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+        "/seasonal-pool-maintenance-costs/selling-a-home-with-a-pool-pre-listing-water-prep-cost/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "average-annual-cost-to-maintain-above-ground-pool",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-above-ground-pool/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "annual cost to maintain above ground pool",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "How Much Does an Above-Ground Pool Cost Per Summer Season?",
+      "angleBrief": "Complete US pool cost analysis covering annual cost to maintain above ground pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+        "/seasonal-pool-maintenance-costs/variable-speed-vs-single-speed-pool-pump-electricity-cost/",
+        "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-an-inground-pool-us/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "monthly-pool-maintenance-budget-4-month-vs-12-month-season",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "monthly pool maintenance cost summer vs year round",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "Monthly Pool Budget: 4-Month Northeast vs. 12-Month Sunbelt",
+      "angleBrief": "Complete US pool cost analysis covering monthly pool maintenance cost summer vs year round.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/variable-speed-vs-single-speed-pool-pump-electricity-cost/",
+        "/seasonal-pool-maintenance-costs/saltwater-vs-chlorine-pool-5-year-total-ownership-cost/",
+        "/seasonal-pool-maintenance-costs/average-annual-cost-to-maintain-above-ground-pool/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "variable-speed-vs-single-speed-pool-pump-electricity-cost",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/variable-speed-vs-single-speed-pool-pump-electricity-cost/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "variable speed vs single speed pool pump kwh cost",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "Variable-Speed vs. Single-Speed Pool Pump: Monthly kWh Savings",
+      "angleBrief": "Complete US pool cost analysis covering variable speed vs single speed pool pump kwh cost.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/saltwater-vs-chlorine-pool-5-year-total-ownership-cost/",
+        "/seasonal-pool-maintenance-costs/diy-pool-maintenance-vs-hiring-weekly-pool-service/",
+        "/seasonal-pool-maintenance-costs/monthly-pool-maintenance-budget-4-month-vs-12-month-season/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "saltwater-vs-chlorine-pool-5-year-total-ownership-cost",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/saltwater-vs-chlorine-pool-5-year-total-ownership-cost/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "saltwater vs chlorine pool 5 year cost comparison",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "Saltwater vs. Liquid Chlorine vs. Tabs: 5-Year US Ownership Cost",
+      "angleBrief": "Complete US pool cost analysis covering saltwater vs chlorine pool 5 year cost comparison.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/diy-pool-maintenance-vs-hiring-weekly-pool-service/",
+        "/seasonal-pool-maintenance-costs/spring-pool-opening-cost-chemicals-water-and-labor/",
+        "/seasonal-pool-maintenance-costs/variable-speed-vs-single-speed-pool-pump-electricity-cost/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "diy-pool-maintenance-vs-hiring-weekly-pool-service",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/diy-pool-maintenance-vs-hiring-weekly-pool-service/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "diy pool maintenance vs weekly pool service cost",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "DIY Pool Care vs. $180\u2013$260/Month Pool Service: Annual Savings",
+      "angleBrief": "Complete US pool cost analysis covering diy pool maintenance vs weekly pool service cost.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/spring-pool-opening-cost-chemicals-water-and-labor/",
+        "/seasonal-pool-maintenance-costs/fall-pool-closing-and-winterizing-cost-breakdown/",
+        "/seasonal-pool-maintenance-costs/saltwater-vs-chlorine-pool-5-year-total-ownership-cost/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "spring-pool-opening-cost-chemicals-water-and-labor",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/spring-pool-opening-cost-chemicals-water-and-labor/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "spring pool opening cost diy vs pro",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "Spring Pool Opening Cost Breakdown: Refill Water, Shock & Startup",
+      "angleBrief": "Complete US pool cost analysis covering spring pool opening cost diy vs pro.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/fall-pool-closing-and-winterizing-cost-breakdown/",
+        "/seasonal-pool-maintenance-costs/how-much-electricity-does-a-pool-heater-or-heat-pump-use/",
+        "/seasonal-pool-maintenance-costs/diy-pool-maintenance-vs-hiring-weekly-pool-service/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "fall-pool-closing-and-winterizing-cost-breakdown",
+      "pillar": "seasonal-pool-maintenance-costs",
+      "pillarName": "Seasonal Pool Maintenance Costs",
+      "path": "/seasonal-pool-maintenance-costs/fall-pool-closing-and-winterizing-cost-breakdown/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "fall pool closing winterizing cost us",
+      "intent": "seasonal-maintenance",
+      "targetTitle": "Fall Pool Closing & Winterizing Costs: DIY Kit vs. Pool Pro",
+      "angleBrief": "Complete US pool cost analysis covering fall pool closing winterizing cost us.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "taylor-k2006c-fas-dpd-kit",
+        "little-giant-apcp-1700-pump",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/seasonal-pool-maintenance-costs/",
+        "/seasonal-pool-maintenance-costs/how-much-electricity-does-a-pool-heater-or-heat-pump-use/",
+        "/seasonal-pool-maintenance-costs/annual-water-cost-for-pool-refills-and-backwashing/",
+        "/seasonal-pool-maintenance-costs/spring-pool-opening-cost-chemicals-water-and-labor/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    }
+  ]
+}

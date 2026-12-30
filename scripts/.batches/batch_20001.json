@@ -1,0 +1,870 @@
+{
+  "batchId": 20001,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "cost-to-fill-a-pool-in-portland-me",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-portland-me/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in portland me",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Portland, ME: Water & Sewer Rates",
+      "angleBrief": "Exact water (5.85/1,000 gal) and sewer (8.95/1,000 gal) math for 15k & 20k-gallon pools in Portland, ME, CCF (748 gal) billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "portland-me",
+        "city": "Portland",
+        "state": "ME",
+        "region": "Northeast",
+        "waterRatePer1000Gal": 5.85,
+        "sewerRatePer1000Gal": 8.95,
+        "combinedRatePer1000Gal": 14.8,
+        "billingUnit": "CCF (748 gal)",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "Portland Water District offers a seasonal pool-fill wastewater credit.",
+        "tierWarning": "Short 3.5-month season prioritizes solar blankets.",
+        "avgTruckLoadUsd": 410,
+        "swimSeasonMonths": 3.5,
+        "evapInchesPerWeek": 0.95,
+        "cost15kWithSewer": 222.0,
+        "cost15kWithCredit": 87.75,
+        "cost20kWithSewer": 296.0,
+        "cost20kWithCredit": 117.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chicago-il/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-naperville-il/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-manchester-nh/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-chicago-il",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chicago-il/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in chicago il",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Chicago, IL: Water & Sewer Rates",
+      "angleBrief": "Exact water (4.75/1,000 gal) and sewer (5.05/1,000 gal) math for 15k & 20k-gallon pools in Chicago, IL, 1,000 gal billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "chicago-il",
+        "city": "Chicago",
+        "state": "IL",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 4.75,
+        "sewerRatePer1000Gal": 5.05,
+        "combinedRatePer1000Gal": 9.8,
+        "billingUnit": "1,000 gal",
+        "sewerPoolCreditAvailable": false,
+        "sewerCreditRule": "Chicago metered accounts bundle water & sewer; suburban towns often give summer sewer credits.",
+        "tierWarning": "Suburban Lake Michigan water towns may charge $9\u2013$14/1,000 gal.",
+        "avgTruckLoadUsd": 410,
+        "swimSeasonMonths": 4.5,
+        "evapInchesPerWeek": 1.15,
+        "cost15kWithSewer": 147.0,
+        "cost15kWithCredit": 147.0,
+        "cost20kWithSewer": 196.0,
+        "cost20kWithCredit": 196.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-naperville-il/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-columbus-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-portland-me/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-naperville-il",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-naperville-il/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in naperville il",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Naperville, IL: Water & Sewer Rates",
+      "angleBrief": "Exact water (7.65/1,000 gal) and sewer (5.95/1,000 gal) math for 15k & 20k-gallon pools in Naperville, IL, 1,000 gal billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "naperville-il",
+        "city": "Naperville",
+        "state": "IL",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 7.65,
+        "sewerRatePer1000Gal": 5.95,
+        "combinedRatePer1000Gal": 13.6,
+        "billingUnit": "1,000 gal",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "City of Naperville waives sewer on summer sprinkling/pool fills via summer cap.",
+        "tierWarning": "Automatic summer wastewater cap saves ~$90+ on a 16x32 fill.",
+        "avgTruckLoadUsd": 385,
+        "swimSeasonMonths": 4.5,
+        "evapInchesPerWeek": 1.15,
+        "cost15kWithSewer": 204.0,
+        "cost15kWithCredit": 114.75,
+        "cost20kWithSewer": 272.0,
+        "cost20kWithCredit": 153.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-columbus-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cleveland-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chicago-il/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-columbus-oh",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-columbus-oh/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in columbus oh",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Columbus, OH: Water & Sewer Rates",
+      "angleBrief": "Exact water (6.45/1,000 gal) and sewer (8.9/1,000 gal) math for 15k & 20k-gallon pools in Columbus, OH, CCF (748 gal) billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "columbus-oh",
+        "city": "Columbus",
+        "state": "OH",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 6.45,
+        "sewerRatePer1000Gal": 8.9,
+        "combinedRatePer1000Gal": 15.35,
+        "billingUnit": "CCF (748 gal)",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "Columbus Public Utilities offers a summer pool-fill sewer adjustment.",
+        "tierWarning": "Combined water+sewer tops $15/1,000 gal without credit.",
+        "avgTruckLoadUsd": 355,
+        "swimSeasonMonths": 4.5,
+        "evapInchesPerWeek": 1.15,
+        "cost15kWithSewer": 230.25,
+        "cost15kWithCredit": 96.75,
+        "cost20kWithSewer": 307.0,
+        "cost20kWithCredit": 129.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cleveland-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cincinnati-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-naperville-il/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-cleveland-oh",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cleveland-oh/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in cleveland oh",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Cleveland, OH: Water & Sewer Rates",
+      "angleBrief": "Exact water (6.1/1,000 gal) and sewer (10.85/1,000 gal) math for 15k & 20k-gallon pools in Cleveland, OH, CCF (748 gal) billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "cleveland-oh",
+        "city": "Cleveland",
+        "state": "OH",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 6.1,
+        "sewerRatePer1000Gal": 10.85,
+        "combinedRatePer1000Gal": 16.95,
+        "billingUnit": "CCF (748 gal)",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "Cleveland Water + NEORSD offer a Summer Sprinkling Program & pool sewer credit.",
+        "tierWarning": "NEORSD sewer rate >$10/1,000 gal makes credit essential.",
+        "avgTruckLoadUsd": 360,
+        "swimSeasonMonths": 4.5,
+        "evapInchesPerWeek": 1.1,
+        "cost15kWithSewer": 254.25,
+        "cost15kWithCredit": 91.5,
+        "cost20kWithSewer": 339.0,
+        "cost20kWithCredit": 122.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cincinnati-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-toledo-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-columbus-oh/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-cincinnati-oh",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cincinnati-oh/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in cincinnati oh",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Cincinnati, OH: Water & Sewer Rates",
+      "angleBrief": "Exact water (5.9/1,000 gal) and sewer (9.75/1,000 gal) math for 15k & 20k-gallon pools in Cincinnati, OH, CCF (748 gal) billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "cincinnati-oh",
+        "city": "Cincinnati",
+        "state": "OH",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 5.9,
+        "sewerRatePer1000Gal": 9.75,
+        "combinedRatePer1000Gal": 15.65,
+        "billingUnit": "CCF (748 gal)",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "GCWW + MSDGC provide an annual pool-fill sewer adjustment.",
+        "tierWarning": "MSD sewer charges nearly double the water cost.",
+        "avgTruckLoadUsd": 355,
+        "swimSeasonMonths": 5.0,
+        "evapInchesPerWeek": 1.2,
+        "cost15kWithSewer": 234.75,
+        "cost15kWithCredit": 88.5,
+        "cost20kWithSewer": 313.0,
+        "cost20kWithCredit": 118.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-toledo-oh/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-indianapolis-in/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cleveland-oh/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-toledo-oh",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-toledo-oh/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in toledo oh",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Toledo, OH: Water & Sewer Rates",
+      "angleBrief": "Exact water (5.45/1,000 gal) and sewer (7.8/1,000 gal) math for 15k & 20k-gallon pools in Toledo, OH, CCF (748 gal) billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "toledo-oh",
+        "city": "Toledo",
+        "state": "OH",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 5.45,
+        "sewerRatePer1000Gal": 7.8,
+        "combinedRatePer1000Gal": 13.25,
+        "billingUnit": "CCF (748 gal)",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "Toledo Dept of Public Utilities issues a pool sewer credit with form.",
+        "tierWarning": "Apply before summer billing closes.",
+        "avgTruckLoadUsd": 345,
+        "swimSeasonMonths": 4.5,
+        "evapInchesPerWeek": 1.1,
+        "cost15kWithSewer": 198.75,
+        "cost15kWithCredit": 81.75,
+        "cost20kWithSewer": 265.0,
+        "cost20kWithCredit": 109.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-indianapolis-in/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fort-wayne-in/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-cincinnati-oh/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "cost-to-fill-a-pool-in-indianapolis-in",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-indianapolis-in/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cost to fill a pool in indianapolis in",
+      "intent": "city-fill-cost",
+      "targetTitle": "Cost to Fill a Pool in Indianapolis, IN: Water & Sewer Rates",
+      "angleBrief": "Exact water (6.15/1,000 gal) and sewer (9.6/1,000 gal) math for 15k & 20k-gallon pools in Indianapolis, IN, CCF (748 gal) billing, sewer credit rules, and tanker truck comparison.",
+      "city": {
+        "slug": "indianapolis-in",
+        "city": "Indianapolis",
+        "state": "IN",
+        "region": "Midwest",
+        "waterRatePer1000Gal": 6.15,
+        "sewerRatePer1000Gal": 9.6,
+        "combinedRatePer1000Gal": 15.75,
+        "billingUnit": "CCF (748 gal)",
+        "sewerPoolCreditAvailable": true,
+        "sewerCreditRule": "Citizens Energy Group allows a once-yearly pool-fill wastewater adjustment.",
+        "tierWarning": "Sewer rate is high; register meter reading before filling.",
+        "avgTruckLoadUsd": 350,
+        "swimSeasonMonths": 5.0,
+        "evapInchesPerWeek": 1.2,
+        "cost15kWithSewer": 236.25,
+        "cost15kWithCredit": 92.25,
+        "cost20kWithSewer": 315.0,
+        "cost20kWithCredit": 123.0
+      },
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-fort-wayne-in/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-detroit-mi/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-toledo-oh/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "batchId": 80033,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "calculating-sewer-credit-dollars-before-you-call-utility",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/calculating-sewer-credit-dollars-before-you-call-utility/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "calculate pool fill sewer credit savings amount",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "How to Calculate Your Exact Sewer Credit Savings Before Calling",
+      "angleBrief": "US water utility billing and compliance guide covering calculate pool fill sewer credit savings amount.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/documenting-vinyl-liner-leak-for-emergency-water-leak-credit/",
+        "/utility-sewer-credits-and-drought-rules/seasonal-deduct-meter-installation-cost-and-permit-steps/",
+        "/utility-sewer-credits-and-drought-rules/hydrostatic-pop-up-risk-high-water-table-drain-rules/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "documenting-vinyl-liner-leak-for-emergency-water-leak-credit",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/documenting-vinyl-liner-leak-for-emergency-water-leak-credit/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "water leak adjustment form torn pool liner",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "Can You Claim a Utility Leak Adjustment for a Torn Pool Liner?",
+      "angleBrief": "US water utility billing and compliance guide covering water leak adjustment form torn pool liner.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/seasonal-deduct-meter-installation-cost-and-permit-steps/",
+        "/utility-sewer-credits-and-drought-rules/apartment-and-hoa-shared-pool-commercial-water-tier-rates/",
+        "/utility-sewer-credits-and-drought-rules/calculating-sewer-credit-dollars-before-you-call-utility/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "seasonal-deduct-meter-installation-cost-and-permit-steps",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/seasonal-deduct-meter-installation-cost-and-permit-steps/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "irrigation deduct meter installation cost permit",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "Is a $450 Deduct Submeter Worth It for Pool Owners? (Payback Math)",
+      "angleBrief": "US water utility billing and compliance guide covering irrigation deduct meter installation cost permit.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/apartment-and-hoa-shared-pool-commercial-water-tier-rates/",
+        "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+        "/utility-sewer-credits-and-drought-rules/documenting-vinyl-liner-leak-for-emergency-water-leak-credit/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "apartment-and-hoa-shared-pool-commercial-water-tier-rates",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/apartment-and-hoa-shared-pool-commercial-water-tier-rates/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "hoa community pool commercial water rate fill cost",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "HOA & Community Pools: Commercial Water Tiers & Fill Costs",
+      "angleBrief": "US water utility billing and compliance guide covering hoa community pool commercial water rate fill cost.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+        "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+        "/utility-sewer-credits-and-drought-rules/seasonal-deduct-meter-installation-cost-and-permit-steps/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "well-permitting-and-groundwater-pumping-limits-for-pools",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "groundwater drought rules private well pool fill",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "Private Well Groundwater Advisories During Severe Summer Droughts",
+      "angleBrief": "US water utility billing and compliance guide covering groundwater drought rules private well pool fill.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+        "/utility-sewer-credits-and-drought-rules/negotiating-a-one-time-courtesy-tier-waiver-after-repair/",
+        "/utility-sewer-credits-and-drought-rules/apartment-and-hoa-shared-pool-commercial-water-tier-rates/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "how-to-spot-a-billing-tier-jump-after-filling-a-pool",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "high water bill tier jump month after pool fill",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "Reading the Month-After Water Bill to Confirm Your Tier & Credit",
+      "angleBrief": "US water utility billing and compliance guide covering high water bill tier jump month after pool fill.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/negotiating-a-one-time-courtesy-tier-waiver-after-repair/",
+        "/utility-sewer-credits-and-drought-rules/why-sewer-rates-exceed-water-rates-in-most-us-cities/",
+        "/utility-sewer-credits-and-drought-rules/well-permitting-and-groundwater-pumping-limits-for-pools/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "negotiating-a-one-time-courtesy-tier-waiver-after-repair",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/negotiating-a-one-time-courtesy-tier-waiver-after-repair/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "utility courtesy waiver high tier water bill pool",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "Requesting a Courtesy Tier Waiver After a Structural Pool Repair",
+      "angleBrief": "US water utility billing and compliance guide covering utility courtesy waiver high tier water bill pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/why-sewer-rates-exceed-water-rates-in-most-us-cities/",
+        "/utility-sewer-credits-and-drought-rules/comparing-stormwater-fees-vs-metered-sewer-fees/",
+        "/utility-sewer-credits-and-drought-rules/how-to-spot-a-billing-tier-jump-after-filling-a-pool/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "why-sewer-rates-exceed-water-rates-in-most-us-cities",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/why-sewer-rates-exceed-water-rates-in-most-us-cities/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "why sewer rate higher than water rate us bills",
+      "intent": "utility-sewer-credits",
+      "targetTitle": "Why Wastewater Rates Exceed Fresh Water Rates Across the US",
+      "angleBrief": "US water utility billing and compliance guide covering why sewer rate higher than water rate us bills.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/",
+        "/utility-sewer-credits-and-drought-rules/comparing-stormwater-fees-vs-metered-sewer-fees/",
+        "/utility-sewer-credits-and-drought-rules/fire-hydrant-filling-illegal-without-utility-meter-permit/",
+        "/utility-sewer-credits-and-drought-rules/negotiating-a-one-time-courtesy-tier-waiver-after-repair/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    }
+  ]
+}

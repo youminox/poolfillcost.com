@@ -1,0 +1,313 @@
+{
+  "batchId": 3,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/",
+      "isPillar": true,
+      "isTransactional": true,
+      "primaryKeyword": "best smart hose timers auto shutoff pool fill",
+      "intent": "pillar-hub",
+      "targetTitle": "Best Smart Hose Timers & Auto-Shutoff Valves for Pools (Amazon)",
+      "angleBrief": "Comprehensive pillar hub introducing Smart Hose Timers & Auto-Shutoff Valves with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "orbit-bhyve-xd-smart-timer",
+        "linktap-g2s-wireless-timer",
+        "rachio-smart-hose-timer-kit",
+        "pool-sentry-m3000-leveler"
+      ],
+      "products": [
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "rachio-smart-hose-timer-kit",
+          "title": "Rachio Smart Hose Timer with Wi-Fi Hub & Flow Monitoring",
+          "brand": "Rachio",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Precision smart valve with integrated flow detection so you know your pool hose actually kept running.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Hub",
+            "accuracyOrRange": "1 min to 12 hr Runs",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Weekly evaporation top-offs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-xd-smart-timer-review-for-pool-filling/",
+        "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-timer-review-for-pool-filling/",
+        "/smart-hose-timers-and-auto-shutoff-valves/linktap-g2s-wireless-timer-review-for-pool-filling/",
+        "/smart-hose-timers-and-auto-shutoff-valves/linktap-q1-4zone-smart-timer-review-for-pool-filling/",
+        "/smart-hose-timers-and-auto-shutoff-valves/rachio-smart-hose-timer-kit-review-for-pool-filling/"
+      ]
+    },
+    {
+      "slug": "pool-water-test-kits-and-digital-testers",
+      "pillar": "pool-water-test-kits-and-digital-testers",
+      "pillarName": "Pool Water Test Kits & Digital Testers",
+      "path": "/pool-water-test-kits-and-digital-testers/",
+      "isPillar": true,
+      "isTransactional": true,
+      "primaryKeyword": "best pool water test kits digital testers amazon",
+      "intent": "pillar-hub",
+      "targetTitle": "Best Pool Water Test Kits & Digital Photometers (Amazon US)",
+      "angleBrief": "Comprehensive pillar hub introducing Pool Water Test Kits & Digital Testers with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "lamotte-colorq-2x-pro-7",
+        "taylor-k1766-salt-test-kit",
+        "apera-ph20-waterproof-tester"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "lamotte-colorq-2x-pro-7",
+          "title": "LaMotte ColorQ 2x PRO 7 Digital Pool & Spa Photometer",
+          "brand": "LaMotte",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Dual-optic photometer displays exact digital numbers for Free Chlorine, Total Chlorine, pH, TA, CH, and CYA.",
+          "specs": {
+            "threadOrType": "Optical Photometer",
+            "accuracyOrRange": "7 Digital Tests",
+            "powerOrMaterial": "Bluetooth + AA",
+            "bestUseCase": "Zero color-matching guesswork"
+          }
+        },
+        {
+          "id": "taylor-k1766-salt-test-kit",
+          "title": "Taylor K-1766 Sodium Chloride (Salt) Drop Test Kit",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Argentometric titration kit reads exact salt ppm in 200-ppm increments after pouring fresh startup salt bags.",
+          "specs": {
+            "threadOrType": "Silver Nitrate Titration",
+            "accuracyOrRange": "+/- 200 ppm Salt",
+            "powerOrMaterial": "30+ Salt Tests",
+            "bestUseCase": "Saltwater startup dosing"
+          }
+        },
+        {
+          "id": "apera-ph20-waterproof-tester",
+          "title": "Apera Instruments AI209 PH20 Value Waterproof pH Tester",
+          "brand": "Apera Instruments",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Lab-accurate +/-0.1 pH pocket meter for dialing in fresh-fill pH and 28-day new plaster cures.",
+          "specs": {
+            "threadOrType": "Glass Bulb pH Probe",
+            "accuracyOrRange": "+/- 0.1 pH (0-14)",
+            "powerOrMaterial": "IP67 Waterproof",
+            "bestUseCase": "New plaster pH control"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-water-test-kits-and-digital-testers/taylor-k2006c-fas-dpd-kit-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-k2006-standard-kit-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-k2005-dpd-kit-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-k1766-salt-test-kit-review-for-pool-startups/",
+        "/pool-water-test-kits-and-digital-testers/taylor-speedstir-magnetic-mixer-review-for-pool-startups/"
+      ]
+    },
+    {
+      "slug": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/",
+      "isPillar": true,
+      "isTransactional": true,
+      "primaryKeyword": "best pool fill hose pre filter high flow hose drain pump",
+      "intent": "pillar-hub",
+      "targetTitle": "Best Hose Pre-Filters, High-Flow Hoses & Drain Pumps (Amazon)",
+      "angleBrief": "Comprehensive pillar hub introducing Pre-Filters, High-Flow Hoses & Drain Pumps with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "little-giant-apcp-1700-pump",
+        "superior-pump-91330-heavy"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "superior-pump-91330-heavy",
+          "title": "Superior Pump 91330 1/3 HP Thermoplastic Submersible Pump (2,400 GPH)",
+          "brand": "Superior Pump",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Delivers 40 GPM peak flow for draining 15,000\u201325,000 gallon pools without straining the main pool pump.",
+          "specs": {
+            "threadOrType": "1-1/4\" NPT + 3/4\" GHT",
+            "accuracyOrRange": "2,400 GPH (~40 GPM)",
+            "powerOrMaterial": "1/3 HP Motor",
+            "bestUseCase": "Full 10k-25k gal drains"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/pleatco-purestart-hose-prefilter-review-for-pool-owners/",
+        "/hose-pre-filters-hoses-and-draining-pumps/culator-metal-eliminator-prefilter-review-for-pool-owners/",
+        "/hose-pre-filters-hoses-and-draining-pumps/boogie-blue-plus-hose-filter-review-for-pool-owners/",
+        "/hose-pre-filters-hoses-and-draining-pumps/camco-tastepure-2pack-filter-review-for-pool-owners/",
+        "/hose-pre-filters-hoses-and-draining-pumps/flexzilla-3-4-garden-hose-50ft-review-for-pool-owners/"
+      ]
+    }
+  ]
+}

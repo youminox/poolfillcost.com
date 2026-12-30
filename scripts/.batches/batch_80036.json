@@ -1,0 +1,718 @@
+{
+  "batchId": 80036,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "moen-flo-smart-water-shutoff-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/moen-flo-smart-water-shutoff-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "moen flo 3/4-inch smart home water monitor & automatic shutoff pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Moen Moen Flo Smart Water Shutoff: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "moen-flo-smart-water-shutoff",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "moen-flo-smart-water-shutoff",
+          "title": "Moen Flo 3/4-Inch Smart Home Water Monitor & Automatic Shutoff",
+          "brand": "Moen",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Inline main-supply ultrasonic monitor that logs large pool-fill consumption and guards against burst hoses.",
+          "specs": {
+            "threadOrType": "3/4\" NPT Inline",
+            "accuracyOrRange": "Ultrasonic Turbine",
+            "powerOrMaterial": "AC + Wi-Fi",
+            "bestUseCase": "Whole-house + pool protection"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/gpi-tm075-digital-turbine-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/fill-rite-digital-inline-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/flume-2-smart-water-monitor-review-for-pool-filling/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "gpi-tm075-digital-turbine-meter-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/gpi-tm075-digital-turbine-meter-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "gpi tm075 3/4-inch pvc digital turbine water meter pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "GPI Gpi Tm075 Digital Turbine Meter: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating GPI TM075 3/4-Inch PVC Digital Turbine Water Meter (2\u201320 GPM) for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "gpi-tm075-digital-turbine-meter",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "gpi-tm075-digital-turbine-meter",
+          "title": "GPI TM075 3/4-Inch PVC Digital Turbine Water Meter (2\u201320 GPM)",
+          "brand": "GPI",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "High-capacity turbine meter built for dual-spigot setups, booster pumps, and pool equipment pads.",
+          "specs": {
+            "threadOrType": "3/4\" FNPT",
+            "accuracyOrRange": "+/- 3% (2-20 GPM)",
+            "powerOrMaterial": "Schedule 80 PVC",
+            "bestUseCase": "High-flow 15-20 GPM fills"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/fill-rite-digital-inline-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/save-a-drop-water-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/moen-flo-smart-water-shutoff-review-for-pool-filling/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "fill-rite-digital-inline-meter-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/fill-rite-digital-inline-meter-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "fill-rite 1-inch / 3/4-inch digital in-line flow meter pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Fill-Rite Fill Rite Digital Inline Meter: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Fill-Rite 1-Inch / 3/4-Inch Digital In-Line Flow Meter for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "fill-rite-digital-inline-meter",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "fill-rite-digital-inline-meter",
+          "title": "Fill-Rite 1-Inch / 3/4-Inch Digital In-Line Flow Meter",
+          "brand": "Fill-Rite",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Rugged turbine flow meter engineered for bulk water delivery checks and high-flow pool fill manifolds.",
+          "specs": {
+            "threadOrType": "3/4\" or 1\" NPT",
+            "accuracyOrRange": "+/- 1.5% High Accuracy",
+            "powerOrMaterial": "Heavy-Duty Polymer",
+            "bestUseCase": "Verifying tanker or pump flow"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/save-a-drop-water-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/gardena-aquacount-water-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/gpi-tm075-digital-turbine-meter-review-for-pool-filling/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "save-a-drop-water-meter-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/save-a-drop-water-meter-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "save a drop p0550 digital hose water meter pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "P3 International Save A Drop Water Meter: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Save A Drop P0550 Digital Hose Water Meter for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "save-a-drop-water-meter",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "save-a-drop-water-meter",
+          "title": "Save A Drop P0550 Digital Hose Water Meter",
+          "brand": "P3 International",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Simple inline gallon meter used by homeowners to log exact pool refill volumes and spa top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10 GPM)",
+            "powerOrMaterial": "Water-Resistant ABS",
+            "bestUseCase": "Quick gallon logging"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/gardena-aquacount-water-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/brass-y-splitter-full-port-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/fill-rite-digital-inline-meter-review-for-pool-filling/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "gardena-aquacount-water-meter-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/gardena-aquacount-water-meter-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "gardena aquacount water smart flow meter pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Gardena Gardena Aquacount Water Meter: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Gardena AquaCount Water Smart Flow Meter for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "gardena-aquacount-water-meter",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "gardena-aquacount-water-meter",
+          "title": "Gardena AquaCount Water Smart Flow Meter",
+          "brand": "Gardena",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Rotating display inline meter built to measure exact gallons per fill session and daily water totals.",
+          "specs": {
+            "threadOrType": "3/4\" GHT / Quick-Click",
+            "accuracyOrRange": "0.5-11 GPM",
+            "powerOrMaterial": "UV & Frost Resistant",
+            "bestUseCase": "Repeated weekly top-offs"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/brass-y-splitter-full-port-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/phyn-plus-smart-water-assistant-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/save-a-drop-water-meter-review-for-pool-filling/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "brass-y-splitter-full-port-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/brass-y-splitter-full-port-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "morvat heavy-duty brass 2-way hose splitter pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Morvat Brass Y Splitter Full Port: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Morvat Heavy-Duty Brass 2-Way Hose Splitter (Full-Port) for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "brass-y-splitter-full-port",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "brass-y-splitter-full-port",
+          "title": "Morvat Heavy-Duty Brass 2-Way Hose Splitter (Full-Port)",
+          "brand": "Morvat",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "High-flow brass Y-valve lets you run a flow meter on one side while dedicating full pressure to a pool fill.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Solid Brass",
+            "accuracyOrRange": "Full-Flow Ball Valves",
+            "powerOrMaterial": "Heavy Brass + Steel",
+            "bestUseCase": "Dedicated pool spigot split"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/phyn-plus-smart-water-assistant-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/quick-connect-brass-hose-set-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/gardena-aquacount-water-meter-review-for-pool-filling/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "phyn-plus-smart-water-assistant-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/phyn-plus-smart-water-assistant-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "phyn plus smart water assistant + shutoff pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Phyn Phyn Plus Smart Water Assistant: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Phyn Plus Smart Water Assistant + Shutoff (2nd Gen) for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "phyn-plus-smart-water-assistant",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "phyn-plus-smart-water-assistant",
+          "title": "Phyn Plus Smart Water Assistant + Shutoff (2nd Gen)",
+          "brand": "Phyn",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "High-frequency ultrasonic pressure sensor monitors household plumbing and catches silent pool autofill leaks.",
+          "specs": {
+            "threadOrType": "3/4\" to 1.25\" Mainline",
+            "accuracyOrRange": "Ultrasonic 240Hz",
+            "powerOrMaterial": "AC Powered + Wi-Fi",
+            "bestUseCase": "Autofill leak detection"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/quick-connect-brass-hose-set-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/twinkle-star-hose-pressure-gauge-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/brass-y-splitter-full-port-review-for-pool-filling/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "quick-connect-brass-hose-set-review-for-pool-filling",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/quick-connect-brass-hose-set-review-for-pool-filling/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "gorilla easy connect solid brass quick-connect hose fittings pool fill review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Gorilla Easy Connect Quick Connect Brass Hose Set: Pool Fill Review",
+      "angleBrief": "Amazon US product review evaluating Gorilla Easy Connect Solid Brass Quick-Connect Hose Fittings for pool fill gallon accuracy, GPM flow restriction, and sewer credit logging.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "quick-connect-brass-hose-set",
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "restmo-o-flow-digital-meter"
+      ],
+      "products": [
+        {
+          "id": "quick-connect-brass-hose-set",
+          "title": "Gorilla Easy Connect Solid Brass Quick-Connect Hose Fittings",
+          "brand": "Gorilla Easy Connect",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Zero-drip brass quick-connect couplers for swapping flow meters, pre-filters, and nozzles in seconds.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Quick-Lock",
+            "accuracyOrRange": "Full-Bore Inner Seal",
+            "powerOrMaterial": "Machined Solid Brass",
+            "bestUseCase": "Fast filter/meter swaps"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "restmo-o-flow-digital-meter",
+          "title": "RESTMO O-Flow Digital Water Meter (180-Degree Flip Screen)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Lightweight digital hose-end meter with invertible LCD for tight outdoor spigots and pool autofill lines.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Standard",
+            "accuracyOrRange": "+/- 5% (0.5-10.5 GPM)",
+            "powerOrMaterial": "IPX6 ABS + Brass",
+            "bestUseCase": "Tight wall spigots & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/",
+        "/water-flow-meters-and-smart-monitors/twinkle-star-hose-pressure-gauge-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/flow-meter-sewer-credit-bundle-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/phyn-plus-smart-water-assistant-review-for-pool-filling/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    }
+  ]
+}

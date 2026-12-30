@@ -1,0 +1,718 @@
+{
+  "batchId": 40091,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "best-16-mil-heavy-duty-covers-for-windy-desert-pools",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-16-mil-heavy-duty-covers-for-windy-desert-pools/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best 16 mil solar pool cover desert wind",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Heavy 16-Mil Solar Blankets for Windy Desert States",
+      "angleBrief": "Amazon US buying guide for best 16 mil solar pool cover desert wind.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-24ft-and-18ft-round-solar-covers-for-above-ground/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-floating-solar-rings-for-kidney-shaped-pools/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-skimmer-socks-to-reduce-filter-backwashing/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-24ft-and-18ft-round-solar-covers-for-above-ground",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-24ft-and-18ft-round-solar-covers-for-above-ground/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best round solar cover above ground pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best 18ft & 24ft Round Solar Covers for Above-Ground Pools",
+      "angleBrief": "Amazon US buying guide for best round solar cover above ground pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-floating-solar-rings-for-kidney-shaped-pools/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-phosphate-free-stain-preventers-for-new-fills/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-16-mil-heavy-duty-covers-for-windy-desert-pools/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-floating-solar-rings-for-kidney-shaped-pools",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-floating-solar-rings-for-kidney-shaped-pools/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best floating solar rings kidney shaped pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Modular Solar Discs for Kidney & Freeform Pools",
+      "angleBrief": "Amazon US buying guide for best floating solar rings kidney shaped pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-phosphate-free-stain-preventers-for-new-fills/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-wireless-pool-thermometers-for-tracking-heat-loss/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-24ft-and-18ft-round-solar-covers-for-above-ground/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-phosphate-free-stain-preventers-for-new-fills",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-phosphate-free-stain-preventers-for-new-fills/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best phosphate free metal remover pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Phosphate-Free Metal Stain Preventers for New Fills",
+      "angleBrief": "Amazon US buying guide for best phosphate free metal remover pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-wireless-pool-thermometers-for-tracking-heat-loss/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-deep-bag-leaf-rakes-for-spring-pool-openings/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-floating-solar-rings-for-kidney-shaped-pools/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-wireless-pool-thermometers-for-tracking-heat-loss",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-wireless-pool-thermometers-for-tracking-heat-loss/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best wireless floating pool thermometer amazon",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Wireless Floating Pool Thermometers to Track Heat Loss",
+      "angleBrief": "Amazon US buying guide for best wireless floating pool thermometer amazon.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-deep-bag-leaf-rakes-for-spring-pool-openings/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-liquid-stabilizers-for-instant-day-1-chlorine-hold/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-phosphate-free-stain-preventers-for-new-fills/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-deep-bag-leaf-rakes-for-spring-pool-openings",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-deep-bag-leaf-rakes-for-spring-pool-openings/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best deep bag leaf rake pool opening",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Mar-Proof Deep-Bag Leaf Rakes for Spring Openings",
+      "angleBrief": "Amazon US buying guide for best deep bag leaf rake pool opening.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-liquid-stabilizers-for-instant-day-1-chlorine-hold/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-saltwater-pool-startup-metal-and-cya-bundles/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-wireless-pool-thermometers-for-tracking-heat-loss/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-liquid-stabilizers-for-instant-day-1-chlorine-hold",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-liquid-stabilizers-for-instant-day-1-chlorine-hold/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best liquid cya stabilizer instant dissolve",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Instant Liquid CYA Stabilizers for Day-1 Chlorine Protection",
+      "angleBrief": "Amazon US buying guide for best liquid cya stabilizer instant dissolve.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-saltwater-pool-startup-metal-and-cya-bundles/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-above-ground-solar-reels-that-pivot-off-top-rails/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-deep-bag-leaf-rakes-for-spring-pool-openings/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-saltwater-pool-startup-metal-and-cya-bundles",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/best-saltwater-pool-startup-metal-and-cya-bundles/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best saltwater pool fresh fill startup bundle",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Saltwater Fresh-Fill Startup Chemical Gear on Amazon",
+      "angleBrief": "Amazon US buying guide for best saltwater pool fresh fill startup bundle.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-above-ground-solar-reels-that-pivot-off-top-rails/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-clear-solar-blankets-for-maximum-pool-heating/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/best-liquid-stabilizers-for-instant-day-1-chlorine-hold/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "batchId": 0,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "pool-fill-cost-by-city",
+      "pillar": "pool-fill-cost-by-city",
+      "pillarName": "Pool Fill Cost by US City",
+      "path": "/pool-fill-cost-by-city/",
+      "isPillar": true,
+      "isTransactional": false,
+      "primaryKeyword": "pool fill cost by us city guide",
+      "intent": "pillar-hub",
+      "targetTitle": "Pool Fill Cost by US City: 2026 Water & Sewer Rate Benchmarks",
+      "angleBrief": "Comprehensive pillar hub introducing Pool Fill Cost by US City with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "orbit-bhyve-xd-smart-timer",
+        "flume-2-smart-water-monitor",
+        "taylor-k2006c-fas-dpd-kit"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-phoenix-az/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-tucson-az/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-scottsdale-az/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-mesa-az/",
+        "/pool-fill-cost-by-city/cost-to-fill-a-pool-in-chandler-az/"
+      ]
+    },
+    {
+      "slug": "pool-volume-and-fill-time-by-size",
+      "pillar": "pool-volume-and-fill-time-by-size",
+      "pillarName": "Pool Volume & Fill Time by Size",
+      "path": "/pool-volume-and-fill-time-by-size/",
+      "isPillar": true,
+      "isTransactional": false,
+      "primaryKeyword": "pool volume gallons and hose fill time by size",
+      "intent": "pillar-hub",
+      "targetTitle": "Pool Volume in Gallons & Garden Hose Fill Time by Pool Size",
+      "angleBrief": "Comprehensive pillar hub introducing Pool Volume & Fill Time by Size with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "linktap-g2s-wireless-timer",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "linktap-g2s-wireless-timer",
+          "title": "LinkTap G2S Wireless Water Timer with Built-In Flow Meter",
+          "brand": "LinkTap",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Automatically closes the valve once an exact target gallon count is reached\u2014even without continuous Wi-Fi.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Gateway",
+            "accuracyOrRange": "Volume & Time Cutoff",
+            "powerOrMaterial": "Zigbee Gateway + AA",
+            "bestUseCase": "Exact-gallon auto-shutoff"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-36in-round-above-ground/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-14ft-x-42in-round-frame-pool/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-15ft-x-36in-round-above-ground/"
+      ]
+    },
+    {
+      "slug": "water-truck-delivery-vs-garden-hose",
+      "pillar": "water-truck-delivery-vs-garden-hose",
+      "pillarName": "Water Truck Delivery vs. Garden Hose",
+      "path": "/water-truck-delivery-vs-garden-hose/",
+      "isPillar": true,
+      "isTransactional": false,
+      "primaryKeyword": "water truck delivery vs garden hose pool fill cost",
+      "intent": "pillar-hub",
+      "targetTitle": "Bulk Water Truck Delivery vs. Garden Hose Pool Fill Guide",
+      "angleBrief": "Comprehensive pillar hub introducing Water Truck Delivery vs. Garden Hose with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "jacks-magic-purple-stuff",
+        "pleatco-purestart-hose-prefilter",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-truck-delivery-vs-garden-hose/water-truck-vs-garden-hose-cost-comparison/",
+        "/water-truck-delivery-vs-garden-hose/bulk-pool-water-delivery-cost-per-gallon/",
+        "/water-truck-delivery-vs-garden-hose/how-many-gallons-does-a-pool-water-truck-hold/",
+        "/water-truck-delivery-vs-garden-hose/when-is-a-water-truck-worth-it-for-filling-a-pool/",
+        "/water-truck-delivery-vs-garden-hose/hybrid-pool-fill-one-water-truck-plus-garden-hose/"
+      ]
+    }
+  ]
+}

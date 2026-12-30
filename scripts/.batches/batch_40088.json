@@ -1,0 +1,718 @@
+{
+  "batchId": 40088,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "poolmaster-deep-leaf-rake-review-for-pool-upkeep",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/poolmaster-deep-leaf-rake-review-for-pool-upkeep/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "poolmaster commercial collection deep-bag leaf rake review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Poolmaster Poolmaster Deep Leaf Rake: Pool Gear Review",
+      "angleBrief": "Amazon US review evaluating Poolmaster Commercial Collection Deep-Bag Leaf Rake for evaporation control, startup protection, or maintenance savings.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "poolmaster-deep-leaf-rake",
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover"
+      ],
+      "products": [
+        {
+          "id": "poolmaster-deep-leaf-rake",
+          "title": "Poolmaster Commercial Collection Deep-Bag Leaf Rake",
+          "brand": "Poolmaster",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty aluminum frame and fine nylon deep net clears construction grit and leaves during spring openings.",
+          "specs": {
+            "threadOrType": "Fits Standard 1.25\" Pole",
+            "accuracyOrRange": "Heavy-Duty Mar-Proof",
+            "powerOrMaterial": "Aluminum + Fine Mesh",
+            "bestUseCase": "Spring opening debris pickup"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/pool-thermometer-solar-digital-review-for-pool-upkeep/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-12mil-vs-16mil-solar-pool-cover/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/taylors-pool-startup-alkalinity-review-for-pool-upkeep/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "pool-thermometer-solar-digital-review-for-pool-upkeep",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/pool-thermometer-solar-digital-review-for-pool-upkeep/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "ambient weather ws-14 wireless floating pool thermometer review",
+      "intent": "amazon-sku-review",
+      "targetTitle": "Ambient Weather Pool Thermometer Solar Digital: Pool Gear Review",
+      "angleBrief": "Amazon US review evaluating Ambient Weather WS-14 Wireless Floating Pool Thermometer for evaporation control, startup protection, or maintenance savings.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pool-thermometer-solar-digital",
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover"
+      ],
+      "products": [
+        {
+          "id": "pool-thermometer-solar-digital",
+          "title": "Ambient Weather WS-14 Wireless Floating Pool Thermometer",
+          "brand": "Ambient Weather",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Tracks live water temperature indoors so you know when warm water + cool nights accelerate evaporation.",
+          "specs": {
+            "threadOrType": "Wireless 915MHz Float",
+            "accuracyOrRange": "300 ft Range + Console",
+            "powerOrMaterial": "Solar + Battery Float",
+            "bestUseCase": "Monitoring heat & evap loss"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-12mil-vs-16mil-solar-pool-cover/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/vingli-solar-reel-vs-rockys-above-ground-reel/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/poolmaster-deep-leaf-rake-review-for-pool-upkeep/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "sun2solar-12mil-vs-16mil-solar-pool-cover",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-12mil-vs-16mil-solar-pool-cover/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "sun2solar 12 mil vs 16 mil solar cover",
+      "intent": "amazon-vs",
+      "targetTitle": "Sun2Solar 12-Mil vs. 16-Mil Solar Pool Cover: Worth the Upgrade?",
+      "angleBrief": "Amazon US comparison of sun2solar 12 mil vs 16 mil solar cover.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-16mil-heavy-cover",
+        "sun2solar-12mil-round-24ft",
+        "vingli-aluminum-solar-reel"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/vingli-solar-reel-vs-rockys-above-ground-reel/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-stuff-vs-pink-stuff/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/pool-thermometer-solar-digital-review-for-pool-upkeep/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "vingli-solar-reel-vs-rockys-above-ground-reel",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/vingli-solar-reel-vs-rockys-above-ground-reel/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "vingli vs rockys pool solar cover reel",
+      "intent": "amazon-vs",
+      "targetTitle": "VINGLI Inground Reel vs. Rocky's Above-Ground Solar Cover Reel",
+      "angleBrief": "Amazon US comparison of vingli vs rockys pool solar cover reel.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "vingli-aluminum-solar-reel",
+        "rockys-above-ground-solar-reel",
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft"
+      ],
+      "products": [
+        {
+          "id": "vingli-aluminum-solar-reel",
+          "title": "VINGLI Aluminum Inground Pool Solar Cover Reel Set (18 ft / 21 ft)",
+          "brand": "VINGLI",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Sturdy anodized aluminum tube and locking wheels let one person roll a solar blanket in 60 seconds.",
+          "specs": {
+            "threadOrType": "Adjustable 14-21 ft Span",
+            "accuracyOrRange": "Supports 16-Mil Covers",
+            "powerOrMaterial": "Aluminum + Stainless",
+            "bestUseCase": "Effortless daily cover use"
+          }
+        },
+        {
+          "id": "rockys-above-ground-solar-reel",
+          "title": "Rocky's Above-Ground Pool Solar Cover Reel System",
+          "brand": "Rocky's",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cast-aluminum end frames mount cleanly onto above-ground pool top rails or wooden decks.",
+          "specs": {
+            "threadOrType": "12-24 ft Above-Ground",
+            "accuracyOrRange": "Heavy-Duty Bearing",
+            "powerOrMaterial": "Die-Cast Aluminum",
+            "bestUseCase": "Above-ground cover rolling"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-stuff-vs-pink-stuff/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-vs-natural-chemistry-metal-free/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-12mil-vs-16mil-solar-pool-cover/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "jacks-magic-purple-stuff-vs-pink-stuff",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-stuff-vs-pink-stuff/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "jacks magic purple stuff vs pink stuff",
+      "intent": "amazon-vs",
+      "targetTitle": "Jack's Magic Purple Stuff vs. Pink Stuff: Salt vs. Chlorine Fills",
+      "angleBrief": "Amazon US comparison of jacks magic purple stuff vs pink stuff.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "jacks-magic-purple-stuff",
+        "jacks-magic-pink-stuff",
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft"
+      ],
+      "products": [
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "jacks-magic-pink-stuff",
+          "title": "Jack's Magic The Pink Stuff Metal & Scale Control (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Standard chlorine-pool sequestering agent protects brand-new plaster and white steps from iron/copper stains.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Organophosphonate",
+            "bestUseCase": "Standard chlorine startups"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-vs-natural-chemistry-metal-free/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/puri-tech-granular-cya-vs-liquid-stabilizer/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/vingli-solar-reel-vs-rockys-above-ground-reel/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "jacks-magic-purple-vs-natural-chemistry-metal-free",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-vs-natural-chemistry-metal-free/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "jacks magic purple vs metal free pool",
+      "intent": "amazon-vs",
+      "targetTitle": "Jack's Magic Purple Stuff vs. Natural Chemistry Metal Free",
+      "angleBrief": "Amazon US comparison of jacks magic purple vs metal free pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "jacks-magic-purple-stuff",
+        "natural-chemistry-metal-free",
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft"
+      ],
+      "products": [
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "natural-chemistry-metal-free",
+          "title": "Natural Chemistry Metal Free Pool Stain Preventer (1 Liter)",
+          "brand": "Natural Chemistry",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Phosphate-free chelating formula deactivates iron and copper in fresh fill water without feeding algae.",
+          "specs": {
+            "threadOrType": "1 Liter Bottle",
+            "accuracyOrRange": "1 L per 20,000 Gal",
+            "powerOrMaterial": "Phosphate-Free Formula",
+            "bestUseCase": "Zero-phosphate metal control"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/puri-tech-granular-cya-vs-liquid-stabilizer/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-bubble-cover-vs-solar-sun-rings/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-stuff-vs-pink-stuff/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "puri-tech-granular-cya-vs-liquid-stabilizer",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/puri-tech-granular-cya-vs-liquid-stabilizer/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "puri tech granular cya vs liquid stabilizer",
+      "intent": "amazon-vs",
+      "targetTitle": "Puri Tech Granular CYA vs. Liquid Pool Stabilizer on Fresh Fills",
+      "angleBrief": "Amazon US comparison of puri tech granular cya vs liquid stabilizer.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "puri-tech-stabilizer-cya-7lb",
+        "clorox-pool-liquid-stabilizer",
+        "sun2solar-12mil-rect-16x32",
+        "sun2solar-12mil-round-24ft"
+      ],
+      "products": [
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "clorox-pool-liquid-stabilizer",
+          "title": "Liquid Pool Chlorine Stabilizer & Conditioner (1 Gallon)",
+          "brand": "Clorox Pool&Spa",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Instant-dissolving liquid cyanuric acid protects fresh-fill chlorine on Day 1 without waiting 48 hours.",
+          "specs": {
+            "threadOrType": "1 Gallon Jug",
+            "accuracyOrRange": "Raises 10k gal ~32 ppm",
+            "powerOrMaterial": "Liquid CYA Salt",
+            "bestUseCase": "Fast Day-1 startup protection"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-bubble-cover-vs-solar-sun-rings/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-cover-vs-heatsavr-liquid-blanket/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/jacks-magic-purple-vs-natural-chemistry-metal-free/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "sun2solar-bubble-cover-vs-solar-sun-rings",
+      "pillar": "solar-covers-startup-chemicals-and-maintenance-gear",
+      "pillarName": "Solar Covers, Startup Chemicals & Pool Gear",
+      "path": "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-bubble-cover-vs-solar-sun-rings/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "sun2solar bubble cover vs solar sun rings",
+      "intent": "amazon-vs",
+      "targetTitle": "Sun2Solar Bubble Blanket vs. Solar Sun Rings for Evaporation",
+      "angleBrief": "Amazon US comparison of sun2solar bubble cover vs solar sun rings.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "solar-sun-rings-uv-cover",
+        "sun2solar-12mil-round-24ft",
+        "sun2solar-16mil-heavy-cover"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "solar-sun-rings-uv-cover",
+          "title": "Solar Sun Rings 5-Ft UV-Resistant Pool Heating & Evaporation Discs",
+          "brand": "Solar Sun Rings",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Individual 5-ft floating discs cut evaporation without needing a heavy full-pool reel.",
+          "specs": {
+            "threadOrType": "5-Ft Individual Discs",
+            "accuracyOrRange": "Modular Coverage",
+            "powerOrMaterial": "UV Vinyl + Magnets",
+            "bestUseCase": "Freeform & kidney pools"
+          }
+        },
+        {
+          "id": "sun2solar-12mil-round-24ft",
+          "title": "Sun2Solar Blue 12-Mil 24-Foot Round Solar Pool Blanket",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Heavy-duty 12-mil thermal bubble cover sized for popular 24 ft round above-ground pools.",
+          "specs": {
+            "threadOrType": "24 ft Round",
+            "accuracyOrRange": "12-Mil UV Bubble",
+            "powerOrMaterial": "UV Polyethylene",
+            "bestUseCase": "Above-ground evaporation shield"
+          }
+        },
+        {
+          "id": "sun2solar-16mil-heavy-cover",
+          "title": "Sun2Solar Clear 16-Mil Heavy-Duty Rectangular Solar Cover (18x36 ft)",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Extra-thick 16-mil blanket built for windy Desert Southwest and Great Plains backyards with extreme evaporation.",
+          "specs": {
+            "threadOrType": "18x36 ft (Trimmable)",
+            "accuracyOrRange": "16-Mil Extra-Thick",
+            "powerOrMaterial": "Clear Solar Resin",
+            "bestUseCase": "Extreme desert evaporation"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/solar-covers-startup-chemicals-and-maintenance-gear/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/sun2solar-cover-vs-heatsavr-liquid-blanket/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/solar-sun-rings-vs-heatsavr-liquid-evaporation/",
+        "/solar-covers-startup-chemicals-and-maintenance-gear/puri-tech-granular-cya-vs-liquid-stabilizer/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}

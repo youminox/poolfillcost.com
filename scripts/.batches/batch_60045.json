@@ -1,0 +1,718 @@
+{
+  "batchId": 60045,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "de-filter-startup-powder-coating-amount-on-fresh-fill",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/de-filter-startup-powder-coating-amount-on-fresh-fill/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "how much de powder after fresh fill clean filter",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "Exact DE Powder Dosage When Starting Up a Clean Fresh-Filled Pool",
+      "angleBrief": "Accurate chemical startup guide covering how much de powder after fresh fill clean filter.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/winter-refill-startup-when-pool-water-is-below-55f/",
+        "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+        "/fresh-fill-water-chemistry-and-startup/how-to-store-startup-liquid-chlorine-and-muriatic-acid/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "winter-refill-startup-when-pool-water-is-below-55f",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/winter-refill-startup-when-pool-water-is-below-55f/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "cold water pool startup chemistry below 55f",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "Cold-Water Startup Chemistry (<55\u00b0F): Why Salt Cells Won't Run",
+      "angleBrief": "Accurate chemical startup guide covering cold water pool startup chemistry below 55f.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+        "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+        "/fresh-fill-water-chemistry-and-startup/de-filter-startup-powder-coating-amount-on-fresh-fill/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "iron-staining-test-vitamin-c-tablet-diagnostic",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "vitamin c test iron stain fresh pool fill",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "The 10-Second Vitamin C Tablet Test for Fresh-Fill Pool Stains",
+      "angleBrief": "Accurate chemical startup guide covering vitamin c test iron stain fresh pool fill.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+        "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+        "/fresh-fill-water-chemistry-and-startup/winter-refill-startup-when-pool-water-is-below-55f/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "muriatic acid dosing math per 10000 gallons",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "Exact Muriatic Acid Dosing Chart Per 10,000 Gallons",
+      "angleBrief": "Accurate chemical startup guide covering muriatic acid dosing math per 10000 gallons.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+        "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+        "/fresh-fill-water-chemistry-and-startup/iron-staining-test-vitamin-c-tablet-diagnostic/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "how-long-after-adding-cya-should-you-retest-levels",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "when to retest cya stabilizer after adding",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "Why CYA Takes 48 Hours to Read Accurately on a Test Kit",
+      "angleBrief": "Accurate chemical startup guide covering when to retest cya stabilizer after adding.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+        "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+        "/fresh-fill-water-chemistry-and-startup/how-much-acid-needed-for-1-ppm-ta-drop-or-0-2-ph/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "preventing-calcium-cloudiness-when-adding-soda-ash",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "pool turned milky white after adding soda ash",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "Avoid Milky Calcium Clouding When Raising Fresh-Fill pH",
+      "angleBrief": "Accurate chemical startup guide covering pool turned milky white after adding soda ash.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+        "/fresh-fill-water-chemistry-and-startup/checking-pool-heater-copper-exchanger-after-low-ph-fill/",
+        "/fresh-fill-water-chemistry-and-startup/how-long-after-adding-cya-should-you-retest-levels/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "startup-checklist-after-partial-50-percent-drain-and-refill",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "rebalancing pool after 50 percent drain refill",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "Chemical Rebalancing Math After a 50% Partial Drain & Refill",
+      "angleBrief": "Accurate chemical startup guide covering rebalancing pool after 50 percent drain refill.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/checking-pool-heater-copper-exchanger-after-low-ph-fill/",
+        "/fresh-fill-water-chemistry-and-startup/fresh-fill-chemistry-differences-arizona-vs-pacific-northwest/",
+        "/fresh-fill-water-chemistry-and-startup/preventing-calcium-cloudiness-when-adding-soda-ash/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "checking-pool-heater-copper-exchanger-after-low-ph-fill",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/checking-pool-heater-copper-exchanger-after-low-ph-fill/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "low ph tap water corroding pool heater copper",
+      "intent": "fresh-fill-chemistry",
+      "targetTitle": "How Unbalanced Low-pH Fill Water Damages Copper Pool Heaters",
+      "angleBrief": "Accurate chemical startup guide covering low ph tap water corroding pool heater copper.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/",
+        "/fresh-fill-water-chemistry-and-startup/fresh-fill-chemistry-differences-arizona-vs-pacific-northwest/",
+        "/fresh-fill-water-chemistry-and-startup/printable-7-day-fresh-pool-fill-startup-log/",
+        "/fresh-fill-water-chemistry-and-startup/startup-checklist-after-partial-50-percent-drain-and-refill/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}

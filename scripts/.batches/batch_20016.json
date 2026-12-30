@@ -1,0 +1,550 @@
+{
+  "batchId": 20016,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "how-many-gallons-and-fill-time-30000-gallon-inground-pool",
+      "pillar": "pool-volume-and-fill-time-by-size",
+      "pillarName": "Pool Volume & Fill Time by Size",
+      "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-30000-gallon-inground-pool/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "how many gallons in a 30,000-gallon estate pool benchmark",
+      "intent": "size-volume-time",
+      "targetTitle": "30,000-Gallon Estate Pool Benchmark: Exact Gallons, Fill Time & Cost",
+      "angleBrief": "Volume calculation (30,000 US gal) for Approx. 20 x 40 ft x 5.0 ft avg, garden hose fill hours at 8.5 vs 14.5 GPM, water utility bill range, tanker loads (4.6), and CYA/salt startup dosages.",
+      "city": null,
+      "poolSize": {
+        "slug": "30000-gallon-inground-pool",
+        "label": "30,000-Gallon Estate Pool Benchmark",
+        "type": "benchmark",
+        "shape": "rectangular",
+        "dimensionsLabel": "Approx. 20 x 40 ft x 5.0 ft avg",
+        "shallowFt": 3.5,
+        "deepFt": 6.5,
+        "avgDepthFt": 5.0,
+        "gallons": 30000,
+        "fillHours8Gpm": 58.8,
+        "fillHours14Gpm": 34.5,
+        "tankerLoads6500": 4.6,
+        "cyaLbsStartup": 9.9,
+        "saltBags40Lb": 20
+      },
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "taylor-k2006c-fas-dpd-kit",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-volume-and-fill-time-by-size/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-350-gallon-portable-hot-tub/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-450-gallon-6-person-hot-tub/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-25000-gallon-inground-pool/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "how-many-gallons-and-fill-time-350-gallon-portable-hot-tub",
+      "pillar": "pool-volume-and-fill-time-by-size",
+      "pillarName": "Pool Volume & Fill Time by Size",
+      "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-350-gallon-portable-hot-tub/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "how many gallons in a 350-gallon 4-person hot tub",
+      "intent": "size-volume-time",
+      "targetTitle": "350-Gallon 4-Person Hot Tub: Exact Gallons, Fill Time & Cost",
+      "angleBrief": "Volume calculation (350 US gal) for 7 x 7 ft spa shell, garden hose fill hours at 8.5 vs 14.5 GPM, water utility bill range, tanker loads (1), and CYA/salt startup dosages.",
+      "city": null,
+      "poolSize": {
+        "slug": "350-gallon-portable-hot-tub",
+        "label": "350-Gallon 4-Person Hot Tub",
+        "type": "spa",
+        "shape": "rectangular",
+        "dimensionsLabel": "7 x 7 ft spa shell",
+        "shallowFt": 3.0,
+        "deepFt": 3.0,
+        "avgDepthFt": 3.0,
+        "gallons": 350,
+        "fillHours8Gpm": 0.7,
+        "fillHours14Gpm": 0.4,
+        "tankerLoads6500": 1,
+        "cyaLbsStartup": 0.1,
+        "saltBags40Lb": 1
+      },
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "taylor-k2006c-fas-dpd-kit",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-volume-and-fill-time-by-size/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-450-gallon-6-person-hot-tub/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-1200-gallon-swim-spa/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-30000-gallon-inground-pool/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "how-many-gallons-and-fill-time-450-gallon-6-person-hot-tub",
+      "pillar": "pool-volume-and-fill-time-by-size",
+      "pillarName": "Pool Volume & Fill Time by Size",
+      "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-450-gallon-6-person-hot-tub/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "how many gallons in a 450-gallon 6-person hot tub",
+      "intent": "size-volume-time",
+      "targetTitle": "450-Gallon 6-Person Hot Tub: Exact Gallons, Fill Time & Cost",
+      "angleBrief": "Volume calculation (450 US gal) for 7.5 x 7.5 ft spa shell, garden hose fill hours at 8.5 vs 14.5 GPM, water utility bill range, tanker loads (1), and CYA/salt startup dosages.",
+      "city": null,
+      "poolSize": {
+        "slug": "450-gallon-6-person-hot-tub",
+        "label": "450-Gallon 6-Person Hot Tub",
+        "type": "spa",
+        "shape": "rectangular",
+        "dimensionsLabel": "7.5 x 7.5 ft spa shell",
+        "shallowFt": 3.2,
+        "deepFt": 3.2,
+        "avgDepthFt": 3.2,
+        "gallons": 450,
+        "fillHours8Gpm": 0.9,
+        "fillHours14Gpm": 0.5,
+        "tankerLoads6500": 1,
+        "cyaLbsStartup": 0.1,
+        "saltBags40Lb": 1
+      },
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "taylor-k2006c-fas-dpd-kit",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-volume-and-fill-time-by-size/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-1200-gallon-swim-spa/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-2000-gallon-16ft-swim-spa/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-350-gallon-portable-hot-tub/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "how-many-gallons-and-fill-time-1200-gallon-swim-spa",
+      "pillar": "pool-volume-and-fill-time-by-size",
+      "pillarName": "Pool Volume & Fill Time by Size",
+      "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-1200-gallon-swim-spa/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "how many gallons in a 1,200-gallon 12 ft swim spa",
+      "intent": "size-volume-time",
+      "targetTitle": "1,200-Gallon 12 ft Swim Spa: Exact Gallons, Fill Time & Cost",
+      "angleBrief": "Volume calculation (1,200 US gal) for 7.5 x 12 ft x 4.2 ft swim spa, garden hose fill hours at 8.5 vs 14.5 GPM, water utility bill range, tanker loads (1), and CYA/salt startup dosages.",
+      "city": null,
+      "poolSize": {
+        "slug": "1200-gallon-swim-spa",
+        "label": "1,200-Gallon 12 ft Swim Spa",
+        "type": "spa",
+        "shape": "rectangular",
+        "dimensionsLabel": "7.5 x 12 ft x 4.2 ft swim spa",
+        "shallowFt": 4.2,
+        "deepFt": 4.2,
+        "avgDepthFt": 4.2,
+        "gallons": 1200,
+        "fillHours8Gpm": 2.4,
+        "fillHours14Gpm": 1.4,
+        "tankerLoads6500": 1,
+        "cyaLbsStartup": 0.4,
+        "saltBags40Lb": 1
+      },
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "taylor-k2006c-fas-dpd-kit",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-volume-and-fill-time-by-size/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-2000-gallon-16ft-swim-spa/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-450-gallon-6-person-hot-tub/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "how-many-gallons-and-fill-time-2000-gallon-16ft-swim-spa",
+      "pillar": "pool-volume-and-fill-time-by-size",
+      "pillarName": "Pool Volume & Fill Time by Size",
+      "path": "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-2000-gallon-16ft-swim-spa/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "how many gallons in a 2,000-gallon 16 ft dual-zone swim spa",
+      "intent": "size-volume-time",
+      "targetTitle": "2,000-Gallon 16 ft Dual-Zone Swim Spa: Exact Gallons, Fill Time & Cost",
+      "angleBrief": "Volume calculation (2,000 US gal) for 7.5 x 16 ft x 4.4 ft swim spa, garden hose fill hours at 8.5 vs 14.5 GPM, water utility bill range, tanker loads (1), and CYA/salt startup dosages.",
+      "city": null,
+      "poolSize": {
+        "slug": "2000-gallon-16ft-swim-spa",
+        "label": "2,000-Gallon 16 ft Dual-Zone Swim Spa",
+        "type": "spa",
+        "shape": "rectangular",
+        "dimensionsLabel": "7.5 x 16 ft x 4.4 ft swim spa",
+        "shallowFt": 4.4,
+        "deepFt": 4.4,
+        "avgDepthFt": 4.4,
+        "gallons": 2000,
+        "fillHours8Gpm": 3.9,
+        "fillHours14Gpm": 2.3,
+        "tankerLoads6500": 1,
+        "cyaLbsStartup": 0.7,
+        "saltBags40Lb": 1
+      },
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "flexzilla-3-4-garden-hose-50ft",
+        "taylor-k2006c-fas-dpd-kit",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "flexzilla-3-4-garden-hose-50ft",
+          "title": "Flexzilla 3/4-Inch x 50-Ft Heavy-Duty High-Flow Garden Hose",
+          "brand": "Flexzilla",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Upgrades standard 5/8\" hoses to true 3/4\" ID\u2014boosting flow up to ~14.5 GPM and cutting hours off pool fills.",
+          "specs": {
+            "threadOrType": "3/4\" ID x 50 ft (GHT)",
+            "accuracyOrRange": "150 PSI Working Pressure",
+            "powerOrMaterial": "Hybrid Polymer + Anodized",
+            "bestUseCase": "Cutting pool fill hours by 40%"
+          }
+        },
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-volume-and-fill-time-by-size/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-10ft-x-30in-round-frame-pool/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-12ft-x-30in-round-frame-pool/",
+        "/pool-volume-and-fill-time-by-size/how-many-gallons-and-fill-time-1200-gallon-swim-spa/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    }
+  ]
+}

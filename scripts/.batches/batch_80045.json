@@ -1,0 +1,232 @@
+{
+  "batchId": 80045,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "pool-sentry-m3000-vs-fill-o-matic-3000",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/pool-sentry-m3000-vs-fill-o-matic-3000/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "pool sentry m3000 vs fill o matic 3000",
+      "intent": "amazon-vs",
+      "targetTitle": "Pool Sentry M-3000 vs. Fill-O-Matic 3000 Automatic Pool Levelers",
+      "angleBrief": "Amazon US comparison of pool sentry m3000 vs fill o matic 3000 for safe pool filling.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pool-sentry-m3000-leveler",
+        "fill-o-matic-pool-leveler",
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer"
+      ],
+      "products": [
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "fill-o-matic-pool-leveler",
+          "title": "Fill-O-Matic 3000 Automatic Pool Filler (Vinyl & Concrete)",
+          "brand": "Fill-O-Matic",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Hangs cleanly over pool coping or above-ground top rails to top off lost evaporation water automatically.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Box",
+            "accuracyOrRange": "1.5-inch Adjustable",
+            "powerOrMaterial": "UV ABS + Stainless",
+            "bestUseCase": "Above-ground & inground top-off"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/hudson-valve-vs-traditional-brass-float-valve/",
+        "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-vs-melnor-hydrologic-timer/",
+        "/smart-hose-timers-and-auto-shutoff-valves/pool-sentry-m3000-vs-levelsmart-wireless-autofill/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "hudson-valve-vs-traditional-brass-float-valve",
+      "pillar": "smart-hose-timers-and-auto-shutoff-valves",
+      "pillarName": "Smart Hose Timers & Auto-Shutoff Valves",
+      "path": "/smart-hose-timers-and-auto-shutoff-valves/hudson-valve-vs-traditional-brass-float-valve/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "hudson valve vs traditional float valve pool autofill",
+      "intent": "amazon-vs",
+      "targetTitle": "Hudson Diaphragm Valve vs. Traditional Float Arm Pool Autofills",
+      "angleBrief": "Amazon US comparison of hudson valve vs traditional float valve pool autofill for safe pool filling.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "hudson-valve-pool-autofill",
+        "pool-sentry-m3000-leveler",
+        "orbit-bhyve-xd-smart-timer",
+        "orbit-bhyve-2zone-timer"
+      ],
+      "products": [
+        {
+          "id": "hudson-valve-pool-autofill",
+          "title": "Hudson Valve 1-Inch / 3/4-Inch Automatic Pool & Tank Leveler",
+          "brand": "Hudson Valve",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Indestructible diaphragm water-level valve with zero exposed float arms for custom autofill boxes.",
+          "specs": {
+            "threadOrType": "1\" or 3/4\" NPT",
+            "accuracyOrRange": "Up to 100 PSI",
+            "powerOrMaterial": "Glass-Filled Nylon",
+            "bestUseCase": "Built-in autofill canisters"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        },
+        {
+          "id": "orbit-bhyve-2zone-timer",
+          "title": "Orbit B-hyve 2-Zone Smart Hose Timer with Wi-Fi Bridge",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Control a pool fill line on Zone 1 and patio/lawn watering independently from one outdoor faucet.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Dual Valve",
+            "accuracyOrRange": "Independent 2-Zone",
+            "powerOrMaterial": "AA + Wi-Fi Bridge",
+            "bestUseCase": "Pool fill + yard on 1 spigot"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/smart-hose-timers-and-auto-shutoff-valves/",
+        "/smart-hose-timers-and-auto-shutoff-valves/rain-bird-1zehtmr-vs-melnor-hydrologic-timer/",
+        "/smart-hose-timers-and-auto-shutoff-valves/orbit-bhyve-2zone-vs-diivoo-wifi-2zone-timer/",
+        "/smart-hose-timers-and-auto-shutoff-valves/pool-sentry-m3000-vs-fill-o-matic-3000/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "batchId": 40082,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "culator-prefilter-vs-boogie-blue-for-iron-wells",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/culator-prefilter-vs-boogie-blue-for-iron-wells/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "culator vs boogie blue iron well water",
+      "intent": "amazon-vs",
+      "targetTitle": "CuLator vs. Boogie Blue Plus for Iron-Heavy Private Well Fills",
+      "angleBrief": "Amazon US comparison of culator vs boogie blue iron well water.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "pleatco-purestart-hose-prefilter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-garden-hose-pre-filters-for-filling-a-pool/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-well-water-iron-and-metal-hose-filters/",
+        "/hose-pre-filters-hoses-and-draining-pumps/wayne-wapc250-vs-superior-pump-91330/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-garden-hose-pre-filters-for-filling-a-pool",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-garden-hose-pre-filters-for-filling-a-pool/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best garden hose pre filter for filling pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Garden Hose Pre-Filters for Fresh Pool Fills on Amazon",
+      "angleBrief": "Amazon US buying guide for best garden hose pre filter for filling pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-well-water-iron-and-metal-hose-filters/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-3-4-inch-high-flow-garden-hoses-for-fast-fills/",
+        "/hose-pre-filters-hoses-and-draining-pumps/culator-prefilter-vs-boogie-blue-for-iron-wells/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-well-water-iron-and-metal-hose-filters",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-well-water-iron-and-metal-hose-filters/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best well water hose filter iron removal pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Hose Filters for Removing Well-Water Iron & Copper",
+      "angleBrief": "Amazon US buying guide for best well water hose filter iron removal pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-3-4-inch-high-flow-garden-hoses-for-fast-fills/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-submersible-pumps-for-draining-a-swimming-pool/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-garden-hose-pre-filters-for-filling-a-pool/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-3-4-inch-high-flow-garden-hoses-for-fast-fills",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-3-4-inch-high-flow-garden-hoses-for-fast-fills/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best 3 4 inch high flow hose for filling pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best 3/4\" High-Flow Hoses That Cut Pool Fill Time by 40%",
+      "angleBrief": "Amazon US buying guide for best 3 4 inch high flow hose for filling pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-submersible-pumps-for-draining-a-swimming-pool/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-automatic-pool-cover-pumps-for-rain-and-partial-drains/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-well-water-iron-and-metal-hose-filters/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-submersible-pumps-for-draining-a-swimming-pool",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-submersible-pumps-for-draining-a-swimming-pool/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best submersible pump for draining pool fast",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Submersible Utility Pumps for Fast Pool Drain-and-Refills",
+      "angleBrief": "Amazon US buying guide for best submersible pump for draining pool fast.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-automatic-pool-cover-pumps-for-rain-and-partial-drains/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-drinking-water-safe-hoses-for-family-pools/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-3-4-inch-high-flow-garden-hoses-for-fast-fills/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-automatic-pool-cover-pumps-for-rain-and-partial-drains",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-automatic-pool-cover-pumps-for-rain-and-partial-drains/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best automatic pool cover pump amazon",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Automatic Pool Cover & Partial-Drain Pumps on Amazon",
+      "angleBrief": "Amazon US buying guide for best automatic pool cover pump amazon.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-drinking-water-safe-hoses-for-family-pools/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-100-foot-high-flow-hoses-for-long-backyard-runs/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-submersible-pumps-for-draining-a-swimming-pool/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "best-drinking-water-safe-hoses-for-family-pools",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-drinking-water-safe-hoses-for-family-pools/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best drinking water safe hose for swimming pool",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best Lead-Free Drinking-Water-Safe Hoses for Family Pools",
+      "angleBrief": "Amazon US buying guide for best drinking water safe hose for swimming pool.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-100-foot-high-flow-hoses-for-long-backyard-runs/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-1-5-inch-lay-flat-discharge-hoses-for-drain-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-automatic-pool-cover-pumps-for-rain-and-partial-drains/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "best-100-foot-high-flow-hoses-for-long-backyard-runs",
+      "pillar": "hose-pre-filters-hoses-and-draining-pumps",
+      "pillarName": "Pre-Filters, High-Flow Hoses & Drain Pumps",
+      "path": "/hose-pre-filters-hoses-and-draining-pumps/best-100-foot-high-flow-hoses-for-long-backyard-runs/",
+      "isPillar": false,
+      "isTransactional": true,
+      "primaryKeyword": "best 100 ft 3 4 inch hose minimum flow loss",
+      "intent": "amazon-roundup",
+      "targetTitle": "Best 100-Foot 3/4\" Hoses for Long Spigot-to-Pool Runs",
+      "angleBrief": "Amazon US buying guide for best 100 ft 3 4 inch hose minimum flow loss.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "pleatco-purestart-hose-prefilter",
+        "culator-metal-eliminator-prefilter",
+        "boogie-blue-plus-hose-filter",
+        "camco-tastepure-2pack-filter"
+      ],
+      "products": [
+        {
+          "id": "pleatco-purestart-hose-prefilter",
+          "title": "Pleatco PureStart Pool & Spa Garden Hose Pre-Filter (40,000 Gal)",
+          "brand": "Pleatco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "High-capacity inline hose filter strips dissolved iron, copper, calcium sediment, and odors during fresh fills.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 40,000 Gallons",
+            "powerOrMaterial": "Carbon + KDF Media",
+            "bestUseCase": "Fresh fills & well water"
+          }
+        },
+        {
+          "id": "culator-metal-eliminator-prefilter",
+          "title": "Pool Pure / CuLator Metal-Removing Pool Fill Pre-Filter",
+          "brand": "CuLator",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Targets dissolved copper, iron, and manganese in well water and older copper municipal mains.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Inline",
+            "accuracyOrRange": "Up to 20,000 Gallons",
+            "powerOrMaterial": "Metal-Binding Resin",
+            "bestUseCase": "High-iron well water fills"
+          }
+        },
+        {
+          "id": "boogie-blue-plus-hose-filter",
+          "title": "Boogie Blue Plus High-Capacity Garden Hose Water Filter",
+          "brand": "Boogie Brew",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Dual KDF-55 + catalytic carbon filter removes chlorine, chloramines, sediment, and trace metals at high flow.",
+          "specs": {
+            "threadOrType": "3/4\" GHT High-Flow",
+            "accuracyOrRange": "45,000 Gal Capacity",
+            "powerOrMaterial": "KDF-55 + Carbon",
+            "bestUseCase": "High-GPM 3/4\" hose fills"
+          }
+        },
+        {
+          "id": "camco-tastepure-2pack-filter",
+          "title": "Camco TastePURE Inline Water Filter with Hose Protector (2-Pack)",
+          "brand": "Camco",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Value KDF/GAC inline pre-filter pack for topping off spas, plunge pools, and above-ground pools.",
+          "specs": {
+            "threadOrType": "3/4\" GHT 2-Pack",
+            "accuracyOrRange": "Seasonal Top-Offs",
+            "powerOrMaterial": "GAC + KDF",
+            "bestUseCase": "Spas, stock tanks & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/hose-pre-filters-hoses-and-draining-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-1-5-inch-lay-flat-discharge-hoses-for-drain-pumps/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-bottom-suction-pumps-to-drain-a-pool-completely/",
+        "/hose-pre-filters-hoses-and-draining-pumps/best-drinking-water-safe-hoses-for-family-pools/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    }
+  ]
+}

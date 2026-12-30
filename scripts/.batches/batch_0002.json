@@ -1,0 +1,313 @@
+{
+  "batchId": 2,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "fresh-fill-water-chemistry-and-startup",
+      "pillar": "fresh-fill-water-chemistry-and-startup",
+      "pillarName": "Fresh-Fill Water Chemistry & Startup",
+      "path": "/fresh-fill-water-chemistry-and-startup/",
+      "isPillar": true,
+      "isTransactional": false,
+      "primaryKeyword": "fresh fill pool water chemistry startup guide",
+      "intent": "pillar-hub",
+      "targetTitle": "Fresh-Fill Pool Water Chemistry & Day-1 Startup Guide",
+      "angleBrief": "Comprehensive pillar hub introducing Fresh-Fill Water Chemistry & Startup with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "taylor-k2006c-fas-dpd-kit",
+        "puri-tech-stabilizer-cya-7lb",
+        "jacks-magic-purple-stuff",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "taylor-k2006c-fas-dpd-kit",
+          "title": "Taylor K-2006C Complete FAS-DPD Pool Water Test Kit (2 oz Bottles)",
+          "brand": "Taylor",
+          "category": "pool-water-test-kits-and-digital-testers",
+          "subtitle": "Pro-grade drop-count kit measuring Free Chlorine, Combined Chlorine, pH, Alkalinity, Calcium Hardness, and CYA.",
+          "specs": {
+            "threadOrType": "FAS-DPD Drop Titration",
+            "accuracyOrRange": "0.2 or 0.5 ppm FC",
+            "powerOrMaterial": "2 oz Large Reagents",
+            "bestUseCase": "Fresh-fill startup & SLAM"
+          }
+        },
+        {
+          "id": "puri-tech-stabilizer-cya-7lb",
+          "title": "Puri Tech Cyanuric Acid Pool Chlorine Stabilizer (7 lb)",
+          "brand": "Puri Tech",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "100% cyanuric acid protects fresh-fill chlorine from instant UV sunlight burn-off.",
+          "specs": {
+            "threadOrType": "7 lb Resealable Bag",
+            "accuracyOrRange": "Raises 20k gal ~42 ppm",
+            "powerOrMaterial": "Granular CYA",
+            "bestUseCase": "Every fresh pool startup"
+          }
+        },
+        {
+          "id": "jacks-magic-purple-stuff",
+          "title": "Jack's Magic The Purple Stuff Metal & Scale Sequestering Agent (1 qt)",
+          "brand": "Jack's Magic",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Formulated for saltwater and high-TDS fresh fills to lock dissolved iron, copper, and calcium before chlorination.",
+          "specs": {
+            "threadOrType": "1 Quart Liquid Bottle",
+            "accuracyOrRange": "Treats 10,000+ Gal",
+            "powerOrMaterial": "Phosphonic Acid Blend",
+            "bestUseCase": "Saltwater & well startups"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/fresh-fill-water-chemistry-and-startup/fresh-fill-pool-startup-order-of-chemicals/",
+        "/fresh-fill-water-chemistry-and-startup/how-much-stabilizer-cya-to-add-to-fresh-filled-pool/",
+        "/fresh-fill-water-chemistry-and-startup/how-much-salt-to-add-to-new-saltwater-pool-fill/",
+        "/fresh-fill-water-chemistry-and-startup/npc-28-day-startup-guide-for-new-plaster-pools/",
+        "/fresh-fill-water-chemistry-and-startup/when-to-turn-on-saltwater-generator-after-fresh-fill/"
+      ]
+    },
+    {
+      "slug": "utility-sewer-credits-and-drought-rules",
+      "pillar": "utility-sewer-credits-and-drought-rules",
+      "pillarName": "Sewer Credits & Water Utility Rules",
+      "path": "/utility-sewer-credits-and-drought-rules/",
+      "isPillar": true,
+      "isTransactional": false,
+      "primaryKeyword": "pool fill sewer credit utility rules us",
+      "intent": "pillar-hub",
+      "targetTitle": "US Utility Pool-Fill Sewer Credits, CCF Math & Drought Rules",
+      "angleBrief": "Comprehensive pillar hub introducing Sewer Credits & Water Utility Rules with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "little-giant-apcp-1700-pump",
+        "backwash-discharge-hose-1-5in-50ft",
+        "orbit-bhyve-xd-smart-timer"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "little-giant-apcp-1700-pump",
+          "title": "Little Giant APCP-1700 Automatic Pool Cover & Utility Drain Pump",
+          "brand": "Little Giant",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "1,745 GPH submersible pump with integrated float switch\u2014fast partial draining for high-CYA dilutions.",
+          "specs": {
+            "threadOrType": "1\" NPT + 3/4\" Adapter",
+            "accuracyOrRange": "1,745 GPH (~29 GPM)",
+            "powerOrMaterial": "1/3 HP Thermoplastic",
+            "bestUseCase": "Draining 30%-50% before refill"
+          }
+        },
+        {
+          "id": "backwash-discharge-hose-1-5in-50ft",
+          "title": "Heavy-Duty 1.5-Inch x 50-Ft Lay-Flat Pool Backwash & Drain Hose",
+          "brand": "Hose Master",
+          "category": "hose-pre-filters-hoses-and-draining-pumps",
+          "subtitle": "Reinforced blue PVC discharge hose handles high-GPM submersible pumps and filter backwashing without bursting.",
+          "specs": {
+            "threadOrType": "1.5\" ID x 50 ft + Clamps",
+            "accuracyOrRange": "90 PSI Burst",
+            "powerOrMaterial": "Reinforced PVC",
+            "bestUseCase": "Pump & backwash drainage"
+          }
+        },
+        {
+          "id": "orbit-bhyve-xd-smart-timer",
+          "title": "Orbit B-hyve XD Smart Hose Watering Timer with Wi-Fi Hub",
+          "brand": "Orbit",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "App-controlled brass-swivel timer prevents pool overflows during multi-hour fills and scheduled top-offs.",
+          "specs": {
+            "threadOrType": "3/4\" GHT + Wi-Fi Hub",
+            "accuracyOrRange": "1 min to 24 hr Cycles",
+            "powerOrMaterial": "2x AA + Wi-Fi Hub",
+            "bestUseCase": "Timed auto-shutoff & top-offs"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/utility-sewer-credits-and-drought-rules/how-to-apply-for-a-pool-fill-sewer-credit-in-us-cities/",
+        "/utility-sewer-credits-and-drought-rules/what-is-a-ccf-or-hcf-on-a-us-water-bill/",
+        "/utility-sewer-credits-and-drought-rules/ccf-vs-1000-gallons-converting-city-water-rates/",
+        "/utility-sewer-credits-and-drought-rules/winter-quarter-averaging-explained-for-pool-owners/",
+        "/utility-sewer-credits-and-drought-rules/installing-a-second-irrigation-or-pool-deduct-submeter/"
+      ]
+    },
+    {
+      "slug": "water-flow-meters-and-smart-monitors",
+      "pillar": "water-flow-meters-and-smart-monitors",
+      "pillarName": "Water Flow Meters & Smart Monitors",
+      "path": "/water-flow-meters-and-smart-monitors/",
+      "isPillar": true,
+      "isTransactional": true,
+      "primaryKeyword": "best water flow meters for filling a pool amazon",
+      "intent": "pillar-hub",
+      "targetTitle": "Best Hose Water Flow Meters & Smart Pool Monitors (Amazon US)",
+      "angleBrief": "Comprehensive pillar hub introducing Water Flow Meters & Smart Monitors with US benchmarks, calculator links, and curated cluster navigation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "restmo-brass-water-flow-meter",
+        "restmo-wifi-smart-water-meter",
+        "flume-2-smart-water-monitor",
+        "rainpoint-wifi-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        },
+        {
+          "id": "restmo-wifi-smart-water-meter",
+          "title": "RESTMO Wi-Fi Smart Water Flow Meter with App Hub",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Streams live GPM and cumulative pool fill gallons straight to iOS/Android with programmable target alerts.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass + Hub",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "2.4GHz Wi-Fi Hub",
+            "bestUseCase": "Multi-hour unattended fills"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "rainpoint-wifi-flow-meter",
+          "title": "RainPoint Wi-Fi Digital Water Flow Meter with Dual Hub",
+          "brand": "RainPoint",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "App-connected brass-threaded flow meter built to track weekly pool evaporation refills and full startups.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "1.3-10.5 GPM",
+            "powerOrMaterial": "Wi-Fi Gateway + AAA",
+            "bestUseCase": "Weekly top-off & leak tracking"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/water-flow-meters-and-smart-monitors/restmo-brass-water-flow-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/restmo-wifi-smart-water-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/restmo-o-flow-digital-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/rainpoint-wifi-flow-meter-review-for-pool-filling/",
+        "/water-flow-meters-and-smart-monitors/rainpoint-brass-lcd-flow-meter-review-for-pool-filling/"
+      ]
+    }
+  ]
+}

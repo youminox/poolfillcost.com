@@ -1,0 +1,718 @@
+{
+  "batchId": 80014,
+  "pricing": {
+    "currency": "USD",
+    "volumeMultipliers": {
+      "rectangular": 7.48052,
+      "round": 5.87519,
+      "oval": 6.08,
+      "kidney": 6.73247,
+      "l-shape": 7.48052,
+      "spa": 7.48052
+    },
+    "billingConversions": {
+      "gallonsPerCcf": 748.052,
+      "gallonsPerThousand": 1000
+    },
+    "hoseFlowPresets": [
+      {
+        "id": "standard-5-8",
+        "label": "Standard 5/8\" Garden Hose (45 PSI)",
+        "gpm": 8.5
+      },
+      {
+        "id": "compact-1-2",
+        "label": "Light 1/2\" Hose or Long 100ft Run",
+        "gpm": 5.5
+      },
+      {
+        "id": "highflow-3-4",
+        "label": "High-Flow 3/4\" Contractor Hose",
+        "gpm": 14.5
+      },
+      {
+        "id": "dual-spigot",
+        "label": "Dual Spigots / Two Hoses Combined",
+        "gpm": 20.0
+      },
+      {
+        "id": "private-well",
+        "label": "Private Well (with Rest Cycles Avg)",
+        "gpm": 9.0
+      }
+    ],
+    "wellPump": {
+      "kwhPer1000Gal": 1.45,
+      "avgElectricityRate": 0.17,
+      "costPer1000Gal": 0.25,
+      "recommendedCycle": "45 min run / 25 min recovery rest"
+    },
+    "waterTruckBenchmarks": {
+      "typicalLoadGallons": 6500,
+      "lowEndPerLoadUsd": 295,
+      "avgPerLoadUsd": 385,
+      "highEndPerLoadUsd": 525,
+      "unloadMinutesPerLoad": 45
+    },
+    "seasonalBenchmarks": {
+      "solarCoverEvapReduction": 0.78,
+      "singleSpeedPumpMonthlyKwh": 420,
+      "variableSpeedPumpMonthlyKwh": 135,
+      "avgKwhRate": 0.17,
+      "diyMonthlyChemicalsAvg": 68,
+      "saltCellAmortizedMonthly": 48,
+      "proWeeklyServiceMonthly": 215,
+      "startupChemicalsBase15k": 145
+    }
+  },
+  "items": [
+    {
+      "slug": "windbreak-hedges-and-fences-to-cut-pool-evaporation",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/windbreak-hedges-and-fences-to-cut-pool-evaporation/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "backyard windbreak fence cut pool evaporation",
+      "intent": "evaporation-refill",
+      "targetTitle": "How Privacy Fences & Hedges Cut Backyard Pool Evaporation by 30%",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering backyard windbreak fence cut pool evaporation.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/automatic-safety-cover-water-and-heating-savings/",
+        "/pool-evaporation-and-refill-cost-guides/checking-multiport-valve-spider-gasket-for-waste-line-leaks/",
+        "/pool-evaporation-and-refill-cost-guides/liquid-chlorine-evaporation-vs-uv-degradation/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "automatic-safety-cover-water-and-heating-savings",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/automatic-safety-cover-water-and-heating-savings/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "automatic vinyl safety cover water savings",
+      "intent": "evaporation-refill",
+      "targetTitle": "Automatic Track Safety Covers: Evaporation & Chemical Savings Math",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering automatic vinyl safety cover water savings.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/checking-multiport-valve-spider-gasket-for-waste-line-leaks/",
+        "/pool-evaporation-and-refill-cost-guides/how-to-track-monthly-pool-top-offs-with-hose-meter/",
+        "/pool-evaporation-and-refill-cost-guides/windbreak-hedges-and-fences-to-cut-pool-evaporation/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "checking-multiport-valve-spider-gasket-for-waste-line-leaks",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/checking-multiport-valve-spider-gasket-for-waste-line-leaks/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "multiport valve spider gasket leaking to waste",
+      "intent": "evaporation-refill",
+      "targetTitle": "The Silent $200/Month Leak: Worn Multiport Valve Waste Gaskets",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering multiport valve spider gasket leaking to waste.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/how-to-track-monthly-pool-top-offs-with-hose-meter/",
+        "/pool-evaporation-and-refill-cost-guides/pool-autofill-overrun-timer-prevents-1000-utility-bill/",
+        "/pool-evaporation-and-refill-cost-guides/automatic-safety-cover-water-and-heating-savings/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "how-to-track-monthly-pool-top-offs-with-hose-meter",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/how-to-track-monthly-pool-top-offs-with-hose-meter/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "track pool top off water with hose flow meter",
+      "intent": "evaporation-refill",
+      "targetTitle": "Logging Weekly Pool Top-Offs With a $30 Flow Meter to Catch Leaks",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering track pool top off water with hose flow meter.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/pool-autofill-overrun-timer-prevents-1000-utility-bill/",
+        "/pool-evaporation-and-refill-cost-guides/evaporation-vs-splash-out-in-above-ground-frame-pools/",
+        "/pool-evaporation-and-refill-cost-guides/checking-multiport-valve-spider-gasket-for-waste-line-leaks/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "pool-autofill-overrun-timer-prevents-1000-utility-bill",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/pool-autofill-overrun-timer-prevents-1000-utility-bill/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "limit pool autofill run time smart valve",
+      "intent": "evaporation-refill",
+      "targetTitle": "Pairing an Autofill With a Smart Shutoff Timer to Cap Max Daily Flow",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering limit pool autofill run time smart valve.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/evaporation-vs-splash-out-in-above-ground-frame-pools/",
+        "/pool-evaporation-and-refill-cost-guides/hot-tub-and-swim-spa-evaporation-loss-costs/",
+        "/pool-evaporation-and-refill-cost-guides/how-to-track-monthly-pool-top-offs-with-hose-meter/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "evaporation-vs-splash-out-in-above-ground-frame-pools",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/evaporation-vs-splash-out-in-above-ground-frame-pools/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "above ground pool water loss evaporation splash",
+      "intent": "evaporation-refill",
+      "targetTitle": "Evaporation vs. Splash-Out in 15\u201318 ft Above-Ground Frame Pools",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering above ground pool water loss evaporation splash.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/hot-tub-and-swim-spa-evaporation-loss-costs/",
+        "/pool-evaporation-and-refill-cost-guides/closing-water-level-math-lowering-below-skimmer-for-winter/",
+        "/pool-evaporation-and-refill-cost-guides/pool-autofill-overrun-timer-prevents-1000-utility-bill/",
+        "/pool-volume-and-fill-cost-calculator/"
+      ]
+    },
+    {
+      "slug": "hot-tub-and-swim-spa-evaporation-loss-costs",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/hot-tub-and-swim-spa-evaporation-loss-costs/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "hot tub swim spa evaporation water loss",
+      "intent": "evaporation-refill",
+      "targetTitle": "Hot Tub & Swim Spa Evaporation: Why 102\u00b0F Water Drops Fast",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering hot tub swim spa evaporation water loss.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/closing-water-level-math-lowering-below-skimmer-for-winter/",
+        "/pool-evaporation-and-refill-cost-guides/reclaiming-rainwater-from-pool-deck-or-cover-safely/",
+        "/pool-evaporation-and-refill-cost-guides/evaporation-vs-splash-out-in-above-ground-frame-pools/",
+        "/garden-hose-vs-water-truck-calculator/"
+      ]
+    },
+    {
+      "slug": "closing-water-level-math-lowering-below-skimmer-for-winter",
+      "pillar": "pool-evaporation-and-refill-cost-guides",
+      "pillarName": "Pool Evaporation & Refill Costs",
+      "path": "/pool-evaporation-and-refill-cost-guides/closing-water-level-math-lowering-below-skimmer-for-winter/",
+      "isPillar": false,
+      "isTransactional": false,
+      "primaryKeyword": "lower pool water below skimmer winterizing gallons",
+      "intent": "evaporation-refill",
+      "targetTitle": "Winterizing Water Drop Math: How Many Gallons to Drain Before Freeze",
+      "angleBrief": "Data-driven evaporation and leak-control guide covering lower pool water below skimmer winterizing gallons.",
+      "city": null,
+      "poolSize": null,
+      "recommendedProductIds": [
+        "sun2solar-12mil-rect-16x32",
+        "pool-sentry-m3000-leveler",
+        "flume-2-smart-water-monitor",
+        "restmo-brass-water-flow-meter"
+      ],
+      "products": [
+        {
+          "id": "sun2solar-12mil-rect-16x32",
+          "title": "Sun2Solar Clear/Blue 12-Mil 16x32 ft Rectangular Solar Pool Cover",
+          "brand": "Sun2Solar",
+          "category": "solar-covers-startup-chemicals-and-maintenance-gear",
+          "subtitle": "Cuts daily pool water evaporation by 75%\u201390%, slashing summer refill water bills and heat loss.",
+          "specs": {
+            "threadOrType": "16x32 ft (Trimmable)",
+            "accuracyOrRange": "12-Mil Thermal Bubbles",
+            "powerOrMaterial": "UV-Stabilized Resin",
+            "bestUseCase": "Slashing evaporation refill costs"
+          }
+        },
+        {
+          "id": "pool-sentry-m3000-leveler",
+          "title": "Pool Sentry M-3000 Automatic Pool Water Leveler",
+          "brand": "Pool Sentry",
+          "category": "smart-hose-timers-and-auto-shutoff-valves",
+          "subtitle": "Deck-mounted float-valve leveler attaches to a standard garden hose to maintain exact skimmer water height.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Float Valve",
+            "accuracyOrRange": "Adjustable 2\"-9\" Height",
+            "powerOrMaterial": "Weighted UV Polymer",
+            "bestUseCase": "Vacation & hot-summer autofill"
+          }
+        },
+        {
+          "id": "flume-2-smart-water-monitor",
+          "title": "Flume 2 Smart Home Water Monitor & Leak Detector (No Plumbing)",
+          "brand": "Flume",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Straps onto your municipal water meter in minutes to track exact pool fill gallons and catch hidden pool leaks.",
+          "specs": {
+            "threadOrType": "Magnetic Meter Strap",
+            "accuracyOrRange": "0.01 gal/min sensitivity",
+            "powerOrMaterial": "Wi-Fi Bridge + Battery",
+            "bestUseCase": "24/7 leak vs evaporation proof"
+          }
+        },
+        {
+          "id": "restmo-brass-water-flow-meter",
+          "title": "RESTMO Brass Water Flow Meter (3/4\" GHT, Gallon & GPM LCD)",
+          "brand": "RESTMO",
+          "category": "water-flow-meters-and-smart-monitors",
+          "subtitle": "Solid brass swivel inlet/outlet with 4 measurement modes (Flow, Single, Avg, Total Gallons) for sewer credit proof.",
+          "specs": {
+            "threadOrType": "3/4\" GHT Brass",
+            "accuracyOrRange": "+/- 5% (0.3-12 GPM)",
+            "powerOrMaterial": "IPX6 Brass + CR2032",
+            "bestUseCase": "Pool fill volume & sewer credits"
+          }
+        }
+      ],
+      "relatedPaths": [
+        "/pool-evaporation-and-refill-cost-guides/",
+        "/pool-evaporation-and-refill-cost-guides/reclaiming-rainwater-from-pool-deck-or-cover-safely/",
+        "/pool-evaporation-and-refill-cost-guides/annual-evaporation-bill-for-unheated-vs-heated-pools/",
+        "/pool-evaporation-and-refill-cost-guides/hot-tub-and-swim-spa-evaporation-loss-costs/",
+        "/seasonal-pool-maintenance-cost-calculator/"
+      ]
+    }
+  ]
+}
